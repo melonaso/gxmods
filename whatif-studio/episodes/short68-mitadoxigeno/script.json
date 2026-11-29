@@ -1,0 +1,98 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *el aire tuviera la mitad de oxígeno*?",
+        "¿Podrías *respirar*?"
+      ],
+      "say": [
+        "¿Qué pasaría si el aire tuviera la mitad de oxígeno?",
+        "¿Podrías respirar?"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "escalera",
+      "caps": [
+        "Sí, pero subir una escalera *te dejaría sin aliento*…",
+        "como si vivieras a *más de cinco mil metros* de altura."
+      ],
+      "say": [
+        "Sí, pero subir una escalera te dejaría sin aliento…",
+        "como si vivieras a más de cinco mil metros de altura."
+      ]
+    },
+    {
+      "id": "cdmx",
+      "caps": [
+        "Y en la Ciudad de México, respirar sería *casi como en la cima del Everest*."
+      ],
+      "say": [
+        "Y en la Ciudad de México, respirar sería casi como en la cima del Everest."
+      ]
+    },
+    {
+      "id": "fuego",
+      "caps": [
+        "Y las fogatas *casi no prenderían*: el fuego también necesita oxígeno."
+      ],
+      "say": [
+        "Y las fogatas casi no prenderían: el fuego también necesita oxígeno."
+      ],
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.6,
+          "type": "pop"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y hay gente que ya vive así: en La Rinconada, Perú, *a cinco mil cien metros*…",
+        "cada respiro trae *la mitad de oxígeno* que a la orilla del mar."
+      ],
+      "say": [
+        "Y hay gente que ya vive así: en La Rinconada, Perú, a cinco mil cien metros…",
+        "cada respiro trae la mitad de oxígeno que a la orilla del mar."
+      ],
+      "hold": 0.6
+    }
+  ],
+  "title": "¿Y si el aire tuviera la mitad de oxígeno?",
+  "series": "SERIE EL AIRE · 2",
+  "hookTitle": [
+    "¿Y SI EL AIRE TUVIERA",
+    "LA MITAD DE OXÍGENO?"
+  ],
+  "hookZoom": 0.12
+}

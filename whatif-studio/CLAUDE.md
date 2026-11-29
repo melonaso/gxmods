@@ -103,6 +103,8 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   partes (con 👉 en la actual) y la lista de reproducción de la serie.
   - «El agua»: mar dulce (1), hielo (2), lluvia salada (3), mar 10× salado (4), mar congelado (5), hierve a 50 °C (6).
   - «La Tierra»: gira al revés (1), día de 12 h (2), acostada (3).
+  - «El aire» (Shorts 67–72): el doble de espeso (1), mitad de oxígeno (2), cielo negro de día (3), sin viento (4),
+    sonido lento como bici (5), sin capa de ozono (6).
 - **27 nov 2026: «¿Y si el mar fuera 10 veces más salado?» (Serie El agua · 4) llevó 17 K vistas y 325 me gusta en
   9 h**, mejor arranque del canal (el de mar dulce, el récord, tenía ~20 K a las 48 h). Confirma la fórmula: el mar +
   un cambio simple + final real (el mar Muerto) + prueba en casa (el huevo). En la ficha de YouTube sale la etiqueta

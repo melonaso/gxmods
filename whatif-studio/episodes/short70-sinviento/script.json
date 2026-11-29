@@ -1,0 +1,98 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *dejara de soplar el viento*?",
+        "¿Notarías *algo*?"
+      ],
+      "say": [
+        "¿Qué pasaría si dejara de soplar el viento?",
+        "¿Notarías algo?"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "nubes",
+      "caps": [
+        "Las nubes *se quedarían quietas sobre el mar*…",
+        "y casi *no llovería tierra adentro*."
+      ],
+      "say": [
+        "Las nubes se quedarían quietas sobre el mar…",
+        "y casi no llovería tierra adentro."
+      ]
+    },
+    {
+      "id": "calor",
+      "caps": [
+        "El calor se quedaría en el ecuador y *el frío en los polos*: el viento los mezcla."
+      ],
+      "say": [
+        "El calor se quedaría en el ecuador y el frío en los polos: el viento los mezcla."
+      ]
+    },
+    {
+      "id": "smog",
+      "caps": [
+        "Y en las ciudades, *el humo se quedaría flotando* sin irse."
+      ],
+      "say": [
+        "Y en las ciudades, el humo se quedaría flotando sin irse."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Lo curioso: el viento lleva *polvo del Sahara hasta el Amazonas*…",
+        "casi veintiocho millones de toneladas al año, *que abonan la selva*."
+      ],
+      "say": [
+        "Lo curioso: el viento lleva polvo del Sahara hasta el Amazonas…",
+        "casi veintiocho millones de toneladas al año, que abonan la selva."
+      ],
+      "hold": 0.6,
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.6,
+          "type": "whoosh"
+        }
+      ]
+    }
+  ],
+  "title": "¿Y si dejara de soplar el viento?",
+  "series": "SERIE EL AIRE · 4",
+  "hookTitle": [
+    "¿Y SI DEJARA DE",
+    "SOPLAR EL VIENTO?"
+  ],
+  "hookZoom": 0.12
+}

@@ -1,0 +1,105 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *el sonido fuera lento* como una bicicleta?",
+        "¿Escucharías *a tu amigo*?"
+      ],
+      "say": [
+        "¿Qué pasaría si el sonido fuera lento como una bicicleta?",
+        "¿Escucharías a tu amigo?"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "platica",
+      "caps": [
+        "Sí, pero tarde: lo verías *mover la boca*…",
+        "y su voz te llegaría *un segundo después*."
+      ],
+      "say": [
+        "Sí, pero tarde: lo verías mover la boca…",
+        "y su voz te llegaría un segundo después."
+      ]
+    },
+    {
+      "id": "coches",
+      "caps": [
+        "Los coches *te pasarían antes que su ruido*: no los oirías venir."
+      ],
+      "say": [
+        "Los coches te pasarían antes que su ruido: no los oirías venir."
+      ],
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.5,
+          "type": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "trueno",
+      "caps": [
+        "Y el trueno de un rayo lejano *llegaría media hora después*."
+      ],
+      "say": [
+        "Y el trueno de un rayo lejano llegaría media hora después."
+      ],
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.3,
+          "type": "boom"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Hoy el sonido recorre *un kilómetro cada tres segundos*.",
+        "Pruébalo: cuenta los segundos entre el rayo y el trueno, *divídelos entre tres*, y sabrás a cuántos kilómetros cayó."
+      ],
+      "say": [
+        "Hoy el sonido recorre un kilómetro cada tres segundos.",
+        "Pruébalo: cuenta los segundos entre el rayo y el trueno, divídelos entre tres, y sabrás a cuántos kilómetros cayó."
+      ],
+      "hold": 0.6
+    }
+  ],
+  "title": "¿Y si el sonido fuera lento como una bicicleta?",
+  "series": "SERIE EL AIRE · 5",
+  "hookTitle": [
+    "¿Y SI EL SONIDO FUERA",
+    "LENTO COMO BICI?"
+  ],
+  "hookZoom": 0.12
+}

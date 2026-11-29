@@ -10,6 +10,7 @@ Miniaturas (1280×720): `out/brand/thumb-ep0N.png` (`node brand/render-brand.mjs
 
 - **Serie: ¿Y si el agua…?** — ¿Y si el mar fuera dulce? ¿Y si el hielo se hundiera? Un solo cambio en el agua de todos los días… y todo el planeta cambia. Animaciones con datos reales.
 - **Serie: ¿Y si la Tierra…?** — ¿Y si la Tierra girara al revés? ¿Y si el día durara 12 horas? ¿Y si estuviera acostada? Un solo cambio en cómo gira nuestro planeta, con datos reales.
+- **Serie: ¿Y si el aire…?** — ¿Y si el aire fuera el doble de espeso? ¿Y si tuviera la mitad de oxígeno? ¿Y si el cielo fuera negro? Un solo cambio en el aire que respiras… y todo cambia. Animaciones con datos reales.
 
 ## Orden para subir cada video (ver `brand/PUBLICACION.md`)
 1. Sube el archivo de `out/subir/` (ya tiene el nombre del título) como **Privado**, uno o dos días antes.
@@ -3718,3 +3719,307 @@ qué pasaría si el mar fuera transparente, fosa de las marianas, mauna kea, tit
 - Archivo: `out/subir/y-si-el-mar-fuera-transparente.mp4`
 - Listas: «Serie: ¿Y si el agua…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
 - Video relacionado (debajo del Short): «¿Y si el mar fuera 10 veces más salado? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 65 — `out/short67-aireespeso.mp4` (vertical)
+
+**Título** (49/100):
+```
+¿Y si el aire fuera el doble de espeso? 💨 #Shorts
+```
+
+**Descripción** (1609/5000):
+```
+Con el aire el doble de espeso, los aviones despegarían en la mitad de pista y el viento empujaría el doble. Y existe un mundo así: Venus.
+
+Lo que pasa de verdad:
+✈️ Lo que levanta a un avión crece con lo espeso del aire (su densidad) y con la velocidad al cuadrado. Con el doble de densidad basta ~71 % de la velocidad (√½ ≈ 0.71), y como la pista que necesita crece con la velocidad al cuadrado (0.71² ≈ 0.5), le alcanza con la mitad de pista.
+🌬️ El empuje del viento también crece con la densidad: un viento de 60 km/h empujaría como uno de unos 85 km/h de hoy (60 × √2 ≈ 85).
+🎈 Un globo de helio sube porque el aire que aparta pesa más que él (principio de Arquímedes: el empuje hacia arriba es el peso del aire desplazado). Con aire el doble de pesado, el empuje se duplica.
+🌡️ Más aire atrapa más calor (como una cobija más gruesa): la Tierra se calentaría.
+🪐 En el suelo de Venus la presión es unas 92 veces la de la Tierra. Cada 10 m de agua suman la presión de 1 atmósfera, así que 92 atmósferas equivalen a estar a unos 910 m bajo el mar ((92 − 1) × 10).
+
+¿Te gustaría volar en un mundo de aire espeso? 👇
+
+📺 Serie «El aire» · parte 1:
+👉 1. ¿Y si el aire fuera el doble de espeso? 💨
+▫️ 2. ¿Y si el aire tuviera la mitad de oxígeno? 🫁
+▫️ 3. ¿Y si el cielo fuera negro de día? 🌑
+▫️ 4. ¿Y si dejara de soplar el viento? 🌬️
+▫️ 5. ¿Y si el sonido fuera lento como una bici? 🚲
+▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Aire #Curiosidades
+```
+
+**Etiquetas** (143/500):
+```
+qué pasaría si el aire fuera más espeso, densidad del aire, venus, presión atmosférica, aviones, globo de helio, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en Venus, además de la presión de 900 m bajo el mar, el suelo está a unos 460 °C, más caliente que un horno de pizza 🔥 ¿Irías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-aire-fuera-el-doble-de-espeso.mp4`
+- Listas: «Serie: ¿Y si el aire…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el aire tuviera la mitad de oxígeno? 🫁» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 66 — `out/short68-mitadoxigeno.mp4` (vertical)
+
+**Título** (52/100):
+```
+¿Y si el aire tuviera la mitad de oxígeno? 🫁 #Shorts
+```
+
+**Descripción** (1437/5000):
+```
+Con la mitad de oxígeno, subir una escalera te dejaría sin aliento y la Ciudad de México sería como la cima del Everest. Y hay gente que ya vive así.
+
+Lo que pasa de verdad:
+🫁 Lo que cuenta al respirar es cuánto oxígeno entra en cada respiro: la parte de la presión del aire que pone el oxígeno (su «presión parcial»). A nivel del mar es 21 % × 1 atmósfera ≈ 0.21. Con la mitad: ≈ 0.105, lo mismo que hoy a unos 5,500 m de altura.
+🏙️ La Ciudad de México está a 2,240 m, donde la presión es ~0.77 atmósferas. Con la mitad de oxígeno: 0.105 × 0.77 ≈ 0.08, lo que hoy hay a unos 7,800 m, cerca de la cima del Everest (8,849 m, ~0.07).
+🔥 Muchas llamas se apagan cuando el oxígeno baja de ~15 %; con 10.5 % una fogata casi no prendería.
+🏔️ La Rinconada (Perú), a ~5,100 m, es el pueblo más alto del mundo. Ahí la presión es ~0.5 atmósferas: cada respiro trae la mitad de oxígeno que a la orilla del mar.
+
+¿Podrías vivir a 5,100 metros de altura? 👇
+
+📺 Serie «El aire» · parte 2:
+▫️ 1. ¿Y si el aire fuera el doble de espeso? 💨
+👉 2. ¿Y si el aire tuviera la mitad de oxígeno? 🫁
+▫️ 3. ¿Y si el cielo fuera negro de día? 🌑
+▫️ 4. ¿Y si dejara de soplar el viento? 🌬️
+▫️ 5. ¿Y si el sonido fuera lento como una bici? 🚲
+▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Aire #Curiosidades
+```
+
+**Etiquetas** (126/500):
+```
+qué pasaría si hubiera menos oxígeno, oxígeno, la rinconada, everest, ciudad de méxico, altura, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en La Rinconada viven miles de personas; el cuerpo se adapta fabricando más glóbulos rojos para cargar más oxígeno 🩸 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-aire-tuviera-la-mitad-de-oxigeno.mp4`
+- Listas: «Serie: ¿Y si el aire…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el cielo fuera negro de día? 🌑» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 67 — `out/short69-cielonegro.mp4` (vertical)
+
+**Título** (44/100):
+```
+¿Y si el cielo fuera negro de día? 🌑 #Shorts
+```
+
+**Descripción** (1369/5000):
+```
+Si el cielo fuera negro de día, verías estrellas a mediodía y las sombras serían negrísimas. Y existe: así es el cielo en la Luna.
+
+Lo que pasa de verdad:
+🔵 La luz del Sol trae todos los colores. Al chocar con el aire, el azul rebota (se dispersa) mucho más que el rojo: casi 6 veces más, porque depende de la longitud de onda a la cuarta potencia ((700 ÷ 450)⁴ ≈ 5.9).
+🌑 Esa luz azul rebotada llega desde todo el cielo; sin ella, el cielo sería negro aunque el Sol estuviera arriba, y se verían las estrellas.
+🌗 Las sombras hoy no son negras porque las rellena la luz azul del cielo.
+🌙 En la Luna no hay aire: los astronautas del Apolo vieron un cielo negro en pleno día.
+🔴 En Marte el polvo fino rebota el azul hacia adelante: de día el cielo es color caramelo y los atardeceres se ven azules (fotos de los vehículos de la NASA).
+
+¿Te gustaría ver estrellas a mediodía? 👇
+
+📺 Serie «El aire» · parte 3:
+▫️ 1. ¿Y si el aire fuera el doble de espeso? 💨
+▫️ 2. ¿Y si el aire tuviera la mitad de oxígeno? 🫁
+👉 3. ¿Y si el cielo fuera negro de día? 🌑
+▫️ 4. ¿Y si dejara de soplar el viento? 🌬️
+▫️ 5. ¿Y si el sonido fuera lento como una bici? 🚲
+▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Cielo #Curiosidades
+```
+
+**Etiquetas** (130/500):
+```
+por qué el cielo es azul, cielo negro, luna, marte atardecer azul, dispersión de la luz, estrellas, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el violeta rebota todavía más que el azul, pero el cielo no se ve violeta porque el Sol manda menos violeta y nuestros ojos lo ven peor 👀 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-cielo-fuera-negro-de-dia.mp4`
+- Listas: «Serie: ¿Y si el aire…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si dejara de soplar el viento? 🌬️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 68 — `out/short70-sinviento.mp4` (vertical)
+
+**Título** (44/100):
+```
+¿Y si dejara de soplar el viento? 🌬️ #Shorts
+```
+
+**Descripción** (1396/5000):
+```
+Sin viento, las nubes se quedarían sobre el mar y el humo no se iría de las ciudades. Y el viento abona el Amazonas con polvo del Sahara.
+
+Lo que pasa de verdad:
+🌬️ El viento es aire que se mueve de donde hay más presión a donde hay menos; esas diferencias salen de que el Sol calienta más el ecuador que los polos.
+☁️ Casi toda el agua que se evapora sale del mar; el viento lleva esas nubes tierra adentro, donde llueve.
+🌡️ El viento (junto con las corrientes del mar) lleva calor del ecuador a los polos; sin él, el ecuador sería más caliente y los polos más fríos.
+🏜️ Según la NASA (satélite CALIPSO), cada año el viento levanta unos 182 millones de toneladas de polvo del Sahara; unos 27.7 millones caen en el Amazonas (27.7 ÷ 182 ≈ 15 %), con unas 22,000 toneladas de fósforo, un abono que la lluvia le va quitando a la selva.
+
+¿Sabías que la selva más grande del mundo depende de un desierto? 👇
+
+📺 Serie «El aire» · parte 4:
+▫️ 1. ¿Y si el aire fuera el doble de espeso? 💨
+▫️ 2. ¿Y si el aire tuviera la mitad de oxígeno? 🫁
+▫️ 3. ¿Y si el cielo fuera negro de día? 🌑
+👉 4. ¿Y si dejara de soplar el viento? 🌬️
+▫️ 5. ¿Y si el sonido fuera lento como una bici? 🚲
+▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Aire #Curiosidades
+```
+
+**Etiquetas** (113/500):
+```
+qué pasaría si no hubiera viento, viento, polvo del sahara, amazonas, nubes, smog, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el polvo del Sahara viaja más de 5,000 km y cruza todo el océano Atlántico antes de caer en Sudamérica 🌍 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-dejara-de-soplar-el-viento.mp4`
+- Listas: «Serie: ¿Y si el aire…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el sonido fuera lento como una bici? 🚲» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 69 — `out/short71-sonidolento.mp4` (vertical)
+
+**Título** (52/100):
+```
+¿Y si el sonido fuera lento como una bici? 🚲 #Shorts
+```
+
+**Descripción** (1241/5000):
+```
+Si el sonido fuera lento como una bici, oirías a tu amigo un segundo tarde y el trueno llegaría media hora después. Y hay una prueba para hacer hoy.
+
+Lo que pasa de verdad:
+🚲 Una bici va a unos 20 km/h ≈ 5.6 m/s (20,000 m ÷ 3,600 s). Hoy el sonido va a ~343 m/s: unas 60 veces más rápido.
+🗣️ A 6 m de distancia: 6 ÷ 5.6 ≈ 1 segundo entre ver la boca y oír la voz.
+🚗 Un coche a 60 km/h (16.7 m/s) iría 3 veces más rápido que ese sonido: te pasaría antes que su ruido.
+⚡ Un rayo a 10 km: 10,000 ÷ 5.6 ≈ 1,800 segundos = 30 minutos.
+🧮 La prueba: hoy el sonido recorre 1 km en 1,000 ÷ 343 ≈ 2.9 s, casi 3. Cuenta los segundos entre el rayo y el trueno y divídelos entre 3: 9 segundos ÷ 3 = 3 km.
+
+¿Cuántos segundos contaste en la última tormenta? 👇
+
+📺 Serie «El aire» · parte 5:
+▫️ 1. ¿Y si el aire fuera el doble de espeso? 💨
+▫️ 2. ¿Y si el aire tuviera la mitad de oxígeno? 🫁
+▫️ 3. ¿Y si el cielo fuera negro de día? 🌑
+▫️ 4. ¿Y si dejara de soplar el viento? 🌬️
+👉 5. ¿Y si el sonido fuera lento como una bici? 🚲
+▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Sonido #Curiosidades
+```
+
+**Etiquetas** (149/500):
+```
+qué pasaría si el sonido fuera lento, velocidad del sonido, rayo y trueno, cuántos kilómetros cayó el rayo, bicicleta, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: los aviones supersónicos van más rápido que su propio ruido; por eso el estampido se oye cuando ya pasaron 💥 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-sonido-fuera-lento-como-una-bici.mp4`
+- Listas: «Serie: ¿Y si el aire…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si desapareciera la capa de ozono? ☀️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 70 — `out/short72-sinozono.mp4` (vertical)
+
+**Título** (48/100):
+```
+¿Y si desapareciera la capa de ozono? ☀️ #Shorts
+```
+
+**Descripción** (1471/5000):
+```
+Sin la capa de ozono te quemarías al sol mucho más rápido y el mar perdería la base de su comida. Y casi pasó: en los 80 se abrió un agujero.
+
+Lo que pasa de verdad:
+🛡️ La capa de ozono está a unos 15–35 km de altura y frena casi toda la luz ultravioleta más dañina del Sol (una luz que no vemos y que quema la piel).
+🌾 Esa luz también daña a las plantas y al plancton del mar (seres diminutos que flotan; son la comida de los peces pequeños, que a su vez comen los grandes).
+🕳️ En 1985 científicos británicos publicaron que sobre la Antártida la capa se adelgazaba cada primavera: el «agujero de ozono».
+🧴 La causa eran unos gases (los CFC) de aerosoles y refrigeradores. En 1987 el Protocolo de Montreal los prohibió; fue el primer tratado de la ONU firmado por todos los países.
+📅 Según la ONU (2023), la capa se recuperará hacia 2040 en casi todo el mundo, hacia 2045 en el Ártico y hacia 2066 en la Antártida.
+
+¿Sabías que el mundo ya arregló un problema así de grande? 👇
+
+📺 Serie «El aire» · parte 6:
+▫️ 1. ¿Y si el aire fuera el doble de espeso? 💨
+▫️ 2. ¿Y si el aire tuviera la mitad de oxígeno? 🫁
+▫️ 3. ¿Y si el cielo fuera negro de día? 🌑
+▫️ 4. ¿Y si dejara de soplar el viento? 🌬️
+▫️ 5. ¿Y si el sonido fuera lento como una bici? 🚲
+👉 6. ¿Y si desapareciera la capa de ozono? ☀️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Aire #Curiosidades
+```
+
+**Etiquetas** (148/500):
+```
+qué pasaría sin capa de ozono, capa de ozono, agujero de ozono, antártida, protocolo de montreal, rayos ultravioleta, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: si juntaras todo el ozono de la capa a la presión del suelo, formaría una capa de solo 3 mm de grueso 🤏 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-desapareciera-la-capa-de-ozono.mp4`
+- Listas: «Serie: ¿Y si el aire…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el aire fuera el doble de espeso? 💨» (súbelo antes si aún no está publicado)

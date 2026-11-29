@@ -1,0 +1,84 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *desapareciera la capa de ozono*?",
+        "¿La *notarías*?"
+      ],
+      "say": [
+        "¿Qué pasaría si desapareciera la capa de ozono?",
+        "¿La notarías?"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "piel",
+      "caps": [
+        "Te quemarías al sol *muchísimo más rápido*…",
+        "porque el ozono *frena la luz que quema la piel*."
+      ],
+      "say": [
+        "Te quemarías al sol muchísimo más rápido…",
+        "porque el ozono frena la luz que quema la piel."
+      ]
+    },
+    {
+      "id": "plantas",
+      "caps": [
+        "Muchas cosechas *crecerían menos*…",
+        "y el plancton del mar, *la base de la comida marina*, sufriría."
+      ],
+      "say": [
+        "Muchas cosechas crecerían menos…",
+        "y el plancton del mar, la base de la comida marina, sufriría."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y casi pasa: en los ochenta *apareció un agujero* sobre la Antártida…",
+        "el mundo prohibió los gases que lo causaban, y *para 2066 se habrá cerrado*."
+      ],
+      "say": [
+        "Y casi pasa: en los ochenta apareció un agujero sobre la Antártida…",
+        "el mundo prohibió los gases que lo causaban, y para el dos mil sesenta y seis se habrá cerrado."
+      ],
+      "hold": 0.6
+    }
+  ],
+  "title": "¿Y si desapareciera la capa de ozono?",
+  "series": "SERIE EL AIRE · 6",
+  "hookTitle": [
+    "¿Y SI DESAPARECIERA",
+    "LA CAPA DE OZONO?"
+  ],
+  "hookZoom": 0.12
+}

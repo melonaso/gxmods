@@ -1,0 +1,107 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *el cielo fuera negro de día*?",
+        "¿Verías *las estrellas*?"
+      ],
+      "say": [
+        "¿Qué pasaría si el cielo fuera negro de día?",
+        "¿Verías las estrellas?"
+      ],
+      "hold": 0.2,
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.9,
+          "type": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "estrellas",
+      "caps": [
+        "Sí: verías *estrellas a mediodía*…",
+        "y el Sol sería *un círculo blanco* que deslumbra."
+      ],
+      "say": [
+        "Sí: verías estrellas a mediodía…",
+        "y el Sol sería un círculo blanco que deslumbra."
+      ]
+    },
+    {
+      "id": "sombras",
+      "caps": [
+        "Las sombras serían *negrísimas*:",
+        "hoy el cielo azul *las ilumina un poco*."
+      ],
+      "say": [
+        "Las sombras serían negrísimas:",
+        "hoy el cielo azul las ilumina un poco."
+      ]
+    },
+    {
+      "id": "porque",
+      "caps": [
+        "El cielo es azul porque *el aire rebota la luz azul del Sol* para todos lados."
+      ],
+      "say": [
+        "El cielo es azul porque el aire rebota la luz azul del Sol para todos lados."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y existe: en la Luna *el cielo es negro* aunque sea de día…",
+        "y en Marte, *los atardeceres son azules*."
+      ],
+      "say": [
+        "Y existe: en la Luna el cielo es negro aunque sea de día…",
+        "y en Marte, los atardeceres son azules."
+      ],
+      "hold": 0.6,
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.4,
+          "type": "pop"
+        }
+      ]
+    }
+  ],
+  "title": "¿Y si el cielo fuera negro de día?",
+  "series": "SERIE EL AIRE · 3",
+  "hookTitle": [
+    "¿Y SI EL CIELO",
+    "FUERA NEGRO DE DÍA?"
+  ],
+  "hookZoom": 0.12
+}
