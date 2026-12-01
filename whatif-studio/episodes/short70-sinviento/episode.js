@@ -68,19 +68,20 @@ function smogCloud(ctx, x, y, s, a) {
 const SCENES = {
   hook(ctx, o) {
     const { W, H, local, cue, t } = o;
-    // Día de viento: bandera ondeando, papalote arriba. De golpe el viento se detiene: todo cae.
-    const c1 = cue(1), still = ease((local - 0.8) / 0.8), w = 1 - still;
+    // Cuadro 1: el viento se corta de golpe: el papalote ya va cayendo y la bandera se desinfla.
+    const c1 = cue(1), still = ease((local + 0.25) / 0.8), w = 1 - still;
     sky(ctx, W, 0, 1150, '#7dd3fc', '#f0f9ff');
     sunDisc(ctx, 900, 560, 50, t);
-    cloud(ctx, 300 + 200 * (local < 0.8 ? local : 0.8), 560, 100, '#ffffff');
+    cloud(ctx, 300 + 200 * Math.min(local, 0.2), 560, 100, '#ffffff');
     ground(ctx, W, H, 1150, '#86efac', '#15803d');
     for (let i = 0; i < 2; i++) { ctx.save(); ctx.translate(880 + i * 150, 1150); ctx.rotate(w * (0.18 + 0.06 * Math.sin(t * 7 + i))); bushyTree(ctx, 0, 0, 260, { seed: 5 + i }); ctx.restore(); }
     flag(ctx, 150, 640, 1150, w, t);
     windLines(ctx, W, 520, 1100, t, w);
     const kx = lerp(760, 700, still), ky = lerp(560 + 20 * Math.sin(t * 3), 1080, still), kr = lerp(0.25 * Math.sin(t * 2), 1.3, still);
-    hq.toon(ctx, 480, 1130, 360, { ...HERO, t, seed: 1, armR: [1.9, -0.3], armL: [0.3, 0.2], eyes: 'open', mouth: still > 0.5 ? 'o' : 'smile', brows: still > 0.5 ? 1 : 0, look: [1, -1],
+    hq.toon(ctx, 480, 1130, 360, { ...HERO, t, seed: 1, armR: [1.9, -0.3], armL: [0.3, 0.2], eyes: 'wide', mouth: 'o', brows: 1, look: [1, -1],
       hold: (c, h) => { const [hx, hy] = h.R; c.save(); c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(hx, hy); c.quadraticCurveTo(lerp(hx + 100, hx + 60, still), lerp(hy - 300, hy + 80, still), kx - 480, ky + 20 - 1130); c.stroke(); c.restore(); } });
     kite(ctx, kx, ky, kr);
+    if (still > 0.97 && still < 1) puff(ctx, kx, 1110, (still - 0.97) / 0.03, 70, '#d6d3d1');
     if (local > c1 + 0.2) hq.bubble(ctx, 380, 600, 380, 96, 460, 740, '¿Y EL VIENTO?', { size: 44 });
   },
 

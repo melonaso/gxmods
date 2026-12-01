@@ -184,6 +184,20 @@ Video de referencia que mandó el dueño (monetizar con IA). Reglas que se aplic
   en una capa (`hq.finish`) y `build.sh` arma los Shorts 2D en 4 tramos a la vez (`tools/render_parts.sh`).
   Si el dueño la aprueba, usar hq.js en los Shorts nuevos.
 
+## Ritmo y acabado (1 dic 2026, desde los Shorts 67–73)
+Opciones del motor 2D en `script.json` (solo se activan si están en el guion):
+- `"loop": 0.45` (segundos): al final se vuelve a dibujar el primer cuadro del gancho, con su título, para que el
+  Short empate consigo mismo al repetirse (más repeticiones = retención arriba de 100 %). La escena del gancho recibe
+  tiempo negativo en ese tramo: sus animaciones deben poder calcularse con `local < 0`.
+- `"whip": 60`: cada corte entra con latigazo lateral, destello y líneas de velocidad. `"cuePunch": 0.035`: golpecito
+  de cámara en cada frase nueva. `"grade": true` o `{ sat, con, bloom }`: saturación, contraste y resplandor suave.
+- **Gancho**: el cuadro 1 ya muestra la consecuencia en movimiento (el avión despegando, el cielo volviéndose negro,
+  la capa de ozono reventando…), no al protagonista parado.
+- Prueba sin voz: Short 73 «¿Y si el mar subiera 1 metro cada segundo?», cortes en el golpe de la música (132 pulsos
+  por minuto: escenas de 3–6 pulsos con `"min"`), contador que sube, el protagonista en flotador como hilo conductor,
+  rebobinado y dato real al final (todo el hielo derretido = +70 m). Comparar su % «se quedó viendo», me gusta por vista
+  y retención contra los Shorts con voz antes de cambiar la fórmula.
+
 ## Producción
 - `bash tools/build.sh <ep>`: voz (si hay `voice.mp3`) → video → música → efectos → mezcla
   (−14 LUFS en Shorts, −16 en largos).

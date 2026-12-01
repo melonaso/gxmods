@@ -59,14 +59,18 @@ function arrow(ctx, x0, y0, x1, y1, color, lw = 8) {
 const SCENES = {
   hook(ctx, o) {
     const { W, H, local, cue, t } = o;
-    // De golpe: el cielo azul se apaga a negro a pleno día y salen las estrellas.
-    const c1 = cue(1), k = ease((local - 0.4) / 0.9);
-    daySky(ctx, W, 1150, k, t);
-    if (k < 1) sunDisc(ctx, 860, 600, 56, t, 1 - k);
-    if (k > 0) { ctx.save(); ctx.globalAlpha = k; whiteSun(ctx, 860, 600, 56, t); ctx.restore(); }
+    // Cuadro 1: el cielo ya se está volviendo negro de arriba hacia abajo, a mediodía; salen las estrellas.
+    const c1 = cue(1), yw = lerp(660, 1160, ease(local / 0.6));
+    sky(ctx, W, 0, 1150, '#38bdf8', '#e0f2fe');
+    sunDisc(ctx, 860, 640, 56, t);
+    ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, yw); ctx.clip();
+    daySky(ctx, W, 1150, 1, t);
+    whiteSun(ctx, 860, 640, 56, t);
+    ctx.restore();
+    ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,0.85)'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(0, yw); ctx.lineTo(W, yw); ctx.stroke(); ctx.restore();
     ground(ctx, W, H, 1150, '#86efac', '#15803d');
     bushyTree(ctx, 170, 1150, 330, { seed: 2 });
-    hq.toon(ctx, 540, 1130, 380, { ...HERO, t, seed: 1, armR: [1.2, -0.6], armL: [0.3, 0.2], eyes: 'open', mouth: k > 0.5 ? 'o' : 'smile', brows: k > 0.5 ? 1 : 0, look: [0, -1] });
+    hq.toon(ctx, 540, 1130, 380, { ...HERO, t, seed: 1, armR: [2.4, -0.4], armL: [0.3, 0.2], eyes: 'wide', mouth: 'o', brows: 1, look: [0, -1] });
     if (local > c1 + 0.2) hq.bubble(ctx, 360, 640, 420, 96, 470, 760, '¿Y LAS ESTRELLAS?', { size: 40 });
   },
 

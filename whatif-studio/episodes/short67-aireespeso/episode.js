@@ -53,16 +53,21 @@ function windLines(ctx, W, y0, y1, t, n = 7, a = 1) {
 const SCENES = {
   hook(ctx, o) {
     const { W, H, local, cue, t } = o;
-    // El aire se vuelve «espeso» (puntitos); el protagonista aletea a ver si vuela.
-    const c1 = cue(1), k = ease((local - 0.3) / 1.2);
-    sky(ctx, W, 0, 1150, mixc('#7dd3fc', '#93c5fd', k), mixc('#f0f9ff', '#e0e7ff', k));
+    // Cuadro 1: aire espeso a chorros, un avión despegando en picada detrás y el protagonista aleteando a ver si vuela.
+    const c1 = cue(1);
+    sky(ctx, W, 0, 1150, '#93c5fd', '#e0e7ff');
     sunDisc(ctx, 880, 560, 52, t);
-    cloud(ctx, 260, 620, 110, '#ffffff');
+    cloud(ctx, 260 + 40 * local, 620, 110, '#ffffff');
     ground(ctx, W, H, 1150, '#86efac', '#15803d');
-    thickAir(ctx, W, 480, 1150, t, k);
-    const flap = local > c1 ? Math.sin(t * 14) : 0;
-    hq.toon(ctx, 540, 1130 - (local > c1 ? 30 * Math.abs(flap) : 0), 380, { ...HERO, t, seed: 1, armL: [1.5 + 0.9 * flap, -0.5], armR: [1.5 + 0.9 * flap, -0.5], eyes: 'open', mouth: local > c1 ? 'o' : 'smile', brows: 1, look: [0, -1] });
-    if (local > c1 + 0.2) hq.bubble(ctx, 700, 580, 320, 96, 600, 740, '¿Y SI VUELO?', { size: 44 });
+    ctx.fillStyle = '#334155'; ctx.fillRect(0, 1112, W, 34); ctx.fillStyle = '#ffffff'; for (let x = 20; x < W; x += 110) ctx.fillRect(x, 1124, 60, 8);
+    for (let i = 0; i < 2; i++) { ctx.save(); ctx.translate(900 + i * 140, 1150); ctx.rotate(0.22 + 0.06 * Math.sin(t * 9 + i)); bushyTree(ctx, 0, 0, 240, { seed: 3 + i }); ctx.restore(); }
+    const px = 200 + 430 * local, py = 900 - 240 * local;
+    plane(ctx, px, py, 0.95, -0.5);
+    thickAir(ctx, W, 470, 1150, t * 3, 1.4);
+    windLines(ctx, W, 520, 1080, t, 6, 0.8);
+    const flap = Math.sin(t * 15), hover = 14 + 16 * Math.abs(flap);
+    hq.toon(ctx, 480, 1130 - hover, 380, { ...HERO, t, seed: 1, armL: [1.7 + 0.9 * flap, -0.5], armR: [1.7 + 0.9 * flap, -0.5], legs: 0.1, eyes: 'wide', mouth: 'o', brows: 1, look: [1, -1] });
+    if (local > c1 + 0.2) hq.bubble(ctx, 720, 590, 320, 96, 580, 730, '¿Y SI VUELO?', { size: 44 });
   },
 
   aviones(ctx, o) {

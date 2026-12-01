@@ -74,18 +74,18 @@ function nightSky(ctx, W, y1, flash) {
 const SCENES = {
   hook(ctx, o) {
     const { W, H, local, cue, t } = o;
-    // Amiga grita «¡HOLA!» y las ondas avanzan al paso de una bici que va al lado.
+    // Cuadro 1: el «¡HOLA!» de la amiga viaja montado en una bicicleta, despacito, hacia el protagonista que no oye nada.
     const c1 = cue(1);
     sky(ctx, W, 0, 1150, '#7dd3fc', '#f0f9ff');
     sunDisc(ctx, 880, 540, 46, t);
     ground(ctx, W, H, 1150, '#86efac', '#15803d');
-    const u = clamp(local / 3.2), wx = lerp(300, 760, u);
-    bike(ctx, wx - 30, 1080, 0.9, t);
-    waves(ctx, wx, 800, 1, 1, '#fde047');
-    hq.toon(ctx, 170, 1130, 340, { ...FRIEND, t, seed: 2, armR: [1.0, -0.6], armL: [0.3, 0.2], eyes: 'open', mouth: Math.sin(t * 16) > 0 ? 'o' : 'smile', look: [1, 0] });
-    hq.toon(ctx, 900, 1130, 340, { ...HERO, t, seed: 1, armL: [2.6, 0.9], armR: [0.3, 0.2], eyes: 'open', mouth: 'flat', brows: 1, look: [-1, 0] });
-    kit.text(ctx, '¡HOLA!', 300, 660, { size: 64, fill: '#ffffff' });
-    if (local > c1 + 0.2) hq.bubble(ctx, 820, 640, 260, 96, 880, 760, '¿QUÉ?', { size: 48 });
+    const wx = 440 + 120 * local, bob = 8 * Math.abs(Math.sin(t * 6));
+    for (let i = 0; i < 3; i++) { ctx.save(); ctx.globalAlpha = 0.5 - i * 0.14; kit.text(ctx, '¡HOLA!', wx - 60 - i * 70, 930 - bob, { size: 72, fill: '#fde68a' }); ctx.restore(); }
+    bike(ctx, wx, 1085, 1.0, t);
+    ctx.save(); ctx.translate(wx, 930 - bob); ctx.rotate(-0.06 + 0.05 * Math.sin(t * 6)); kit.text(ctx, '¡HOLA!', 0, 0, { size: 84, fill: '#f97316' }); ctx.restore();
+    hq.toon(ctx, 130, 1130, 330, { ...FRIEND, t, seed: 2, armR: [1.2, -0.7], armL: [0.3, 0.2], eyes: 'open', mouth: Math.sin(t * 16) > 0 ? 'o' : 'smile', look: [1, 0] });
+    hq.toon(ctx, 920, 1130, 330, { ...HERO, t, seed: 1, armL: [2.6, 0.9], armR: [0.3, 0.2], eyes: 'open', mouth: 'flat', brows: 1, look: [-1, 0] });
+    if (local > c1 + 0.2) hq.bubble(ctx, 820, 660, 260, 96, 900, 790, '¿QUÉ?', { size: 48 });
   },
 
   platica(ctx, o) {

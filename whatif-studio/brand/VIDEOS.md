@@ -4023,3 +4023,47 @@ qué pasaría sin capa de ozono, capa de ozono, agujero de ozono, antártida, pr
 - Archivo: `out/subir/y-si-desapareciera-la-capa-de-ozono.mp4`
 - Listas: «Serie: ¿Y si el aire…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
 - Video relacionado (debajo del Short): «¿Y si el aire fuera el doble de espeso? 💨» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 71 — `out/short73-marsube.mp4` (vertical)
+
+**Título** (52/100):
+```
+¿Y si el mar subiera 1 metro cada segundo? 🌊 #Shorts
+```
+
+**Descripción** (1390/5000):
+```
+Si el mar subiera 1 metro cada segundo, en 37 minutos llegaría a la Ciudad de México y en 2 h 27 min taparía el Everest. ¿Hay tanta agua?
+
+Lo que pasa de verdad:
+⏱️ A 1 metro por segundo, el tiempo para tapar algo son tantos segundos como metros mida sobre el mar: una casa de 3 pisos (~10 m) → 10 s; la Estatua de la Libertad (93 m hasta la antorcha) → 93 s = 1 min 33 s.
+🗼 La Torre Eiffel mide 330 m y su base está a unos 33 m sobre el mar: 363 s ≈ 6 min.
+🏙️ Monterrey está a ~540 m y su torre más alta mide ~305 m: a los 900 m (15 min) ya no se ve nada. Guadalajara está a 1,566 m → 1,566 ÷ 60 ≈ 26 min; la Ciudad de México, a 2,240 m → 2,240 ÷ 60 ≈ 37 min.
+🏔️ El Everest mide 8,849 m → 8,849 s ÷ 3,600 ≈ 2.46 h = 2 h 27 min.
+🧊 Pero no hay tanta agua: si se derritiera todo el hielo del mundo (Antártida, Groenlandia y glaciares), el mar subiría unos 70 m. A la Estatua de la Libertad le llegaría al pecho (su pedestal mide 47 m y su cabeza está a ~81 m).
+🌍 Para tapar el Everest haría falta una capa de agua de 8.8 km sobre todo el planeta: 510 millones de km² × 8.8 km ≈ 4,500 millones de km³, más de 3 veces toda el agua de los océanos (~1,335 millones de km³).
+
+¿En qué minuto se hundiría tu ciudad? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
+```
+
+**Etiquetas** (184/500):
+```
+qué pasaría si el mar subiera, nivel del mar, subida del mar, estatua de la libertad, everest, ciudad de méxico, guadalajara, monterrey, hielo derretido, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: hace unos 20,000 años, en la última glaciación, el mar estaba unos 120 m más abajo que hoy y se podía caminar de Asia a América 🧊 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-subiera-1-metro-cada-segundo.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el mar fuera de agua dulce? 🌊» (súbelo antes si aún no está publicado)

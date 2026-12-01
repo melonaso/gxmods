@@ -5,7 +5,7 @@
 // donde cada respiro trae la mitad de oxígeno que a nivel del mar.
 import * as hq from '../../engine2d/hq.js';
 import * as kit from '../../engine2d/kit.js';
-import { TAU, INK, clamp, ease, lerp, mixc, sky, ground, sunDisc, cloud, tower, HERO } from '../../engine2d/props.js';
+import { TAU, INK, clamp, ease, lerp, mixc, sky, ground, sunDisc, cloud, tower, puff, HERO } from '../../engine2d/props.js';
 
 export function setup() {}
 
@@ -52,14 +52,21 @@ function tank(c, x, y) {
 const SCENES = {
   hook(ctx, o) {
     const { W, H, local, cue, t } = o;
-    // Parque con moléculas de oxígeno flotando: la mitad desaparece.
-    const c1 = cue(1), gone = ease((local - 0.7) / 0.5);
+    // Cuadro 1: las moléculas de oxígeno revientan una tras otra (se va la mitad) y el protagonista se queda sin aire.
+    const c1 = cue(1);
     sky(ctx, W, 0, 1150, '#7dd3fc', '#f0f9ff');
     sunDisc(ctx, 880, 560, 52, t);
     ground(ctx, W, H, 1150, '#86efac', '#15803d');
-    molecules(ctx, W, 480, 1120, t, 22, 1 - gone);
-    hq.toon(ctx, 540, 1130, 380, { ...HERO, t, seed: 1, armR: [1.4, -1.0], armL: [0.3, 0.2], eyes: 'open', mouth: local > c1 ? 'o' : 'smile', brows: local > c1 ? 1 : 0 });
-    if (local > c1 + 0.2) hq.bubble(ctx, 690, 590, 440, 96, 600, 760, '¿PUEDO RESPIRAR?', { size: 40 });
+    const R = kit.rng(2);
+    for (let i = 0; i < 24; i++) {
+      const x = 60 + R() * 960, y = 480 + R() * 620 + 10 * Math.sin(t * 1.5 + i), rot = t * 0.6 + i, tp = 0.02 + (i >> 1) * 0.09;
+      if (i % 2 === 0 || local < tp) o2(ctx, x, y, 1.05, rot, 1);
+      else { const u = (local - tp) / 0.35; if (u < 1) { puff(ctx, x, y, u, 70, '#fecaca'); kit.text(ctx, 'POP', x, y - 30 * u, { size: 34, fill: '#ef4444' }); } }
+    }
+    const gasp = 0.5 + 0.5 * Math.sin(t * 9);
+    hq.toon(ctx, 540, 1130, 380, { ...HERO, t, seed: 1, lean: 0.12, armL: [0.9, 1.9], armR: [0.9, 1.9], eyes: 'wide', mouth: 'o', brows: 1, blush: 0.6 + 0.3 * gasp });
+    breath(ctx, 600, 760, t);
+    if (local > c1 + 0.2) hq.bubble(ctx, 690, 590, 440, 96, 600, 740, '¿PUEDO RESPIRAR?', { size: 40 });
   },
 
   escalera(ctx, o) {

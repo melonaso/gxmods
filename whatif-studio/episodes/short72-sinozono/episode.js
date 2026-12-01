@@ -80,8 +80,8 @@ function crop(ctx, x, base, h, wilt, t) {
 const SCENES = {
   hook(ctx, o) {
     const { W, H, local, cue, t } = o;
-    // Playa: la capa frena los rayos violeta. A los 0.8 s se agrieta y desaparece: los rayos llegan al suelo.
-    const c1 = cue(1), crack = clamp((local - 0.5) / 0.4), gone = ease((local - 0.9) / 0.4);
+    // Cuadro 1: la capa ya está agrietada y revienta en pedazos; los rayos violeta caen sobre la playa.
+    const c1 = cue(1), crack = clamp((local + 0.3) / 0.35), gone = ease((local + 0.02) / 0.35);
     sky(ctx, W, 0, 1080, '#38bdf8', '#e0f2fe');
     sunDisc(ctx, 180, 540, 60, t);
     sea(ctx, W, H, 1000, t, {});
@@ -89,9 +89,11 @@ const SCENES = {
     ctx.beginPath(); ctx.moveTo(0, 1060); ctx.quadraticCurveTo(540, 1020, W, 1060); ctx.lineTo(W, H); ctx.lineTo(0, H); ctx.closePath(); ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
     for (let i = 0; i < 4; i++) { const x1 = lerp(300 + i * 70, 520 + i * 90, gone), y1 = lerp(680, 1010, gone); uvRay(ctx, 220 + i * 18, 590, x1, y1, t, 1, i); }
     shield(ctx, W, 640, 1 - gone, crack, t);
-    if (gone > 0 && gone < 1) for (let i = 0; i < 5; i++) puff(ctx, 120 + i * 210, 690, gone, 80, '#bae6fd');
+    // Pedazos de la capa que caen girando.
+    const tb = local + 0.02;
+    if (tb > 0 && tb < 1.4) { const R = kit.rng(8); ctx.save(); ctx.globalAlpha = clamp(1.4 - tb); for (let i = 0; i < 16; i++) { const x = 40 + i * 64 + (R() - 0.5) * 80 * tb, y = 660 + (R() - 0.5) * 40 + 520 * tb * tb + 120 * tb * R(); ctx.save(); ctx.translate(x, y); ctx.rotate(tb * (2 + R() * 4)); ctx.beginPath(); ctx.moveTo(-22, -10); ctx.lineTo(18, -16); ctx.lineTo(24, 12); ctx.lineTo(-12, 18); ctx.closePath(); ctx.fillStyle = 'rgba(125,211,252,0.85)'; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = '#0369a1'; ctx.stroke(); ctx.restore(); } ctx.restore(); }
     kit.text(ctx, 'OZONO', 820, 560, { size: 44, fill: '#0369a1', stroke: '#ffffff' });
-    hq.toon(ctx, 720, 1070, 340, { ...HERO, t, seed: 1, armL: [0.3, 0.2], armR: [0.3, 0.2], eyes: 'open', mouth: gone > 0.5 ? 'o' : 'smile', brows: gone > 0.5 ? 1 : 0, look: [-1, -1] });
+    hq.toon(ctx, 720, 1070, 340, { ...HERO, t, seed: 1, armL: [0.3, 0.2], armR: [2.3, 1.2], eyes: 'wide', mouth: 'o', brows: 1, look: [-1, -1] });
     if (local > c1 + 0.2) hq.bubble(ctx, 870, 640, 280, 90, 760, 720, '¿Y ESO?', { size: 44 });
   },
 

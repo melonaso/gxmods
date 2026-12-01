@@ -103,5 +103,9 @@
     "¿Y SI EL CIELO",
     "FUERA NEGRO DE DÍA?"
   ],
-  "hookZoom": 0.12
+  "hookZoom": 0.12,
+  "grade": true,
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45
 }

@@ -36,7 +36,10 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
     acc += dur;
     return sc;
   });
-  const duration = acc + (script.tail ?? 1.5);
+  // "loop": segundos finales que vuelven a dibujar el primer cuadro del gancho (con su título): al repetirse el Short,
+  // el último cuadro empata con el primero y casi no se nota el reinicio (más repeticiones = más retención).
+  const loopL = script.loop ? (typeof script.loop === 'number' ? script.loop : 0.45) : 0;
+  const duration = acc + (loopL || (script.tail ?? 1.5));
 
   // Efectos de sonido: "whoosh" en cada corte de escena (script.sfx) y golpes puntuales que pide
   // cada escena en "fx": [{ type, cue, at }] (cue = índice de la frase; at = segundos extra).
@@ -45,6 +48,7 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
     if (script.sfx && s.index > 0) sfx.push({ t: s.start, type: 'whoosh' });
     for (const f of s.fx || []) sfx.push({ t: s.start + (f.cue != null ? s.cueTimes[f.cue][0] : 0) + (f.at ?? 0), type: f.type });
   }
+  if (loopL) sfx.push({ t: acc, type: 'whoosh' });
   sfx.sort((a, b) => a.t - b.t);
 
   const out = document.getElementById('out');
@@ -69,16 +73,36 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
     return null;
   }
 
-  function renderFrame(t, { bare = false } = {}) {
-    const s = sceneAt(t);
-    const local = t - s.start;
+  // Frase activa de una escena y cuánto lleva en pantalla (para el golpe de cámara en cada frase).
+  function cueAge(s, local) {
+    for (let i = s.cueTimes.length - 1; i >= 1; i--) if (local >= s.cueTimes[i][0]) return local - s.cueTimes[i][0];
+    return Infinity;
+  }
+
+  function renderFrame(t0, { bare = false } = {}) {
+    // Tramo de bucle: se dibuja el gancho con tiempo negativo, que llega a 0 justo en el último cuadro.
+    const inLoop = loopL > 0 && t0 >= duration - loopL;
+    const s = inLoop ? scenes[0] : sceneAt(t0);
+    const local = inLoop ? t0 - duration : t0 - s.start;
+    const t = inLoop ? local : t0;
     const p = Math.min(1, Math.max(0, local / s.dur));
+    const cutAge = inLoop ? t0 - (duration - loopL) : s.index > 0 ? local : Infinity;  // tiempo desde el último corte
     ctx.setTransform(S, 0, 0, S, 0, 0);
     ctx.save();
     // "punch": al empezar cada escena la imagen entra un poco ampliada y se asienta (corte con golpe).
     if (script.punch && s.index > 0) {
       const k = 1 + script.punch * Math.pow(Math.max(0, 1 - local / 0.22), 2);
       ctx.translate(W / 2, H * 0.42); ctx.scale(k, k); ctx.translate(-W / 2, -H * 0.42);
+    }
+    // "whip": la escena nueva entra deslizándose de lado (latigazo de cámara), alternando la dirección.
+    if (script.whip && cutAge < 0.24) {
+      const u = cutAge / 0.24, dir = (s.index + (inLoop ? 1 : 0)) % 2 ? 1 : -1;
+      ctx.translate(dir * script.whip * Math.pow(1 - u, 3), 0);
+    }
+    // "cuePunch": golpecito de cámara cada vez que entra una frase nueva dentro de la misma escena.
+    if (script.cuePunch && !inLoop) {
+      const a = cueAge(s, local);
+      if (a < 0.2) { const k = 1 + script.cuePunch * Math.pow(1 - a / 0.2, 2); ctx.translate(W / 2, H * 0.45); ctx.scale(k, k); ctx.translate(-W / 2, -H * 0.45); }
     }
     // "hookZoom": el primer fotograma ya se está moviendo (acercamiento que se asienta en ~0.6 s).
     if (script.hookZoom && s.index === 0) {
@@ -87,11 +111,18 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
     }
     const ov = ep.draw(ctx, C, { t, scene: s, local, p }) || {};
     ctx.restore();
+    if (script.grade) grade(script.grade);
+    // Destello y líneas de velocidad en cada corte (con "whip").
+    if (script.whip && cutAge < 0.16) {
+      const a = 1 - cutAge / 0.16;
+      kit.flash(ctx, W, H, 0.28 * a);
+      ctx.save(); ctx.globalAlpha = a; kit.speedLines(ctx, W, 0, H, t0, { n: 22, speed: 5200, color: 'rgba(255,255,255,0.7)', lw: 7, seed: 9 + s.index }); ctx.restore();
+    }
     if (bare) return;
     // "hookTitle": la pregunta en grande, arriba, desde el fotograma 1 y durante toda la primera escena
     // (el primer segundo decide si la gente se queda o desliza).
     if (script.hookTitle && s.index === 0) {
-      const lines = [].concat(script.hookTitle), k = 1 + 0.07 * Math.pow(Math.max(0, 1 - local / 0.18), 2);
+      const lines = [].concat(script.hookTitle), k = 1 + 0.07 * Math.pow(Math.max(0, 1 - Math.max(0, local) / 0.18), 2);
       ctx.save(); ctx.translate(W / 2, 250); ctx.scale(k, k);
       lines.forEach((ln, i) => kit.text(ctx, ln, 0, (i - (lines.length - 1) / 2) * 112, { size: 100, fill: i === lines.length - 1 ? kit.YELLOW : '#ffffff', maxW: W * 0.86 }));
       ctx.restore();
@@ -99,7 +130,7 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
     // "series": marca de serie bajo la pregunta del gancho (p. ej. "SERIE EL AGUA · 4"), para que se reconozca la serie
     // desde el primer segundo. Deja libre la franja y ≈ 375–445 en la escena del gancho.
     if (script.series && s.index === 0) {
-      const fs = 38, k = 1 + 0.07 * Math.pow(Math.max(0, 1 - local / 0.18), 2);
+      const fs = 38, k = 1 + 0.07 * Math.pow(Math.max(0, 1 - Math.max(0, local) / 0.18), 2);
       ctx.save(); ctx.translate(W / 2, 410); ctx.scale(k, k);
       ctx.font = `900 ${fs}px ${kit.FONT}`;
       const w = ctx.measureText(script.series).width + fs * 1.3, h = fs * 1.6;
@@ -109,11 +140,28 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
       ctx.restore();
     }
     drawOverlay(ctx, W, H, {
-      subtitle: subtitleAt(s, local),
+      subtitle: inLoop ? null : subtitleAt(s, local),
       // "fadeOut": 0 deja el final sin fundido a negro (para Shorts en bucle: el último cuadro empata con el primero).
-      fade: Math.max(t < (script.fadeIn ?? 0.5) ? 1 - t / (script.fadeIn ?? 0.5) : 0, (script.fadeOut ?? 1) > 0 && t > duration - (script.fadeOut ?? 1) ? (t - (duration - (script.fadeOut ?? 1))) / (script.fadeOut ?? 1) : 0),
+      fade: Math.max(t0 < (script.fadeIn ?? 0.5) ? 1 - t0 / (script.fadeIn ?? 0.5) : 0, (script.fadeOut ?? 1) > 0 && t0 > duration - (script.fadeOut ?? 1) ? (t0 - (duration - (script.fadeOut ?? 1))) / (script.fadeOut ?? 1) : 0),
       ...ov,
     });
+  }
+
+  // "grade": acabado de color de todo el cuadro. { sat, con } (saturación y contraste) y "bloom": resplandor suave de
+  // las partes claras (se calcula en una copia chica y desenfocada, así es barato).
+  let small;
+  function grade(g) {
+    const o = g === true ? {} : g, sat = o.sat ?? 1.12, con = o.con ?? 1.05, bloom = o.bloom ?? 0.22;
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+    if (bloom > 0) {
+      if (!small) { small = document.createElement('canvas'); small.width = Math.round(out.width / 6); small.height = Math.round(out.height / 6); }
+      const sc = small.getContext('2d');
+      sc.filter = 'blur(6px) brightness(1.15)'; sc.clearRect(0, 0, small.width, small.height); sc.drawImage(out, 0, 0, small.width, small.height); sc.filter = 'none';
+      ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = bloom; ctx.drawImage(small, 0, 0, out.width, out.height);
+      ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1;
+    }
+    if (sat !== 1 || con !== 1) { ctx.filter = `saturate(${sat}) contrast(${con})`; ctx.drawImage(out, 0, 0); ctx.filter = 'none'; }
+    ctx.restore();
   }
 
   return {

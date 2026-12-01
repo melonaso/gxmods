@@ -3339,6 +3339,48 @@
       ],
       "next": "short67-aireespeso",
       "series": "aire"
+    },
+    {
+      "episode": "short73-marsube",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si el mar subiera 1 metro cada segundo? 🌊 #Shorts",
+      "hook": "Si el mar subiera 1 metro cada segundo, en 37 minutos llegaría a la Ciudad de México y en 2 h 27 min taparía el Everest. ¿Hay tanta agua?",
+      "math": [
+        "⏱️ A 1 metro por segundo, el tiempo para tapar algo son tantos segundos como metros mida sobre el mar: una casa de 3 pisos (~10 m) → 10 s; la Estatua de la Libertad (93 m hasta la antorcha) → 93 s = 1 min 33 s.",
+        "🗼 La Torre Eiffel mide 330 m y su base está a unos 33 m sobre el mar: 363 s ≈ 6 min.",
+        "🏙️ Monterrey está a ~540 m y su torre más alta mide ~305 m: a los 900 m (15 min) ya no se ve nada. Guadalajara está a 1,566 m → 1,566 ÷ 60 ≈ 26 min; la Ciudad de México, a 2,240 m → 2,240 ÷ 60 ≈ 37 min.",
+        "🏔️ El Everest mide 8,849 m → 8,849 s ÷ 3,600 ≈ 2.46 h = 2 h 27 min.",
+        "🧊 Pero no hay tanta agua: si se derritiera todo el hielo del mundo (Antártida, Groenlandia y glaciares), el mar subiría unos 70 m. A la Estatua de la Libertad le llegaría al pecho (su pedestal mide 47 m y su cabeza está a ~81 m).",
+        "🌍 Para tapar el Everest haría falta una capa de agua de 8.8 km sobre todo el planeta: 510 millones de km² × 8.8 km ≈ 4,500 millones de km³, más de 3 veces toda el agua de los océanos (~1,335 millones de km³)."
+      ],
+      "question": "¿En qué minuto se hundiría tu ciudad? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mar",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si el mar subiera",
+        "nivel del mar",
+        "subida del mar",
+        "estatua de la libertad",
+        "everest",
+        "ciudad de méxico",
+        "guadalajara",
+        "monterrey",
+        "hielo derretido",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: hace unos 20,000 años, en la última glaciación, el mar estaba unos 120 m más abajo que hoy y se podía caminar de Asia a América 🧊 ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short48-mardulce"
     }
   ]
 }
