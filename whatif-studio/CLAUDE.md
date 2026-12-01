@@ -117,6 +117,12 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   del grupo de prueba de YouTube para este canal (~1.5 K); para pasar hay que ganarle en «se quedó viendo vs. deslizó»
   (primer segundo) y en repeticiones. Reglas que se refuerzan: 1 por día, la imagen más extrema en el cuadro 1,
   prioridad a temas del mar.
+  Comparación (Studio, 30 nov): mar congelado (pasó) vs. Tierra acostada (atorado). Se quedaron viendo 70.5 % vs. 68.1 %
+  (casi igual, y ambos bajo el 78–80 % de los récords); me gusta 132 vs. 14 (2.6 % vs. 0.8 % de las vistas);
+  retención al inicio ~165 % vs. ~150 % (repeticiones); ~17 s vs. ~13 s vistos por vista; +13 vs. +3 suscriptores;
+  México 52 % vs. 93 % (el ganador salió a todo el mundo hispano). Conclusión: lo que separa al ganador no es el primer
+  segundo sino la reacción (me gusta y repeticiones): tema concreto y «wow» (cruzar el mar a pie) contra uno abstracto
+  (el eje inclinado). Para los récords hace falta además subir el primer segundo a ≥ 78 %.
 - **Personaje fijo**: `HERO` en `engine2d/props.js` (colores del logo: camisa verde, pantalón azul, pelo oscuro). Desde
   el Short 55, cualquier persona protagonista se dibuja con `hq.toon(ctx, x, y, h, { ...HERO, … })`.
 
