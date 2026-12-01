@@ -109,6 +109,14 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   9 h**, mejor arranque del canal (el de mar dulce, el récord, tenía ~20 K a las 48 h). Confirma la fórmula: el mar +
   un cambio simple + final real (el mar Muerto) + prueba en casa (el huevo). En la ficha de YouTube sale la etiqueta
   «Creado con IA» (contenido alterado o sintético).
+- **30 nov 2026 (lista de Studio, 11 p. m.): «tope de las ~1,500 vistas».** El dueño volvió a subir 2 Shorts por día.
+  Despegaron solo los del mar con imagen fuerte: mar congelado 5,138 · mar con el doble de agua 3,883 (más mar 10× salado
+  y mar dulce, los récords). Se quedaron en ~1.6–1.8 K: día de 12 h 1,578 · Tierra acostada 1,794 · agua a 50 °C 1,791 ·
+  Tierra al revés 1,612 · mar caliente 1,662 (los de agua sin evaporar 1,617 y Mediterráneo 1,474 tenían horas).
+  Casi 0 comentarios en todos. Los días con 2 subidas sacaron como máximo un ganador. Lectura: el «tope» es el tamaño
+  del grupo de prueba de YouTube para este canal (~1.5 K); para pasar hay que ganarle en «se quedó viendo vs. deslizó»
+  (primer segundo) y en repeticiones. Reglas que se refuerzan: 1 por día, la imagen más extrema en el cuadro 1,
+  prioridad a temas del mar.
 - **Personaje fijo**: `HERO` en `engine2d/props.js` (colores del logo: camisa verde, pantalón azul, pelo oscuro). Desde
   el Short 55, cualquier persona protagonista se dibuja con `hq.toon(ctx, x, y, h, { ...HERO, … })`.
 
