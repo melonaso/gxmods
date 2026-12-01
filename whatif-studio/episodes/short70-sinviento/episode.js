@@ -5,7 +5,7 @@
 // y traen ~22,000 toneladas de fósforo, un abono que la lluvia le quita a la selva.
 import * as hq from '../../engine2d/hq.js';
 import * as kit from '../../engine2d/kit.js';
-import { TAU, INK, clamp, ease, lerp, mixc, sky, ground, sunDisc, cloud, rain, sea, cracks, bushyTree, tower, HERO } from '../../engine2d/props.js';
+import { TAU, INK, clamp, ease, lerp, mixc, sky, ground, sunDisc, cloud, rain, sea, cracks, bushyTree, tower, puff, HERO } from '../../engine2d/props.js';
 import { drawGlobe, project, geoBlob, geoArrow } from '../../engine2d/earth.js';
 
 export function setup() {}
