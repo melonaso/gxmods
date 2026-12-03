@@ -123,6 +123,12 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   México 52 % vs. 93 % (el ganador salió a todo el mundo hispano). Conclusión: lo que separa al ganador no es el primer
   segundo sino la reacción (me gusta y repeticiones): tema concreto y «wow» (cruzar el mar a pie) contra uno abstracto
   (el eje inclinado). Para los récords hace falta además subir el primer segundo a ≥ 78 %.
+- **3 dic 2026 (pestaña Shorts):** «se pasa a mar» 7.5 K · solo asoman los volcanes 4.1 K · el resto 1.5–1.8 K
+  (fuego/oxígeno, nubes, calor de horno, refresco, al revés, 50 °C). **«¿Y si desaparecieran las nubes?» está subido
+  dos veces**: el segundo, 3 vistas (YouTube lo trata como repetido; ponerlo privado). Mediana de los maduros ~1.7 K,
+  igual que el 25 nov (~1.6 K): el piso no bajó; lo que da la sensación de baja es que hay menos éxitos grandes
+  (24 K y 17 K la semana anterior) y que los más nuevos llevan horas. Los que despegan siguen siendo mar + imagen de
+  todo el planeta transformado.
 - **Personaje fijo**: `HERO` en `engine2d/props.js` (colores del logo: camisa verde, pantalón azul, pelo oscuro). Desde
   el Short 55, cualquier persona protagonista se dibuja con `hq.toon(ctx, x, y, h, { ...HERO, … })`.
 
