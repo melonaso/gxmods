@@ -1,0 +1,104 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.12,
+  "grade": true,
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *todos los continentes se volvieran a juntar*?",
+        "¿Podrías ir *caminando a África*?"
+      ],
+      "say": [
+        "¿Qué pasaría si todos los continentes se volvieran a juntar?",
+        "¿Podrías ir caminando a África?"
+      ],
+      "hold": 0.2,
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.6,
+          "type": "boom"
+        }
+      ]
+    },
+    {
+      "id": "caminar",
+      "caps": [
+        "Sí: podrías ir *caminando de México a África*…",
+        "o de Brasil hasta Australia."
+      ],
+      "say": [
+        "Sí: podrías ir caminando de México a África…",
+        "o de Brasil hasta Australia."
+      ]
+    },
+    {
+      "id": "desierto",
+      "caps": [
+        "Pero el centro sería *un desierto gigante*:",
+        "la lluvia del mar *no alcanzaría a llegar tan lejos*."
+      ],
+      "say": [
+        "Pero el centro sería un desierto gigante:",
+        "la lluvia del mar no alcanzaría a llegar tan lejos."
+      ]
+    },
+    {
+      "id": "oceano",
+      "caps": [
+        "Y quedaría *un solo océano*, del tamaño de medio planeta."
+      ],
+      "say": [
+        "Y quedaría un solo océano, del tamaño de medio planeta."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y ya pasó: hace doscientos millones de años *todo era un solo continente*…",
+        "y se va a volver a juntar: *en unos doscientos cincuenta millones de años*."
+      ],
+      "say": [
+        "Y ya pasó: hace doscientos millones de años todo era un solo continente…",
+        "y se va a volver a juntar: en unos doscientos cincuenta millones de años."
+      ],
+      "hold": 0.6
+    }
+  ],
+  "title": "¿Y si los continentes se volvieran a juntar?",
+  "series": "SERIE EL MAR · 4",
+  "hookTitle": [
+    "¿Y SI LOS CONTINENTES",
+    "SE VOLVIERAN A JUNTAR?"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.12,
+  "grade": true,
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *el mar dejara de moverse*?",
+        "¿Se volvería *un lago*?"
+      ],
+      "say": [
+        "¿Qué pasaría si el mar dejara de moverse?",
+        "¿Se volvería un lago?"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "europa",
+      "caps": [
+        "Europa *se congelaría*:",
+        "la corriente que *nace en el Golfo de México* le lleva calor."
+      ],
+      "say": [
+        "Europa se congelaría:",
+        "la corriente que nace en el Golfo de México le lleva calor."
+      ],
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.3,
+          "type": "crack"
+        }
+      ]
+    },
+    {
+      "id": "peces",
+      "caps": [
+        "Y el agua quieta *se quedaría sin oxígeno*: los peces se asfixiarían."
+      ],
+      "say": [
+        "Y el agua quieta se quedaría sin oxígeno: los peces se asfixiarían."
+      ]
+    },
+    {
+      "id": "playas",
+      "caps": [
+        "Sin olas ni mareas, las playas *serían como charcos gigantes*."
+      ],
+      "say": [
+        "Sin olas ni mareas, las playas serían como charcos gigantes."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y esa corriente *ya se está frenando*:",
+        "hoy es *la más débil en mil años*."
+      ],
+      "say": [
+        "Y esa corriente ya se está frenando:",
+        "hoy es la más débil en mil años."
+      ],
+      "hold": 0.6
+    }
+  ],
+  "title": "¿Y si el mar dejara de moverse?",
+  "series": "SERIE EL MAR · 5",
+  "hookTitle": [
+    "¿Y SI EL MAR",
+    "DEJARA DE MOVERSE?"
+  ]
+}

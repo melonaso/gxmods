@@ -1,0 +1,123 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.12,
+  "grade": true,
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *cayera un asteroide en el mar*?",
+        "¿Te alcanzaría *la ola*?"
+      ],
+      "say": [
+        "¿Qué pasaría si cayera un asteroide en el mar?",
+        "¿Te alcanzaría la ola?"
+      ],
+      "hold": 0.2,
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.05,
+          "type": "boom"
+        }
+      ]
+    },
+    {
+      "id": "ola",
+      "caps": [
+        "En diez minutos se levantaría *una ola de kilómetro y medio*…",
+        "casi *el doble del edificio más alto del mundo*."
+      ],
+      "say": [
+        "En diez minutos se levantaría una ola de kilómetro y medio…",
+        "casi el doble del edificio más alto del mundo."
+      ],
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.3,
+          "type": "splash"
+        }
+      ]
+    },
+    {
+      "id": "mundo",
+      "caps": [
+        "En dos días, las olas *llegarían a casi todas las costas del planeta*."
+      ],
+      "say": [
+        "En dos días, las olas llegarían a casi todas las costas del planeta."
+      ]
+    },
+    {
+      "id": "fuerza",
+      "caps": [
+        "Con *treinta mil veces más fuerza* que el peor tsunami de este siglo."
+      ],
+      "say": [
+        "Con treinta mil veces más fuerza que el peor tsunami de este siglo."
+      ],
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.4,
+          "type": "boom"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y ya pasó: hace sesenta y seis millones de años *cayó uno en Yucatán*…",
+        "el que acabó con los dinosaurios: *su cráter sigue ahí, bajo la tierra*."
+      ],
+      "say": [
+        "Y ya pasó: hace sesenta y seis millones de años cayó uno en Yucatán…",
+        "el que acabó con los dinosaurios: su cráter sigue ahí, bajo la tierra."
+      ],
+      "hold": 0.6,
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.4,
+          "type": "pop"
+        }
+      ]
+    }
+  ],
+  "title": "¿Y si cayera un asteroide en el mar?",
+  "series": "SERIE EL MAR · 1",
+  "hookTitle": [
+    "¿Y SI CAYERA UN",
+    "ASTEROIDE EN EL MAR?"
+  ]
+}

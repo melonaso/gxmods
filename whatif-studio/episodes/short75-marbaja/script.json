@@ -1,0 +1,109 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.12,
+  "grade": true,
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *el mar bajara ciento veinte metros*?",
+        "¿A dónde *podrías caminar*?"
+      ],
+      "say": [
+        "¿Qué pasaría si el mar bajara ciento veinte metros?",
+        "¿A dónde podrías caminar?"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "asia",
+      "caps": [
+        "Podrías ir *caminando de Asia a América*…",
+        "y *de Inglaterra a Francia* sin mojarte."
+      ],
+      "say": [
+        "Podrías ir caminando de Asia a América…",
+        "y de Inglaterra a Francia sin mojarte."
+      ],
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.3,
+          "type": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "yucatan",
+      "caps": [
+        "Yucatán crecería hacia el norte: *el mar quedaría a más de cien kilómetros de Progreso*."
+      ],
+      "say": [
+        "Yucatán crecería hacia el norte: el mar quedaría a más de cien kilómetros de Progreso."
+      ]
+    },
+    {
+      "id": "islas",
+      "caps": [
+        "Y *Indonesia y Gran Bretaña* dejarían de ser islas."
+      ],
+      "say": [
+        "Y Indonesia y Gran Bretaña dejarían de ser islas."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y ya pasó: hace veinte mil años *el mar estaba así de bajo*…",
+        "y por ese puente *cruzaron los primeros humanos a América*."
+      ],
+      "say": [
+        "Y ya pasó: hace veinte mil años el mar estaba así de bajo…",
+        "y por ese puente cruzaron los primeros humanos a América."
+      ],
+      "hold": 0.6,
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.4,
+          "type": "pop"
+        }
+      ]
+    }
+  ],
+  "title": "¿Y si el mar bajara 120 metros?",
+  "series": "SERIE EL MAR · 2",
+  "hookTitle": [
+    "¿Y SI EL MAR BAJARA",
+    "120 METROS?"
+  ]
+}

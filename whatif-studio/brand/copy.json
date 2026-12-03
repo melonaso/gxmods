@@ -65,6 +65,19 @@
           "short71-sonidolento",
           "short72-sinozono"
         ]
+      },
+      "mar": {
+        "name": "Serie: ¿Y si el mar…?",
+        "label": "El mar",
+        "description": "¿Y si cayera un asteroide en el mar? ¿Y si el mar bajara 120 metros? Un solo cambio en el mar… y todo el planeta se transforma. Animaciones con datos reales.",
+        "episodes": [
+          "short74-asteroidemar",
+          "short75-marbaja",
+          "short76-lunacerca",
+          "short77-pangea",
+          "short78-marquieto",
+          "short79-olasgigantes"
+        ]
       }
     }
   },
@@ -3381,6 +3394,238 @@
         "espacio"
       ],
       "next": "short48-mardulce"
+    },
+    {
+      "episode": "short74-asteroidemar",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si cayera un asteroide en el mar? ☄️ #Shorts",
+      "hook": "Si cayera un asteroide en el mar, en 10 minutos se levantaría una ola de 1.5 km. Y ya pasó: hace 66 millones de años, en Yucatán.",
+      "math": [
+        "🌊 Según una simulación publicada en 2022 (AGU Advances, resumida por la NOAA), 10 minutos después del impacto de Chicxulub la ola medía ~1.5 km de alto, a unos 220 km del cráter.",
+        "🏙️ El edificio más alto del mundo (Burj Khalifa) mide 828 m: 1,500 ÷ 828 ≈ 1.8 → casi el doble.",
+        "🌍 En 48 horas, las olas ya habían llegado a casi todas las costas del planeta.",
+        "💥 Su energía inicial fue hasta 30,000 veces la del tsunami del océano Índico de 2004, el más mortal de este siglo.",
+        "🦖 El asteroide medía unos 10 km. Su cráter, de unos 180 km, está enterrado bajo la península de Yucatán, con el pueblo de Chicxulub cerca de su centro."
+      ],
+      "question": "¿Sabías que el cráter que acabó con los dinosaurios está en México? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mar",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si cayera un asteroide en el mar",
+        "asteroide",
+        "tsunami",
+        "chicxulub",
+        "yucatán",
+        "dinosaurios",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: el cráter de Chicxulub no se ve a simple vista; lo encontraron en 1978 unos geofísicos de Pemex mientras buscaban petróleo 🛢️ ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short75-marbaja",
+      "series": "mar"
+    },
+    {
+      "episode": "short75-marbaja",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si el mar bajara 120 metros? 🌊 #Shorts",
+      "hook": "Si el mar bajara 120 metros, podrías caminar de Asia a América y de Inglaterra a Francia. Y ya pasó: hace 20,000 años.",
+      "math": [
+        "📉 Hace unos 20,000 años, en lo más frío de la última era de hielo, tanta agua estaba congelada en los glaciares que el mar quedó unos 120–130 m más abajo que hoy.",
+        "🌉 El estrecho de Bering mide apenas 30–50 m de profundidad: con 120 m menos de mar, Siberia y Alaska quedan unidas por un puente de tierra de cientos de kilómetros.",
+        "🇬🇧 El sur del mar del Norte es poco profundo: Gran Bretaña estaba unida a Europa por una llanura (Doggerland) que el mar cubrió hace unos 8,000 años.",
+        "🏝️ Sumatra, Java y Borneo estaban unidas al continente asiático.",
+        "🇲🇽 Al norte de Yucatán el fondo del mar (el banco de Campeche) es tan plano y poco profundo que la costa quedaba a más de 100 km al norte de Progreso.",
+        "🚶 Por ese puente de Bering (a pie o siguiendo la costa) llegaron a América los primeros humanos."
+      ],
+      "question": "¿A dónde te irías caminando si bajara el mar? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mar",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si bajara el mar",
+        "nivel del mar",
+        "era de hielo",
+        "estrecho de bering",
+        "primeros humanos en américa",
+        "yucatán",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: los últimos mamuts vivieron en una isla del Ártico hasta hace unos 4,000 años, cuando ya existían las pirámides de Egipto 🦣 ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short76-lunacerca",
+      "series": "mar"
+    },
+    {
+      "episode": "short76-lunacerca",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si la Luna estuviera a la mitad de distancia? 🌕 #Shorts",
+      "hook": "Si la Luna estuviera a la mitad de distancia, se vería el doble de grande y las mareas serían 8 veces más fuertes. Y ya pasó, a medias.",
+      "math": [
+        "🌕 A la mitad de distancia, la Luna se ve el doble de ancha; su área se ve 2 × 2 = 4 veces mayor, así que refleja hacia nosotros 4 veces más luz.",
+        "🌊 La fuerza que causa las mareas depende de la distancia multiplicada tres veces por sí misma: a la mitad de distancia, 2 × 2 × 2 = 8 veces más fuerte.",
+        "⏱️ Hay dos mareas altas y dos bajas al día (cada ciclo dura unas 12 h 25 min): cada ~6 horas el mar pasa de alto a bajo.",
+        "🪨 Rocas de hace ~3,200 millones de años indican que la Luna estaba a ~70 % de la distancia de hoy: 1 ÷ 0.7 ≈ 1.43 y 1.43 × 1.43 × 1.43 ≈ 2.9 → mareas casi el triple.",
+        "📏 Hoy, con láseres que rebotan en los espejos que dejaron las misiones Apolo, se mide que la Luna se aleja unos 3.8 cm por año."
+      ],
+      "question": "¿Te gustaría ver una Luna el doble de grande? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Luna",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si la luna estuviera más cerca",
+        "luna",
+        "mareas",
+        "la luna se aleja",
+        "luna llena",
+        "espacio",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: la Luna frena el giro de la Tierra; por eso hace 3,200 millones de años un día duraba unas 13 horas 🕐 ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short77-pangea",
+      "series": "mar"
+    },
+    {
+      "episode": "short77-pangea",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si los continentes se volvieran a juntar? 🌍 #Shorts",
+      "hook": "Si los continentes se volvieran a juntar, podrías ir a pie de México a África. Y ya pasó: Pangea. Y va a volver a pasar.",
+      "math": [
+        "🧩 Hace unos 320 a 200 millones de años, todos los continentes formaban uno solo, Pangea, rodeado de un único océano gigante.",
+        "🐌 Los continentes se mueven unos 2 a 5 cm por año (más o menos lo que crecen tus uñas): 3 cm × 200 millones de años = 600 millones de cm = 6,000 km.",
+        "🏜️ El centro de Pangea quedaba a miles de kilómetros del mar: la humedad no alcanzaba a llegar y era un desierto enorme.",
+        "🔮 Los modelos calculan que en unos 200 a 250 millones de años se formará otro supercontinente (Pangea Próxima, Amasia o Novopangea, según el modelo)."
+      ],
+      "question": "¿A qué país te irías caminando si estuvieran juntos? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Planeta",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si los continentes se juntaran",
+        "pangea",
+        "supercontinente",
+        "placas tectónicas",
+        "deriva continental",
+        "dinosaurios",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: por eso hay fósiles del mismo reptil de agua dulce (Mesosaurus) en Brasil y en el sur de África: antes estaban pegados 🦎 ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short78-marquieto",
+      "series": "mar"
+    },
+    {
+      "episode": "short78-marquieto",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si el mar dejara de moverse? 🌊 #Shorts",
+      "hook": "Si el mar dejara de moverse, Europa se congelaría y los peces se asfixiarían. Y la corriente que nace en el Golfo de México ya se está frenando.",
+      "math": [
+        "🌡️ La corriente del Golfo nace en el Golfo de México: el agua tibia sale por el estrecho de Florida y cruza el Atlántico. Es parte de un gran sistema de corrientes que ayuda a que el oeste de Europa sea más templado que Canadá a la misma latitud.",
+        "🫧 El movimiento del mar mezcla el agua y lleva oxígeno de la superficie hacia abajo; donde el agua se queda quieta, el fondo se queda sin oxígeno (zonas muertas) y los peces se asfixian.",
+        "🌊 Las olas las hace el viento y las mareas, la Luna: sin movimiento, la orilla quedaría como un charco quieto.",
+        "📉 Un estudio en Nature Geoscience (Caesar y otros, 2021), que reunió registros de sedimentos, corales y otros indicadores, concluyó que este sistema de corrientes está en su punto más débil en más de mil años."
+      ],
+      "question": "¿Sabías que el calor de Europa sale del Golfo de México? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mar",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si el mar dejara de moverse",
+        "corriente del golfo",
+        "golfo de méxico",
+        "corrientes marinas",
+        "europa",
+        "océano atlántico",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: Londres está a la misma altura que Calgary, en Canadá, pero sus inviernos son mucho más suaves gracias al mar 🌧️ ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short79-olasgigantes",
+      "series": "mar"
+    },
+    {
+      "episode": "short79-olasgigantes",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si las olas fueran 10 veces más grandes? 🌊 #Shorts",
+      "hook": "Si las olas fueran 10 veces más grandes, una ola normal mediría 20 metros y pegaría 100 veces más fuerte. Y existen olas así.",
+      "math": [
+        "🏢 Una ola de playa de 2 m × 10 = 20 m. Un piso mide ~3.3 m: 20 ÷ 3.3 ≈ 6 pisos.",
+        "💥 La energía de una ola crece con su altura multiplicada por sí misma (al cuadrado): 10 × 10 = 100 veces más.",
+        "🏄 Récord Guinness: la ola más grande surfeada midió 26.21 m (Sebastian Steudtner, Nazaré, Portugal, 2020).",
+        "⛰️ En la bahía Lituya, Alaska, en 1958, un terremoto tiró un derrumbe al agua y la ola subió 524 m por la ladera de enfrente, arrancando el bosque: la más alta jamás medida."
+      ],
+      "question": "¿Te subirías a surfear una ola de 20 metros? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mar",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si las olas fueran más grandes",
+        "olas gigantes",
+        "nazaré",
+        "surf",
+        "bahía lituya",
+        "tsunami",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: en Nazaré las olas son tan grandes porque un cañón bajo el mar, de hasta 5 km de profundidad, las encamina hacia la playa 🌊 ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short74-asteroidemar",
+      "series": "mar"
     }
   ]
 }

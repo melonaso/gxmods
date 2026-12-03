@@ -14,6 +14,25 @@ LIMITS = {'title': 100, 'description': 5000, 'tags': 500, 'hashtags': 15}
 SEARCH = 150  # caracteres de la descripción que se ven en la búsqueda: ahí va la idea del video
 
 
+CHAPTERS = ROOT / 'brand' / 'chapters.json'
+
+
+def cached_chapters(ep):
+    """Capítulos del render (build/starts.json); como build/ no se guarda en git, se recuerdan en brand/chapters.json
+    y se usan de ahí cuando el render no está en esta máquina."""
+    cache = json.loads(CHAPTERS.read_text()) if CHAPTERS.exists() else {}
+    try:
+        ch = chapters(ep)
+    except FileNotFoundError:
+        if ep in cache:
+            return cache[ep]
+        raise
+    if cache.get(ep) != ch:
+        cache[ep] = ch
+        CHAPTERS.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
+    return ch
+
+
 def slug(title):
     """Nombre de archivo a partir del título (sin acentos, emojis ni #Shorts)."""
     t = unicodedata.normalize('NFKD', title.replace('#Shorts', '')).encode('ascii', 'ignore').decode().lower()
@@ -98,7 +117,7 @@ def main():
     for v in data['videos']:
         if v.get('isShort'): ns += 1
         else: nv += 1
-        ch = [] if v.get('isShort') else chapters(v['episode'])  # YouTube no muestra capítulos en Shorts
+        ch = [] if v.get('isShort') else cached_chapters(v['episode'])  # YouTube no muestra capítulos en Shorts
         byid = {x['episode']: x for x in data['videos']}
         desc = description(c, v, ch, byid)
         tags = ', '.join(v['tags'])

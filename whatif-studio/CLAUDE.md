@@ -105,6 +105,12 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   - «La Tierra»: gira al revés (1), día de 12 h (2), acostada (3).
   - «El aire» (Shorts 67–72): el doble de espeso (1), mitad de oxígeno (2), cielo negro de día (3), sin viento (4),
     sonido lento como bici (5), sin capa de ozono (6).
+  - «El mar» (Shorts 74–79, 3 dic 2026, con el criterio «mar + imagen del planeta transformado»): asteroide en el mar
+    (1), el mar baja 120 m (2), Luna a la mitad de distancia (3), continentes juntos (4), el mar quieto (5), olas ×10 (6).
+    Piezas compartidas del mar (agua translúcida, flotador, ola gigante, Luna, globo con continentes movidos) en
+    `engine2d/sea.js`. Publicarlos alternados con los de «El aire», no seis seguidos.
+- `build/` no se guarda en git: los capítulos de los videos largos se recuerdan en `brand/chapters.json` (lo actualiza
+  `brand/build_copy.py` cuando el render está en la máquina). En una máquina nueva hay que correr `npm install`.
 - **27 nov 2026: «¿Y si el mar fuera 10 veces más salado?» (Serie El agua · 4) llevó 17 K vistas y 325 me gusta en
   9 h**, mejor arranque del canal (el de mar dulce, el récord, tenía ~20 K a las 48 h). Confirma la fórmula: el mar +
   un cambio simple + final real (el mar Muerto) + prueba en casa (el huevo). En la ficha de YouTube sale la etiqueta

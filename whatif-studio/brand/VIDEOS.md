@@ -11,6 +11,7 @@ Miniaturas (1280×720): `out/brand/thumb-ep0N.png` (`node brand/render-brand.mjs
 - **Serie: ¿Y si el agua…?** — ¿Y si el mar fuera dulce? ¿Y si el hielo se hundiera? Un solo cambio en el agua de todos los días… y todo el planeta cambia. Animaciones con datos reales.
 - **Serie: ¿Y si la Tierra…?** — ¿Y si la Tierra girara al revés? ¿Y si el día durara 12 horas? ¿Y si estuviera acostada? Un solo cambio en cómo gira nuestro planeta, con datos reales.
 - **Serie: ¿Y si el aire…?** — ¿Y si el aire fuera el doble de espeso? ¿Y si tuviera la mitad de oxígeno? ¿Y si el cielo fuera negro? Un solo cambio en el aire que respiras… y todo cambia. Animaciones con datos reales.
+- **Serie: ¿Y si el mar…?** — ¿Y si cayera un asteroide en el mar? ¿Y si el mar bajara 120 metros? Un solo cambio en el mar… y todo el planeta se transforma. Animaciones con datos reales.
 
 ## Orden para subir cada video (ver `brand/PUBLICACION.md`)
 1. Sube el archivo de `out/subir/` (ya tiene el nombre del título) como **Privado**, uno o dos días antes.
@@ -4067,3 +4068,307 @@ qué pasaría si el mar subiera, nivel del mar, subida del mar, estatua de la li
 - Archivo: `out/subir/y-si-el-mar-subiera-1-metro-cada-segundo.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
 - Video relacionado (debajo del Short): «¿Y si el mar fuera de agua dulce? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 72 — `out/short74-asteroidemar.mp4` (vertical)
+
+**Título** (47/100):
+```
+¿Y si cayera un asteroide en el mar? ☄️ #Shorts
+```
+
+**Descripción** (1343/5000):
+```
+Si cayera un asteroide en el mar, en 10 minutos se levantaría una ola de 1.5 km. Y ya pasó: hace 66 millones de años, en Yucatán.
+
+Lo que pasa de verdad:
+🌊 Según una simulación publicada en 2022 (AGU Advances, resumida por la NOAA), 10 minutos después del impacto de Chicxulub la ola medía ~1.5 km de alto, a unos 220 km del cráter.
+🏙️ El edificio más alto del mundo (Burj Khalifa) mide 828 m: 1,500 ÷ 828 ≈ 1.8 → casi el doble.
+🌍 En 48 horas, las olas ya habían llegado a casi todas las costas del planeta.
+💥 Su energía inicial fue hasta 30,000 veces la del tsunami del océano Índico de 2004, el más mortal de este siglo.
+🦖 El asteroide medía unos 10 km. Su cráter, de unos 180 km, está enterrado bajo la península de Yucatán, con el pueblo de Chicxulub cerca de su centro.
+
+¿Sabías que el cráter que acabó con los dinosaurios está en México? 👇
+
+📺 Serie «El mar» · parte 1:
+👉 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
+```
+
+**Etiquetas** (129/500):
+```
+qué pasaría si cayera un asteroide en el mar, asteroide, tsunami, chicxulub, yucatán, dinosaurios, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el cráter de Chicxulub no se ve a simple vista; lo encontraron en 1978 unos geofísicos de Pemex mientras buscaban petróleo 🛢️ ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-cayera-un-asteroide-en-el-mar.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el mar bajara 120 metros? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 73 — `out/short75-marbaja.mp4` (vertical)
+
+**Título** (41/100):
+```
+¿Y si el mar bajara 120 metros? 🌊 #Shorts
+```
+
+**Descripción** (1480/5000):
+```
+Si el mar bajara 120 metros, podrías caminar de Asia a América y de Inglaterra a Francia. Y ya pasó: hace 20,000 años.
+
+Lo que pasa de verdad:
+📉 Hace unos 20,000 años, en lo más frío de la última era de hielo, tanta agua estaba congelada en los glaciares que el mar quedó unos 120–130 m más abajo que hoy.
+🌉 El estrecho de Bering mide apenas 30–50 m de profundidad: con 120 m menos de mar, Siberia y Alaska quedan unidas por un puente de tierra de cientos de kilómetros.
+🇬🇧 El sur del mar del Norte es poco profundo: Gran Bretaña estaba unida a Europa por una llanura (Doggerland) que el mar cubrió hace unos 8,000 años.
+🏝️ Sumatra, Java y Borneo estaban unidas al continente asiático.
+🇲🇽 Al norte de Yucatán el fondo del mar (el banco de Campeche) es tan plano y poco profundo que la costa quedaba a más de 100 km al norte de Progreso.
+🚶 Por ese puente de Bering (a pie o siguiendo la costa) llegaron a América los primeros humanos.
+
+¿A dónde te irías caminando si bajara el mar? 👇
+
+📺 Serie «El mar» · parte 2:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+👉 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
+```
+
+**Etiquetas** (147/500):
+```
+qué pasaría si bajara el mar, nivel del mar, era de hielo, estrecho de bering, primeros humanos en américa, yucatán, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: los últimos mamuts vivieron en una isla del Ártico hasta hace unos 4,000 años, cuando ya existían las pirámides de Egipto 🦣 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-bajara-120-metros.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si la Luna estuviera a la mitad de distancia? 🌕» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 74 — `out/short76-lunacerca.mp4` (vertical)
+
+**Título** (58/100):
+```
+¿Y si la Luna estuviera a la mitad de distancia? 🌕 #Shorts
+```
+
+**Descripción** (1419/5000):
+```
+Si la Luna estuviera a la mitad de distancia, se vería el doble de grande y las mareas serían 8 veces más fuertes. Y ya pasó, a medias.
+
+Lo que pasa de verdad:
+🌕 A la mitad de distancia, la Luna se ve el doble de ancha; su área se ve 2 × 2 = 4 veces mayor, así que refleja hacia nosotros 4 veces más luz.
+🌊 La fuerza que causa las mareas depende de la distancia multiplicada tres veces por sí misma: a la mitad de distancia, 2 × 2 × 2 = 8 veces más fuerte.
+⏱️ Hay dos mareas altas y dos bajas al día (cada ciclo dura unas 12 h 25 min): cada ~6 horas el mar pasa de alto a bajo.
+🪨 Rocas de hace ~3,200 millones de años indican que la Luna estaba a ~70 % de la distancia de hoy: 1 ÷ 0.7 ≈ 1.43 y 1.43 × 1.43 × 1.43 ≈ 2.9 → mareas casi el triple.
+📏 Hoy, con láseres que rebotan en los espejos que dejaron las misiones Apolo, se mide que la Luna se aleja unos 3.8 cm por año.
+
+¿Te gustaría ver una Luna el doble de grande? 👇
+
+📺 Serie «El mar» · parte 3:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+👉 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Luna #Curiosidades
+```
+
+**Etiquetas** (127/500):
+```
+qué pasaría si la luna estuviera más cerca, luna, mareas, la luna se aleja, luna llena, espacio, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: la Luna frena el giro de la Tierra; por eso hace 3,200 millones de años un día duraba unas 13 horas 🕐 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-la-luna-estuviera-a-la-mitad-de-distancia.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si los continentes se volvieran a juntar? 🌍» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 75 — `out/short77-pangea.mp4` (vertical)
+
+**Título** (54/100):
+```
+¿Y si los continentes se volvieran a juntar? 🌍 #Shorts
+```
+
+**Descripción** (1247/5000):
+```
+Si los continentes se volvieran a juntar, podrías ir a pie de México a África. Y ya pasó: Pangea. Y va a volver a pasar.
+
+Lo que pasa de verdad:
+🧩 Hace unos 320 a 200 millones de años, todos los continentes formaban uno solo, Pangea, rodeado de un único océano gigante.
+🐌 Los continentes se mueven unos 2 a 5 cm por año (más o menos lo que crecen tus uñas): 3 cm × 200 millones de años = 600 millones de cm = 6,000 km.
+🏜️ El centro de Pangea quedaba a miles de kilómetros del mar: la humedad no alcanzaba a llegar y era un desierto enorme.
+🔮 Los modelos calculan que en unos 200 a 250 millones de años se formará otro supercontinente (Pangea Próxima, Amasia o Novopangea, según el modelo).
+
+¿A qué país te irías caminando si estuvieran juntos? 👇
+
+📺 Serie «El mar» · parte 4:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+👉 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
+```
+
+**Etiquetas** (151/500):
+```
+qué pasaría si los continentes se juntaran, pangea, supercontinente, placas tectónicas, deriva continental, dinosaurios, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: por eso hay fósiles del mismo reptil de agua dulce (Mesosaurus) en Brasil y en el sur de África: antes estaban pegados 🦎 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-los-continentes-se-volvieran-a-juntar.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el mar dejara de moverse? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 76 — `out/short78-marquieto.mp4` (vertical)
+
+**Título** (41/100):
+```
+¿Y si el mar dejara de moverse? 🌊 #Shorts
+```
+
+**Descripción** (1481/5000):
+```
+Si el mar dejara de moverse, Europa se congelaría y los peces se asfixiarían. Y la corriente que nace en el Golfo de México ya se está frenando.
+
+Lo que pasa de verdad:
+🌡️ La corriente del Golfo nace en el Golfo de México: el agua tibia sale por el estrecho de Florida y cruza el Atlántico. Es parte de un gran sistema de corrientes que ayuda a que el oeste de Europa sea más templado que Canadá a la misma latitud.
+🫧 El movimiento del mar mezcla el agua y lleva oxígeno de la superficie hacia abajo; donde el agua se queda quieta, el fondo se queda sin oxígeno (zonas muertas) y los peces se asfixian.
+🌊 Las olas las hace el viento y las mareas, la Luna: sin movimiento, la orilla quedaría como un charco quieto.
+📉 Un estudio en Nature Geoscience (Caesar y otros, 2021), que reunió registros de sedimentos, corales y otros indicadores, concluyó que este sistema de corrientes está en su punto más débil en más de mil años.
+
+¿Sabías que el calor de Europa sale del Golfo de México? 👇
+
+📺 Serie «El mar» · parte 5:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+👉 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
+```
+
+**Etiquetas** (155/500):
+```
+qué pasaría si el mar dejara de moverse, corriente del golfo, golfo de méxico, corrientes marinas, europa, océano atlántico, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: Londres está a la misma altura que Calgary, en Canadá, pero sus inviernos son mucho más suaves gracias al mar 🌧️ ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-dejara-de-moverse.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si las olas fueran 10 veces más grandes? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 77 — `out/short79-olasgigantes.mp4` (vertical)
+
+**Título** (53/100):
+```
+¿Y si las olas fueran 10 veces más grandes? 🌊 #Shorts
+```
+
+**Descripción** (1166/5000):
+```
+Si las olas fueran 10 veces más grandes, una ola normal mediría 20 metros y pegaría 100 veces más fuerte. Y existen olas así.
+
+Lo que pasa de verdad:
+🏢 Una ola de playa de 2 m × 10 = 20 m. Un piso mide ~3.3 m: 20 ÷ 3.3 ≈ 6 pisos.
+💥 La energía de una ola crece con su altura multiplicada por sí misma (al cuadrado): 10 × 10 = 100 veces más.
+🏄 Récord Guinness: la ola más grande surfeada midió 26.21 m (Sebastian Steudtner, Nazaré, Portugal, 2020).
+⛰️ En la bahía Lituya, Alaska, en 1958, un terremoto tiró un derrumbe al agua y la ola subió 524 m por la ladera de enfrente, arrancando el bosque: la más alta jamás medida.
+
+¿Te subirías a surfear una ola de 20 metros? 👇
+
+📺 Serie «El mar» · parte 6:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+👉 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @CuentasLocas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
+```
+
+**Etiquetas** (126/500):
+```
+qué pasaría si las olas fueran más grandes, olas gigantes, nazaré, surf, bahía lituya, tsunami, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en Nazaré las olas son tan grandes porque un cañón bajo el mar, de hasta 5 km de profundidad, las encamina hacia la playa 🌊 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-las-olas-fueran-10-veces-mas-grandes.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si cayera un asteroide en el mar? ☄️» (súbelo antes si aún no está publicado)

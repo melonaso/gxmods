@@ -1,0 +1,104 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.12,
+  "grade": true,
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *la Luna estuviera a la mitad de distancia*?",
+        "¿Se vería *más grande*?"
+      ],
+      "say": [
+        "¿Qué pasaría si la Luna estuviera a la mitad de distancia?",
+        "¿Se vería más grande?"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "luna",
+      "caps": [
+        "Sí: *el doble de ancha y cuatro veces más brillante*…",
+        "las noches de luna llena *casi serían de día*."
+      ],
+      "say": [
+        "Sí: el doble de ancha y cuatro veces más brillante…",
+        "las noches de luna llena casi serían de día."
+      ]
+    },
+    {
+      "id": "mareas",
+      "caps": [
+        "Y las mareas serían *ocho veces más fuertes*:",
+        "el mar *entraría y saldría de las playas* dos veces al día."
+      ],
+      "say": [
+        "Y las mareas serían ocho veces más fuertes:",
+        "el mar entraría y saldría de las playas dos veces al día."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.3,
+          "type": "splash"
+        }
+      ]
+    },
+    {
+      "id": "puertos",
+      "caps": [
+        "Cada seis horas, los puertos *quedarían en seco o inundados*."
+      ],
+      "say": [
+        "Cada seis horas, los puertos quedarían en seco o inundados."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y ya pasó a medias: hace tres mil millones de años la Luna estaba más cerca *y las mareas eran casi el triple*…",
+        "y se sigue alejando: *casi cuatro centímetros cada año*."
+      ],
+      "say": [
+        "Y ya pasó a medias: hace tres mil millones de años la Luna estaba más cerca y las mareas eran casi el triple…",
+        "y se sigue alejando: casi cuatro centímetros cada año."
+      ],
+      "hold": 0.6
+    }
+  ],
+  "title": "¿Y si la Luna estuviera a la mitad de distancia?",
+  "series": "SERIE EL MAR · 3",
+  "hookTitle": [
+    "¿Y SI LA LUNA ESTUVIERA",
+    "A LA MITAD DE DISTANCIA?"
+  ]
+}
