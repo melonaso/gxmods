@@ -142,6 +142,12 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   se evaporara?» (30 nov, 1,716) muestra en su miniatura el gancho de «¿Y si desaparecieran las nubes?»: sería el video de
   las nubes con otro título; el de las nubes del 1 dic (5 vistas) sería el duplicado, y el Short 64 real (sin evaporar)
   nunca se habría subido. Programados: 5 dic asteroide + continentes, 6 dic mar baja + olas (dos de la misma serie por día).
+- **28 días (6 nov – 3 dic 2026):** 189.8 K vistas (≈ 6.8 K/día, pero las últimas 48 h fueron 6,404 ≈ 3.2 K/día: el
+  promedio lo inflaron los dos éxitos), 899.8 h (de Shorts: no cuentan para monetizar), **+199 suscriptores (total 201)**,
+  99 % usuarios nuevos. **El 56 % de los suscriptores salió de 3 Shorts de agua/mar:** mar 10× salado 38 (28.9 K →
+  1.3 por mil), mar dulce 36 (24.9 K → 1.4 por mil), **agua del mundo 38 (7.5 K → 5.1 por mil)**; mar transparente 3
+  (7.6 K → 0.4 por mil), lluvia salada 0 (5.3 K). Los ganadores tienen **78–81 % «se quedaron viendo»** y 94–100 % visto
+  (el canal: 70.9 % y 85 %). Tráfico (tarjeta del canal): sugeridos 48 %, búsqueda 27 %.
 - **4 dic 2026 — ritmo de subida revisado:** con 2 por día la mediana por Short no bajó (~1.7 K vs. ~1.6 K con 1 por día)
   y el «0 vistas» del 23 nov pasó una sola vez. Recomendación: **2 por día, separados 6–8 h** (p. ej. 1 p. m. y 8 p. m. de
   México), **nunca dos de la misma serie el mismo día** (uno de «El mar» + uno de «El aire» o de otro tema), sin volver a
