@@ -135,6 +135,13 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   igual que el 25 nov (~1.6 K): el piso no bajó; lo que da la sensación de baja es que hay menos éxitos grandes
   (24 K y 17 K la semana anterior) y que los más nuevos llevan horas. Los que despegan siguen siendo mar + imagen de
   todo el planeta transformado.
+- **4 dic 2026 (Studio, 3:26 p. m.):** mar 10× salado 28,899 · mar dulce 24,894 · mar transparente 7,551 · lluvia salada
+  5,331 · congelado 5,158 · doble de agua 4,206 · Sol mil 3,814 · hielo 2,835; el resto 1.5–1.8 K. «El aire» quedó más
+  abajo: espeso 1,227 · mitad de oxígeno 1,528 · cielo negro 1,088 · sin viento 1,045 (sonido y ozono tenían horas).
+  Mediana de los maduros desde el 25 nov: ~1.7 K. **Posible error de subida:** el Short publicado como «¿Y si el agua no
+  se evaporara?» (30 nov, 1,716) muestra en su miniatura el gancho de «¿Y si desaparecieran las nubes?»: sería el video de
+  las nubes con otro título; el de las nubes del 1 dic (5 vistas) sería el duplicado, y el Short 64 real (sin evaporar)
+  nunca se habría subido. Programados: 5 dic asteroide + continentes, 6 dic mar baja + olas (dos de la misma serie por día).
 - **4 dic 2026 — ritmo de subida revisado:** con 2 por día la mediana por Short no bajó (~1.7 K vs. ~1.6 K con 1 por día)
   y el «0 vistas» del 23 nov pasó una sola vez. Recomendación: **2 por día, separados 6–8 h** (p. ej. 1 p. m. y 8 p. m. de
   México), **nunca dos de la misma serie el mismo día** (uno de «El mar» + uno de «El aire» o de otro tema), sin volver a
