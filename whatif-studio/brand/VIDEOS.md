@@ -3,7 +3,7 @@
 > Archivo generado con `python3 brand/build_copy.py` a partir de `brand/copy.json`.
 > No lo edites a mano: cambia `copy.json` y vuelve a generarlo.
 
-Canal: **Cuentas Locas** · YouTube `@CuentasLocas` · Lista: «Cuentas Locas · Temporada 1».
+Canal: **Cuentas Locas** · YouTube `@cuentaslocasloquisimas` · Lista: «Cuentas Locas · Temporada 1».
 Miniaturas (1280×720): `out/brand/thumb-ep0N.png` (`node brand/render-brand.mjs thumb ep0N`).
 
 ## Listas de las series (créalas una vez; el orden de la lista = el orden de las partes)
@@ -38,7 +38,7 @@ Miniaturas (1280×720): `out/brand/thumb-ep0N.png` (`node brand/render-brand.mjs
 ¿Qué pasaría si crecieras 1 cm cada día y no pudieras parar?
 ```
 
-**Descripción** (998/5000):
+**Descripción** (1008/5000):
 ```
 1 centímetro al día parece nada. Pero después de 100 años medirías 367 metros: más que la Torre Eiffel.
 
@@ -62,7 +62,7 @@ Las cuentas del video:
 1:37 El resultado final
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Curiosidades #Matematicas #Gigante
 ```
@@ -91,7 +91,7 @@ qué pasaría si, que pasaria si, crecer 1 cm cada día, ley cuadrado cubo, giga
 ¿Qué pasaría si cada hora te siguiera 1 persona más… para siempre?
 ```
 
-**Descripción** (1145/5000):
+**Descripción** (1155/5000):
 ```
 Una persona nueva cada hora. Nunca se va. En 50 años tendrías 438,000 seguidores reales caminando detrás de ti.
 
@@ -117,7 +117,7 @@ Las cuentas del video:
 1:34 El resultado final
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Curiosidades #Matematicas #Seguidores
 ```
@@ -146,7 +146,7 @@ qué pasaría si, que pasaria si, seguidores, multitud, cada hora, matemáticas,
 ¿Qué pasaría si cada paso te hiciera 1% más rápido?
 ```
 
-**Descripción** (1190/5000):
+**Descripción** (1200/5000):
 ```
 1% parece poco. Pero con 904 pasos —menos de 1 km de caminata— alcanzarías la velocidad necesaria para salir de la Tierra.
 
@@ -172,7 +172,7 @@ Las cuentas del video:
 1:20 678 metros para salir del planeta
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Fisica #CrecimientoExponencial #Matematicas
 ```
@@ -201,7 +201,7 @@ qué pasaría si, que pasaria si, 1% más rápido, crecimiento exponencial, inte
 ¿Qué pasaría si cada día la gravedad fuera 1% más débil?
 ```
 
-**Descripción** (1275/5000):
+**Descripción** (1285/5000):
 ```
 1% menos de gravedad al día. En 4 años y medio, un simple salto bastaría para salir de la Tierra… y nunca volver.
 
@@ -227,7 +227,7 @@ Las cuentas del video:
 1:30 Un salto al espacio
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Fisica #Gravedad #Espacio
 ```
@@ -256,7 +256,7 @@ qué pasaría si, que pasaria si, gravedad, sin gravedad, decaimiento exponencia
 ¿Qué pasaría si cada vez que parpadeas ganaras 1 peso?
 ```
 
-**Descripción** (1087/5000):
+**Descripción** (1097/5000):
 ```
 Parpadeas 14,400 veces al día. Si cada parpadeo te diera $1, en 50 años tendrías más de 262 millones de pesos… y 1,038 toneladas de monedas.
 
@@ -281,7 +281,7 @@ Las cuentas del video:
 1:16 El resultado final
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Dinero #Matematicas #Curiosidades
 ```
@@ -310,7 +310,7 @@ qué pasaría si, que pasaria si, parpadear, monedas, millonario, dinero, matem�
 ¿Qué pasaría si el mar subiera 1 cm cada día?
 ```
 
-**Descripción** (1338/5000):
+**Descripción** (1348/5000):
 ```
 1 cm al día parece poco. Pero en 1,544 años el agua cubriría el Pico de Orizaba, la montaña más alta de México.
 
@@ -337,7 +337,7 @@ Las cuentas del video:
 1:26 El resultado final
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Matematicas #Mexico #Curiosidades
 ```
@@ -366,7 +366,7 @@ qué pasaría si, que pasaria si, nivel del mar, mar sube, inundación, Ciudad d
 ¿Qué pasaría si tu casa ganara un cuarto nuevo cada día?
 ```
 
-**Descripción** (1165/5000):
+**Descripción** (1175/5000):
 ```
 Un cuarto de 12 m² al día. En 50 años tu casa tendría 18,250 cuartos y ocuparía más que 30 canchas de fútbol.
 
@@ -391,7 +391,7 @@ Las cuentas del video:
 1:14 El resultado final
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Matematicas #Curiosidades #Casa
 ```
@@ -420,7 +420,7 @@ qué pasaría si, que pasaria si, casa infinita, cuarto nuevo cada día, mansió
 ¿Qué pasaría si tu pelota rebotara 10% más alto cada vez?
 ```
 
-**Descripción** (1409/5000):
+**Descripción** (1419/5000):
 ```
 1.1 × 1.1 × 1.1… Con solo 10% más en cada rebote, tu pelota llega al espacio en 121 rebotes y en menos de dos horas.
 
@@ -449,7 +449,7 @@ Las cuentas del video:
 1:53 El resultado
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Fisica #Matematicas #Curiosidades
 ```
@@ -478,7 +478,7 @@ qué pasaría si, pelota que rebota, rebote 10 por ciento, crecimiento exponenci
 ¿Qué pasaría si cada día nevara 1 cm más que el anterior?
 ```
 
-**Descripción** (1241/5000):
+**Descripción** (1251/5000):
 ```
 1 cm, luego 2, luego 3… Sumar un poquito más cada día termina enterrando el edificio más alto del mundo en 407 días.
 
@@ -507,7 +507,7 @@ Las cuentas del video:
 1:57 El resultado
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Matematicas #Nieve #Curiosidades
 ```
@@ -536,7 +536,7 @@ qué pasaría si, nieve, nevada, suma de gauss, números triangulares, matemáti
 ¿Qué pasaría si cada día cavaras 1 metro hacia abajo?
 ```
 
-**Descripción** (1692/5000):
+**Descripción** (1702/5000):
 ```
 1 metro al día parece poco… pero en 33 años llegas al hoyo más profundo jamás hecho, y al centro de la Tierra en 17,443 años.
 
@@ -567,7 +567,7 @@ Las cuentas del video:
 2:21 17,443 años: el centro · ¿Hasta dónde llegarías?
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #CentroDeLaTierra #Ciencia #Curiosidades
 ```
@@ -596,7 +596,7 @@ qué pasaría si cavaras, cavar un hoyo, centro de la tierra, pozo de kola, aguj
 ¿Qué pasaría si el Sol se apagara? Minuto a minuto
 ```
 
-**Descripción** (1929/5000):
+**Descripción** (1939/5000):
 ```
 Durante 8 minutos y 20 segundos no notarías nada… después, oscuridad total, −18 °C en una semana y −73 °C en un año.
 
@@ -638,7 +638,7 @@ Las cuentas del video:
 4:54 En la vida real · ¿Qué harías tú?
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Sol #Espacio #Ciencia
 ```
@@ -667,7 +667,7 @@ qué pasaría si el sol se apagara, sol apagado, minuto a minuto, 8 minutos luz,
 ¿Qué pasaría si doblaras una hoja de papel 42 veces? #Shorts
 ```
 
-**Descripción** (605/5000):
+**Descripción** (615/5000):
 ```
 Cada doblez duplica el grosor: 0.1 mm × 2⁴² = 439,805 km. ¡Más lejos que la Luna!
 
@@ -680,7 +680,7 @@ Las cuentas del video:
 ¿Cuántas veces has logrado doblar una hoja? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Matematicas #Curiosidades
 ```
@@ -709,7 +709,7 @@ qué pasaría si, doblar papel 42 veces, potencias de 2, luna, matemáticas, cur
 ¿Qué pasaría si duplicaras el arroz en cada casilla del ajedrez? #Shorts
 ```
 
-**Descripción** (671/5000):
+**Descripción** (681/5000):
 ```
 La leyenda del ajedrez: 1 grano en la primera casilla y el doble en cada una. En la casilla 64 hay 9.2 trillones de granos.
 
@@ -723,7 +723,7 @@ Las cuentas del video:
 ¿Conocías esta leyenda? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Matematicas #Ajedrez
 ```
@@ -752,7 +752,7 @@ leyenda del ajedrez, granos de arroz, tablero de ajedrez, potencias de 2, matem�
 ¿Cuánto tiempo es realmente 1 millón de segundos? #Shorts
 ```
 
-**Descripción** (572/5000):
+**Descripción** (582/5000):
 ```
 1 millón de segundos = 11.6 días. Mil millones = 31.7 años. ¡No es «un poco más», es ×1,000!
 
@@ -765,7 +765,7 @@ Las cuentas del video:
 ¿Cuántos segundos llevas vivo? Edad × 31,557,600 y déjalo aquí 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Matematicas #Curiosidades
 ```
@@ -794,7 +794,7 @@ millón de segundos, mil millones de segundos, billón, escala de números, mate
 ¿Y si la Tierra dejara de girar de golpe? 🌍 #Shorts
 ```
 
-**Descripción** (900/5000):
+**Descripción** (910/5000):
 ```
 Si la Tierra frenara de golpe, tú no: saldrías disparado a 1,670 km/h. Y eso sería solo el principio.
 
@@ -809,7 +809,7 @@ Los datos del video:
 ¿Qué crees que sería lo más difícil de sobrevivir? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Ciencia #Tierra
 ```
@@ -838,7 +838,7 @@ qué pasaría si la tierra dejara de girar, tierra deja de girar, rotación de l
 ¿Y si el Sol se apagara ahora mismo? ☀️ #Shorts
 ```
 
-**Descripción** (973/5000):
+**Descripción** (983/5000):
 ```
 Durante 8 minutos no notarías nada… y después, la Tierra entera se volvería un congelador.
 
@@ -853,7 +853,7 @@ Los datos del video:
 ¿Qué harías en esos 8 minutos? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #Ciencia
 ```
@@ -882,7 +882,7 @@ qué pasaría si el sol se apagara, el sol se apaga, luz del sol 8 minutos, espa
 ¿Y si los humanos desaparecieran mañana? 🏙️ #Shorts
 ```
 
-**Descripción** (932/5000):
+**Descripción** (942/5000):
 ```
 En 2 días las ciudades se apagan. En 1,000 años son bosques. ¿Qué quedaría de nosotros?
 
@@ -898,7 +898,7 @@ Los datos del video:
 ¿Qué crees que duraría más de tu ciudad? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Curiosidades #Ciencia
 ```
@@ -927,7 +927,7 @@ qué pasaría si los humanos desaparecieran, mundo sin humanos, la tierra sin no
 ¿Y si la Luna desapareciera esta noche? 🌕 #Shorts
 ```
 
-**Descripción** (839/5000):
+**Descripción** (849/5000):
 ```
 Noches 100 veces más oscuras, mareas pequeñas, corales perdidos… y una Tierra que se tambalea.
 
@@ -941,7 +941,7 @@ Los datos del video:
 ¿Qué crees que extrañaríamos más de la Luna? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #Luna
 ```
@@ -970,7 +970,7 @@ qué pasaría si la luna desapareciera, la luna desaparece, sin luna, mareas, ec
 ¿Y si cayeras por un túnel que atraviesa la Tierra? 🕳️ #Shorts
 ```
 
-**Descripción** (933/5000):
+**Descripción** (943/5000):
 ```
 Saltas en México, pasas por el centro a 28,000 km/h y sales en el océano Índico… unos 40 minutos después.
 
@@ -986,7 +986,7 @@ Los datos del video:
 ¿Te atreverías a saltar? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Fisica #Ciencia
 ```
@@ -1015,7 +1015,7 @@ qué pasaría si cayeras por un túnel, túnel a través de la tierra, centro de
 ¿Y si mandáramos una nave a volver a encender el Sol? ☀️🚀 #Shorts
 ```
 
-**Descripción** (903/5000):
+**Descripción** (913/5000):
 ```
 Llevamos todas las bombas nucleares de la Tierra hasta el Sol… y no alcanzan ni para una millonésima de segundo.
 💡 Idea de @kgatitoo en los comentarios. ¡Gracias!
@@ -1031,7 +1031,7 @@ Los datos del video:
 ¿Qué otra misión imposible intentamos? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Sol #Espacio
 ```
@@ -1060,7 +1060,7 @@ qué pasaría si el sol se apagara, encender el sol, bombas nucleares, núcleo d
 ¿Y si desaparecieran todas las islas? 🏝️ #Shorts
 ```
 
-**Descripción** (842/5000):
+**Descripción** (852/5000):
 ```
 Adiós Japón, Reino Unido, Indonesia, Filipinas, Cuba y Nueva Zelanda… y más de 700 millones de personas sin hogar.
 💡 Idea de @maesthela1977 en los comentarios. ¡Gracias!
@@ -1076,7 +1076,7 @@ Los datos del video:
 ¿Qué isla extrañarías más? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Geografia #Islas
 ```
@@ -1105,7 +1105,7 @@ qué pasaría si no existieran las islas, islas, groenlandia, madagascar, mauna 
 ¿Y si se acabara toda el agua del mundo? 💧 #Shorts
 ```
 
-**Descripción** (947/5000):
+**Descripción** (957/5000):
 ```
 Sin mares, sin lluvia, sin plantas… y tú solo aguantarías unos 3 días. La Tierra quedaría como Marte.
 💡 Idea de @dalimartinez773 en los comentarios. ¡Gracias!
@@ -1122,7 +1122,7 @@ Los datos del video:
 ¿Qué sería lo primero que extrañarías? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Agua #Ciencia
 ```
@@ -1151,7 +1151,7 @@ qué pasaría si se acabara el agua, sin agua, fosa de las marianas, fitoplancto
 ¿Y si todos los humanos saltáramos al mismo tiempo? 🌍 #Shorts
 ```
 
-**Descripción** (920/5000):
+**Descripción** (930/5000):
 ```
 8,000 millones de personas saltando juntas… y la Tierra se mueve 3,000 veces menos que el ancho de un átomo.
 
@@ -1166,7 +1166,7 @@ Los datos del video:
 ¿Dónde nos juntarías a todos para saltar? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Fisica #Tierra
 ```
@@ -1195,7 +1195,7 @@ qué pasaría si todos saltáramos, todos saltan al mismo tiempo, masa de la tie
 ¿Y si cayeras en un agujero negro? 🕳️ #Shorts
 ```
 
-**Descripción** (971/5000):
+**Descripción** (981/5000):
 ```
 Te estiraría como un fideo (se llama espaguetificación) y, para quien te ve de lejos, nunca terminarías de caer.
 
@@ -1210,7 +1210,7 @@ Los datos del video:
 ¿Te acercarías a uno para verlo? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #AgujeroNegro
 ```
@@ -1239,7 +1239,7 @@ qué pasaría si cayeras en un agujero negro, agujero negro, espaguetificación,
 ¿Y si dejara de temblar en el mundo? 🌎 #Shorts
 ```
 
-**Descripción** (971/5000):
+**Descripción** (981/5000):
 ```
 Adiós a los sismos y a la alerta sísmica… pero sin placas que se muevan, la Tierra terminaría cubierta por un solo océano.
 💡 Idea de @dulce414 en los comentarios. ¡Gracias!
@@ -1254,7 +1254,7 @@ Los datos del video:
 ¿Vives en una zona donde tiembla seguido? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Sismos #Tierra
 ```
@@ -1283,7 +1283,7 @@ qué pasaría si no hubiera sismos, dejara de temblar, sismos, placas tectónica
 ¿Y si se acabara toda la contaminación del mundo? 🌱 #Shorts
 ```
 
-**Descripción** (1051/5000):
+**Descripción** (1061/5000):
 ```
 Aire limpio en días, la Vía Láctea desde tu casa… y una sorpresa: el planeta se calentaría un poquito.
 💡 Idea de @dianaisabeltijerinnava2598 en los comentarios. ¡Gracias!
@@ -1299,7 +1299,7 @@ Los datos del video:
 ¿Qué contaminación quitarías primero? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #MedioAmbiente #Ciencia
 ```
@@ -1328,7 +1328,7 @@ qué pasaría si no hubiera contaminación, contaminación, aire limpio, vía l�
 ¿Y si la Tierra tuviera anillos como Saturno? 🪐 #Shorts
 ```
 
-**Descripción** (1190/5000):
+**Descripción** (1200/5000):
 ```
 Un arco gigante en el cielo de día y de noche… y una pista: hace 466 millones de años, la Tierra quizá sí tuvo anillos.
 💡 Idea de @clashero_1439 en los comentarios. ¡Gracias!
@@ -1344,7 +1344,7 @@ Los datos del video:
 ¿Te gustaría ver anillos en el cielo? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Saturno #Espacio
 ```
@@ -1373,7 +1373,7 @@ qué pasaría si la tierra tuviera anillos, anillos de saturno, tierra con anill
 ¿Y si todos los globos del mundo explotaran al mismo tiempo? 🎈 #Shorts
 ```
 
-**Descripción** (1133/5000):
+**Descripción** (1143/5000):
 ```
 Un solo globo puede sonar como un disparo… pero un millón juntos suenan apenas 60 decibeles más. Los decibeles no se suman como crees.
 
@@ -1388,7 +1388,7 @@ Los datos del video:
 ¿Le tienes miedo al ruido de los globos? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Fisica #Globos
 ```
@@ -1417,7 +1417,7 @@ qué pasaría si todos los globos explotaran, globos, decibeles, ruido, helio, g
 ¿Y si se acabara todo el dulce del mundo? 🍬 #Shorts
 ```
 
-**Descripción** (1402/5000):
+**Descripción** (1412/5000):
 ```
 Comemos unas 15 cucharaditas de azúcar al día… pero toda tu sangre lleva solo una. ¿Cómo le hace tu cerebro?
 💡 Idea de @miriamrayas4781 en los comentarios. ¡Gracias!
@@ -1434,7 +1434,7 @@ Los datos del video:
 ¿Qué dulce extrañarías más? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Azucar #Ciencia
 ```
@@ -1463,7 +1463,7 @@ qué pasaría si se acabara el dulce, azúcar, dulces, glucosa, cucharaditas de 
 ¿Y si hoy cayera el asteroide de los dinosaurios? ☄️ #Shorts
 ```
 
-**Descripción** (1433/5000):
+**Descripción** (1443/5000):
 ```
 Medía 10 km, venía a 20 km por segundo… y cayó en Yucatán. Si cayera hoy: un tsunami de 1.5 km y años sin Sol.
 
@@ -1479,7 +1479,7 @@ Los datos del video:
 ¿Qué harías si supieras que cae mañana? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Asteroide #Dinosaurios
 ```
@@ -1508,7 +1508,7 @@ qué pasaría si cayera un asteroide, asteroide de los dinosaurios, chicxulub, y
 ¿Y si la Tierra dejara de girar alrededor del Sol? ☀️🌍 #Shorts
 ```
 
-**Descripción** (1283/5000):
+**Descripción** (1293/5000):
 ```
 Caeríamos al Sol en solo 65 días… y las primeras semanas ni lo notarías. Así sería, día por día.
 
@@ -1523,7 +1523,7 @@ Los datos del video:
 ¿Qué harías con 65 días antes del choque? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #Sol
 ```
@@ -1552,7 +1552,7 @@ qué pasaría si la tierra dejara de girar alrededor del sol, órbita de la tier
 ¿Y si el aire se quedara sin oxígeno 5 segundos? 🫁 #Shorts
 ```
 
-**Descripción** (1294/5000):
+**Descripción** (1304/5000):
 ```
 Te tronarían los oídos y todo el fuego del planeta se apagaría… pero el concreto NO se desmoronaría. Esto pasaría de verdad.
 
@@ -1568,7 +1568,7 @@ Los datos del video:
 ¿Cuánto tiempo aguantas sin respirar? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Oxigeno #Ciencia
 ```
@@ -1597,7 +1597,7 @@ qué pasaría si no hubiera oxígeno 5 segundos, sin oxígeno, oxígeno, aire, p
 ¿Y si la Tierra fuera el doble de grande? 🌍 #Shorts
 ```
 
-**Descripción** (1425/5000):
+**Descripción** (1435/5000):
 ```
 Pesarías el doble, saltarías la mitad… y un cohete tendría que ser 99.5 % combustible. Quizá nunca habríamos llegado al espacio.
 
@@ -1612,7 +1612,7 @@ Los datos del video:
 ¿Cuánto pesarías tú en esa Tierra? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #Fisica
 ```
@@ -1641,7 +1641,7 @@ qué pasaría si la tierra fuera el doble de grande, gravedad, supertierra, cohe
 ¿Y si la Luna estuviera a la mitad de distancia? 🌕 #Shorts
 ```
 
-**Descripción** (1252/5000):
+**Descripción** (1262/5000):
 ```
 Mareas 8 veces más fuertes, luna llena cada 10 días y noches 4 veces más brillantes. Todo por una cuenta: 2 × 2 × 2.
 
@@ -1655,7 +1655,7 @@ Los datos del video:
 ¿Te gustaría ver una Luna así de grande? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Luna #Espacio
 ```
@@ -1684,7 +1684,7 @@ qué pasaría si la luna estuviera más cerca, luna, mareas, luna llena, eclipse
 ¿Y si se acabara la electricidad en todo el mundo? ⚡ #Shorts
 ```
 
-**Descripción** (1137/5000):
+**Descripción** (1147/5000):
 ```
 En 1 segundo se apaga todo, en 4 horas se echa a perder tu comida y en 1 o 2 días deja de salir agua. Así sería, paso a paso.
 
@@ -1699,7 +1699,7 @@ Los datos del video:
 ¿Qué es lo primero que harías sin luz? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Electricidad #Apagon
 ```
@@ -1728,7 +1728,7 @@ qué pasaría si se acabara la electricidad, apagón mundial, sin luz, electrici
 ¿Y si saltaras desde el espacio? 🪂 #Shorts
 ```
 
-**Descripción** (1251/5000):
+**Descripción** (1261/5000):
 ```
 Felix Baumgartner saltó desde 39 km y cayó más rápido que el sonido: 1,357 km/h. Esto es lo que pasa en un salto así.
 
@@ -1744,7 +1744,7 @@ Los datos del video:
 ¿Te atreverías a saltar? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #Records
 ```
@@ -1773,7 +1773,7 @@ qué pasaría si saltaras desde el espacio, felix baumgartner, salto desde la es
 1 gota que se duplica cada minuto: ¿cuándo llena medio estadio? 💧 #Shorts
 ```
 
-**Descripción** (918/5000):
+**Descripción** (928/5000):
 ```
 Llena un estadio en 45 minutos. ¿En qué minuto está a la mitad? Casi todos fallan… la respuesta está al final.
 
@@ -1789,7 +1789,7 @@ Las cuentas:
 ¿Le atinaste al minuto? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Matematicas #Exponencial
 ```
@@ -1818,7 +1818,7 @@ crecimiento exponencial, gota que se duplica, acertijo matemático, duplicar cad
 ¿Y si fueras invisible? 👻 #Shorts
 ```
 
-**Descripción** (757/5000):
+**Descripción** (767/5000):
 ```
 Tu ropa te delata, la galleta se ve en tu panza, tu perro te huele… y lo peor viene al final.
 
@@ -1832,7 +1832,7 @@ Lo que pasaría de verdad:
 ¿Aun así te la tomarías? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Invisible #Curiosidades
 ```
@@ -1861,7 +1861,7 @@ qué pasaría si fueras invisible, ser invisible, invisible, curiosidades, cienc
 ¿Y si salieras al espacio sin traje? 🧑‍🚀 #Shorts
 ```
 
-**Descripción** (1170/5000):
+**Descripción** (1180/5000):
 ```
 No explotarías… pero tu saliva hervería y tendrías unos 15 segundos. A un técnico de la NASA le pasó en 1966.
 
@@ -1877,7 +1877,7 @@ Lo que pasaría de verdad:
 ¿Cuánto crees que aguantarías? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #NASA
 ```
@@ -1906,7 +1906,7 @@ qué pasaría si salieras al espacio sin traje, espacio sin traje, vacío, astro
 ¿Y si te cayera un rayo? ⚡ #Shorts
 ```
 
-**Descripción** (1258/5000):
+**Descripción** (1268/5000):
 ```
 Un rayo está 5 veces más caliente que el Sol… y aun así casi todos sobreviven. Un guardabosques sobrevivió a 7.
 
@@ -1922,7 +1922,7 @@ Lo que pasa de verdad:
 ¿Sabías que se podía sobrevivir a un rayo? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Rayo #Curiosidades
 ```
@@ -1951,7 +1951,7 @@ qué pasaría si te cayera un rayo, rayo, sobrevivir a un rayo, roy sullivan, fi
 ¿Y si dejaras de dormir? 😴 #Shorts
 ```
 
-**Descripción** (1193/5000):
+**Descripción** (1203/5000):
 ```
 A las 24 horas manejas como borracho, a las 48 tu cerebro se apaga solo y al tercer día ves cosas. El récord: 11 días.
 
@@ -1967,7 +1967,7 @@ Lo que pasa de verdad:
 ¿Cuánto es lo más que has aguantado sin dormir? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Sueño #Curiosidades
 ```
@@ -1996,7 +1996,7 @@ qué pasaría si dejaras de dormir, no dormir, privación de sueño, microsueño
 ¿Y si cayeras de un avión sin paracaídas? ✈️ #Shorts
 ```
 
-**Descripción** (1744/5000):
+**Descripción** (1754/5000):
 ```
 A 10 km te desmayarías, pero al bajar el aire te despierta y te frena. En 1972 una azafata cayó así… y sobrevivió.
 
@@ -2013,7 +2013,7 @@ Lo que pasa de verdad:
 ¿Tú te volverías a subir a un avión después de algo así? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Aviones #Curiosidades
 ```
@@ -2042,7 +2042,7 @@ qué pasaría si cayeras de un avión, caer sin paracaídas, velocidad terminal,
 ¿Y si te tragara una ballena? 🐋 #Shorts
 ```
 
-**Descripción** (1408/5000):
+**Descripción** (1418/5000):
 ```
 Una ballena puede meterte en su boca, pero casi ninguna puede tragarte. En 2021 un buzo pasó medio minuto ahí adentro… y salió.
 
@@ -2057,7 +2057,7 @@ Lo que pasa de verdad:
 ¿Tú te volverías a meter al mar después de algo así? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Ballenas #Curiosidades
 ```
@@ -2086,7 +2086,7 @@ qué pasaría si te tragara una ballena, ballena jorobada, cachalote, michael pa
 ¿Y si te cayera un meteorito? ☄️ #Shorts
 ```
 
-**Descripción** (1934/5000):
+**Descripción** (1944/5000):
 ```
 Llega frenado y frío por dentro. En 1954 uno atravesó un techo y golpeó a una mujer dormida… y después la demandaron por él.
 
@@ -2102,7 +2102,7 @@ Lo que pasa de verdad:
 ¿Tú te quedarías con la piedra o la venderías? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Meteorito #Espacio
 ```
@@ -2131,7 +2131,7 @@ qué pasaría si te cayera un meteorito, meteorito, ann hodges, meteorito sylaca
 ¿Y si pudieras ver lo que tu cerebro te esconde? 🧠 #Shorts
 ```
 
-**Descripción** (1662/5000):
+**Descripción** (1672/5000):
 ```
 Tu cerebro borra tu nariz, rellena un hueco en cada ojo y te deja a ciegas más de media hora al día… sin que lo notes.
 
@@ -2145,7 +2145,7 @@ Lo que pasa de verdad (y cómo probarlo):
 ¿Ya hiciste la prueba de la nariz o la del punto ciego? 👀 Cuéntame qué viste 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Cerebro #Curiosidades
 ```
@@ -2174,7 +2174,7 @@ qué pasaría si vieras lo que tu cerebro esconde, punto ciego, ilusión del rel
 ¿Y si pudieras hacerte cosquillas a ti mismo? 🪶 #Shorts
 ```
 
-**Descripción** (1537/5000):
+**Descripción** (1547/5000):
 ```
 Tu cerebro adivina tus propios movimientos y les baja el volumen. Pero en 1999 un robot con un pequeño retraso logró engañarlo.
 
@@ -2188,7 +2188,7 @@ Lo que pasa de verdad:
 ¿Dónde tienes más cosquillas tú? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Cerebro #Curiosidades
 ```
@@ -2217,7 +2217,7 @@ por qué no puedes hacerte cosquillas, cosquillas, cerebro, cerebelo, ratas se r
 ¿Y si pudieras recordar cuando eras bebé? 👶 #Shorts
 ```
 
-**Descripción** (1602/5000):
+**Descripción** (1612/5000):
 ```
 No recuerdas nada antes de los 3 años, pero tu cerebro sí guardaba recuerdos… y tu primer recuerdo podría ser inventado.
 
@@ -2231,7 +2231,7 @@ Lo que pasa de verdad:
 ¿Cuál es tu primer recuerdo… y crees que es real? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Cerebro #Curiosidades
 ```
@@ -2260,7 +2260,7 @@ qué pasaría si recordaras cuando eras bebé, amnesia infantil, primer recuerdo
 ¿Y si se cortaran los cables del fondo del mar? 🌊 #Shorts
 ```
 
-**Descripción** (1620/5000):
+**Descripción** (1630/5000):
 ```
 Tu internet viaja por cables del grosor de una manguera en el fondo del mar. En 2022, un volcán dejó a un país entero sin conexión.
 
@@ -2276,7 +2276,7 @@ Lo que pasa de verdad:
 ¿Sabías que tu internet viajaba por el fondo del mar? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Internet #Curiosidades
 ```
@@ -2305,7 +2305,7 @@ qué pasaría si se cortaran los cables submarinos, cables submarinos, cómo lle
 ¿Y si el café no te diera energía? ☕ #Shorts
 ```
 
-**Descripción** (1364/5000):
+**Descripción** (1374/5000):
 ```
 El café no te da energía: tapa el cansancio. Por eso llega el bajón… y por eso las plantas lo inventaron.
 
@@ -2319,7 +2319,7 @@ Lo que pasa de verdad:
 ¿Sabías que el café no te daba energía? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Cafe #Curiosidades
 ```
@@ -2348,7 +2348,7 @@ qué pasaría si el café no te diera energía, cafeína, adenosina, por qué el
 ¿Y si los pulpos vivieran tanto como nosotros? 🐙 #Shorts
 ```
 
-**Descripción** (1473/5000):
+**Descripción** (1483/5000):
 ```
 Abren frascos, tienen tres corazones y uno escapó al mar por un desagüe. ¿Por qué no dominan el mundo? Por cuánto viven.
 
@@ -2364,7 +2364,7 @@ Lo que pasa de verdad:
 ¿Crees que los pulpos dominarían el mundo si vivieran más? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Pulpos #Curiosidades
 ```
@@ -2393,7 +2393,7 @@ qué pasaría si los pulpos vivieran más, pulpos, pulpo inteligente, inky pulpo
 ¿Y si desaparecieran todos los insectos? 🐝 #Shorts
 ```
 
-**Descripción** (1318/5000):
+**Descripción** (1328/5000):
 ```
 Sin insectos se acaban casi todas las frutas, los pájaros pasan hambre y el mundo se llena de caca. ¿Sobreviviríamos?
 
@@ -2407,7 +2407,7 @@ Lo que pasa de verdad:
 ¿Qué fruta extrañarías más? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Insectos #Curiosidades
 ```
@@ -2436,7 +2436,7 @@ qué pasaría si desaparecieran los insectos, insectos, abejas, polinización, e
 ¿Y si se derritiera todo el hielo del planeta? 🧊 #Shorts
 ```
 
-**Descripción** (1299/5000):
+**Descripción** (1309/5000):
 ```
 El mar subiría unos 70 metros: más de 20 pisos. ¿Tu ciudad quedaría bajo el agua? Depende de qué tan alta esté.
 
@@ -2452,7 +2452,7 @@ Lo que pasa de verdad:
 ¿Tu ciudad se salvaría? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -2481,7 +2481,7 @@ qué pasaría si se derritiera todo el hielo, deshielo, nivel del mar, antártid
 ¿Y si dejara de llover para siempre? 🌧️ #Shorts
 ```
 
-**Descripción** (1613/5000):
+**Descripción** (1623/5000):
 ```
 Sin lluvia se secan los ríos, las presas y los campos. Y hay un desierto donde casi no llueve que la NASA usa para practicar Marte.
 
@@ -2497,7 +2497,7 @@ Lo que pasa de verdad:
 ¿Cuánto llueve donde vives? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -2526,7 +2526,7 @@ qué pasaría si dejara de llover, sin lluvia, sequía, ríos, desierto de ataca
 ¿Y si se acabara la arena del mundo? 🏖️ #Shorts
 ```
 
-**Descripción** (1380/5000):
+**Descripción** (1390/5000):
 ```
 La arena es lo que más usa el mundo después del agua: casas, vidrio y hasta tu celular. Y la del desierto no sirve para construir.
 
@@ -2542,7 +2542,7 @@ Lo que pasa de verdad:
 ¿Sabías que tu celular estaba hecho de arena? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Arena #Curiosidades
 ```
@@ -2571,7 +2571,7 @@ qué pasaría si se acabara la arena, arena, concreto, vidrio, chips, silicio, d
 ¿Y si el Sol fuera el doble de grande? ☀️ #Shorts
 ```
 
-**Descripción** (1634/5000):
+**Descripción** (1644/5000):
 ```
 Una estrella el doble de grande no brilla el doble: brilla más de 10 veces más. Y existe: es Sirio, y la puedes ver de noche.
 
@@ -2587,7 +2587,7 @@ Lo que pasa de verdad:
 ¿Ya habías visto a Sirio? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #Sol
 ```
@@ -2616,7 +2616,7 @@ qué pasaría si el sol fuera más grande, sol, estrellas, sirio, tres marías, 
 ¿Y si desaparecieran todos los árboles? 🌳 #Shorts
 ```
 
-**Descripción** (1469/5000):
+**Descripción** (1479/5000):
 ```
 Sin árboles habría menos lluvia, cerros que se derrumban y ciudades más calientes. Y una isla ya lo vivió.
 
@@ -2632,7 +2632,7 @@ Lo que pasa de verdad:
 ¿Hay muchos árboles donde vives? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -2661,7 +2661,7 @@ qué pasaría si desaparecieran los árboles, árboles, bosques, amazonas, defor
 ¿Y si el mar fuera de agua dulce? 🌊 #Shorts
 ```
 
-**Descripción** (2087/5000):
+**Descripción** (2097/5000):
 ```
 Podrías tomarte el mar… pero casi todos sus peces morirían. Y su sal taparía los continentes con más de 150 metros.
 
@@ -2691,7 +2691,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
 ```
@@ -2720,7 +2720,7 @@ qué pasaría si el mar fuera de agua dulce, mar, agua salada, agua dulce, sal d
 ¿Y si se enfriara el centro de la Tierra? 🌍 #Shorts
 ```
 
-**Descripción** (1363/5000):
+**Descripción** (1373/5000):
 ```
 El centro de la Tierra es un imán gigante que nos protege del Sol. Si se enfriara, el aire se iría escapando… como en Marte.
 
@@ -2736,7 +2736,7 @@ Lo que pasa de verdad:
 ¿Sabías que la Tierra era un imán gigante? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #Tierra
 ```
@@ -2765,7 +2765,7 @@ qué pasaría si se enfriara el núcleo de la tierra, núcleo de la tierra, camp
 ¿Y si el aire tuviera el doble de oxígeno? 🔥 #Shorts
 ```
 
-**Descripción** (1306/5000):
+**Descripción** (1316/5000):
 ```
 Con el doble de oxígeno no respirarías mejor: lo que cambiaría es el fuego. Y ya pasó, con libélulas del tamaño de una paloma.
 
@@ -2780,7 +2780,7 @@ Lo que pasa de verdad:
 ¿Le tendrías miedo a una libélula del tamaño de una paloma? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Ciencia #Curiosidades
 ```
@@ -2809,7 +2809,7 @@ qué pasaría si hubiera el doble de oxígeno, oxígeno, fuego, incendios, óxid
 ¿Y si el Sol fuera la mitad de grande? ☀️ #Shorts
 ```
 
-**Descripción** (1591/5000):
+**Descripción** (1601/5000):
 ```
 Un Sol la mitad de grande brillaría más de 10 veces menos: la Tierra se congelaría entera. Y 3 de cada 4 estrellas son así.
 
@@ -2824,7 +2824,7 @@ Lo que pasa de verdad:
 ¿Vivirías en un planeta con día o noche eternos? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #Sol
 ```
@@ -2853,7 +2853,7 @@ qué pasaría si el sol fuera más pequeño, sol, enana roja, próxima centauri,
 ¿Y si el Sol fuera mil veces más grande? ☀️ #Shorts
 ```
 
-**Descripción** (1472/5000):
+**Descripción** (1482/5000):
 ```
 Un Sol mil veces más grande nos tragaría: su borde llegaría casi hasta Júpiter. Y existe: Betelgeuse, junto a las Tres Marías.
 
@@ -2868,7 +2868,7 @@ Lo que pasa de verdad:
 ¿Ya habías visto a Betelgeuse? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Espacio #Estrellas
 ```
@@ -2897,7 +2897,7 @@ qué pasaría si el sol fuera más grande, betelgeuse, gigante roja, supernova, 
 ¿Y si cambiáramos el Sol por otra estrella?
 ```
 
-**Descripción** (2164/5000):
+**Descripción** (2174/5000):
 ```
 Cambiamos el Sol por 6 estrellas reales: una nos congela, otra nos traga… y una nos deja dando vueltas igual, pero a oscuras.
 
@@ -2923,7 +2923,7 @@ Las cuentas del video:
 3:02 ¿Cuál nos conviene?
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #QuePasariaSi #CuentasLocas #Espacio
 ```
@@ -2952,7 +2952,7 @@ qué pasaría si cambiáramos el sol, otras estrellas, sirio, betelgeuse, enana 
 ¿Y si el hielo no flotara? 🧊 #Shorts
 ```
 
-**Descripción** (1886/5000):
+**Descripción** (1896/5000):
 ```
 Si el hielo se hundiera, los lagos se congelarían desde el fondo y los peces no sobrevivirían el invierno. Y lo puedes probar con aceite.
 
@@ -2981,7 +2981,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Ciencia #Curiosidades
 ```
@@ -3010,7 +3010,7 @@ qué pasaría si el hielo no flotara, hielo, por qué flota el hielo, lagos cong
 ¿Y si la lluvia fuera salada? 🌧️ #Shorts
 ```
 
-**Descripción** (1885/5000):
+**Descripción** (1895/5000):
 ```
 Si la lluvia fuera salada, se secarían las plantas, los campos y los ríos. Y la lluvia de hoy era agua de mar hace unos 9 días.
 
@@ -3039,7 +3039,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3068,7 +3068,7 @@ qué pasaría si la lluvia fuera salada, lluvia salada, ciclo del agua, sal, pla
 ¿Y si el mar fuera 10 veces más salado? 🌊 #Shorts
 ```
 
-**Descripción** (1857/5000):
+**Descripción** (1867/5000):
 ```
 Si el mar fuera diez veces más salado, flotarías como corcho y casi todos los peces morirían. Y existe: el mar Muerto.
 
@@ -3096,7 +3096,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3125,7 +3125,7 @@ qué pasaría si el mar fuera más salado, mar muerto, flotar en el mar muerto, 
 ¿Y si todo el mar se congelara? 🧊 #Shorts
 ```
 
-**Descripción** (1951/5000):
+**Descripción** (1961/5000):
 ```
 Si todo el mar se congelara, podrías cruzar a pie a otro continente… y la Tierra se enfriaría todavía más. Y ya pasó.
 
@@ -3154,7 +3154,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3183,7 +3183,7 @@ qué pasaría si el mar se congelara, tierra bola de nieve, mar congelado, hielo
 ¿Y si el agua hirviera a 50 grados? ♨️ #Shorts
 ```
 
-**Descripción** (1839/5000):
+**Descripción** (1849/5000):
 ```
 Si el agua hirviera a 50 °C, ningún huevo se cocería y hervirla ya no la limpiaría. Y en el Everest hierve a solo 70 °C.
 
@@ -3212,7 +3212,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3241,7 +3241,7 @@ qué pasaría si el agua hirviera a 50 grados, punto de ebullición, agua hirvie
 ¿Y si la Tierra girara al revés? 🌍 #Shorts
 ```
 
-**Descripción** (1416/5000):
+**Descripción** (1426/5000):
 ```
 Si la Tierra girara al revés, el Sol saldría por el oeste, el Sahara se volvería verde y Brasil, desierto. Y en Venus ya pasa.
 
@@ -3261,7 +3261,7 @@ Lo que pasa de verdad:
 ▫️ 3. ¿Y si la Tierra estuviera acostada? 🌍
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3290,7 +3290,7 @@ qué pasaría si la tierra girara al revés, rotación de la tierra, sol por el 
 ¿Y si el día durara 12 horas? 🌍 #Shorts
 ```
 
-**Descripción** (1485/5000):
+**Descripción** (1495/5000):
 ```
 Si el día durara 12 horas, el mar se iría al ecuador y verías dos atardeceres cada 24 horas. Y antes la Tierra giraba más rápido.
 
@@ -3310,7 +3310,7 @@ Lo que pasa de verdad:
 ▫️ 3. ¿Y si la Tierra estuviera acostada? 🌍
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3339,7 +3339,7 @@ qué pasaría si el día durara 12 horas, rotación de la tierra, tierra gira m�
 ¿Y si la Tierra estuviera acostada? 🌍 #Shorts
 ```
 
-**Descripción** (1537/5000):
+**Descripción** (1547/5000):
 ```
 Si la Tierra estuviera acostada, en México habría más de un mes sin Sol en invierno y más de un mes sin noche en verano.
 
@@ -3359,7 +3359,7 @@ Lo que pasa de verdad:
 👉 3. ¿Y si la Tierra estuviera acostada? 🌍
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3388,7 +3388,7 @@ qué pasaría si la tierra estuviera acostada, inclinación de la tierra, estaci
 ¿Y si el mar tuviera el doble de agua? 🌊 #Shorts
 ```
 
-**Descripción** (1619/5000):
+**Descripción** (1629/5000):
 ```
 Si el mar tuviera el doble de agua, subiría unos 2.5 km y en México solo asomarían los volcanes. Y el agua de hoy ya cubriría una Tierra lisa.
 
@@ -3416,7 +3416,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3445,7 +3445,7 @@ qué pasaría si el mar tuviera el doble de agua, nivel del mar, inundación, oc
 ¿Y si el mar estuviera caliente como una tina? 🌡️ #Shorts
 ```
 
-**Descripción** (1724/5000):
+**Descripción** (1734/5000):
 ```
 Si el mar estuviera caliente como una tina, habría huracanes monstruo y los peces se ahogarían. Y el golfo Pérsico ya pasa de 35 °C.
 
@@ -3474,7 +3474,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3503,7 +3503,7 @@ qué pasaría si el mar estuviera caliente, mar caliente, huracanes, corales, go
 ¿Y si se secara el mar Mediterráneo? 🏜️ #Shorts
 ```
 
-**Descripción** (1582/5000):
+**Descripción** (1592/5000):
 ```
 Si se secara el Mediterráneo, quedaría un hoyo de casi 3 km lleno de sal. Y ya pasó: hace casi 6 millones de años.
 
@@ -3531,7 +3531,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3560,7 +3560,7 @@ qué pasaría si se secara el mar mediterráneo, mediterráneo seco, crisis sali
 ¿Y si el agua no se evaporara? 💧 #Shorts
 ```
 
-**Descripción** (1662/5000):
+**Descripción** (1672/5000):
 ```
 Si el agua no se evaporara, la ropa nunca se secaría y dejaría de llover. Y cada segundo se evaporan más de 5,000 albercas del mar.
 
@@ -3588,7 +3588,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3617,7 +3617,7 @@ qué pasaría si el agua no se evaporara, evaporación, ciclo del agua, lluvia, 
 ¿Y si desaparecieran las nubes? ☁️ #Shorts
 ```
 
-**Descripción** (1649/5000):
+**Descripción** (1659/5000):
 ```
 Sin nubes, los días serían mucho más calientes, las noches mucho más frías y no llovería. Y una nube pesa como 100 elefantes.
 
@@ -3645,7 +3645,7 @@ Lo que pasa de verdad:
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3674,7 +3674,7 @@ qué pasaría si desaparecieran las nubes, nubes, cuánto pesa una nube, clima, 
 ¿Y si el mar fuera transparente? 🌊 #Shorts
 ```
 
-**Descripción** (1539/5000):
+**Descripción** (1549/5000):
 ```
 Si el mar fuera transparente, verías un fondo de 11 km, volcanes más altos que el Everest y el Titanic. Y la cordillera más larga está bajo el agua.
 
@@ -3701,7 +3701,7 @@ Lo que pasa de verdad:
 👉 12. ¿Y si el mar fuera transparente? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -3730,7 +3730,7 @@ qué pasaría si el mar fuera transparente, fosa de las marianas, mauna kea, tit
 ¿Y si el aire fuera el doble de espeso? 💨 #Shorts
 ```
 
-**Descripción** (1609/5000):
+**Descripción** (1619/5000):
 ```
 Con el aire el doble de espeso, los aviones despegarían en la mitad de pista y el viento empujaría el doble. Y existe un mundo así: Venus.
 
@@ -3752,7 +3752,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Aire #Curiosidades
 ```
@@ -3781,7 +3781,7 @@ qué pasaría si el aire fuera más espeso, densidad del aire, venus, presión a
 ¿Y si el aire tuviera la mitad de oxígeno? 🫁 #Shorts
 ```
 
-**Descripción** (1437/5000):
+**Descripción** (1447/5000):
 ```
 Con la mitad de oxígeno, subir una escalera te dejaría sin aliento y la Ciudad de México sería como la cima del Everest. Y hay gente que ya vive así.
 
@@ -3802,7 +3802,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Aire #Curiosidades
 ```
@@ -3831,7 +3831,7 @@ qué pasaría si hubiera menos oxígeno, oxígeno, la rinconada, everest, ciudad
 ¿Y si el cielo fuera negro de día? 🌑 #Shorts
 ```
 
-**Descripción** (1369/5000):
+**Descripción** (1379/5000):
 ```
 Si el cielo fuera negro de día, verías estrellas a mediodía y las sombras serían negrísimas. Y existe: así es el cielo en la Luna.
 
@@ -3853,7 +3853,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Cielo #Curiosidades
 ```
@@ -3882,7 +3882,7 @@ por qué el cielo es azul, cielo negro, luna, marte atardecer azul, dispersión 
 ¿Y si dejara de soplar el viento? 🌬️ #Shorts
 ```
 
-**Descripción** (1396/5000):
+**Descripción** (1406/5000):
 ```
 Sin viento, las nubes se quedarían sobre el mar y el humo no se iría de las ciudades. Y el viento abona el Amazonas con polvo del Sahara.
 
@@ -3903,7 +3903,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Aire #Curiosidades
 ```
@@ -3932,7 +3932,7 @@ qué pasaría si no hubiera viento, viento, polvo del sahara, amazonas, nubes, s
 ¿Y si el sonido fuera lento como una bici? 🚲 #Shorts
 ```
 
-**Descripción** (1241/5000):
+**Descripción** (1251/5000):
 ```
 Si el sonido fuera lento como una bici, oirías a tu amigo un segundo tarde y el trueno llegaría media hora después. Y hay una prueba para hacer hoy.
 
@@ -3954,7 +3954,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si desapareciera la capa de ozono? ☀️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Sonido #Curiosidades
 ```
@@ -3983,7 +3983,7 @@ qué pasaría si el sonido fuera lento, velocidad del sonido, rayo y trueno, cu�
 ¿Y si desapareciera la capa de ozono? ☀️ #Shorts
 ```
 
-**Descripción** (1471/5000):
+**Descripción** (1481/5000):
 ```
 Sin la capa de ozono te quemarías al sol mucho más rápido y el mar perdería la base de su comida. Y casi pasó: en los 80 se abrió un agujero.
 
@@ -4005,7 +4005,7 @@ Lo que pasa de verdad:
 👉 6. ¿Y si desapareciera la capa de ozono? ☀️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Aire #Curiosidades
 ```
@@ -4034,7 +4034,7 @@ qué pasaría sin capa de ozono, capa de ozono, agujero de ozono, antártida, pr
 ¿Y si el mar subiera 1 metro cada segundo? 🌊 #Shorts
 ```
 
-**Descripción** (1390/5000):
+**Descripción** (1400/5000):
 ```
 Si el mar subiera 1 metro cada segundo, en 37 minutos llegaría a la Ciudad de México y en 2 h 27 min taparía el Everest. ¿Hay tanta agua?
 
@@ -4049,7 +4049,7 @@ Lo que pasa de verdad:
 ¿En qué minuto se hundiría tu ciudad? 👇
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
 ```
@@ -4078,7 +4078,7 @@ qué pasaría si el mar subiera, nivel del mar, subida del mar, estatua de la li
 ¿Y si cayera un asteroide en el mar? ☄️ #Shorts
 ```
 
-**Descripción** (1343/5000):
+**Descripción** (1353/5000):
 ```
 Si cayera un asteroide en el mar, en 10 minutos se levantaría una ola de 1.5 km. Y ya pasó: hace 66 millones de años, en Yucatán.
 
@@ -4100,7 +4100,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
 ```
@@ -4129,7 +4129,7 @@ qué pasaría si cayera un asteroide en el mar, asteroide, tsunami, chicxulub, y
 ¿Y si el mar bajara 120 metros? 🌊 #Shorts
 ```
 
-**Descripción** (1480/5000):
+**Descripción** (1490/5000):
 ```
 Si el mar bajara 120 metros, podrías caminar de Asia a América y de Inglaterra a Francia. Y ya pasó: hace 20,000 años.
 
@@ -4152,7 +4152,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
 ```
@@ -4181,7 +4181,7 @@ qué pasaría si bajara el mar, nivel del mar, era de hielo, estrecho de bering,
 ¿Y si la Luna estuviera a la mitad de distancia? 🌕 #Shorts
 ```
 
-**Descripción** (1419/5000):
+**Descripción** (1429/5000):
 ```
 Si la Luna estuviera a la mitad de distancia, se vería el doble de grande y las mareas serían 8 veces más fuertes. Y ya pasó, a medias.
 
@@ -4203,7 +4203,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Luna #Curiosidades
 ```
@@ -4232,7 +4232,7 @@ qué pasaría si la luna estuviera más cerca, luna, mareas, la luna se aleja, l
 ¿Y si los continentes se volvieran a juntar? 🌍 #Shorts
 ```
 
-**Descripción** (1247/5000):
+**Descripción** (1257/5000):
 ```
 Si los continentes se volvieran a juntar, podrías ir a pie de México a África. Y ya pasó: Pangea. Y va a volver a pasar.
 
@@ -4253,7 +4253,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Planeta #Curiosidades
 ```
@@ -4282,7 +4282,7 @@ qué pasaría si los continentes se juntaran, pangea, supercontinente, placas te
 ¿Y si el mar dejara de moverse? 🌊 #Shorts
 ```
 
-**Descripción** (1481/5000):
+**Descripción** (1491/5000):
 ```
 Si el mar dejara de moverse, Europa se congelaría y los peces se asfixiarían. Y la corriente que nace en el Golfo de México ya se está frenando.
 
@@ -4303,7 +4303,7 @@ Lo que pasa de verdad:
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
 ```
@@ -4332,7 +4332,7 @@ qué pasaría si el mar dejara de moverse, corriente del golfo, golfo de méxico
 ¿Y si las olas fueran 10 veces más grandes? 🌊 #Shorts
 ```
 
-**Descripción** (1166/5000):
+**Descripción** (1176/5000):
 ```
 Si las olas fueran 10 veces más grandes, una ola normal mediría 20 metros y pegaría 100 veces más fuerte. Y existen olas así.
 
@@ -4353,7 +4353,7 @@ Lo que pasa de verdad:
 👉 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 
 #Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
 ```

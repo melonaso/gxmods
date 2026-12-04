@@ -19,6 +19,8 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
 - Ideas de suscriptores: dar crédito en pantalla («IDEA DE @usuario») y en la descripción.
 
 ## Publicación (ver `brand/PUBLICACION.md`)
+- **Usuario del canal: `@cuentaslocasloquisimas`** (desde el 4 dic 2026; antes `@baldstoriesorsumidk`). Las descripciones
+  anteriores decían «Suscríbete: @CuentasLocas», que no es este canal: corregir las publicadas que siguen recibiendo vistas.
 - Textos de cada video en `brand/copy.json` → `python3 brand/build_copy.py` → `brand/VIDEOS.md`.
 - **No mencionar TikTok ni Instagram** hasta que existan (se activan con `"social"` en `copy.json`).
 - Primera línea de la descripción ≤ 150 caracteres (lo que sale en la búsqueda).

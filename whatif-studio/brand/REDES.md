@@ -10,7 +10,7 @@ Foto de perfil: `out/brand/profile.png` (sirve igual para todas; cada red la rec
 
 | Red | Usuario | Límite | Si está ocupado |
 |---|---|---|---|
-| YouTube | `@CuentasLocas` | 30 | `@CuentasLocasMX` |
+| YouTube | `@cuentaslocasloquisimas` (ya en uso) | 30 | — |
 | TikTok | `@cuentaslocas` | 24 | `@cuentaslocas.mx` |
 | Instagram | `@cuentaslocas` | 30 | `@cuentaslocas.mx` |
 | Threads | `@cuentaslocas` (el mismo de Instagram) | — | — |
@@ -48,7 +48,7 @@ Ideas simples llevadas al extremo 🤯 Con cuentas reales 🔢
 
 ## Enlaces
 
-- En **Instagram, TikTok, X y Facebook**, el enlace del perfil apunta al canal: `youtube.com/@CuentasLocas`.
+- En **Instagram, TikTok, X y Facebook**, el enlace del perfil apunta al canal: `youtube.com/@cuentaslocasloquisimas`.
 - En **YouTube** (Personalizar canal → Información básica → Vínculos), agrega:
   - TikTok → `tiktok.com/@cuentaslocas`
   - Instagram → `instagram.com/cuentaslocas`

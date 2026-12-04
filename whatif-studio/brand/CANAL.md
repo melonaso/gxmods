@@ -2,7 +2,7 @@
 
 ## Nombre
 **Cuentas Locas**
-Usuario sugerido: `@CuentasLocas` (alternativa si está ocupado: `@CuentasLocasMX`).
+Usuario del canal: `@cuentaslocasloquisimas` (desde el 4 dic 2026; antes era `@baldstoriesorsumidk`).
 
 ## Foto de perfil
 `out/brand/profile.png` (800×800). Para generarla de nuevo:
@@ -46,7 +46,7 @@ Videos y Shorts nuevos cada semana
 - **Descripción** (bloque fijo; en cada video se pega la descripción completa de `VIDEOS.md`, que ya lo incluye):
 ```
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
-🔔 Suscríbete: @CuentasLocas
+🔔 Suscríbete: @cuentaslocasloquisimas
 ```
 - **Etiquetas:** `qué pasaría si, cuentas locas, ciencia, curiosidades, animación`
 - **Categoría:** Educación · **Idioma del video:** Español (México) · **Licencia:** estándar de YouTube.
