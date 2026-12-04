@@ -135,6 +135,10 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   igual que el 25 nov (~1.6 K): el piso no bajó; lo que da la sensación de baja es que hay menos éxitos grandes
   (24 K y 17 K la semana anterior) y que los más nuevos llevan horas. Los que despegan siguen siendo mar + imagen de
   todo el planeta transformado.
+- **4 dic 2026 — ritmo de subida revisado:** con 2 por día la mediana por Short no bajó (~1.7 K vs. ~1.6 K con 1 por día)
+  y el «0 vistas» del 23 nov pasó una sola vez. Recomendación: **2 por día, separados 6–8 h** (p. ej. 1 p. m. y 8 p. m. de
+  México), **nunca dos de la misma serie el mismo día** (uno de «El mar» + uno de «El aire» o de otro tema), sin volver a
+  subir nada. Revisar en una semana: si la mediana cae de ~1.5 K o dejan de salir ganadores, volver a 1 por día.
 - **4 dic 2026, ritmo de subida:** con 2 por día el piso no bajó (mediana ~1.6–1.7 K, igual que con menos subidas) y la
   mitad de esos días salió un éxito. Decisión: **2 por día como prueba de una semana**, separados al menos 6 h
   (p. ej. 14:00 y 20:00, hora de la Ciudad de México), nunca dos de la misma serie el mismo día, y el más fuerte en la
