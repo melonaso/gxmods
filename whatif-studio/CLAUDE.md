@@ -135,6 +135,10 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   igual que el 25 nov (~1.6 K): el piso no bajó; lo que da la sensación de baja es que hay menos éxitos grandes
   (24 K y 17 K la semana anterior) y que los más nuevos llevan horas. Los que despegan siguen siendo mar + imagen de
   todo el planeta transformado.
+- **4 dic 2026, ritmo de subida:** con 2 por día el piso no bajó (mediana ~1.6–1.7 K, igual que con menos subidas) y la
+  mitad de esos días salió un éxito. Decisión: **2 por día como prueba de una semana**, separados al menos 6 h
+  (p. ej. 14:00 y 20:00, hora de la Ciudad de México), nunca dos de la misma serie el mismo día, y el más fuerte en la
+  noche. Al terminar la semana comparar mediana y número de éxitos (≥ 4 K) contra la semana anterior.
 - **Personaje fijo**: `HERO` en `engine2d/props.js` (colores del logo: camisa verde, pantalón azul, pelo oscuro). Desde
   el Short 55, cualquier persona protagonista se dibuja con `hq.toon(ctx, x, y, h, { ...HERO, … })`.
 
