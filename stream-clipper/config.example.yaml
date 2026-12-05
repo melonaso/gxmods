@@ -18,10 +18,19 @@ streamer_notes: >-
   what the community loves. Claude uses this to pick better moments.
 
 # --- vertical shorts ---
+style: donut                # classic | donut (Dr. Donut look: facecam/game 50/50, glowing captions in the
+                            #   middle, brighter colours, sound effects + stickers on the punchlines)
+watermark: ""               # your clipper name, shown small at the bottom of every short
 short_layout: blur          # blur (fit + blurred background) | crop (center crop) | split (facecam top, game bottom)
+                            # | bubble (game full screen, facecam in a circle)
 # For split, give crop boxes in SOURCE pixels (for a 1920x1080 stream):
 facecam: {x: 1440, y: 0, w: 480, h: 270}
 gameplay: {x: 240, y: 0, w: 1440, h: 1080}
+split_ratio: 0.33           # split: share of the height for the facecam (donut style uses 0.5)
+bubble_position: top-left   # bubble: top-left | top-right | bottom-left | bottom-right
+bubble_size: 420
+sfx: sfx                    # folder of sound effects Claude may place (boom, ding, pop, whoosh, bruh)
+stickers: stickers          # folder of PNG stickers Claude may place (heart, star, boom)
 burn_captions: true
 music: music                # folder (or file) with royalty-free background music; null = no music
 music_volume: 0.25          # music level under the streamer's voice

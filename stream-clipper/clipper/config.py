@@ -18,6 +18,9 @@ class CaptionStyle:
     words_per_line: int = 3
     margin_v: int = 520                   # distance from bottom on a 1920px tall frame
     uppercase: bool = True
+    glow: bool = False                    # coloured glow behind the text (donut style)
+    position: str = "bottom"              # bottom | center (center = where facecam and game meet)
+    colors: list[str] = field(default_factory=list)  # rotate one colour per phrase (glow style)
 
 
 @dataclass
@@ -45,9 +48,17 @@ class Config:
     compilation_target_minutes: float = 10.0
     streamer_notes: str = ""              # e.g. "Spanish-speaking Valorant streamer, catchphrase 'vamos'"
     # rendering
-    short_layout: str = "blur"            # blur | crop | split
-    facecam: Box = field(default_factory=Box)   # used by split layout
-    gameplay: Box = field(default_factory=Box)  # used by split layout
+    style: str = "classic"                # classic | donut (split 50/50, glowing centre captions, colour boost)
+    short_layout: str = "blur"            # blur | crop | split | bubble
+    facecam: Box = field(default_factory=Box)   # used by split / bubble layouts
+    gameplay: Box = field(default_factory=Box)  # used by split / bubble layouts
+    split_ratio: float = 1 / 3            # split layout: share of the height for the facecam
+    bubble_position: str = "top-left"     # bubble layout: top-left | top-right | bottom-left | bottom-right
+    bubble_size: int = 420                # bubble layout: circle diameter in pixels
+    color_boost: bool = False             # brighter, more saturated image
+    watermark: str = ""                   # your clipper name, shown small on every short
+    sfx: str | None = "sfx"               # folder with sound effects Claude can place (boom, ding...)
+    stickers: str | None = "stickers"     # folder with PNG stickers Claude can place (heart, star...)
     captions: CaptionStyle = field(default_factory=CaptionStyle)
     burn_captions: bool = True
     music: str | None = None              # background music: a file, or a folder of files (royalty-free!)
@@ -62,7 +73,12 @@ class Config:
         if not path:
             return cfg
         data = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
-        return _merge(cfg, data)
+        cfg = _merge(cfg, data)
+        if cfg.style == "donut":
+            apply_donut(cfg, data)
+        elif cfg.style != "classic":
+            raise ValueError(f"unknown style '{cfg.style}' (use classic or donut)")
+        return cfg
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -79,3 +95,25 @@ def _merge(obj, data: dict):
         else:
             setattr(obj, key, value)
     return obj
+
+
+# ASS colours are &HAABBGGRR
+DONUT_COLORS = ["&H0000C8FF", "&H00FFE14D", "&H004D4DFF", "&H0066FF66"]  # gold, cyan, red, green
+
+
+def apply_donut(cfg: Config, data: dict) -> None:
+    """Dr. Donut-style clips: facecam/game split 50/50, glowing captions at the seam,
+    punchier colours. Only fills in settings the user did not set themselves."""
+    has_boxes = cfg.facecam.w and cfg.gameplay.w
+    top = {"split_ratio": 0.5, "color_boost": True}
+    if has_boxes:
+        top["short_layout"] = "split"
+    for key, value in top.items():
+        if key not in data:
+            setattr(cfg, key, value)
+    cap = {"glow": True, "position": "center", "colors": list(DONUT_COLORS), "size": 100,
+           "words_per_line": 2, "outline": 4}
+    given = data.get("captions") or {}
+    for key, value in cap.items():
+        if key not in given:
+            setattr(cfg.captions, key, value)

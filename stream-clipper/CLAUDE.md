@@ -15,6 +15,7 @@ When the user asks to clip a VOD (a link or a video file):
 3. Read `output\<vod>\prompt_for_claude.txt`. Follow its instructions as the video editor and
    write ONLY the requested JSON into `output\<vod>\claude_reply.txt`.
    Use `streamer_notes` from `config.yaml`. Prefer moments with a clear hook and payoff.
+   Add 1-3 `effects` per short on the punchline, using only the sound/sticker names the prompt lists.
 4. Run: `.venv\Scripts\python -m clipper import "output\<vod>" -c config.yaml`
 5. Show the user the picked clips (times, titles) and ask if they want to drop or change any.
    Apply changes by editing `output\<vod>\highlights.csv` (times can be `12:34`).

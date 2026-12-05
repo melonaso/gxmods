@@ -72,6 +72,20 @@ Claude Code runs all the steps itself, picks the clips (no copy-paste needed), a
 
 Vertical videos (like phone recordings) are kept as they are and only resized.
 
+## Dr. Donut style (`style: donut`)
+
+Put `style: donut` in `config.yaml` (and your name in `watermark:`) to get the look of popular
+streamer clip channels:
+
+- facecam on top, game below, split 50/50 (needs the `facecam` and `gameplay` boxes), or
+  `short_layout: bubble` for the facecam in a circle over full-screen gameplay;
+- big glowing captions in the middle, a new colour for each phrase;
+- brighter, more saturated colours;
+- Claude adds 1-3 effects per short on the punchline: a sound (`sfx\` folder), a sticker
+  (`stickers\` folder) and/or a narrator text like *THEY WERE SO HAPPY*.
+  You can see and change them in the `effects` column of `highlights.csv`
+  (format `time/sound/sticker/text`, several separated by `;`).
+
 ## Tips
 
 - Always watch a clip before posting. The tool suggests clips; you are the editor.

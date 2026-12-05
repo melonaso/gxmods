@@ -223,3 +223,71 @@ def test_silence_detection_and_short_windows():
 
 def test_prompt_mentions_missing_speech():
     assert "no speech detected" in highlights.build_prompt([], [(0, 0.0)], Config(), 20.0)
+
+
+# ---- Dr. Donut style ----
+
+def donut_cfg(tmp_path, **extra):
+    import yaml
+    data = {"style": "donut", "facecam": {"x": 1400, "y": 0, "w": 480, "h": 270},
+            "gameplay": {"x": 240, "y": 0, "w": 1440, "h": 1080}, **extra}
+    p = tmp_path / "c.yaml"
+    p.write_text(yaml.safe_dump(data))
+    return Config.load(p)
+
+
+def test_donut_preset_fills_only_unset_values(tmp_path):
+    cfg = donut_cfg(tmp_path, captions={"size": 70})
+    assert cfg.short_layout == "split" and cfg.split_ratio == 0.5 and cfg.color_boost
+    assert cfg.captions.glow and cfg.captions.position == "center"
+    assert cfg.captions.size == 70  # the user's own value wins
+    with pytest.raises(ValueError):
+        (tmp_path / "bad.yaml").write_text("style: fancy\n")
+        Config.load(tmp_path / "bad.yaml")
+
+
+def test_split_ratio_and_bubble_filters(tmp_path):
+    cfg = donut_cfg(tmp_path)
+    assert "scale=1080:960" in vertical_filter(cfg, 1920, 1080)
+    cfg.short_layout = "bubble"
+    vf = vertical_filter(cfg, 1920, 1080)
+    assert "geq=" in vf and "overlay=60:170" in vf and vf.endswith("[v]")
+
+
+def test_glow_captions_centered_with_pop_text_and_watermark():
+    style = CaptionStyle(glow=True, position="center", words_per_line=2,
+                         colors=["&H0000C8FF", "&H00FFE14D"])
+    ass = build_ass(words_between(SEGMENTS, 10, 14), style, hook="WAIT", center_y=960,
+                    texts=[(1.0, "so happy")], watermark="me", duration=5)
+    assert "\\pos(540,960)" in ass and "\\blur16" in ass
+    assert "*SO HAPPY*" in ass and "Wm,,0,0,0,,ME" in ass
+    assert "&H00FFE14D" in ass  # second phrase gets the next colour
+
+
+def test_effects_parse_csv_and_render_args(tmp_path):
+    from clipper import effects
+    from clipper.highlights import effects_from_text, effects_to_text
+    reply = ('{"shorts":[{"start":10,"end":30,"title":"a","effects":[{"at":"0:15","sfx":"boom",'
+             '"sticker":"heart"},{"at":12,"text":"no way"}]}]}')
+    sel = highlights.parse_reply(reply)
+    fx = sel.shorts[0].effects
+    assert fx[0].at == 15 and effects_from_text(effects_to_text(fx)) == fx
+    assert highlights.parse_reply('{"shorts":[{"start":1,"end":20,"title":"a","effects":null}]}')
+
+    (tmp_path / "sfx").mkdir(); (tmp_path / "sfx" / "boom.mp3").write_bytes(b"x")
+    (tmp_path / "st").mkdir(); (tmp_path / "st" / "heart.png").write_bytes(b"x")
+    cfg = Config(sfx=str(tmp_path / "sfx"), stickers=str(tmp_path / "st"))
+    res = effects.resolve(cfg, 10, 30, fx + [highlights.Effect(at=99, sfx="boom")])
+    assert [t for t, _ in res["sfx"]] == [5] and res["texts"] == [(2, "no way")]
+    args = short_args(Path("in.mp4"), clip(10, 30), Path("o.mp4"), cfg,
+                      {"width": 1920, "height": 1080, "has_audio": True}, "x.ass", fx=res)
+    graph = args[args.index("-filter_complex") + 1]
+    assert "adelay=5000|5000" in graph and "amix=inputs=2" in graph
+    assert "overlay=x=" in graph and "ass=x.ass[v]" in graph
+    assert args.count("-loop") == 1
+
+
+def test_prompt_lists_available_effects():
+    cfg = Config()  # bundled sfx/ and stickers/ folders
+    p = highlights.build_prompt([], [(5, 1.0)], cfg, 60)
+    assert "boom" in p and "heart" in p
