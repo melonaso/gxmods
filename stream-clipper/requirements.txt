@@ -1,0 +1,7 @@
+yt-dlp>=2025.1.1
+faster-whisper>=1.1.0
+anthropic>=2.17.0
+pydantic>=2.6
+PyYAML>=6.0
+numpy>=1.26
+chat-downloader>=0.2.8   # optional: chat replay as an extra highlight signal

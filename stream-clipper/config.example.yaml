@@ -1,0 +1,34 @@
+# Copy to config.yaml and edit. Every key is optional.
+output_dir: output
+
+# --- transcription (runs locally, free) ---
+whisper_model: small        # tiny/base = fast, small = good, medium/large-v3 = best (needs a GPU)
+language: null              # null = auto-detect, or "es" / "en"
+device: auto                # auto uses an NVIDIA GPU if available
+
+# --- highlight picking (Claude API) ---
+model: claude-opus-5-5
+effort: medium              # low = cheaper/faster, high = more careful
+max_shorts: 8
+min_clip_seconds: 15
+max_clip_seconds: 60
+compilation_target_minutes: 10
+streamer_notes: >-
+  Describe the streamer here: language, games, running jokes, catchphrases,
+  what the community loves. Claude uses this to pick better moments.
+
+# --- vertical shorts ---
+short_layout: blur          # blur (fit + blurred background) | crop (center crop) | split (facecam top, game bottom)
+# For split, give crop boxes in SOURCE pixels (for a 1920x1080 stream):
+facecam: {x: 1440, y: 0, w: 480, h: 270}
+gameplay: {x: 240, y: 0, w: 1440, h: 1080}
+burn_captions: true
+captions:
+  font: Arial Black
+  size: 78
+  words_per_line: 3
+  highlight_color: "&H0000E5FF"   # ASS colour &HAABBGGRR -> yellow
+  uppercase: true
+loudnorm: true
+video_crf: 20               # lower = better quality, bigger files
+preset: medium
