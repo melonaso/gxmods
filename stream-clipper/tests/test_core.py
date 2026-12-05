@@ -139,3 +139,52 @@ def test_zscore_has_no_edge_artifacts_on_negative_db():
     assert len(s) == 100 and s[0] < 0 and s[-1] < 0
     peaks = signals.top_peaks(s, 5, min_gap=20)
     assert len(peaks) == 1 and 40 <= peaks[0] < 50
+
+
+REPLY = """Here are the best moments!
+
+```json
+{"shorts": [{"start": 2, "end": "0:11", "title": "No way", "hook": "WAIT", "description": "d",
+             "hashtags": ["#clip"], "score": 9, "reason": "r"}],
+ "compilation": [{"start": 0, "end": 12, "title": "All"}],
+ "compilation_title": "Best of"}
+```
+Hope this helps."""
+
+
+def test_parse_reply_handles_fences_text_and_mmss():
+    sel = highlights.parse_reply(REPLY)
+    assert sel.shorts[0].end == 11 and sel.shorts[0].hook == "WAIT"
+    assert sel.compilation[0].hashtags == [] and sel.compilation_title == "Best of"
+
+
+@pytest.mark.parametrize("bad", ["", "no json here", '{"shorts": [ {"start": 1,, }] }'])
+def test_parse_reply_rejects_bad_input(bad):
+    with pytest.raises(ValueError):
+        highlights.parse_reply(bad)
+
+
+def test_short_video_caps_clip_length():
+    cfg = Config(min_clip_seconds=15, max_clip_seconds=60)
+    assert highlights.clip_range(cfg, 13.0) == (13.0, 13.0)
+    out = highlights.clean(Selection(shorts=[clip(2, 11)], compilation=[], compilation_title="x"), cfg, 13.0)
+    assert (out.shorts[0].start, out.shorts[0].end) == (0.0, 13.0)
+    prompt = highlights.chat_prompt(SEGMENTS, [(0, 1.0)], cfg, 13.0)
+    assert "each 13-13 seconds" in prompt and "Reply with ONLY one JSON object" in prompt
+
+
+def test_vertical_source_is_fit_not_blurred():
+    graph = vertical_filter(Config(), 1080, 1920)
+    assert "boxblur" not in graph and "pad=1080:1920" in graph
+
+
+def test_import_command_end_to_end(tmp_path):
+    from clipper import cli
+    work = tmp_path / "vod"
+    work.mkdir()
+    (work / "state.json").write_text(json.dumps({"video": "x.mp4", "config": None, "duration": 13.0}))
+    (work / "claude_reply.txt").write_text(REPLY, encoding="utf-8")
+    assert cli.main(["import", str(work)]) == 0
+    assert "No way" in (work / "highlights.csv").read_text(encoding="utf-8-sig")
+    (work / "claude_reply.txt").write_text("", encoding="utf-8")
+    assert cli.main(["import", str(work)]) == 1

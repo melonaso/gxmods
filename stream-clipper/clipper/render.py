@@ -22,6 +22,10 @@ def safe_name(i: int, title: str) -> str:
 def vertical_filter(cfg: Config, src_w: int, src_h: int) -> str:
     """Filtergraph from [0:v] to [v] producing a 1080x1920 frame."""
     layout = cfg.short_layout
+    if src_w and src_h and src_h / src_w >= 1.7 and layout != "split":
+        # already vertical (phone recording, vertical stream): just fit it to 1080x1920
+        return (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=decrease,"
+                f"pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1[v]")
     if layout == "crop":
         return f"[0:v]scale=-2:{H},crop={W}:{H},setsar=1[v]"
     if layout == "split":

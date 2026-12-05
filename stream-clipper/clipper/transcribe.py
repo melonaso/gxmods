@@ -22,7 +22,8 @@ def transcribe(video: Path, out_json: Path, model_size: str = "small",
 
     print(f"[transcribe] whisper '{model_size}' on {device} ({compute}) - long VODs take a while on CPU")
     model = WhisperModel(model_size, device=device, compute_type=compute)
-    segments, info = model.transcribe(str(video), language=language, word_timestamps=True,
+    # decode with ffmpeg ourselves: avoids PyAV version problems inside faster-whisper
+    segments, info = model.transcribe(load_audio(video), language=language, word_timestamps=True,
                                       vad_filter=True)
     result = []
     for seg in segments:
@@ -38,6 +39,20 @@ def transcribe(video: Path, out_json: Path, model_size: str = "small",
     out_json.write_text(json.dumps({"language": info.language, "segments": result},
                                    ensure_ascii=False), encoding="utf-8")
     return result
+
+
+def load_audio(video: Path, sr: int = 16000):
+    """Mono float32 audio at 16 kHz, the format Whisper expects."""
+    import subprocess
+    import numpy as np
+    from .ffmpeg import require
+
+    cmd = [require("ffmpeg"), "-hide_banner", "-loglevel", "error", "-i", str(video),
+           "-vn", "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"]
+    proc = subprocess.run(cmd, capture_output=True)
+    if proc.returncode != 0:
+        raise RuntimeError(proc.stderr.decode(errors="replace"))
+    return np.frombuffer(proc.stdout, dtype=np.int16).astype(np.float32) / 32768.0
 
 
 def load(path: Path) -> list[dict]:

@@ -1,6 +1,7 @@
 """Command line entry point.
 
-    python -m clipper run <vod url or file>      # analyse + pick highlights (+ render with --auto)
+    python -m clipper run <vod url or file>      # analyse, write prompt_for_claude.txt
+    python -m clipper import <output/vod-folder> # read Claude's reply (claude_reply.txt)
     python -m clipper render <output/vod-folder> # render after you reviewed highlights.csv
 """
 from __future__ import annotations
@@ -43,25 +44,61 @@ def cmd_run(args) -> int:
     chat = signals.chat_per_second(chat_file, len(loud))
     score = signals.excitement(loud, chat)
 
+    (work / "state.json").write_text(json.dumps({"video": str(video.resolve()), "source": args.source,
+                                                 "config": args.config,
+                                                 "duration": info["duration"]}, indent=2),
+                                     encoding="utf-8")
+    windows = signals.summarize_windows(score)
+
     if args.no_ai:
         sel = highlights.pick_without_ai(segments, score, cfg, info["duration"])
+    elif args.api:
+        print(f"[claude] asking {cfg.model} (API) to pick highlights")
+        sel = highlights.pick_with_claude(segments, windows, cfg, info["duration"])
     else:
-        print(f"[claude] asking {cfg.model} to pick highlights")
-        sel = highlights.pick_with_claude(segments, signals.summarize_windows(score), cfg,
-                                          info["duration"])
+        prompt = work / "prompt_for_claude.txt"
+        prompt.write_text(highlights.chat_prompt(segments, windows, cfg, info["duration"]),
+                          encoding="utf-8")
+        reply = work / "claude_reply.txt"
+        if not reply.exists():
+            reply.write_text("", encoding="utf-8")
+        print(f"""
+[next] Let Claude pick the clips (uses your Claude Pro subscription, no API):
+  1. Open {prompt.resolve()}
+     copy everything, paste it into a new chat at claude.ai and send it.
+  2. Copy Claude's whole reply into {reply.resolve()} and save.
+  3. Run:  python -m clipper import "{work}"
+""")
+        return 0
 
+    return finish_selection(work, sel, cfg, auto=args.auto)
+
+
+def finish_selection(work: Path, sel, cfg: Config, auto: bool) -> int:
     highlights.save(sel, work / "highlights.json", work / "highlights.csv")
-    (work / "state.json").write_text(json.dumps({"video": str(video.resolve()), "source": args.source,
-                                                 "config": args.config}, indent=2), encoding="utf-8")
     print(f"\n[done] {len(sel.shorts)} shorts + {len(sel.compilation)} compilation moments picked.")
     for c in sel.shorts:
         print(f"  {transcribe.fmt_ts(c.start)}-{transcribe.fmt_ts(c.end)}  [{c.score}/10] {c.title}")
 
-    if args.auto:
+    if auto:
         return do_render(work, cfg, from_csv=False)
     print(f"\nReview/edit {work / 'highlights.csv'} (delete rows, change times), then run:\n"
           f"  python -m clipper render \"{work}\"")
     return 0
+
+
+def cmd_import(args) -> int:
+    work = Path(args.workdir)
+    state = json.loads((work / "state.json").read_text(encoding="utf-8"))
+    cfg = Config.load(args.config or state.get("config"))
+    reply = work / "claude_reply.txt"
+    if not reply.exists() or not reply.read_text(encoding="utf-8").strip():
+        raise ValueError(f"{reply} is empty. Paste Claude's reply into it and save first.")
+    sel = highlights.parse_reply(reply.read_text(encoding="utf-8"))
+    sel = highlights.clean(sel, cfg, state.get("duration") or video_info(state["video"])["duration"])
+    if not sel.shorts and not sel.compilation:
+        raise ValueError("Claude's reply had no usable clips (times outside the video?).")
+    return finish_selection(work, sel, cfg, auto=args.auto)
 
 
 def cmd_render(args) -> int:
@@ -98,11 +135,20 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("run", help="download/transcribe a VOD and pick highlights")
     r.add_argument("source", help="VOD URL (Twitch, YouTube, Kick...) or local video file")
     r.add_argument("-c", "--config", help="YAML config file (see config.example.yaml)")
-    r.add_argument("--auto", action="store_true", help="render immediately, skip the review step")
-    r.add_argument("--no-ai", action="store_true", help="pick by loudness/chat only (no Claude API)")
+    r.add_argument("--auto", action="store_true",
+                   help="with --api or --no-ai: render immediately, skip the review step")
+    r.add_argument("--api", action="store_true",
+                   help="pick clips with the Claude API (needs an API key) instead of claude.ai chat")
+    r.add_argument("--no-ai", action="store_true", help="pick by loudness/chat only (no Claude)")
     r.add_argument("--no-chat", action="store_true", help="don't download chat replay")
     r.add_argument("--retranscribe", action="store_true", help="ignore cached transcript")
     r.set_defaults(func=cmd_run)
+
+    i = sub.add_parser("import", help="read Claude's reply from claude_reply.txt")
+    i.add_argument("workdir", help="the output/<vod-id> folder created by 'run'")
+    i.add_argument("-c", "--config")
+    i.add_argument("--auto", action="store_true", help="render right after importing")
+    i.set_defaults(func=cmd_import)
 
     d = sub.add_parser("render", help="render clips from a reviewed highlights.csv")
     d.add_argument("workdir", help="the output/<vod-id> folder created by 'run'")

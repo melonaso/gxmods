@@ -1,101 +1,88 @@
 # stream-clipper
 
-Turns a stream VOD (Twitch, YouTube, Kick, or a local file) into:
+Turns a stream VOD (Twitch, YouTube, Kick, or a video file) into:
 
-- **Vertical shorts** (1080x1920) for TikTok / Reels / YouTube Shorts, with animated word-by-word captions and a hook text
-- **A YouTube compilation** (1920x1080) with fades and a ready-to-paste chapter list
-- **Posting text**: title, caption, and hashtags for every clip
+- **Vertical shorts** (1080x1920) for TikTok, Reels and YouTube Shorts, with animated word-by-word captions and a hook line at the top
+- **A YouTube compilation** (1920x1080), with a ready-to-paste chapter list
+- **Posting text**: a title, caption and hashtags for every clip
+
+It works with your **Claude Pro subscription**. You don't need an API key, and you don't need GitHub.
 
 How it works:
 
-1. Downloads the VOD (`yt-dlp`) and, when available, the chat replay
-2. Transcribes it **on your PC** (free) with `faster-whisper`
-3. Measures loudness and chat spikes to find the "hype" moments
-4. **Claude** reads the transcript and those spikes, then picks the best clips and writes titles and hashtags
-5. You review `highlights.csv`, then it renders everything with `ffmpeg`
+1. The tool downloads the VOD and turns the speech into text, on your PC, for free.
+2. It finds the loud or "hype" moments.
+3. It writes a file called `prompt_for_claude.txt`. You paste it into claude.ai, and Claude picks the best clips.
+4. You paste Claude's answer back. The tool cuts the clips, adds the captions and makes the videos.
 
 ---
 
-## Windows setup (one time)
+## 1. Install (one time)
 
-Open **PowerShell** and run:
+1. Unzip `stream-clipper.zip` somewhere easy, for example `Documents\stream-clipper`.
+2. Double-click **`setup.bat`**.
+   - If Python or ffmpeg is missing, it installs them for you. Close the window and double-click `setup.bat` again.
+   - The first run downloads libraries, which takes a few minutes.
+3. Open **`config.yaml`** with Notepad and fill in `streamer_notes`. Describe the streamer: their language, the games they play, running jokes, catchphrases. This makes Claude's picks much better.
 
-```powershell
-winget install Python.Python.3.12
-winget install Gyan.FFmpeg
-```
+The first time you clip something, the tool also downloads the speech-to-text model (about 500 MB, one time only).
 
-Close and reopen PowerShell, then from this folder:
+## 2. Make clips (every stream)
 
-```powershell
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-```
+1. Double-click **`clip.bat`** and paste the VOD link (or drag a video file onto `clip.bat`).
+   It downloads the video and transcribes it. A 3-hour VOD can take a while on a normal PC, so let it run.
+2. When it finishes, it shows you two files inside `output\<vod>\`:
+   - Open **`prompt_for_claude.txt`**, select all (Ctrl+A), copy (Ctrl+C).
+   - Go to **claude.ai**, start a new chat, paste it and send.
+   - Click the copy button under Claude's answer and paste it into **`claude_reply.txt`**. Save the file.
+3. Double-click **`finish.bat`**.
+   - It reads Claude's picks and lets you check `highlights.csv` (opens in Excel). Delete the rows you don't want, or change the times (`12:34` format works).
+   - Press a key and it renders everything, then opens the folder.
 
-**Claude API access** (it costs a few cents per VOD):
-
-Create an API key at console.anthropic.com (this is a separate account from claude.ai; add a little credit), then set it:
-
-```powershell
-setx ANTHROPIC_API_KEY "sk-ant-..."
-```
-
-Reopen PowerShell after `setx`. Never put the key in a file you commit. (Alternative: Anthropic's `ant` CLI with `ant auth login`. On Windows, get it from the zip files at github.com/anthropics/anthropic-cli/releases.)
-
-**NVIDIA GPU?** Transcription is much faster on one. Install CUDA 12 and cuDNN 9, and `device: auto` picks it up. On CPU, use `whisper_model: small` or `base`.
-
-Then copy `config.example.yaml` to `config.yaml` and fill in `streamer_notes` (language, games, running jokes). This makes Claude's picks much better.
-
----
-
-## Daily use
-
-```powershell
-.venv\Scripts\activate
-python -m clipper run "https://www.twitch.tv/videos/123456789" -c config.yaml
-```
-
-1. Open `output\<vod>\highlights.csv` in Excel. Delete the rows you don't want, and fix start/end times (`12:34` or `1:02:03` both work).
-2. Render:
-
-```powershell
-python -m clipper render "output\<vod>" -c config.yaml
-```
-
-Outputs are written to `output\<vod>\`:
+### What you get in `output\<vod>\`
 
 | File | What it is |
 |---|---|
 | `shorts\01_*.mp4` | vertical clips, ready to upload |
-| `compilation.mp4` | horizontal highlight video |
+| `compilation.mp4` | horizontal highlight video for YouTube |
 | `compilation_description.txt` | YouTube description with chapters |
-| `posting_captions.txt` | title, caption, and hashtags per short |
-| `metadata.json` | everything above in machine-readable form |
+| `posting_captions.txt` | title, caption and hashtags for each short |
 
-Useful flags:
+## Even easier: Claude Code (included with Pro)
 
-- `--auto`: render right away and skip the review step
-- `--no-ai`: pick clips by loudness/chat only, with no Claude API call (free, less smart)
-- `--no-chat`: skip downloading chat replay
-- `render ... --only shorts`: re-render only the shorts (or `--only compilation`)
-- `--retranscribe`: ignore the cached transcript
+If you have Claude Code installed on your PC, open this folder in it and say:
 
-### Layouts for shorts (`short_layout`)
+> Clip this VOD: https://www.twitch.tv/videos/123456789
 
-- `blur` (default): the full 16:9 frame in the middle, with a blurred copy filling the background. Works for any stream.
-- `crop`: center crop. Good for "just talking" streams.
-- `split`: facecam on top, gameplay below. Set the `facecam` and `gameplay` boxes to the pixel area of each in the original stream (take a screenshot of the VOD to measure them).
+Claude Code runs all the steps itself, picks the clips (no copy-paste needed), and asks you before rendering. The instructions it follows are in `CLAUDE.md`.
 
-### Tips
+---
 
-- Long VODs: transcription is the slowest step. Run it once; it is cached in `transcript.json`.
-- Copyrighted music in the stream gets clips muted or struck. Skip those moments when you review.
-- Always watch a clip before posting. The tool picks candidates; you are the editor.
+## Settings (`config.yaml`)
 
-## Tests
+| Setting | What it does |
+|---|---|
+| `streamer_notes` | Describe the streamer; Claude uses it to pick better moments |
+| `max_shorts` | How many shorts per VOD (default 8) |
+| `min_clip_seconds` / `max_clip_seconds` | Length of each short (default 15–60 s) |
+| `short_layout` | `blur` (full frame plus blurred background, works for any stream), `crop` (center crop), `split` (facecam on top, game below; set the `facecam` / `gameplay` boxes in source pixels) |
+| `whisper_model` | Speech-to-text quality: `base` is fast, `small` is good, `medium` is better but needs a strong PC |
+| `language` | `null` detects the language automatically, or set `es` / `en` |
+| `captions` | Font, size, words per line, highlight colour |
 
-```powershell
-pip install pytest
-python -m pytest
-```
+Vertical videos (like phone recordings) are kept as they are and only resized.
+
+## Tips
+
+- Always watch a clip before posting. The tool suggests clips; you are the editor.
+- Skip moments with copyrighted music: they get muted or taken down.
+- If Claude's reply gives an error in `finish.bat`, ask Claude in the same chat: "Send the same answer again as valid JSON only", paste it again, and rerun `finish.bat`.
+
+## Advanced (optional)
+
+These need the command line, from inside the folder after running `.venv\Scripts\activate`:
+
+- `python -m clipper run <link> --no-ai --auto`: no Claude at all; picks clips by loudness and chat activity, then renders straight away
+- `python -m clipper run <link> --api`: uses the paid Claude API instead of claude.ai (needs an `ANTHROPIC_API_KEY`; not needed with Pro)
+- `python -m clipper render output\<vod> --only shorts`: re-render only the shorts
+- `python -m pytest`: run the tests

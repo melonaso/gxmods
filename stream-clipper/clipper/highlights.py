@@ -51,6 +51,12 @@ Timestamps you return are seconds (floats) from the start of the VOD and must fa
 inside the transcript's range."""
 
 
+def clip_range(cfg: Config, duration: float) -> tuple[float, float]:
+    """Min/max short length, capped to the video's own length (for very short inputs)."""
+    hi = min(cfg.max_clip_seconds, duration)
+    return min(cfg.min_clip_seconds, hi), hi
+
+
 def transcript_text(segments: list[dict]) -> str:
     return "\n".join(f"[{s['start']:.1f}-{s['end']:.1f}] {s['text']}" for s in segments)
 
@@ -63,10 +69,10 @@ def hints_text(windows: list[tuple[int, float]], top: int = 25) -> str:
 
 def build_prompt(segments: list[dict], windows: list[tuple[int, float]], cfg: Config,
                  duration: float) -> str:
+    lo, hi = clip_range(cfg, duration)
     notes = f"\nAbout the streamer: {cfg.streamer_notes}\n" if cfg.streamer_notes else ""
     return f"""VOD length: {fmt_ts(duration)} ({duration:.0f} s).{notes}
-Pick up to {cfg.max_shorts} shorts, each {cfg.min_clip_seconds:.0f}-{cfg.max_clip_seconds:.0f} seconds, \
-best first. Then pick moments for a ~{cfg.compilation_target_minutes:.0f} minute YouTube compilation.
+Pick up to {cfg.max_shorts} shorts, each {lo:.0f}-{hi:.0f} seconds, best first. Then pick moments for a ~{cfg.compilation_target_minutes:.0f} minute YouTube compilation.
 
 <excitement_peaks>
 {hints_text(windows)}
@@ -108,7 +114,8 @@ def pick_without_ai(segments: list[dict], score: np.ndarray, cfg: Config,
     """Fallback: clip around the loudest / most chat-active seconds."""
     from .signals import top_peaks
 
-    length = (cfg.min_clip_seconds + cfg.max_clip_seconds) / 2
+    lo, hi = clip_range(cfg, duration)
+    length = (lo + hi) / 2
     clips = []
     peaks = top_peaks(score, cfg.max_shorts, min_gap=int(length) + 5)
     top = max((float(score[p]) for p in peaks), default=1.0) or 1.0
@@ -145,13 +152,61 @@ def clean(sel: Selection, cfg: Config, duration: float) -> Selection:
 
     shorts: list[Clip] = []
     for c in sorted(sel.shorts, key=lambda c: c.score, reverse=True):
-        c = clamp(c, cfg.min_clip_seconds, cfg.max_clip_seconds)
+        c = clamp(c, *clip_range(cfg, duration))
         if c and all(c.end <= o.start or c.start >= o.end for o in shorts):
             shorts.append(c)
     comp = [c for c in (clamp(c, 5, 180) for c in sel.compilation) if c]
     comp.sort(key=lambda c: c.start)
     return Selection(shorts=shorts[: cfg.max_shorts], compilation=comp,
                      compilation_title=sel.compilation_title)
+
+
+# ---- Claude chat mode (Claude Pro subscription, no API key) ----
+
+REPLY_FORMAT = """Reply with ONLY one JSON object, no other text, in exactly this shape:
+{
+  "shorts": [
+    {"start": 754.2, "end": 789.0, "title": "...", "hook": "...", "description": "...",
+     "hashtags": ["#...", "#..."], "score": 9, "reason": "..."}
+  ],
+  "compilation": [ same fields as shorts, in chronological order ],
+  "compilation_title": "..."
+}
+start/end are seconds from the beginning of the video (numbers, not "mm:ss")."""
+
+
+def chat_prompt(segments: list[dict], windows: list[tuple[int, float]], cfg: Config,
+                duration: float) -> str:
+    """Everything to paste into claude.ai (or give to Claude Code) in one block."""
+    return f"{SYSTEM}\n\n{build_prompt(segments, windows, cfg, duration)}\n\n{REPLY_FORMAT}\n"
+
+
+def parse_reply(text: str) -> Selection:
+    """Read Claude's chat reply: tolerates ```json fences and text before/after the JSON."""
+    start, end = text.find("{"), text.rfind("}")
+    if start == -1 or end <= start:
+        raise ValueError("No JSON found in Claude's reply. Copy the whole reply (use the copy "
+                         "button under Claude's message) into claude_reply.txt.")
+    try:
+        data = json.loads(text[start:end + 1])
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"Claude's reply is not valid JSON ({exc}). Ask Claude: "
+                         "'Send the same answer again as valid JSON only.'") from exc
+    data.setdefault("compilation", [])
+    data.setdefault("compilation_title", "Stream highlights")
+    for clip in data.get("shorts", []) + data["compilation"]:
+        for key in ("start", "end"):
+            if isinstance(clip.get(key), str):
+                clip[key] = _secs(clip[key])
+        clip.setdefault("hook", "")
+        clip.setdefault("description", "")
+        clip.setdefault("hashtags", [])
+        clip.setdefault("score", 5)
+        clip.setdefault("reason", "")
+    try:
+        return Selection.model_validate(data)
+    except Exception as exc:
+        raise ValueError(f"Claude's reply is missing fields: {exc}") from exc
 
 
 # ---- review files: the user may edit these before rendering ----
