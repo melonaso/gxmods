@@ -49,26 +49,84 @@ def vertical_filter(cfg: Config, src_w: int, src_h: int) -> str:
     raise ValueError(f"unknown short_layout '{layout}' (use blur, crop or split)")
 
 
+MUSIC_EXT = (".mp3", ".m4a", ".wav", ".ogg", ".flac", ".aac")
+
+
+def music_files(cfg: Config) -> list[Path]:
+    """The configured background track, or every audio file in the configured folder."""
+    if not cfg.music:
+        return []
+    path = Path(cfg.music)
+    if path.is_dir():
+        files = sorted(f for f in path.iterdir() if f.suffix.lower() in MUSIC_EXT)
+    else:
+        files = [path] if path.exists() else []
+    if not files:
+        raise ValueError(f"music: no audio files found at '{cfg.music}' "
+                         f"(use .mp3/.m4a/.wav files, royalty-free only)")
+    return files
+
+
+def audio_graph(cfg: Config, voice: bool, music: Path | None, dur: float,
+                fade: float = 0.0) -> tuple[list[str], str]:
+    """Extra ffmpeg inputs (after the video, input 0) and the filtergraph ending in [a].
+
+    voice: the source has real (non-silent) audio. music: optional background track
+    (input 1, looped). With both, the music is ducked under the voice (sidechain).
+    """
+    inputs: list[str] = []
+    if music:
+        inputs = ["-stream_loop", "-1", "-i", str(music.resolve())]
+        m = f"[1:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo"
+        if voice:
+            graph = (f"{m},volume={cfg.music_volume}[m0];"
+                     f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[v1][v2];"
+                     f"[m0][v1]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[md];"
+                     f"[v2][md]amix=inputs=2:duration=first:normalize=0[mix]")
+        else:  # silent source: the music is the whole soundtrack
+            graph = f"{m}[mix]"
+    elif voice:
+        graph = "[0:a]aformat=sample_rates=48000:channel_layouts=stereo[mix]"
+    else:
+        inputs = ["-f", "lavfi", "-t", f"{dur:.2f}", "-i", "anullsrc=r=48000:cl=stereo"]
+        graph = "[1:a]anull[mix]"
+    post = []
+    if fade:
+        post.append(f"afade=t=in:st=0:d={fade:.2f},afade=t=out:st={max(0.0, dur - fade):.2f}:d={fade:.2f}")
+    if cfg.loudnorm and (voice or music):
+        post.append("loudnorm=I=-14:TP=-1.5:LRA=11")
+    post.append("aresample=48000")
+    return inputs, f"{graph};[mix]{','.join(post)}[a]"
+
+
 def short_args(src: Path, clip: Clip, out: Path, cfg: Config, info: dict,
-               ass_name: str | None) -> list[str]:
+               ass_name: str | None, music: Path | None = None, voice: bool | None = None) -> list[str]:
+    voice = info["has_audio"] if voice is None else voice
+    dur = clip.end - clip.start
     vf = vertical_filter(cfg, info["width"], info["height"])
     if ass_name:
         vf = vf[: -len("[v]")] + f",ass={ass_name}[v]"
-    args = ["-ss", f"{clip.start:.2f}", "-t", f"{clip.end - clip.start:.2f}", "-i", str(src.resolve()),
-            "-filter_complex", vf, "-map", "[v]"]
-    if info["has_audio"]:
-        args += ["-map", "0:a:0"]
-        if cfg.loudnorm:
-            args += ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11"]
-        args += ["-c:a", "aac", "-b:a", "160k", "-ar", "48000"]
-    args += ["-c:v", "libx264", "-preset", cfg.preset, "-crf", str(cfg.video_crf),
-             "-pix_fmt", "yuv420p", "-r", "30", "-movflags", "+faststart", str(out.resolve())]
+    extra, ag = audio_graph(cfg, voice, music, dur)
+    args = ["-ss", f"{clip.start:.2f}", "-t", f"{dur:.2f}", "-i", str(src.resolve()), *extra,
+            "-filter_complex", f"{vf};{ag}", "-map", "[v]", "-map", "[a]",
+            "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-t", f"{dur:.2f}",
+            "-c:v", "libx264", "-preset", cfg.preset, "-crf", str(cfg.video_crf),
+            "-pix_fmt", "yuv420p", "-r", "30", "-movflags", "+faststart", str(out.resolve())]
     return args
+
+
+def source_has_voice(src: Path, info: dict) -> bool:
+    if not info["has_audio"]:
+        return False
+    from .signals import is_silent, loudness_per_second
+    return not is_silent(loudness_per_second(src))
 
 
 def render_shorts(src: Path, sel: Selection, segments: list[dict], out_dir: Path,
                   cfg: Config) -> list[dict]:
     info = ffmpeg.video_info(src)
+    voice = source_has_voice(src, info)
+    tracks = music_files(cfg)
     out_dir.mkdir(parents=True, exist_ok=True)
     results = []
     for i, clip in enumerate(sel.shorts, 1):
@@ -81,8 +139,10 @@ def render_shorts(src: Path, sel: Selection, segments: list[dict], out_dir: Path
             (out_dir / ass_name).write_text(build_ass(words, cfg.captions, clip.hook), encoding="utf-8")
         out = out_dir / f"{name}.mp4"
         print(f"[render] short {i}/{len(sel.shorts)}: {clip.title} ({fmt_ts(clip.start)}-{fmt_ts(clip.end)})")
-        ffmpeg.run(short_args(src, clip, out, cfg, info, ass_name), cwd=out_dir)
-        results.append({"file": out.name, **clip.model_dump()})
+        music = tracks[(i - 1) % len(tracks)] if tracks else None
+        ffmpeg.run(short_args(src, clip, out, cfg, info, ass_name, music, voice), cwd=out_dir)
+        results.append({"file": out.name, **clip.model_dump(),
+                        "music": music.name if music else None})
     return results
 
 
@@ -90,6 +150,10 @@ def render_compilation(src: Path, sel: Selection, out_dir: Path, cfg: Config) ->
     if not sel.compilation:
         return None
     info = ffmpeg.video_info(src)
+    voice = source_has_voice(src, info)
+    tracks = music_files(cfg)
+    music_len = ffmpeg.probe(tracks[0])["format"].get("duration") if tracks else None
+    music_len = float(music_len or 1e9)
     parts_dir = out_dir / "parts"
     parts_dir.mkdir(parents=True, exist_ok=True)
     chapters, cursor, part_files = [], 0.0, []
@@ -100,15 +164,15 @@ def render_compilation(src: Path, sel: Selection, out_dir: Path, cfg: Config) ->
         vf = (f"scale=1920:1080:force_original_aspect_ratio=decrease,"
               f"pad=1920:1080:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,"
               f"fade=t=in:st=0:d={fade:.2f},fade=t=out:st={dur - fade:.2f}:d={fade:.2f}")
-        args = ["-ss", f"{clip.start:.2f}", "-t", f"{dur:.2f}", "-i", str(src.resolve()), "-vf", vf]
-        if info["has_audio"]:
-            af = f"afade=t=in:st=0:d={fade:.2f},afade=t=out:st={dur - fade:.2f}:d={fade:.2f}"
-            args += ["-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
-        else:  # keep every part with an audio track so concat stays valid
-            args = args[:-2] + ["-f", "lavfi", "-t", f"{dur:.2f}", "-i", "anullsrc=r=48000:cl=stereo",
-                                "-vf", vf, "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-shortest"]
-        args += ["-c:v", "libx264", "-preset", cfg.preset, "-crf", str(cfg.video_crf),
-                 "-pix_fmt", "yuv420p", str(part.resolve())]
+        music = tracks[0] if tracks else None  # one track across the whole compilation
+        extra, ag = audio_graph(cfg, voice, music, dur, fade)
+        if music:  # continue the song from where the previous part stopped
+            extra = ["-ss", f"{cursor % music_len:.2f}"] + extra
+        args = ["-ss", f"{clip.start:.2f}", "-t", f"{dur:.2f}", "-i", str(src.resolve()), *extra,
+                "-filter_complex", f"[0:v]{vf}[v];{ag}", "-map", "[v]", "-map", "[a]",
+                "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-t", f"{dur:.2f}",
+                "-c:v", "libx264", "-preset", cfg.preset, "-crf", str(cfg.video_crf),
+                "-pix_fmt", "yuv420p", str(part.resolve())]
         print(f"[render] compilation part {i}/{len(sel.compilation)}")
         ffmpeg.run(args)
         part_files.append(part)

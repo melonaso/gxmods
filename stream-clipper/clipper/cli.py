@@ -27,8 +27,19 @@ def cmd_run(args) -> int:
     info = video_info(video)
     print(f"[info] {video.name}: {info['width']}x{info['height']}, {info['duration'] / 60:.1f} min")
 
+    loud = signals.loudness_per_second(video)
+    silent = signals.is_silent(loud)
+    if silent:
+        print("\n[WARNING] This video has NO SOUND (the audio track is silent).\n"
+              "  No transcript or captions can be made. If you recorded it from the browser,\n"
+              "  turn on 'Share tab audio' (or record with OBS) and record again.\n"
+              "  Continuing: clips will be picked from the picture only.\n")
+
     tjson = work / "transcript.json"
-    if tjson.exists() and not args.retranscribe:
+    if silent:
+        segments = []
+        tjson.write_text(json.dumps({"language": None, "segments": []}), encoding="utf-8")
+    elif tjson.exists() and not args.retranscribe:
         print("[transcribe] using cached transcript.json")
         segments = transcribe.load(tjson)
     else:
@@ -40,7 +51,6 @@ def cmd_run(args) -> int:
         if not chat_file.exists():
             chat_file = download.fetch_chat(args.source, chat_file)
     print("[signals] measuring loudness" + (" + chat" if chat_file else ""))
-    loud = signals.loudness_per_second(video)
     chat = signals.chat_per_second(chat_file, len(loud))
     score = signals.excitement(loud, chat)
 

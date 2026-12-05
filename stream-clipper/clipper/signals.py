@@ -28,6 +28,11 @@ def loudness_per_second(video: Path) -> np.ndarray:
     return 20 * np.log10(rms)
 
 
+def is_silent(loud_db: np.ndarray, threshold_db: float = -60.0) -> bool:
+    """True when the whole audio track is (near) silent, e.g. a screen recording without sound."""
+    return len(loud_db) == 0 or float(np.max(loud_db)) < threshold_db
+
+
 def chat_per_second(chat_json: Path | None, duration: int) -> np.ndarray:
     counts = np.zeros(max(duration, 1))
     if not chat_json or not Path(chat_json).exists():
@@ -74,6 +79,8 @@ def top_peaks(score: np.ndarray, count: int, min_gap: int = 60,
     return sorted(picked)
 
 
-def summarize_windows(score: np.ndarray, window: int = 30) -> list[tuple[int, float]]:
+def summarize_windows(score: np.ndarray, window: int | None = None) -> list[tuple[int, float]]:
     """(start_second, mean score) for each window - fed to Claude as hints."""
+    if window is None:  # 30 s windows for long VODs, smaller for short videos
+        window = int(min(30, max(2, len(score) // 10)))
     return [(i, float(score[i:i + window].mean())) for i in range(0, len(score), window)]

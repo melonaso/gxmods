@@ -50,6 +50,8 @@ class Config:
     gameplay: Box = field(default_factory=Box)  # used by split layout
     captions: CaptionStyle = field(default_factory=CaptionStyle)
     burn_captions: bool = True
+    music: str | None = None              # background music: a file, or a folder of files (royalty-free!)
+    music_volume: float = 0.25            # music level under the streamer's voice (0-1)
     loudnorm: bool = True
     video_crf: int = 20
     preset: str = "medium"

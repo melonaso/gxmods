@@ -118,8 +118,31 @@ def test_short_args_adds_captions_and_audio():
     args = short_args(Path("in.mp4"), clip(1, 20), Path("out.mp4"), Config(),
                       {"width": 1920, "height": 1080, "has_audio": True}, "01_x.ass")
     graph = args[args.index("-filter_complex") + 1]
-    assert graph.endswith(",ass=01_x.ass[v]")
-    assert "loudnorm=I=-14:TP=-1.5:LRA=11" in args
+    assert ",ass=01_x.ass[v];" in graph
+    assert "loudnorm=I=-14:TP=-1.5:LRA=11" in graph and graph.endswith("[a]")
+    assert args.count("-i") == 1
+
+
+def test_audio_graph_variants(tmp_path):
+    from clipper.render import audio_graph, music_files
+    cfg = Config()
+    song = tmp_path / "song.mp3"
+    song.write_bytes(b"x")
+    # voice + music: music is looped and ducked under the voice
+    extra, g = audio_graph(cfg, True, song, 10)
+    assert extra[:2] == ["-stream_loop", "-1"] and "sidechaincompress" in g and "volume=0.25" in g
+    # silent source + music: music only, no ducking
+    extra, g = audio_graph(cfg, False, song, 10)
+    assert "sidechaincompress" not in g and "[0:a]" not in g
+    # silent source, no music: silent track so the file still has audio
+    extra, g = audio_graph(cfg, False, None, 10)
+    assert "anullsrc" in extra[-1] and "loudnorm" not in g
+    # music folder
+    cfg.music = str(tmp_path)
+    assert music_files(cfg) == [song]
+    cfg.music = str(tmp_path / "missing")
+    with pytest.raises(ValueError):
+        music_files(cfg)
 
 
 def test_config_yaml_merge(tmp_path):
@@ -188,3 +211,15 @@ def test_import_command_end_to_end(tmp_path):
     assert "No way" in (work / "highlights.csv").read_text(encoding="utf-8-sig")
     (work / "claude_reply.txt").write_text("", encoding="utf-8")
     assert cli.main(["import", str(work)]) == 1
+
+
+def test_silence_detection_and_short_windows():
+    assert signals.is_silent(np.full(10, -90.0))
+    assert not signals.is_silent(np.array([-90.0, -20.0]))
+    assert signals.is_silent(np.zeros(0))
+    assert len(signals.summarize_windows(np.zeros(20))) == 10   # 2 s windows for a 20 s video
+    assert len(signals.summarize_windows(np.zeros(3600))) == 120  # 30 s windows for an hour
+
+
+def test_prompt_mentions_missing_speech():
+    assert "no speech detected" in highlights.build_prompt([], [(0, 0.0)], Config(), 20.0)

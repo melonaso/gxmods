@@ -79,7 +79,7 @@ Pick up to {cfg.max_shorts} shorts, each {lo:.0f}-{hi:.0f} seconds, best first. 
 </excitement_peaks>
 
 <transcript>
-{transcript_text(segments)}
+{transcript_text(segments) or "(no speech detected - pick moments from the excitement peaks)"}
 </transcript>"""
 
 
