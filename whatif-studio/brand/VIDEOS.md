@@ -12,6 +12,7 @@ Miniaturas (1280×720): `out/brand/thumb-ep0N.png` (`node brand/render-brand.mjs
 - **Serie: ¿Y si la Tierra…?** — ¿Y si la Tierra girara al revés? ¿Y si el día durara 12 horas? ¿Y si estuviera acostada? Un solo cambio en cómo gira nuestro planeta, con datos reales.
 - **Serie: ¿Y si el aire…?** — ¿Y si el aire fuera el doble de espeso? ¿Y si tuviera la mitad de oxígeno? ¿Y si el cielo fuera negro? Un solo cambio en el aire que respiras… y todo cambia. Animaciones con datos reales.
 - **Serie: ¿Y si el mar…?** — ¿Y si cayera un asteroide en el mar? ¿Y si el mar bajara 120 metros? Un solo cambio en el mar… y todo el planeta se transforma. Animaciones con datos reales.
+- **Serie: ¿Y si el hielo…?** — ¿Y si se derritiera la Antártida? ¿Y si nevara en todo México? ¿Y si toda la Tierra se congelara? Un solo cambio en el hielo… y todo el planeta cambia. Animaciones con datos reales.
 
 ## Orden para subir cada video (ver `brand/PUBLICACION.md`)
 1. Sube el archivo de `out/subir/` (ya tiene el nombre del título) como **Privado**, uno o dos días antes.
@@ -2661,7 +2662,7 @@ qué pasaría si desaparecieran los árboles, árboles, bosques, amazonas, defor
 ¿Y si el mar fuera de agua dulce? 🌊 #Shorts
 ```
 
-**Descripción** (2097/5000):
+**Descripción** (2274/5000):
 ```
 Podrías tomarte el mar… pero casi todos sus peces morirían. Y su sal taparía los continentes con más de 150 metros.
 
@@ -2689,6 +2690,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -2952,7 +2956,7 @@ qué pasaría si cambiáramos el sol, otras estrellas, sirio, betelgeuse, enana 
 ¿Y si el hielo no flotara? 🧊 #Shorts
 ```
 
-**Descripción** (1896/5000):
+**Descripción** (2073/5000):
 ```
 Si el hielo se hundiera, los lagos se congelarían desde el fondo y los peces no sobrevivirían el invierno. Y lo puedes probar con aceite.
 
@@ -2979,6 +2983,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3010,7 +3017,7 @@ qué pasaría si el hielo no flotara, hielo, por qué flota el hielo, lagos cong
 ¿Y si la lluvia fuera salada? 🌧️ #Shorts
 ```
 
-**Descripción** (1895/5000):
+**Descripción** (2072/5000):
 ```
 Si la lluvia fuera salada, se secarían las plantas, los campos y los ríos. Y la lluvia de hoy era agua de mar hace unos 9 días.
 
@@ -3037,6 +3044,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3068,7 +3078,7 @@ qué pasaría si la lluvia fuera salada, lluvia salada, ciclo del agua, sal, pla
 ¿Y si el mar fuera 10 veces más salado? 🌊 #Shorts
 ```
 
-**Descripción** (1867/5000):
+**Descripción** (2044/5000):
 ```
 Si el mar fuera diez veces más salado, flotarías como corcho y casi todos los peces morirían. Y existe: el mar Muerto.
 
@@ -3094,6 +3104,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3125,7 +3138,7 @@ qué pasaría si el mar fuera más salado, mar muerto, flotar en el mar muerto, 
 ¿Y si todo el mar se congelara? 🧊 #Shorts
 ```
 
-**Descripción** (1961/5000):
+**Descripción** (2138/5000):
 ```
 Si todo el mar se congelara, podrías cruzar a pie a otro continente… y la Tierra se enfriaría todavía más. Y ya pasó.
 
@@ -3152,6 +3165,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3183,7 +3199,7 @@ qué pasaría si el mar se congelara, tierra bola de nieve, mar congelado, hielo
 ¿Y si el agua hirviera a 50 grados? ♨️ #Shorts
 ```
 
-**Descripción** (1849/5000):
+**Descripción** (2026/5000):
 ```
 Si el agua hirviera a 50 °C, ningún huevo se cocería y hervirla ya no la limpiaría. Y en el Everest hierve a solo 70 °C.
 
@@ -3210,6 +3226,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3388,7 +3407,7 @@ qué pasaría si la tierra estuviera acostada, inclinación de la tierra, estaci
 ¿Y si el mar tuviera el doble de agua? 🌊 #Shorts
 ```
 
-**Descripción** (1629/5000):
+**Descripción** (1806/5000):
 ```
 Si el mar tuviera el doble de agua, subiría unos 2.5 km y en México solo asomarían los volcanes. Y el agua de hoy ya cubriría una Tierra lisa.
 
@@ -3414,6 +3433,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3445,7 +3467,7 @@ qué pasaría si el mar tuviera el doble de agua, nivel del mar, inundación, oc
 ¿Y si el mar estuviera caliente como una tina? 🌡️ #Shorts
 ```
 
-**Descripción** (1734/5000):
+**Descripción** (1911/5000):
 ```
 Si el mar estuviera caliente como una tina, habría huracanes monstruo y los peces se ahogarían. Y el golfo Pérsico ya pasa de 35 °C.
 
@@ -3472,6 +3494,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3503,7 +3528,7 @@ qué pasaría si el mar estuviera caliente, mar caliente, huracanes, corales, go
 ¿Y si se secara el mar Mediterráneo? 🏜️ #Shorts
 ```
 
-**Descripción** (1592/5000):
+**Descripción** (1769/5000):
 ```
 Si se secara el Mediterráneo, quedaría un hoyo de casi 3 km lleno de sal. Y ya pasó: hace casi 6 millones de años.
 
@@ -3529,6 +3554,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3560,7 +3588,7 @@ qué pasaría si se secara el mar mediterráneo, mediterráneo seco, crisis sali
 ¿Y si el agua no se evaporara? 💧 #Shorts
 ```
 
-**Descripción** (1672/5000):
+**Descripción** (1849/5000):
 ```
 Si el agua no se evaporara, la ropa nunca se secaría y dejaría de llover. Y cada segundo se evaporan más de 5,000 albercas del mar.
 
@@ -3586,6 +3614,9 @@ Lo que pasa de verdad:
 👉 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3617,7 +3648,7 @@ qué pasaría si el agua no se evaporara, evaporación, ciclo del agua, lluvia, 
 ¿Y si desaparecieran las nubes? ☁️ #Shorts
 ```
 
-**Descripción** (1659/5000):
+**Descripción** (1836/5000):
 ```
 Sin nubes, los días serían mucho más calientes, las noches mucho más frías y no llovería. Y una nube pesa como 100 elefantes.
 
@@ -3643,6 +3674,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 👉 11. ¿Y si desaparecieran las nubes? ☁️
 ▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -3674,7 +3708,7 @@ qué pasaría si desaparecieran las nubes, nubes, cuánto pesa una nube, clima, 
 ¿Y si el mar fuera transparente? 🌊 #Shorts
 ```
 
-**Descripción** (1549/5000):
+**Descripción** (1726/5000):
 ```
 Si el mar fuera transparente, verías un fondo de 11 km, volcanes más altos que el Everest y el Titanic. Y la cordillera más larga está bajo el agua.
 
@@ -3699,6 +3733,9 @@ Lo que pasa de verdad:
 ▫️ 10. ¿Y si el agua no se evaporara? 💧
 ▫️ 11. ¿Y si desaparecieran las nubes? ☁️
 👉 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4078,7 +4115,7 @@ qué pasaría si el mar subiera, nivel del mar, subida del mar, estatua de la li
 ¿Y si cayera un asteroide en el mar? ☄️ #Shorts
 ```
 
-**Descripción** (1353/5000):
+**Descripción** (1533/5000):
 ```
 Si cayera un asteroide en el mar, en 10 minutos se levantaría una ola de 1.5 km. Y ya pasó: hace 66 millones de años, en Yucatán.
 
@@ -4098,6 +4135,10 @@ Lo que pasa de verdad:
 ▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
 ▫️ 5. ¿Y si el mar dejara de moverse? 🌊
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4129,7 +4170,7 @@ qué pasaría si cayera un asteroide en el mar, asteroide, tsunami, chicxulub, y
 ¿Y si el mar bajara 120 metros? 🌊 #Shorts
 ```
 
-**Descripción** (1490/5000):
+**Descripción** (1670/5000):
 ```
 Si el mar bajara 120 metros, podrías caminar de Asia a América y de Inglaterra a Francia. Y ya pasó: hace 20,000 años.
 
@@ -4150,6 +4191,10 @@ Lo que pasa de verdad:
 ▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
 ▫️ 5. ¿Y si el mar dejara de moverse? 🌊
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4181,7 +4226,7 @@ qué pasaría si bajara el mar, nivel del mar, era de hielo, estrecho de bering,
 ¿Y si la Luna estuviera a la mitad de distancia? 🌕 #Shorts
 ```
 
-**Descripción** (1429/5000):
+**Descripción** (1609/5000):
 ```
 Si la Luna estuviera a la mitad de distancia, se vería el doble de grande y las mareas serían 8 veces más fuertes. Y ya pasó, a medias.
 
@@ -4201,6 +4246,10 @@ Lo que pasa de verdad:
 ▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
 ▫️ 5. ¿Y si el mar dejara de moverse? 🌊
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4232,7 +4281,7 @@ qué pasaría si la luna estuviera más cerca, luna, mareas, la luna se aleja, l
 ¿Y si los continentes se volvieran a juntar? 🌍 #Shorts
 ```
 
-**Descripción** (1257/5000):
+**Descripción** (1437/5000):
 ```
 Si los continentes se volvieran a juntar, podrías ir a pie de México a África. Y ya pasó: Pangea. Y va a volver a pasar.
 
@@ -4251,6 +4300,10 @@ Lo que pasa de verdad:
 👉 4. ¿Y si los continentes se volvieran a juntar? 🌍
 ▫️ 5. ¿Y si el mar dejara de moverse? 🌊
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4282,7 +4335,7 @@ qué pasaría si los continentes se juntaran, pangea, supercontinente, placas te
 ¿Y si el mar dejara de moverse? 🌊 #Shorts
 ```
 
-**Descripción** (1491/5000):
+**Descripción** (1671/5000):
 ```
 Si el mar dejara de moverse, Europa se congelaría y los peces se asfixiarían. Y la corriente que nace en el Golfo de México ya se está frenando.
 
@@ -4301,6 +4354,10 @@ Lo que pasa de verdad:
 ▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
 👉 5. ¿Y si el mar dejara de moverse? 🌊
 ▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4332,7 +4389,7 @@ qué pasaría si el mar dejara de moverse, corriente del golfo, golfo de méxico
 ¿Y si las olas fueran 10 veces más grandes? 🌊 #Shorts
 ```
 
-**Descripción** (1176/5000):
+**Descripción** (1356/5000):
 ```
 Si las olas fueran 10 veces más grandes, una ola normal mediría 20 metros y pegaría 100 veces más fuerte. Y existen olas así.
 
@@ -4351,6 +4408,10 @@ Lo que pasa de verdad:
 ▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
 ▫️ 5. ¿Y si el mar dejara de moverse? 🌊
 👉 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4372,3 +4433,696 @@ qué pasaría si las olas fueran más grandes, olas gigantes, nazaré, surf, bah
 - Archivo: `out/subir/y-si-las-olas-fueran-10-veces-mas-grandes.mp4`
 - Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
 - Video relacionado (debajo del Short): «¿Y si cayera un asteroide en el mar? ☄️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 78 — `out/short80-antartida.mp4` (vertical)
+
+**Título** (48/100):
+```
+¿Y si se derritiera toda la Antártida? 🧊 #Shorts
+```
+
+**Descripción** (1301/5000):
+```
+Si se derritiera toda la Antártida, el mar subiría unos 58 metros: Mérida, Cancún, Veracruz y casi todo Tabasco quedarían bajo el agua.
+
+Lo que pasa de verdad:
+🌊 El hielo de la Antártida equivale a unos 58 m de mar (NASA). Un piso mide ~3 m: 58 ÷ 3 ≈ 19 pisos.
+🏙️ Mérida, Cancún y Veracruz están a menos de ~10 m sobre el mar; la planicie de Tabasco, casi toda por debajo de 50 m.
+🥤 El hielo que flota ya desplaza su propio peso en agua (principio de Arquímedes, la regla de por qué flotan las cosas): al derretirse no sube el nivel. El de la Antártida está sobre roca: ese sí lo sube.
+⏱️ La Antártida pierde unos 135,000 millones de toneladas al año: 135,000,000,000 ÷ 31,536,000 s ≈ 4,300 toneladas cada segundo (NASA, satélites GRACE).
+
+¿Tu ciudad quedaría bajo el agua? 👇
+
+📺 Serie «El hielo» · parte 1:
+👉 1. ¿Y si se derritiera toda la Antártida? 🧊
+▫️ 2. ¿Y si el iceberg más grande del mundo llegara a tu ciudad? 🧊
+▫️ 3. ¿Y si nevara en todo México? ❄️
+▫️ 4. ¿Y si cayera granizo del tamaño de un balón? 🧊
+▫️ 5. ¿Y si toda la Tierra se congelara? 🌍❄️
+▫️ 6. ¿Y si volviera la Edad de Hielo? 🦣
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Antartida #Hielo #Curiosidades
+```
+
+**Etiquetas** (152/500):
+```
+qué pasaría si se derritiera la antártida, antártida, deshielo, nivel del mar, mérida, cancún, tabasco, cambio climático, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: la Antártida pierde unas 4,300 toneladas de hielo cada segundo 🧊 ¿Sabías que el hielo que flota no sube el mar al derretirse? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-se-derritiera-toda-la-antartida.mp4`
+- Listas: «Serie: ¿Y si el hielo…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si volviera la Edad de Hielo? 🦣» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 79 — `out/short81-iceberg.mp4` (vertical)
+
+**Título** (68/100):
+```
+¿Y si el iceberg más grande del mundo llegara a tu ciudad? 🧊 #Shorts
+```
+
+**Descripción** (1145/5000):
+```
+El iceberg B-15 medía casi 300 km de largo: más de 7 Ciudades de México juntas. Y lo que se veía era solo la punta.
+
+Lo que pasa de verdad:
+📏 B-15 (2000): ~295 × 37 km, unos 11,000 km². La Ciudad de México mide 1,495 km²: 11,000 ÷ 1,495 ≈ 7.4.
+🧊 Grosor medio ~200 m; unos 30 m fuera del agua (≈ 10 pisos) y ~170 m abajo: 170 ÷ 30 ≈ 5.7 veces más.
+💧 Tenía unos 2,200 km³ de agua dulce; México usa ~89 km³ al año: 2,200 ÷ 89 ≈ 25 años.
+🥤 El hielo pesa un poco menos que el agua (unos 917 kg por m³ contra 1,025 del mar): por eso flota con casi 9 de cada 10 partes abajo.
+
+¿Qué harías con 25 años de agua para todo México? 👇
+
+📺 Serie «El hielo» · parte 2:
+▫️ 1. ¿Y si se derritiera toda la Antártida? 🧊
+👉 2. ¿Y si el iceberg más grande del mundo llegara a tu ciudad? 🧊
+▫️ 3. ¿Y si nevara en todo México? ❄️
+▫️ 4. ¿Y si cayera granizo del tamaño de un balón? 🧊
+▫️ 5. ¿Y si toda la Tierra se congelara? 🌍❄️
+▫️ 6. ¿Y si volviera la Edad de Hielo? 🦣
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Iceberg #Hielo #Curiosidades
+```
+
+**Etiquetas** (117/500):
+```
+iceberg más grande del mundo, b-15, iceberg, antártida, punta del iceberg, agua dulce, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el B-15 se soltó de la Antártida en el año 2000 y tardó años en romperse 🧊 ¿Te imaginas verlo desde tu ventana? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-iceberg-mas-grande-del-mundo-llegara-a-tu-ciudad.mp4`
+- Listas: «Serie: ¿Y si el hielo…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si se derritiera toda la Antártida? 🧊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 80 — `out/short82-nievamexico.mp4` (vertical)
+
+**Título** (39/100):
+```
+¿Y si nevara en todo México? ❄️ #Shorts
+```
+
+**Descripción** (1152/5000):
+```
+Cancún amanecería blanco y el mar echaría vapor. Y ya pasó: en 1967 nevó en la Ciudad de México, con 8 cm en el Zócalo.
+
+Lo que pasa de verdad:
+🌫️ El Caribe frente a Cancún está a ~26 °C en invierno; con aire bajo cero, el agua tibia se evapora y el aire frío la vuelve niebla: el mar «humea».
+🥭 Mango, café y aguacate se dañan con una sola helada; la mayoría de las casas en México no tienen calefacción.
+❄️ 11 de enero de 1967: nevó en la Ciudad de México, unos 8 cm en Chapultepec y el Zócalo.
+❄️ 13 de diciembre de 1997: nevó en la zona metropolitana de Guadalajara (hasta ~3.5 cm en Zapopan).
+
+¿Has visto nevar alguna vez? 👇
+
+📺 Serie «El hielo» · parte 3:
+▫️ 1. ¿Y si se derritiera toda la Antártida? 🧊
+▫️ 2. ¿Y si el iceberg más grande del mundo llegara a tu ciudad? 🧊
+👉 3. ¿Y si nevara en todo México? ❄️
+▫️ 4. ¿Y si cayera granizo del tamaño de un balón? 🧊
+▫️ 5. ¿Y si toda la Tierra se congelara? 🌍❄️
+▫️ 6. ¿Y si volviera la Edad de Hielo? 🦣
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Nieve #Mexico #Curiosidades
+```
+
+**Etiquetas** (145/500):
+```
+qué pasaría si nevara en todo méxico, nieve en méxico, nevada 1967, nieve en cancún, nieve guadalajara 1997, frío, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en 1967 nevó en el Zócalo de la Ciudad de México ❄️ ¿Tus papás o abuelos se acuerdan? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-nevara-en-todo-mexico.mp4`
+- Listas: «Serie: ¿Y si el hielo…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si volviera la Edad de Hielo? 🦣» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 81 — `out/short83-granizo.mp4` (vertical)
+
+**Título** (54/100):
+```
+¿Y si cayera granizo del tamaño de un balón? 🧊 #Shorts
+```
+
+**Descripción** (1175/5000):
+```
+Cada granizo pesaría casi un kilo y caería a más de 150 km/h. Y existe: en 2010 cayó uno de 20 cm en Estados Unidos.
+
+Lo que pasa de verdad:
+⚽ Récord de EE. UU. (Vivian, 2010): 20.3 cm y 0.88 kg (NOAA). Un balón de futbol mide ~22 cm.
+💨 Un granizo así cae a unos 45 m/s: 45 × 3.6 ≈ 160 km/h (para pasar de metros por segundo a km/h se multiplica por 3.6).
+🌨️ 30 de junio de 2019: en Guadalajara (Tlaquepaque) hubo calles con más de 1 m de granizo, en pleno verano.
+🧅 El granizo crece en capas: sube y baja dentro de la nube; cada vuelta le pega una capa de hielo, transparente u opaca según el frío.
+
+¿Cuál es el granizo más grande que has visto? 👇
+
+📺 Serie «El hielo» · parte 4:
+▫️ 1. ¿Y si se derritiera toda la Antártida? 🧊
+▫️ 2. ¿Y si el iceberg más grande del mundo llegara a tu ciudad? 🧊
+▫️ 3. ¿Y si nevara en todo México? ❄️
+👉 4. ¿Y si cayera granizo del tamaño de un balón? 🧊
+▫️ 5. ¿Y si toda la Tierra se congelara? 🌍❄️
+▫️ 6. ¿Y si volviera la Edad de Hielo? 🦣
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Granizo #Tormenta #Curiosidades
+```
+
+**Etiquetas** (142/500):
+```
+qué pasaría si cayera granizo gigante, granizo, granizada guadalajara 2019, récord de granizo, tormenta, clima, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: si cortas un granizo grande verás capas como de cebolla 🧅 ¿Lo has intentado? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-cayera-granizo-del-tamano-de-un-balon.mp4`
+- Listas: «Serie: ¿Y si el hielo…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si nevara en todo México? ❄️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 82 — `out/short84-bolanieve.mp4` (vertical)
+
+**Título** (46/100):
+```
+¿Y si toda la Tierra se congelara? 🌍❄️ #Shorts
+```
+
+**Descripción** (1174/5000):
+```
+El mar quedaría bajo una costra de hielo hasta el ecuador. Y ya pasó: hace unos 700 millones de años la Tierra fue una bola de nieve.
+
+Lo que pasa de verdad:
+⚪ El hielo rebota entre 50 % y 90 % de la luz del Sol; el mar abierto, solo ~6 %: una Tierra blanca se queda fría por sí sola.
+🌋 La salida: los volcanes siguieron echando gas (CO₂) millones de años; sin lluvia que lo quitara, el aire se fue calentando hasta derretir el hielo.
+🕰️ Pasó en el periodo Criogénico, hace ~720–635 millones de años, mucho antes de los dinosaurios.
+📄 Pruébalo: una hoja negra al sol se calienta mucho más que una blanca.
+
+¿Sobrevivirías en una Tierra bola de nieve? 👇
+
+📺 Serie «El hielo» · parte 5:
+▫️ 1. ¿Y si se derritiera toda la Antártida? 🧊
+▫️ 2. ¿Y si el iceberg más grande del mundo llegara a tu ciudad? 🧊
+▫️ 3. ¿Y si nevara en todo México? ❄️
+▫️ 4. ¿Y si cayera granizo del tamaño de un balón? 🧊
+👉 5. ¿Y si toda la Tierra se congelara? 🌍❄️
+▫️ 6. ¿Y si volviera la Edad de Hielo? 🦣
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Tierra #Hielo #Curiosidades
+```
+
+**Etiquetas** (141/500):
+```
+qué pasaría si la tierra se congelara, tierra bola de nieve, snowball earth, glaciación, criogénico, volcanes, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: la Tierra se congeló casi entera y los volcanes la salvaron 🌋 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-toda-la-tierra-se-congelara.mp4`
+- Listas: «Serie: ¿Y si el hielo…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si se derritiera toda la Antártida? 🧊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 83 — `out/short85-edadhielo.mp4` (vertical)
+
+**Título** (42/100):
+```
+¿Y si volviera la Edad de Hielo? 🦣 #Shorts
+```
+
+**Descripción** (1162/5000):
+```
+Canadá quedaría bajo 3 km de hielo, el mar bajaría 120 m y volverían los mamuts al Valle de México. Y pasó hace 20,000 años.
+
+Lo que pasa de verdad:
+🧊 Hace ~20,000 años la capa Laurentida cubría Canadá con hasta ~3 km de hielo; Chicago y Nueva York quedaron debajo.
+🌊 Con tanta agua congelada, el mar estaba ~120 m más abajo: el estrecho de Bering era tierra y se podía caminar de Asia a América.
+🦣 A México no llegó la capa de hielo, pero en el Valle de México vivían mamuts.
+🦴 2019: en Tultepec (Estado de México) el INAH halló trampas excavadas por humanos con más de 800 huesos de al menos 14 mamuts.
+
+¿Te gustaría ver un mamut? 👇
+
+📺 Serie «El hielo» · parte 6:
+▫️ 1. ¿Y si se derritiera toda la Antártida? 🧊
+▫️ 2. ¿Y si el iceberg más grande del mundo llegara a tu ciudad? 🧊
+▫️ 3. ¿Y si nevara en todo México? ❄️
+▫️ 4. ¿Y si cayera granizo del tamaño de un balón? 🧊
+▫️ 5. ¿Y si toda la Tierra se congelara? 🌍❄️
+👉 6. ¿Y si volviera la Edad de Hielo? 🦣
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mamut #EdadDeHielo #Curiosidades
+```
+
+**Etiquetas** (127/500):
+```
+qué pasaría si volviera la edad de hielo, edad de hielo, mamuts, tultepec, beringia, glaciación, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en Tultepec hallaron trampas para mamuts hechas por humanos 🦣 ¿Las conocías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-volviera-la-edad-de-hielo.mp4`
+- Listas: «Serie: ¿Y si el hielo…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si toda la Tierra se congelara? 🌍❄️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 84 — `out/short86-botella.mp4` (vertical)
+
+**Título** (62/100):
+```
+¿Y si toda el agua del mundo cupiera en una botella? 💧 #Shorts
+```
+
+**Descripción** (1499/5000):
+```
+Si toda el agua del mundo cupiera en una botella de 1 litro, 965 mL serían mar y todos los ríos y lagos serían una sola gota.
+
+Lo que pasa de verdad:
+🌊 Agua total ~1,386 millones de km³; el 96.5 % es salada: 96.5 % de 1,000 mL = 965 mL.
+🥄 Agua dulce 2.5 % → 25 mL = 5 cucharaditas; casi toda está congelada (~69 %) o bajo tierra (~30 %).
+💧 Lagos de agua dulce (~91,000 km³) + ríos (~2,120 km³) = 93,120 km³ → 93,120 ÷ 1,386,000,000 ≈ 0.007 % → 0.067 mL ≈ una gota y un poquito (USGS).
+🧪 Pruébalo: saca una sola gota de una botella de un litro.
+
+¿Ya cuidas el agua en tu casa? 👇
+
+📺 Serie «El agua» · parte 13:
+▫️ 1. ¿Y si el mar fuera de agua dulce? 🌊
+▫️ 2. ¿Y si el hielo no flotara? 🧊
+▫️ 3. ¿Y si la lluvia fuera salada? 🌧️
+▫️ 4. ¿Y si el mar fuera 10 veces más salado? 🌊
+▫️ 5. ¿Y si todo el mar se congelara? 🧊
+▫️ 6. ¿Y si el agua hirviera a 50 grados? ♨️
+▫️ 7. ¿Y si el mar tuviera el doble de agua? 🌊
+▫️ 8. ¿Y si el mar estuviera caliente como una tina? 🌡️
+▫️ 9. ¿Y si se secara el mar Mediterráneo? 🏜️
+▫️ 10. ¿Y si el agua no se evaporara? 💧
+▫️ 11. ¿Y si desaparecieran las nubes? ☁️
+▫️ 12. ¿Y si el mar fuera transparente? 🌊
+👉 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Agua #Curiosidades
+```
+
+**Etiquetas** (153/500):
+```
+qué pasaría si toda el agua del mundo cupiera en una botella, agua del mundo, agua dulce, agua salada, ríos y lagos, usgs, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: todos los ríos y lagos del mundo serían una gota en una botella de un litro 💧 ¿Te lo imaginabas tan poco? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-toda-el-agua-del-mundo-cupiera-en-una-botella.mp4`
+- Listas: «Serie: ¿Y si el agua…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si cayera de golpe toda el agua del cielo? 🌧️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 85 — `out/short87-aguacielo.mp4` (vertical)
+
+**Título** (56/100):
+```
+¿Y si cayera de golpe toda el agua del cielo? 🌧️ #Shorts
+```
+
+**Descripción** (1536/5000):
+```
+Repartida en el planeta serían solo 2.5 cm. Pero sobre la Ciudad de México serían más de 8 km de agua, casi como el Everest.
+
+Lo que pasa de verdad:
+☁️ Agua en el aire ≈ 12,900 km³ (USGS). Superficie de la Tierra: 510 millones de km² → 12,900 ÷ 510,000,000 = 0.000025 km = 2.5 cm.
+🇲🇽 Sobre México (1.96 millones de km²): 12,900 ÷ 1,964,000 ≈ 0.0066 km ≈ 6.6 m, como un edificio de dos pisos.
+🏔️ Sobre la Ciudad de México (1,495 km²): 12,900 ÷ 1,495 ≈ 8.6 km; el Everest mide 8.85 km.
+🔁 El agua pasa unos 9 días en el aire: el cielo se vuelve a llenar cada ~9 días.
+
+¿En qué ciudad pondrías toda esa agua? 👇
+
+📺 Serie «El agua» · parte 14:
+▫️ 1. ¿Y si el mar fuera de agua dulce? 🌊
+▫️ 2. ¿Y si el hielo no flotara? 🧊
+▫️ 3. ¿Y si la lluvia fuera salada? 🌧️
+▫️ 4. ¿Y si el mar fuera 10 veces más salado? 🌊
+▫️ 5. ¿Y si todo el mar se congelara? 🧊
+▫️ 6. ¿Y si el agua hirviera a 50 grados? ♨️
+▫️ 7. ¿Y si el mar tuviera el doble de agua? 🌊
+▫️ 8. ¿Y si el mar estuviera caliente como una tina? 🌡️
+▫️ 9. ¿Y si se secara el mar Mediterráneo? 🏜️
+▫️ 10. ¿Y si el agua no se evaporara? 💧
+▫️ 11. ¿Y si desaparecieran las nubes? ☁️
+▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+👉 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+▫️ 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Lluvia #Agua #Curiosidades
+```
+
+**Etiquetas** (140/500):
+```
+qué pasaría si cayera toda el agua del cielo, agua en la atmósfera, lluvia, nubes, ciudad de méxico, everest, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: toda el agua del cielo repartida en la Tierra cabe en 2.5 cm 🌧️ ¿Te lo esperabas? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-cayera-de-golpe-toda-el-agua-del-cielo.mp4`
+- Listas: «Serie: ¿Y si el agua…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si toda el agua del mundo cupiera en una botella? 💧» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 86 — `out/short88-cdmxlago.mp4` (vertical)
+
+**Título** (59/100):
+```
+¿Y si la Ciudad de México volviera a ser un lago? 🛶 #Shorts
+```
+
+**Descripción** (1549/5000):
+```
+El agua taparía el aeropuerto, Iztapalapa y Tláhuac, donde antes estaba el lago. Y la ciudad se hunde hasta 30 cm al año.
+
+Lo que pasa de verdad:
+🗺️ Los lagos de Texcoco, Xochimilco y Chalco cubrían el oriente y el sur del valle: hoy, el aeropuerto, Iztapalapa, Tláhuac y Nezahualcóyotl.
+📉 Al sacar agua del subsuelo, la arcilla se encoge: en zonas del oriente el suelo baja ~30 cm al año (CENAPRED).
+🗽 Al Ángel de la Independencia (1910) le agregaron 14 escalones (de 9 a 23) porque el suelo de alrededor bajó.
+🌊 1629: la gran inundación; la ciudad estuvo bajo el agua unos 5 años.
+
+¿Tu colonia estaba dentro del lago? 👇
+
+📺 Serie «El agua» · parte 15:
+▫️ 1. ¿Y si el mar fuera de agua dulce? 🌊
+▫️ 2. ¿Y si el hielo no flotara? 🧊
+▫️ 3. ¿Y si la lluvia fuera salada? 🌧️
+▫️ 4. ¿Y si el mar fuera 10 veces más salado? 🌊
+▫️ 5. ¿Y si todo el mar se congelara? 🧊
+▫️ 6. ¿Y si el agua hirviera a 50 grados? ♨️
+▫️ 7. ¿Y si el mar tuviera el doble de agua? 🌊
+▫️ 8. ¿Y si el mar estuviera caliente como una tina? 🌡️
+▫️ 9. ¿Y si se secara el mar Mediterráneo? 🏜️
+▫️ 10. ¿Y si el agua no se evaporara? 💧
+▫️ 11. ¿Y si desaparecieran las nubes? ☁️
+▫️ 12. ¿Y si el mar fuera transparente? 🌊
+▫️ 13. ¿Y si toda el agua del mundo cupiera en una botella? 💧
+▫️ 14. ¿Y si cayera de golpe toda el agua del cielo? 🌧️
+👉 15. ¿Y si la Ciudad de México volviera a ser un lago? 🛶
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #CDMX #Agua #Curiosidades
+```
+
+**Etiquetas** (189/500):
+```
+qué pasaría si la ciudad de méxico volviera a ser lago, lago de texcoco, tenochtitlan, hundimiento cdmx, ángel de la independencia escalones, inundación 1629, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: al Ángel de la Independencia le agregaron 14 escalones porque la ciudad se hunde 📉 ¿Lo habías notado? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-la-ciudad-de-mexico-volviera-a-ser-un-lago.mp4`
+- Listas: «Serie: ¿Y si el agua…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si cayera de golpe toda el agua del cielo? 🌧️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 87 — `out/short89-marabre.mp4` (vertical)
+
+**Título** (41/100):
+```
+¿Y si el mar se abriera en dos? 🌊 #Shorts
+```
+
+**Descripción** (1401/5000):
+```
+Podrías ir a pie de Yucatán a Cuba: más de 200 km entre paredes de agua de casi 3 km de alto. Y en Corea el mar se abre de verdad.
+
+Lo que pasa de verdad:
+🚶 De Cabo Catoche (Yucatán) a Cabo San Antonio (Cuba) hay ~219 km. A 5 km/h: 219 ÷ 5 ≈ 44 horas.
+🧱 El canal de Yucatán llega a ~2,780 m de hondo: paredes de casi 3 km.
+💥 Si el agua cayera desde 2,780 m: velocidad = √(2 × 9.81 × 2,780) ≈ 233 m/s (la raíz sale de la fórmula de caída libre; 9.81 es lo que acelera la gravedad cada segundo). 233 × 3.6 ≈ 840 km/h; un avión de pasajeros va a ~900 km/h.
+🇰🇷 En Corea, entre las islas Jindo y Modo, la marea baja deja un camino de ~2.8 km unas pocas veces al año.
+
+¿Cruzarías caminando entre esas paredes de agua? 👇
+
+📺 Serie «El mar» · parte 7:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+👉 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
+```
+
+**Etiquetas** (140/500):
+```
+qué pasaría si el mar se abriera, mar se abre, yucatán cuba, canal de yucatán, jindo corea, camino en el mar, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en Corea el mar se abre de verdad y la gente cruza a pie 🇰🇷 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-se-abriera-en-dos.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el mar bajara 120 metros? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 88 — `out/short90-marmiel.mp4` (vertical)
+
+**Título** (37/100):
+```
+¿Y si el mar fuera de miel? 🍯 #Shorts
+```
+
+**Descripción** (1322/5000):
+```
+Flotarías con un tercio del cuerpo afuera, pero casi no podrías moverte. Y en 1919 una ola de melaza corrió por Boston a 56 km/h.
+
+Lo que pasa de verdad:
+🍯 La miel pesa ~1.4 kg por litro; tu cuerpo, ~1.0: quedas sumergido 1 ÷ 1.4 ≈ 71 %, o sea, ~29 % afuera (casi un tercio).
+🐌 La miel es miles de veces más espesa que el agua (unas 14,000 veces a temperatura ambiente).
+🐟 La miel casi no tiene agua (~17 %): le saca el agua al cuerpo de los peces y los deshidrata.
+🌊 15 de enero de 1919, Boston: se rompió un tanque de melaza y una ola de varios metros corrió por las calles a unos 56 km/h.
+
+¿Te meterías a nadar en un mar de miel? 👇
+
+📺 Serie «El mar» · parte 8:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+👉 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidades
+```
+
+**Etiquetas** (140/500):
+```
+qué pasaría si el mar fuera de miel, mar de miel, miel, inundación de melaza boston 1919, viscosidad, flotar, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en Boston hubo una inundación de melaza en 1919 🍯 ¿La conocías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-fuera-de-miel.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el mar fuera 10 veces más salado? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 89 — `out/short91-marbrilla.mp4` (vertical)
+
+**Título** (46/100):
+```
+¿Y si todo el mar brillara de noche? ✨ #Shorts
+```
+
+**Descripción** (1314/5000):
+```
+Cada ola sería una línea de luz azul y los océanos se verían encendidos desde el espacio. Y existe: en Holbox el mar brilla cuando lo tocas.
+
+Lo que pasa de verdad:
+🔬 La luz la hacen seres diminutos del plancton (dinoflagelados) que brillan cuando el agua se agita: olas, peces o tu mano.
+🏝️ En Holbox, Quintana Roo, se ve sobre todo en las noches de verano, lejos de las luces.
+🛰️ En 2019 un satélite (Suomi NPP) detectó al sur de Java un «mar lechoso» que brillaba en ~100,000 km²; Islandia mide ~103,000 km².
+🌑 Se ve mejor en noches sin Luna: la luz del plancton es muy tenue.
+
+¿Ya viste el mar brillar en Holbox? 👇
+
+📺 Serie «El mar» · parte 9:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+👉 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Holbox #Curiosidades
+```
+
+**Etiquetas** (136/500):
+```
+qué pasaría si el mar brillara de noche, bioluminiscencia, holbox, plancton, mar que brilla, mar lechoso, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en Holbox el mar se enciende de azul cuando lo tocas ✨ ¿Ya lo viste? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-todo-el-mar-brillara-de-noche.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el mar se abriera en dos? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 90 — `out/short92-everest.mp4` (vertical)
+
+**Título** (59/100):
+```
+¿Y si metiéramos el Everest en el fondo del mar? 🏔️ #Shorts
+```
+
+**Descripción** (1335/5000):
+```
+No se asomaría: le sobrarían más de 2 km de agua encima. Ahí abajo el agua aprieta mil veces más, como un coche sobre tu uña.
+
+Lo que pasa de verdad:
+🕳️ Fosa de las Marianas ≈ 10,935 m; Everest ≈ 8,849 m → 10,935 − 8,849 = 2,086 m de agua sobre la cima.
+🚗 La presión sube ~1 atmósfera cada 10 m (una atmósfera es la presión del aire en la playa): ~1,090 atmósferas ≈ 1,100 kg sobre cada cm², como un coche sobre una uña.
+🌑 La luz del Sol casi no pasa de ~200 m y no llega a 1,000 m.
+🛟 23 de enero de 1960: Jacques Piccard y Don Walsh bajaron en el batiscafo Trieste; tardaron 4 h 47 min.
+
+¿Bajarías al fondo de la fosa de las Marianas? 👇
+
+📺 Serie «El mar» · parte 10:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+👉 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Everest #Curiosidades
+```
+
+**Etiquetas** (155/500):
+```
+qué pasaría si metiéramos el everest en el mar, fosa de las marianas, everest, presión del mar, trieste 1960, fondo del mar, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: la cima del Everest quedaría a más de 2 km bajo el agua 🏔️ ¿Te lo imaginabas? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-metieramos-el-everest-en-el-fondo-del-mar.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el mar fuera transparente? 🌊» (súbelo antes si aún no está publicado)
