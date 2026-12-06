@@ -131,7 +131,7 @@ const SCENES = {
       ctx.restore();
       ctx.fillStyle = 'rgba(2,6,23,0.3)'; ctx.fillRect(-60, -60, W + 120, H + 120);
       for (let i = 0; i < 26; i++) { const r = kit.rng(i + 300), a = r() * TAU, d = 220 + r() * 260; glowDot(ctx, hx + Math.cos(a + t * 0.2) * d, hy + Math.sin(a + t * 0.2) * d * 0.7, 2 + r() * 3, CY, 0.7); }
-      counter(ctx, 'ENTRE ESTRELLAS', 'NADAR DE NOCHE', { color: '#a5f3fc' });
+      counter(ctx, 'ESTRELLAS', 'NADAR DE NOCHE ENTRE', { color: '#a5f3fc' });
     } else {
       // La Tierra de noche: los océanos encendidos.
       const u = local - c1, k = ease(clamp(u / 1.2)), lon0 = -40 + 8 * u;
