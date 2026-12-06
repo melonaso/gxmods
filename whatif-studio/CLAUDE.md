@@ -123,6 +123,9 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
     oído); en `script.json` va `"tempo": 1.0, "semitones": 0` y `tools/voice.py` ya no pasa la voz por rubberband
     (sonaba menos natural). Lovevoice (lovevoice.ai) no tiene API ni MCP pública; LuvVoice (luvvoice.com, otro
     servicio) sí, con plan Plus o superior y token.
+    **Ojo:** los mp3 de los Shorts 81–92 llegaron **sin** la velocidad ni el tono de la app (mismo ritmo que los
+    anteriores), así que esos `script.json` llevan `"tempo": 1.15, "semitones": 2`. Antes de construir, comparar la
+    duración del mp3 con la de voces anteriores: si llega sin ajustar, usar 1.15 / +2.
 - `build/` no se guarda en git: los capítulos de los videos largos se recuerdan en `brand/chapters.json` (lo actualiza
   `brand/build_copy.py` cuando el render está en la máquina). En una máquina nueva hay que correr `npm install`.
 - **27 nov 2026: «¿Y si el mar fuera 10 veces más salado?» (Serie El agua · 4) llevó 17 K vistas y 325 me gusta en

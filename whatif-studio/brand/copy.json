@@ -3646,6 +3646,512 @@
       ],
       "next": "short74-asteroidemar",
       "series": "mar"
+    },
+    {
+      "episode": "short80-antartida",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si se derritiera toda la Antártida? 🧊 #Shorts",
+      "hook": "Si se derritiera toda la Antártida, el mar subiría unos 58 metros: Mérida, Cancún, Veracruz y casi todo Tabasco quedarían bajo el agua.",
+      "math": [
+        "🌊 El hielo de la Antártida equivale a unos 58 m de mar (NASA). Un piso mide ~3 m: 58 ÷ 3 ≈ 19 pisos.",
+        "🏙️ Mérida, Cancún y Veracruz están a menos de ~10 m sobre el mar; la planicie de Tabasco, casi toda por debajo de 50 m.",
+        "🥤 El hielo que flota ya desplaza su propio peso en agua (principio de Arquímedes, la regla de por qué flotan las cosas): al derretirse no sube el nivel. El de la Antártida está sobre roca: ese sí lo sube.",
+        "⏱️ La Antártida pierde unos 135,000 millones de toneladas al año: 135,000,000,000 ÷ 31,536,000 s ≈ 4,300 toneladas cada segundo (NASA, satélites GRACE)."
+      ],
+      "question": "¿Tu ciudad quedaría bajo el agua? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Antartida",
+        "#Hielo",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si se derritiera la antártida",
+        "antártida",
+        "deshielo",
+        "nivel del mar",
+        "mérida",
+        "cancún",
+        "tabasco",
+        "cambio climático",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: la Antártida pierde unas 4,300 toneladas de hielo cada segundo 🧊 ¿Sabías que el hielo que flota no sube el mar al derretirse? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short85-edadhielo",
+      "series": "hielo"
+    },
+    {
+      "episode": "short81-iceberg",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si el iceberg más grande del mundo llegara a tu ciudad? 🧊 #Shorts",
+      "hook": "El iceberg B-15 medía casi 300 km de largo: más de 7 Ciudades de México juntas. Y lo que se veía era solo la punta.",
+      "math": [
+        "📏 B-15 (2000): ~295 × 37 km, unos 11,000 km². La Ciudad de México mide 1,495 km²: 11,000 ÷ 1,495 ≈ 7.4.",
+        "🧊 Grosor medio ~200 m; unos 30 m fuera del agua (≈ 10 pisos) y ~170 m abajo: 170 ÷ 30 ≈ 5.7 veces más.",
+        "💧 Tenía unos 2,200 km³ de agua dulce; México usa ~89 km³ al año: 2,200 ÷ 89 ≈ 25 años.",
+        "🥤 El hielo pesa un poco menos que el agua (unos 917 kg por m³ contra 1,025 del mar): por eso flota con casi 9 de cada 10 partes abajo."
+      ],
+      "question": "¿Qué harías con 25 años de agua para todo México? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Iceberg",
+        "#Hielo",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "iceberg más grande del mundo",
+        "b-15",
+        "iceberg",
+        "antártida",
+        "punta del iceberg",
+        "agua dulce",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: el B-15 se soltó de la Antártida en el año 2000 y tardó años en romperse 🧊 ¿Te imaginas verlo desde tu ventana? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short80-antartida",
+      "series": "hielo"
+    },
+    {
+      "episode": "short82-nievamexico",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si nevara en todo México? ❄️ #Shorts",
+      "hook": "Cancún amanecería blanco y el mar echaría vapor. Y ya pasó: en 1967 nevó en la Ciudad de México, con 8 cm en el Zócalo.",
+      "math": [
+        "🌫️ El Caribe frente a Cancún está a ~26 °C en invierno; con aire bajo cero, el agua tibia se evapora y el aire frío la vuelve niebla: el mar «humea».",
+        "🥭 Mango, café y aguacate se dañan con una sola helada; la mayoría de las casas en México no tienen calefacción.",
+        "❄️ 11 de enero de 1967: nevó en la Ciudad de México, unos 8 cm en Chapultepec y el Zócalo.",
+        "❄️ 13 de diciembre de 1997: nevó en la zona metropolitana de Guadalajara (hasta ~3.5 cm en Zapopan)."
+      ],
+      "question": "¿Has visto nevar alguna vez? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Nieve",
+        "#Mexico",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si nevara en todo méxico",
+        "nieve en méxico",
+        "nevada 1967",
+        "nieve en cancún",
+        "nieve guadalajara 1997",
+        "frío",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: en 1967 nevó en el Zócalo de la Ciudad de México ❄️ ¿Tus papás o abuelos se acuerdan? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short85-edadhielo",
+      "series": "hielo"
+    },
+    {
+      "episode": "short83-granizo",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si cayera granizo del tamaño de un balón? 🧊 #Shorts",
+      "hook": "Cada granizo pesaría casi un kilo y caería a más de 150 km/h. Y existe: en 2010 cayó uno de 20 cm en Estados Unidos.",
+      "math": [
+        "⚽ Récord de EE. UU. (Vivian, 2010): 20.3 cm y 0.88 kg (NOAA). Un balón de futbol mide ~22 cm.",
+        "💨 Un granizo así cae a unos 45 m/s: 45 × 3.6 ≈ 160 km/h (para pasar de metros por segundo a km/h se multiplica por 3.6).",
+        "🌨️ 30 de junio de 2019: en Guadalajara (Tlaquepaque) hubo calles con más de 1 m de granizo, en pleno verano.",
+        "🧅 El granizo crece en capas: sube y baja dentro de la nube; cada vuelta le pega una capa de hielo, transparente u opaca según el frío."
+      ],
+      "question": "¿Cuál es el granizo más grande que has visto? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Granizo",
+        "#Tormenta",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si cayera granizo gigante",
+        "granizo",
+        "granizada guadalajara 2019",
+        "récord de granizo",
+        "tormenta",
+        "clima",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: si cortas un granizo grande verás capas como de cebolla 🧅 ¿Lo has intentado? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short82-nievamexico",
+      "series": "hielo"
+    },
+    {
+      "episode": "short84-bolanieve",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si toda la Tierra se congelara? 🌍❄️ #Shorts",
+      "hook": "El mar quedaría bajo una costra de hielo hasta el ecuador. Y ya pasó: hace unos 700 millones de años la Tierra fue una bola de nieve.",
+      "math": [
+        "⚪ El hielo rebota entre 50 % y 90 % de la luz del Sol; el mar abierto, solo ~6 %: una Tierra blanca se queda fría por sí sola.",
+        "🌋 La salida: los volcanes siguieron echando gas (CO₂) millones de años; sin lluvia que lo quitara, el aire se fue calentando hasta derretir el hielo.",
+        "🕰️ Pasó en el periodo Criogénico, hace ~720–635 millones de años, mucho antes de los dinosaurios.",
+        "📄 Pruébalo: una hoja negra al sol se calienta mucho más que una blanca."
+      ],
+      "question": "¿Sobrevivirías en una Tierra bola de nieve? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Tierra",
+        "#Hielo",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si la tierra se congelara",
+        "tierra bola de nieve",
+        "snowball earth",
+        "glaciación",
+        "criogénico",
+        "volcanes",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: la Tierra se congeló casi entera y los volcanes la salvaron 🌋 ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short80-antartida",
+      "series": "hielo"
+    },
+    {
+      "episode": "short85-edadhielo",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si volviera la Edad de Hielo? 🦣 #Shorts",
+      "hook": "Canadá quedaría bajo 3 km de hielo, el mar bajaría 120 m y volverían los mamuts al Valle de México. Y pasó hace 20,000 años.",
+      "math": [
+        "🧊 Hace ~20,000 años la capa Laurentida cubría Canadá con hasta ~3 km de hielo; Chicago y Nueva York quedaron debajo.",
+        "🌊 Con tanta agua congelada, el mar estaba ~120 m más abajo: el estrecho de Bering era tierra y se podía caminar de Asia a América.",
+        "🦣 A México no llegó la capa de hielo, pero en el Valle de México vivían mamuts.",
+        "🦴 2019: en Tultepec (Estado de México) el INAH halló trampas excavadas por humanos con más de 800 huesos de al menos 14 mamuts."
+      ],
+      "question": "¿Te gustaría ver un mamut? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mamut",
+        "#EdadDeHielo",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si volviera la edad de hielo",
+        "edad de hielo",
+        "mamuts",
+        "tultepec",
+        "beringia",
+        "glaciación",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: en Tultepec hallaron trampas para mamuts hechas por humanos 🦣 ¿Las conocías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short84-bolanieve",
+      "series": "hielo"
+    },
+    {
+      "episode": "short86-botella",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si toda el agua del mundo cupiera en una botella? 💧 #Shorts",
+      "hook": "Si toda el agua del mundo cupiera en una botella de 1 litro, 965 mL serían mar y todos los ríos y lagos serían una sola gota.",
+      "math": [
+        "🌊 Agua total ~1,386 millones de km³; el 96.5 % es salada: 96.5 % de 1,000 mL = 965 mL.",
+        "🥄 Agua dulce 2.5 % → 25 mL = 5 cucharaditas; casi toda está congelada (~69 %) o bajo tierra (~30 %).",
+        "💧 Lagos de agua dulce (~91,000 km³) + ríos (~2,120 km³) = 93,120 km³ → 93,120 ÷ 1,386,000,000 ≈ 0.007 % → 0.067 mL ≈ una gota y un poquito (USGS).",
+        "🧪 Pruébalo: saca una sola gota de una botella de un litro."
+      ],
+      "question": "¿Ya cuidas el agua en tu casa? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Agua",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si toda el agua del mundo cupiera en una botella",
+        "agua del mundo",
+        "agua dulce",
+        "agua salada",
+        "ríos y lagos",
+        "usgs",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: todos los ríos y lagos del mundo serían una gota en una botella de un litro 💧 ¿Te lo imaginabas tan poco? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short87-aguacielo",
+      "series": "agua"
+    },
+    {
+      "episode": "short87-aguacielo",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si cayera de golpe toda el agua del cielo? 🌧️ #Shorts",
+      "hook": "Repartida en el planeta serían solo 2.5 cm. Pero sobre la Ciudad de México serían más de 8 km de agua, casi como el Everest.",
+      "math": [
+        "☁️ Agua en el aire ≈ 12,900 km³ (USGS). Superficie de la Tierra: 510 millones de km² → 12,900 ÷ 510,000,000 = 0.000025 km = 2.5 cm.",
+        "🇲🇽 Sobre México (1.96 millones de km²): 12,900 ÷ 1,964,000 ≈ 0.0066 km ≈ 6.6 m, como un edificio de dos pisos.",
+        "🏔️ Sobre la Ciudad de México (1,495 km²): 12,900 ÷ 1,495 ≈ 8.6 km; el Everest mide 8.85 km.",
+        "🔁 El agua pasa unos 9 días en el aire: el cielo se vuelve a llenar cada ~9 días."
+      ],
+      "question": "¿En qué ciudad pondrías toda esa agua? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Lluvia",
+        "#Agua",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si cayera toda el agua del cielo",
+        "agua en la atmósfera",
+        "lluvia",
+        "nubes",
+        "ciudad de méxico",
+        "everest",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: toda el agua del cielo repartida en la Tierra cabe en 2.5 cm 🌧️ ¿Te lo esperabas? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short86-botella",
+      "series": "agua"
+    },
+    {
+      "episode": "short88-cdmxlago",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si la Ciudad de México volviera a ser un lago? 🛶 #Shorts",
+      "hook": "El agua taparía el aeropuerto, Iztapalapa y Tláhuac, donde antes estaba el lago. Y la ciudad se hunde hasta 30 cm al año.",
+      "math": [
+        "🗺️ Los lagos de Texcoco, Xochimilco y Chalco cubrían el oriente y el sur del valle: hoy, el aeropuerto, Iztapalapa, Tláhuac y Nezahualcóyotl.",
+        "📉 Al sacar agua del subsuelo, la arcilla se encoge: en zonas del oriente el suelo baja ~30 cm al año (CENAPRED).",
+        "🗽 Al Ángel de la Independencia (1910) le agregaron 14 escalones (de 9 a 23) porque el suelo de alrededor bajó.",
+        "🌊 1629: la gran inundación; la ciudad estuvo bajo el agua unos 5 años."
+      ],
+      "question": "¿Tu colonia estaba dentro del lago? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#CDMX",
+        "#Agua",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si la ciudad de méxico volviera a ser lago",
+        "lago de texcoco",
+        "tenochtitlan",
+        "hundimiento cdmx",
+        "ángel de la independencia escalones",
+        "inundación 1629",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: al Ángel de la Independencia le agregaron 14 escalones porque la ciudad se hunde 📉 ¿Lo habías notado? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short87-aguacielo",
+      "series": "agua"
+    },
+    {
+      "episode": "short89-marabre",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si el mar se abriera en dos? 🌊 #Shorts",
+      "hook": "Podrías ir a pie de Yucatán a Cuba: más de 200 km entre paredes de agua de casi 3 km de alto. Y en Corea el mar se abre de verdad.",
+      "math": [
+        "🚶 De Cabo Catoche (Yucatán) a Cabo San Antonio (Cuba) hay ~219 km. A 5 km/h: 219 ÷ 5 ≈ 44 horas.",
+        "🧱 El canal de Yucatán llega a ~2,780 m de hondo: paredes de casi 3 km.",
+        "💥 Si el agua cayera desde 2,780 m: velocidad = √(2 × 9.81 × 2,780) ≈ 233 m/s (la raíz sale de la fórmula de caída libre; 9.81 es lo que acelera la gravedad cada segundo). 233 × 3.6 ≈ 840 km/h; un avión de pasajeros va a ~900 km/h.",
+        "🇰🇷 En Corea, entre las islas Jindo y Modo, la marea baja deja un camino de ~2.8 km unas pocas veces al año."
+      ],
+      "question": "¿Cruzarías caminando entre esas paredes de agua? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mar",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si el mar se abriera",
+        "mar se abre",
+        "yucatán cuba",
+        "canal de yucatán",
+        "jindo corea",
+        "camino en el mar",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: en Corea el mar se abre de verdad y la gente cruza a pie 🇰🇷 ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short75-marbaja",
+      "series": "mar"
+    },
+    {
+      "episode": "short90-marmiel",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si el mar fuera de miel? 🍯 #Shorts",
+      "hook": "Flotarías con un tercio del cuerpo afuera, pero casi no podrías moverte. Y en 1919 una ola de melaza corrió por Boston a 56 km/h.",
+      "math": [
+        "🍯 La miel pesa ~1.4 kg por litro; tu cuerpo, ~1.0: quedas sumergido 1 ÷ 1.4 ≈ 71 %, o sea, ~29 % afuera (casi un tercio).",
+        "🐌 La miel es miles de veces más espesa que el agua (unas 14,000 veces a temperatura ambiente).",
+        "🐟 La miel casi no tiene agua (~17 %): le saca el agua al cuerpo de los peces y los deshidrata.",
+        "🌊 15 de enero de 1919, Boston: se rompió un tanque de melaza y una ola de varios metros corrió por las calles a unos 56 km/h."
+      ],
+      "question": "¿Te meterías a nadar en un mar de miel? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mar",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si el mar fuera de miel",
+        "mar de miel",
+        "miel",
+        "inundación de melaza boston 1919",
+        "viscosidad",
+        "flotar",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: en Boston hubo una inundación de melaza en 1919 🍯 ¿La conocías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short55-marsalado",
+      "series": "mar"
+    },
+    {
+      "episode": "short91-marbrilla",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si todo el mar brillara de noche? ✨ #Shorts",
+      "hook": "Cada ola sería una línea de luz azul y los océanos se verían encendidos desde el espacio. Y existe: en Holbox el mar brilla cuando lo tocas.",
+      "math": [
+        "🔬 La luz la hacen seres diminutos del plancton (dinoflagelados) que brillan cuando el agua se agita: olas, peces o tu mano.",
+        "🏝️ En Holbox, Quintana Roo, se ve sobre todo en las noches de verano, lejos de las luces.",
+        "🛰️ En 2019 un satélite (Suomi NPP) detectó al sur de Java un «mar lechoso» que brillaba en ~100,000 km²; Islandia mide ~103,000 km².",
+        "🌑 Se ve mejor en noches sin Luna: la luz del plancton es muy tenue."
+      ],
+      "question": "¿Ya viste el mar brillar en Holbox? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mar",
+        "#Holbox",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si el mar brillara de noche",
+        "bioluminiscencia",
+        "holbox",
+        "plancton",
+        "mar que brilla",
+        "mar lechoso",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: en Holbox el mar se enciende de azul cuando lo tocas ✨ ¿Ya lo viste? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short89-marabre",
+      "series": "mar"
+    },
+    {
+      "episode": "short92-everest",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si metiéramos el Everest en el fondo del mar? 🏔️ #Shorts",
+      "hook": "No se asomaría: le sobrarían más de 2 km de agua encima. Ahí abajo el agua aprieta mil veces más, como un coche sobre tu uña.",
+      "math": [
+        "🕳️ Fosa de las Marianas ≈ 10,935 m; Everest ≈ 8,849 m → 10,935 − 8,849 = 2,086 m de agua sobre la cima.",
+        "🚗 La presión sube ~1 atmósfera cada 10 m (una atmósfera es la presión del aire en la playa): ~1,090 atmósferas ≈ 1,100 kg sobre cada cm², como un coche sobre una uña.",
+        "🌑 La luz del Sol casi no pasa de ~200 m y no llega a 1,000 m.",
+        "🛟 23 de enero de 1960: Jacques Piccard y Don Walsh bajaron en el batiscafo Trieste; tardaron 4 h 47 min."
+      ],
+      "question": "¿Bajarías al fondo de la fosa de las Marianas? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Mar",
+        "#Everest",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si metiéramos el everest en el mar",
+        "fosa de las marianas",
+        "everest",
+        "presión del mar",
+        "trieste 1960",
+        "fondo del mar",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: la cima del Everest quedaría a más de 2 km bajo el agua 🏔️ ¿Te lo imaginabas? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short66-martransparente",
+      "series": "mar"
     }
   ]
 }
