@@ -140,7 +140,7 @@ const SCENES = {
       iceBlock(ctx, [[20, 1600], [120, 1420], [300, 1380], [480, 1460], [520, 1700], [40, 1720]], { lines: 6, seed: 9 });
       ctx.restore();
     }
-    counter(ctx, local < c1 ? '5 CUCHARADITAS' : 'CASI TODA', local < c1 ? 'DE AGUA DULCE' : 'CONGELADA O BAJO TIERRA');
+    counter(ctx, local < c1 ? '25 mL' : 'CASI TODA', local < c1 ? 'DE AGUA DULCE: 5 CUCHARADITAS' : 'CONGELADA O BAJO TIERRA');
   },
 
   gota(ctx, o) {
@@ -186,7 +186,7 @@ const SCENES = {
       const dy = 700 + drop * drop * 260; if (drop > 0.2) gota(ctx, 640, dy, 20);
       ctx.beginPath(); ctx.ellipse(640, 990, 150, 26, 0, 0, TAU); ctx.fillStyle = '#f8fafc'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
       hq.toon(ctx, 840, 1890, 520, { ...HEROC, t, seed: 5, armL: [2.0, 1.4], armR: [0.4, 0.3], eyes: 'open', mouth: 'smile', look: [-1, -1] });
-      hq.tag(ctx, 300, 330, 'PRUÉBALO EN CASA', { size: 44, fill: '#fde047' });
+      hq.tag(ctx, 290, 1065, 'PRUÉBALO EN CASA', { size: 40, fill: '#fde047' });
       counter(ctx, 'SACA UNA GOTA', 'DE UNA BOTELLA DE 1 LITRO');
       void k;
     } else {
