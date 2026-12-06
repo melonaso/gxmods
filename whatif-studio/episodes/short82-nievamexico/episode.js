@@ -18,6 +18,7 @@ export function draw(ctx, C, { t, scene: s, local }) {
   return {};
 }
 const HEROC = { ...HERO, shirt: '#16a34a' };
+const fr = (x) => x - Math.floor(x);
 
 function snowGround(ctx, W, H, y, { tint = '#e2e8f0' } = {}) {
   ctx.beginPath(); ctx.moveTo(-60, H + 60); ctx.lineTo(-60, y); for (let x = -60; x <= W + 60; x += 30) ctx.lineTo(x, y + 10 * Math.sin(x * 0.02) + 6 * Math.sin(x * 0.07)); ctx.lineTo(W + 60, H + 60); ctx.closePath();
@@ -45,7 +46,7 @@ function snowman(ctx, x, y, s, t, { shades = false } = {}) {
 function seaSmoke(ctx, W, wy, t, a = 1) {
   ctx.save();
   for (let i = 0; i < 40; i++) {
-    const x0 = (i * 61.7) % (W + 80) - 40, u = ((t * 0.16 + i * 0.137) % 1), y = wy - u * 420, r = 60 + u * 110;
+    const x0 = (i * 61.7) % (W + 80) - 40, u = fr(t * 0.16 + i * 0.137), y = wy - u * 420, r = 60 + u * 110;
     const g = ctx.createRadialGradient(x0 + 30 * Math.sin(t + i), y, 0, x0 + 30 * Math.sin(t + i), y, r);
     g.addColorStop(0, `rgba(248,250,252,${Math.min(0.85, 0.6 * a * Math.sin(u * Math.PI))})`); g.addColorStop(1, 'rgba(248,250,252,0)');
     ctx.fillStyle = g; ctx.fillRect(x0 - r - 40, y - r, 2 * r + 80, 2 * r);
@@ -89,7 +90,7 @@ const SCENES = {
     // Protagonista en traje de baño, temblando con los brazos cruzados.
     const shiver = 4 * Math.sin(t * 40);
     hq.toon(ctx, 380 + shiver, 1880, 560, { ...HEROC, shirt: '#38bdf8', t, seed: 2, armL: [1.9, 1.6], armR: [1.9, 1.6], eyes: 'wide', mouth: 'o', brows: 1, look: [0.4, -0.6] });
-    ctx.fillStyle = 'rgba(255,255,255,0.7)'; for (let i = 0; i < 4; i++) { const u = (t * 1.4 + i / 4) % 1; ctx.beginPath(); ctx.arc(420 + u * 60, 1330 - u * 50, 10 + u * 22, 0, TAU); ctx.globalAlpha = 0.7 * (1 - u); ctx.fill(); } ctx.globalAlpha = 1;
+    ctx.fillStyle = 'rgba(255,255,255,0.7)'; for (let i = 0; i < 4; i++) { const u = fr(t * 1.4 + i / 4); ctx.beginPath(); ctx.arc(420 + u * 60, 1330 - u * 50, 10 + u * 22, 0, TAU); ctx.globalAlpha = 0.7 * (1 - u); ctx.fill(); } ctx.globalAlpha = 1;
     snowfall(ctx, W, H, t, { n: 140, wind: 60 });
     ctx.restore();
     if (local > c1 - 0.1) hq.bubble(ctx, 560, 640, 400, 96, 420, 1300, '¿EN LA PLAYA?', { size: 50 });
@@ -155,7 +156,7 @@ const SCENES = {
       ctx.save(); ctx.translate(470 + sh, 1120); ctx.scale(0.92, 0.92); ctx.translate(-540, -1880);
       hq.toon(ctx, 540, 1880, 520, { ...HEROC, t, seed: 5, armL: [1.9, 1.6], armR: [1.9, 1.6], eyes: 'wide', mouth: 'o', look: [0.6, -0.2] });
       ctx.beginPath(); ctx.moveTo(400, 1880); ctx.quadraticCurveTo(380, 1560, 470, 1470); ctx.quadraticCurveTo(540, 1430, 610, 1470); ctx.quadraticCurveTo(700, 1560, 680, 1880); ctx.closePath(); ctx.fillStyle = '#a855f7'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke(); ctx.strokeStyle = 'rgba(255,255,255,0.3)'; ctx.lineWidth = 8; for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(420 + i * 10, 1600 + i * 70); ctx.lineTo(660 - i * 10, 1600 + i * 70); ctx.stroke(); }
-      ctx.fillStyle = 'rgba(255,255,255,0.8)'; for (let i = 0; i < 5; i++) { const u = (t * 1.2 + i / 5) % 1; ctx.globalAlpha = 0.85 * (1 - u); ctx.beginPath(); ctx.arc(600 + u * 120, 1440 - u * 70, 12 + u * 30, 0, TAU); ctx.fill(); } ctx.globalAlpha = 1;
+      ctx.fillStyle = 'rgba(255,255,255,0.8)'; for (let i = 0; i < 5; i++) { const u = fr(t * 1.2 + i / 5); ctx.globalAlpha = 0.85 * (1 - u); ctx.beginPath(); ctx.arc(600 + u * 120, 1440 - u * 70, 12 + u * 30, 0, TAU); ctx.fill(); } ctx.globalAlpha = 1;
       ctx.restore();
       hq.tag(ctx, 810, 830, 'SIN CALEFACCIÓN', { size: 42, fill: '#fca5a5' });
       counter(ctx, `${Math.round(lerp(8, -2, k))} °C`, 'ADENTRO DE LA CASA', { color: '#bae6fd' });
@@ -177,7 +178,7 @@ const SCENES = {
     // Niños: guerra de bolas de nieve abajo de los subtítulos.
     kid(ctx, 170, 1860, 300, t, 1, '#ef4444', true); kid(ctx, 430, 1880, 280, t, 2, '#f59e0b', false); kid(ctx, 920, 1870, 300, t, 3, '#8b5cf6', true);
     snowman(ctx, 680, 1880, 1.1, t);
-    if (play > 0.5) { for (let i = 0; i < 3; i++) { const u = ((local - c1) * 1.2 + i / 3) % 1, x = lerp(200, 880, u), y = 1440 - Math.sin(u * Math.PI) * 220; snowball(ctx, i % 2 ? W - x : x, y, 18); } }
+    if (play > 0.5) { for (let i = 0; i < 3; i++) { const u = fr((local - c1) * 1.2 + i / 3), x = lerp(200, 880, u), y = 1440 - Math.sin(u * Math.PI) * 220; snowball(ctx, i % 2 ? W - x : x, y, 18); } }
     snowfall(ctx, W, H, t, { n: 110, wind: 30 });
     ctx.restore();
     kit.text(ctx, 'ZÓCALO', 330, 1000, { size: 40, fill: '#0f172a', stroke: '#ffffff' });
