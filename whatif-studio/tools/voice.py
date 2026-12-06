@@ -105,8 +105,11 @@ def match_sentences(scenes, groups):
 def process(clip, tempo, semis, out):
     """Acelera + sube el tono + ecualiza/comprime. Devuelve la duración real de salida."""
     pitch = 2 ** (semis / 12)
-    chain = ','.join([
-        f'rubberband=tempo={tempo}:pitch={pitch:.5f}:formant=preserved:pitchq=quality:transients=mixed',
+    # Con tempo 1 y 0 semitonos (velocidad y tono ya puestos en la app de voz) no se pasa por
+    # rubberband: la voz queda tal cual la generó la app, que suena más natural.
+    stretch = [] if abs(tempo - 1) < 1e-6 and semis == 0 else [
+        f'rubberband=tempo={tempo}:pitch={pitch:.5f}:formant=preserved:pitchq=quality:transients=mixed']
+    chain = ','.join(stretch + [
         'highpass=f=90',
         'equalizer=f=280:t=q:w=1.0:g=-2.5',    # menos «caja» en los medios graves
         'equalizer=f=3200:t=q:w=1.2:g=3.5',    # presencia: la voz se entiende sobre la música

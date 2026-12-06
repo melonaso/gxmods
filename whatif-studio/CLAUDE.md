@@ -119,6 +119,10 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
     cae toda el agua del cielo, la Ciudad de México vuelve a ser lago. «El mar» 7–10: el mar se abre en dos,
     mar de miel, el mar brilla de noche, el Everest en el fondo del mar. Publicar uno de «El hielo» + uno de
     «El agua»/«El mar» por día.
+  - **Voz desde el Short 80:** la velocidad y el tono se ponen en Lovevoice (Velocidad +15 %, Tono ≈ +12 %, al
+    oído); en `script.json` va `"tempo": 1.0, "semitones": 0` y `tools/voice.py` ya no pasa la voz por rubberband
+    (sonaba menos natural). Lovevoice (lovevoice.ai) no tiene API ni MCP pública; LuvVoice (luvvoice.com, otro
+    servicio) sí, con plan Plus o superior y token.
 - `build/` no se guarda en git: los capítulos de los videos largos se recuerdan en `brand/chapters.json` (lo actualiza
   `brand/build_copy.py` cuando el render está en la máquina). En una máquina nueva hay que correr `npm install`.
 - **27 nov 2026: «¿Y si el mar fuera 10 veces más salado?» (Serie El agua · 4) llevó 17 K vistas y 325 me gusta en

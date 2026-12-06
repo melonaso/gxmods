@@ -13,8 +13,8 @@
   "sfx": true,
   "voice": {
     "file": "voice.mp3",
-    "tempo": 1.15,
-    "semitones": 2,
+    "tempo": 1.0,
+    "semitones": 0,
     "pause": 0.12,
     "comma": 0.05,
     "gap": 0.22,
