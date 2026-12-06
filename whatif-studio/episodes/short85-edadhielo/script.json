@@ -1,0 +1,117 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.1,
+  "grade": {
+    "sat": 1.1,
+    "con": 1.06,
+    "bloom": 0.28
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "title": "¿Y si volviera la Edad de Hielo?",
+  "hookTitle": [
+    "¿Y SI VOLVIERA",
+    "LA EDAD DE HIELO?"
+  ],
+  "series": "SERIE EL HIELO · 6",
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *volviera la Edad de Hielo*?",
+        "¿Llegaría el hielo *a México*?"
+      ],
+      "say": [
+        "¿Qué pasaría si volviera la Edad de Hielo?",
+        "¿Llegaría el hielo a México?"
+      ],
+      "hold": 0.2,
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.8,
+          "type": "splash"
+        }
+      ]
+    },
+    {
+      "id": "canada",
+      "caps": [
+        "Canadá quedaría bajo una montaña de hielo de *casi tres kilómetros de alto*…",
+        "y Nueva York y Chicago, *enterradas*."
+      ],
+      "say": [
+        "Canadá quedaría bajo una montaña de hielo de casi tres kilómetros de alto…",
+        "y Nueva York y Chicago, enterradas."
+      ]
+    },
+    {
+      "id": "mar",
+      "caps": [
+        "El mar bajaría *ciento veinte metros*…",
+        "y podrías caminar *de Asia a América*."
+      ],
+      "say": [
+        "El mar bajaría ciento veinte metros…",
+        "y podrías caminar de Asia a América."
+      ]
+    },
+    {
+      "id": "mexico",
+      "caps": [
+        "A México no llegaría el hielo… pero haría *mucho más frío*,",
+        "y por el Valle de México volverían a caminar *mamuts*."
+      ],
+      "say": [
+        "A México no llegaría el hielo… pero haría mucho más frío,",
+        "y por el Valle de México volverían a caminar mamuts."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y ya pasó: *hace veinte mil años*.",
+        "En Tultepec, junto a la Ciudad de México, encontraron trampas con huesos de *catorce mamuts*."
+      ],
+      "say": [
+        "Y ya pasó: hace veinte mil años.",
+        "En Tultepec, junto a la Ciudad de México, encontraron trampas con huesos de catorce mamuts."
+      ],
+      "hold": 0.6,
+      "fx": [
+        {
+          "cue": 1,
+          "at": 1.2,
+          "type": "pop"
+        }
+      ]
+    }
+  ]
+}

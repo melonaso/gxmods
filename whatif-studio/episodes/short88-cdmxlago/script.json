@@ -1,0 +1,117 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.1,
+  "grade": {
+    "sat": 1.1,
+    "con": 1.06,
+    "bloom": 0.28
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "title": "¿Y si la Ciudad de México volviera a ser un lago?",
+  "hookTitle": [
+    "¿Y SI LA CIUDAD DE MÉXICO",
+    "VOLVIERA A SER UN LAGO?"
+  ],
+  "series": "SERIE EL AGUA · 15",
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si la Ciudad de México *volviera a ser un lago*?",
+        "¿*Hasta dónde* llegaría el agua?"
+      ],
+      "say": [
+        "¿Qué pasaría si la Ciudad de México volviera a ser un lago?",
+        "¿Hasta dónde llegaría el agua?"
+      ],
+      "hold": 0.2,
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.8,
+          "type": "splash"
+        }
+      ]
+    },
+    {
+      "id": "lago",
+      "caps": [
+        "Taparía *el aeropuerto, Iztapalapa y Tláhuac*… justo donde antes estaba el lago,",
+        "porque Tenochtitlan era *una isla* en medio del agua."
+      ],
+      "say": [
+        "Taparía el aeropuerto, Iztapalapa y Tláhuac… justo donde antes estaba el lago,",
+        "porque Tenochtitlan era una isla en medio del agua."
+      ]
+    },
+    {
+      "id": "hunde",
+      "caps": [
+        "Y la ciudad *se hunde* porque le sacan el agua de abajo:",
+        "en algunas zonas, *hasta treinta centímetros al año*."
+      ],
+      "say": [
+        "Y la ciudad se hunde porque le sacan el agua de abajo:",
+        "en algunas zonas, hasta treinta centímetros al año."
+      ]
+    },
+    {
+      "id": "angel",
+      "caps": [
+        "Al Ángel de la Independencia le han agregado *catorce escalones*…",
+        "porque *el suelo bajó* a su alrededor."
+      ],
+      "say": [
+        "Al Ángel de la Independencia le han agregado catorce escalones…",
+        "porque el suelo bajó a su alrededor."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y ya pasó: en 1629 la ciudad se inundó… y estuvo bajo el agua *cinco años*.",
+        "Pruébalo: exprime una esponja mojada: *se encoge*… así se hunde la ciudad."
+      ],
+      "say": [
+        "Y ya pasó: en 1629 la ciudad se inundó… y estuvo bajo el agua cinco años.",
+        "Pruébalo: exprime una esponja mojada: se encoge… así se hunde la ciudad."
+      ],
+      "hold": 0.6,
+      "fx": [
+        {
+          "cue": 1,
+          "at": 1.2,
+          "type": "pop"
+        }
+      ]
+    }
+  ]
+}

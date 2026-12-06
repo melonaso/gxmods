@@ -40,7 +40,10 @@
           "short63-mediterraneo",
           "short64-sinevaporar",
           "short65-sinnubes",
-          "short66-martransparente"
+          "short66-martransparente",
+          "short86-botella",
+          "short87-aguacielo",
+          "short88-cdmxlago"
         ]
       },
       "tierra": {
@@ -76,7 +79,24 @@
           "short76-lunacerca",
           "short77-pangea",
           "short78-marquieto",
-          "short79-olasgigantes"
+          "short79-olasgigantes",
+          "short89-marabre",
+          "short90-marmiel",
+          "short91-marbrilla",
+          "short92-everest"
+        ]
+      },
+      "hielo": {
+        "name": "Serie: ¿Y si el hielo…?",
+        "label": "El hielo",
+        "description": "¿Y si se derritiera la Antártida? ¿Y si nevara en todo México? ¿Y si toda la Tierra se congelara? Un solo cambio en el hielo… y todo el planeta cambia. Animaciones con datos reales.",
+        "episodes": [
+          "short80-antartida",
+          "short81-iceberg",
+          "short82-nievamexico",
+          "short83-granizo",
+          "short84-bolanieve",
+          "short85-edadhielo"
         ]
       }
     }

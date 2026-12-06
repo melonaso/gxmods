@@ -1,0 +1,117 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.1,
+  "grade": {
+    "sat": 1.1,
+    "con": 1.06,
+    "bloom": 0.28
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "title": "¿Y si toda la Tierra se congelara?",
+  "hookTitle": [
+    "¿Y SI TODA LA TIERRA",
+    "SE CONGELARA?"
+  ],
+  "series": "SERIE EL HIELO · 5",
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *toda la Tierra se congelara*?",
+        "¿Hasta *el ecuador*?"
+      ],
+      "say": [
+        "¿Qué pasaría si toda la Tierra se congelara?",
+        "¿Hasta el ecuador?"
+      ],
+      "hold": 0.2,
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.8,
+          "type": "splash"
+        }
+      ]
+    },
+    {
+      "id": "mar",
+      "caps": [
+        "Sí: el mar quedaría bajo *una costra de hielo*…",
+        "y Cancún parecería *la Antártida*."
+      ],
+      "say": [
+        "Sí: el mar quedaría bajo una costra de hielo…",
+        "y Cancún parecería la Antártida."
+      ]
+    },
+    {
+      "id": "trampa",
+      "caps": [
+        "Y lo peor: *ya no se podría descongelar*…",
+        "porque el hielo blanco *rebota casi toda la luz* del Sol."
+      ],
+      "say": [
+        "Y lo peor: ya no se podría descongelar…",
+        "porque el hielo blanco rebota casi toda la luz del Sol."
+      ]
+    },
+    {
+      "id": "prueba",
+      "caps": [
+        "Pruébalo: pon al sol *una hoja blanca y una negra*…",
+        "la blanca *casi no se calienta*."
+      ],
+      "say": [
+        "Pruébalo: pon al sol una hoja blanca y una negra…",
+        "la blanca casi no se calienta."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y ya pasó: hace unos setecientos millones de años, *la Tierra fue una bola de nieve*…",
+        "y *la salvaron los volcanes*: su gas fue calentando el aire durante millones de años."
+      ],
+      "say": [
+        "Y ya pasó: hace unos setecientos millones de años, la Tierra fue una bola de nieve…",
+        "y la salvaron los volcanes: su gas fue calentando el aire durante millones de años."
+      ],
+      "hold": 0.6,
+      "fx": [
+        {
+          "cue": 1,
+          "at": 1.2,
+          "type": "pop"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.1,
+  "grade": {
+    "sat": 1.1,
+    "con": 1.06,
+    "bloom": 0.28
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "title": "¿Y si nevara en todo México?",
+  "hookTitle": [
+    "¿Y SI NEVARA",
+    "EN TODO MÉXICO?"
+  ],
+  "series": "SERIE EL HIELO · 3",
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *nevara en todo México*?",
+        "¿Hasta *en la playa*?"
+      ],
+      "say": [
+        "¿Qué pasaría si nevara en todo México?",
+        "¿Hasta en la playa?"
+      ],
+      "hold": 0.2,
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.8,
+          "type": "splash"
+        }
+      ]
+    },
+    {
+      "id": "playa",
+      "caps": [
+        "Sí: *Cancún amanecería blanco*, con palmeras llenas de nieve…",
+        "y *el mar echando vapor*, porque estaría más caliente que el aire."
+      ],
+      "say": [
+        "Sí: Cancún amanecería blanco, con palmeras llenas de nieve…",
+        "y el mar echando vapor, porque estaría más caliente que el aire."
+      ]
+    },
+    {
+      "id": "campo",
+      "caps": [
+        "Los mangos, el café y los aguacates *se helarían en una sola noche*…",
+        "y la mayoría de las casas *no tienen calefacción*."
+      ],
+      "say": [
+        "Los mangos, el café y los aguacates se helarían en una sola noche…",
+        "y la mayoría de las casas no tienen calefacción."
+      ]
+    },
+    {
+      "id": "ciudad",
+      "caps": [
+        "En la Ciudad de México, la nieve cubriría *el Zócalo y el Ángel*…",
+        "y millones de niños verían nieve *por primera vez*."
+      ],
+      "say": [
+        "En la Ciudad de México, la nieve cubriría el Zócalo y el Ángel…",
+        "y millones de niños verían nieve por primera vez."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y ya pasó: *en 1967 nevó en la Ciudad de México*: ocho centímetros en el Zócalo.",
+        "Y en 1997, *en Guadalajara*."
+      ],
+      "say": [
+        "Y ya pasó: en 1967 nevó en la Ciudad de México: ocho centímetros en el Zócalo.",
+        "Y en 1997, en Guadalajara."
+      ],
+      "hold": 0.6,
+      "fx": [
+        {
+          "cue": 1,
+          "at": 1.2,
+          "type": "pop"
+        }
+      ]
+    }
+  ]
+}

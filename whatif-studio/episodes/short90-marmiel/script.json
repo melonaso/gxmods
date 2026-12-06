@@ -1,0 +1,117 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "tail": 0.4,
+  "punch": 0.08,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "music": {
+    "bpm": 104,
+    "drums": true
+  },
+  "scale": 1.3333334,
+  "hookZoom": 0.1,
+  "grade": {
+    "sat": 1.1,
+    "con": 1.06,
+    "bloom": 0.28
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "title": "¿Y si el mar fuera de miel?",
+  "hookTitle": [
+    "¿Y SI EL MAR",
+    "FUERA DE MIEL?"
+  ],
+  "series": "SERIE EL MAR · 8",
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Qué pasaría si *el mar fuera de miel*?",
+        "¿Podrías *nadar*?"
+      ],
+      "say": [
+        "¿Qué pasaría si el mar fuera de miel?",
+        "¿Podrías nadar?"
+      ],
+      "hold": 0.2,
+      "fx": [
+        {
+          "cue": 0,
+          "at": 0.8,
+          "type": "splash"
+        }
+      ]
+    },
+    {
+      "id": "nadar",
+      "caps": [
+        "Flotarías con *un tercio del cuerpo afuera*… pero casi no podrías moverte:",
+        "la miel es *catorce mil veces más espesa* que el agua."
+      ],
+      "say": [
+        "Flotarías con un tercio del cuerpo afuera… pero casi no podrías moverte:",
+        "la miel es catorce mil veces más espesa que el agua."
+      ]
+    },
+    {
+      "id": "olas",
+      "caps": [
+        "Las olas serían lentísimas, *como gelatina*…",
+        "y los barcos se quedarían *pegados*."
+      ],
+      "say": [
+        "Las olas serían lentísimas, como gelatina…",
+        "y los barcos se quedarían pegados."
+      ]
+    },
+    {
+      "id": "peces",
+      "caps": [
+        "Y *los peces morirían*:",
+        "la miel *les sacaría el agua* del cuerpo."
+      ],
+      "say": [
+        "Y los peces morirían:",
+        "la miel les sacaría el agua del cuerpo."
+      ]
+    },
+    {
+      "id": "final",
+      "caps": [
+        "Y pasó algo parecido: en 1919, en Boston, *una ola de melaza* corrió por las calles a cincuenta y seis kilómetros por hora.",
+        "Pruébalo: suelta una canica en *un vaso con agua y otra en uno con miel*."
+      ],
+      "say": [
+        "Y pasó algo parecido: en 1919, en Boston, una ola de melaza corrió por las calles a cincuenta y seis kilómetros por hora.",
+        "Pruébalo: suelta una canica en un vaso con agua y otra en uno con miel."
+      ],
+      "hold": 0.6,
+      "fx": [
+        {
+          "cue": 1,
+          "at": 1.2,
+          "type": "pop"
+        }
+      ]
+    }
+  ]
+}

@@ -111,6 +111,14 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
     (1), el mar baja 120 m (2), Luna a la mitad de distancia (3), continentes juntos (4), el mar quieto (5), olas ×10 (6).
     Piezas compartidas del mar (agua translúcida, flotador, ola gigante, Luna, globo con continentes movidos) en
     `engine2d/sea.js`. Publicarlos alternados con los de «El aire», no seis seguidos.
+  - **Tanda de calidad (6 dic 2026, Shorts 80–92):** el dueño dijo que el problema era la calidad (dibujo y
+    movimiento), aprobó la muestra del 80 (`engine2d/fx.js`: cielo en capas, cordilleras, hielo con volumen,
+    reflejos, cada escena con una acción principal) y pidió 12 más a ese nivel.
+    «El hielo» (nueva): Antártida (1), iceberg B-15 en tu ciudad (2), nieva en todo México (3), granizo de balón (4),
+    Tierra bola de nieve (5), vuelve la Edad de Hielo (6). «El agua» 13–15: el agua del mundo en una botella,
+    cae toda el agua del cielo, la Ciudad de México vuelve a ser lago. «El mar» 7–10: el mar se abre en dos,
+    mar de miel, el mar brilla de noche, el Everest en el fondo del mar. Publicar uno de «El hielo» + uno de
+    «El agua»/«El mar» por día.
 - `build/` no se guarda en git: los capítulos de los videos largos se recuerdan en `brand/chapters.json` (lo actualiza
   `brand/build_copy.py` cuando el render está en la máquina). En una máquina nueva hay que correr `npm install`.
 - **27 nov 2026: «¿Y si el mar fuera 10 veces más salado?» (Serie El agua · 4) llevó 17 K vistas y 325 me gusta en
