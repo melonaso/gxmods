@@ -170,7 +170,7 @@ const SCENES = {
       const k = ease(clamp(local / 1.2));
       skyGrad(ctx, W, -60, 1500, [[0, '#57534e'], [1, '#292524']]);
       ctx.fillStyle = hq.vgrad(ctx, 0, 1500, H, [[0, '#92400e'], [1, '#451a03']]); ctx.fillRect(-60, 1500, W + 120, H); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.beginPath(); ctx.moveTo(-60, 1500); ctx.lineTo(W + 60, 1500); ctx.stroke();
-      hq.glow(ctx, 540, 760, 620, 'rgba(253,230,138,0.25)', 1);
+      hq.glow(ctx, 540, 760, 620, 'rgba(253,230,138,A)', 0.25);
       ctx.save(); ctx.translate(540, 760); ctx.rotate(-0.02 + 0.008 * Math.sin(t)); ctx.translate(-540, -760);
       ctx.fillStyle = '#7c5a2a'; ctx.fillRect(90, 380, 900, 760); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.strokeRect(90, 380, 900, 760);
       ctx.save(); ctx.beginPath(); ctx.rect(120, 410, 840, 700); ctx.clip();

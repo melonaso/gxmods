@@ -110,7 +110,7 @@ const SCENES = {
     ctx.save(); hq.camera(ctx, 1.05 + 0.03 * clamp(local / 2.5), 540, 1100);
     skyGrad(ctx, W, -60, 900, [[0, '#38bdf8'], [1, '#fef3c7']]);
     cloudBands(ctx, W, t, 420, { a: 0.5, seed: 2 });
-    hq.glow(ctx, 840, 560, 220, 'rgba(253,224,71,0.8)', 0.7); ctx.beginPath(); ctx.arc(840, 560, 70, 0, TAU); ctx.fillStyle = '#fde047'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    hq.glow(ctx, 840, 560, 220, 'rgba(253,224,71,A)', 0.7); ctx.beginPath(); ctx.arc(840, 560, 70, 0, TAU); ctx.fillStyle = '#fde047'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
     honeySea(ctx, W, H, 880, t);
     honeyWave(ctx, 420 + 30 * Math.sin(t * 0.3), 1180, 430, t);
     splash(ctx, 640, 1080, clamp((local + 0.1) / 1.4), 300, { seed: 4, color: 'rgba(251,191,36,0.95)' });

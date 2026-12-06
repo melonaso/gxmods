@@ -32,7 +32,7 @@ function star(ctx, x, y, r, fill) {
 function canyon(ctx, W, H, t, { open = 1, vx = 540, vy = 700, fishN = 8, seed = 1, fall = 0 } = {}) {
   const yb = H + 80, sb = 540 * open, kt = 0.42 * open;
   skyGrad(ctx, W, -80, vy + 10, [[0, '#0284c7'], [0.7, '#7dd3fc'], [1, '#f0f9ff']]);
-  hq.glow(ctx, vx, vy, 240, 'rgba(255,255,255,0.9)', 0.6);
+  hq.glow(ctx, vx, vy, 260, 'rgba(255,255,255,A)', 0.85);
   // Fondo del mar, ya seco.
   ctx.save(); ctx.beginPath(); ctx.moveTo(vx, vy); ctx.lineTo(vx + sb, yb); ctx.lineTo(vx - sb, yb); ctx.closePath();
   ctx.fillStyle = hq.vgrad(ctx, 0, vy, H, [[0, '#fef3c7'], [0.4, '#e9c46a'], [1, '#b7793a']]); ctx.fill(); ctx.clip();
@@ -157,7 +157,7 @@ const SCENES = {
       skyGrad(ctx, W, -60, 440, [[0, mixc('#0284c7', '#020617', night)], [1, mixc('#bae6fd', '#1e1b4b', night)]]);
       const a = Math.PI * fr(hk * 1.5 * 2) , isSun = Math.floor(hk * 3) % 2 === 0;
       const bx = 540 - 440 * Math.cos(a), by = 420 - 200 * Math.sin(a);
-      if (isSun) { hq.glow(ctx, bx, by, 120, 'rgba(253,224,71,0.8)', 0.7); ctx.beginPath(); ctx.arc(bx, by, 46, 0, TAU); ctx.fillStyle = '#fde047'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke(); }
+      if (isSun) { hq.glow(ctx, bx, by, 130, 'rgba(253,224,71,A)', 0.7); ctx.beginPath(); ctx.arc(bx, by, 46, 0, TAU); ctx.fillStyle = '#fde047'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke(); }
       else { ctx.beginPath(); ctx.arc(bx, by, 40, 0, TAU); ctx.fillStyle = '#f1f5f9'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke(); }
       // Pared de agua de fondo (de frente).
       ctx.save(); ctx.beginPath(); ctx.rect(-60, 400, W + 120, 1380); ctx.fillStyle = hq.vgrad(ctx, 0, 400, 1780, [[0, '#38bdf8'], [0.5, '#0369a1'], [1, '#0c4a6e']]); ctx.fill(); ctx.clip();
