@@ -160,7 +160,7 @@ const SCENES = {
       for (let i = 0; i < 9; i++) { const r = kit.rng(i + 50), x = lx - 260 + r() * 520 + 20 * Math.sin(t + i), y = ly - 260 + r() * 520 + 20 * Math.cos(t * 0.8 + i); cell(ctx, x, y, 40 + r() * 26, t, 0.5 + 0.5 * Math.sin(t * 3 + i * 1.3), r() * 6); }
       ctx.restore();
       ctx.beginPath(); ctx.arc(lx, ly, LR, 0, TAU); ctx.lineWidth = 22; ctx.strokeStyle = '#cbd5e1'; ctx.stroke(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
-      ctx.save(); ctx.beginPath(); ctx.arc(lx, ly, LR - 14, 0, TAU); ctx.clip(); ctx.fillStyle = 'rgba(255,255,255,0.08)'; ctx.beginPath(); ctx.ellipse(lx - 120, ly - 160, 140, 60, -0.6, 0, TAU); ctx.fill(); ctx.restore();
+      ctx.save(); ctx.beginPath(); ctx.arc(lx, ly, Math.max(0.1, LR - 14), 0, TAU); ctx.clip(); ctx.fillStyle = 'rgba(255,255,255,0.08)'; ctx.beginPath(); ctx.ellipse(lx - 120, ly - 160, 140, 60, -0.6, 0, TAU); ctx.fill(); ctx.restore();
       counter(ctx, 'PLANCTON', 'SERES DIMINUTOS', { color: '#a5f3fc' });
     } else {
       // Él revuelve el agua con un palo: la luz sigue el movimiento.
