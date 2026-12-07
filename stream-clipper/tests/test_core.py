@@ -376,3 +376,51 @@ def test_narrator_voice_names():
     with pytest.raises(ValueError):
         voice.model_path("davefx", Path("/nonexistent"))
     assert "asetrate=22050*0.94" in voice.narrator_filter()
+
+
+# ---- dead space (jump cuts) ----
+
+def test_dead_space_keep_and_condense():
+    from clipper import timeline
+    from clipper.highlights import Cut, Line, MusicCue, Span
+    cfg = Config(cut_silence=False)
+    c = clip(100, 130).model_copy(update={
+        "remove": [Span(start=105, end=110), Span(start=120, end=124)],
+        "effects": [highlights.Effect(at=125, sfx="boom")],
+        "voiceover": [Line(at=100, text="hola"), Line(at=107, text="x")],
+        "music": [MusicCue(at=100, mood="tension"), MusicCue(at=125, mood="hype")],
+        "cuts": [Cut(at=106, dur=1, type="zoom"), Cut(at=118, dur=4, type="push")]})
+    keep = timeline.keep_spans(c, cfg)
+    assert keep == [(0.0, 5.0), (10.0, 20.0), (24.0, 30.0)]
+    out = timeline.condense(c, keep)
+    assert out.end == 121 and out.effects[0].at == 116  # 125 - 5 - 4
+    assert out.voiceover[1].at == 105  # inside a cut part: moves to where the next piece starts
+    assert [x.type for x in out.cuts] == ["push"] and out.cuts[0].dur == 2  # zoom fell in a cut
+    assert timeline.out_pieces(keep) == [(0.0, 5.0), (5.0, 15.0), (15.0, 21.0)]
+    words = [{"start": 1.0, "end": 1.5, "word": "a"}, {"start": 7.0, "end": 7.5, "word": "gone"},
+             {"start": 12.0, "end": 12.4, "word": "b"}]
+    assert [(w["word"], w["start"]) for w in timeline.remap_words(words, keep)] == [("a", 1.0), ("b", 7.0)]
+    cfg.cut_dead_space = False
+    assert timeline.keep_spans(c, cfg) is None
+
+
+def test_quiet_spans_and_protection():
+    from clipper import timeline
+    levels = np.array([-10.0] * 20 + [-50.0] * 30 + [-10.0] * 20)  # 2 s talk, 3 s quiet, 2 s talk
+    assert timeline.quiet_spans(levels, 1.2) == [(2.2, 4.8)]
+    assert timeline.quiet_spans(levels, 4.0) == []
+    c = clip(0, 7).model_copy(update={"effects": [highlights.Effect(at=3.5, sfx="boom")]})
+    assert timeline._subtract([(2.2, 4.8)], timeline.protected(c)) == [(2.2, 2.7), (4.3, 4.8)]
+
+
+def test_short_args_with_jump_cuts(tmp_path):
+    keep = [(0.0, 5.0), (10.0, 20.0)]
+    args = short_args(Path("in.mp4"), clip(100, 130), Path("o.mp4"), Config(),
+                      {"width": 1920, "height": 1080, "has_audio": True}, None, keep=keep)
+    graph = args[args.index("-filter_complex") + 1]
+    assert args[args.index("-t") + 1] == "30.00" and args[-args[::-1].index("-t")] == "15.00"
+    assert "select='between(t,0.0,5.0)+between(t,10.0,20.0)',setpts=N/30/TB" in graph
+    assert "concat=n=2:v=0:a=1[gcut]" in graph and "[gcut]aformat" in graph
+    from clipper import camera
+    assert camera.jump_cuts([(0, 5), (5, 15), (15, 20)]) == [(5, 15, "jump")]
+    assert "min(1+" in camera.move_filter([(5, 15, "jump")], 1.2)

@@ -35,6 +35,11 @@ class Cut(BaseModel):
     type: str = Field(default="zoom", description="zoom | push | shake | react")
 
 
+class Span(BaseModel):
+    start: float = Field(description="Seconds from the beginning of the VOD")
+    end: float = Field(description="Seconds from the beginning of the VOD")
+
+
 class Clip(BaseModel):
     start: float = Field(description="Clip start, seconds from the beginning of the VOD")
     end: float = Field(description="Clip end, seconds from the beginning of the VOD")
@@ -52,6 +57,8 @@ class Clip(BaseModel):
                                   description="Background music moods for shorts, changing with the story")
     cuts: list[Cut] = Field(default_factory=list,
                             description="Camera moves for shorts: zoom-ins, push-ins, shakes, facecam reactions")
+    remove: list[Span] = Field(default_factory=list,
+                               description="Dead parts inside a short to jump-cut out")
 
 
 class Selection(BaseModel):
@@ -97,6 +104,11 @@ important action or line; "push" = slow move toward the action (2-5 s) during bu
 "shake" = 0.3-0.5 s on an impact or explosion; "react" = cut to the streamer's facecam or avatar \
 (1-2 s) right after a big moment to show the reaction, only when the prompt says a facecam is \
 available. Do not stack two cuts at the same moment except a shake inside a zoom.
+
+Dead space (remove): list the boring parts inside each short to jump-cut out: walking, running \
+or swimming with nothing happening, menus, waiting, long silences, filler talk. Keep what the \
+story needs (the setup, every line that matters, the payoff and the reaction) and never cut \
+the narrator's lines, effects or camera moves. Each span at least 1 s; usually 15-40% of the clip.
 
 Rules for the compilation: pick a larger set of good moments (shorts may be reused), \
 in chronological order, each 20-120 s, totaling close to the target length.
@@ -240,13 +252,14 @@ REPLY_FORMAT = """Reply with ONLY one JSON object, no other text, in exactly thi
      "voiceover": [{"at": 754.2, "text": "Nadie esperaba lo que hizo después"}],
      "music": [{"at": 754.2, "mood": "tension"}, {"at": 771.3, "mood": "hype"}],
      "cuts": [{"at": 765.0, "dur": 4.0, "type": "push"}, {"at": 771.4, "dur": 1.2, "type": "zoom"},
-              {"at": 771.5, "dur": 0.4, "type": "shake"}, {"at": 773.0, "dur": 1.5, "type": "react"}]}
+              {"at": 771.5, "dur": 0.4, "type": "shake"}, {"at": 773.0, "dur": 1.5, "type": "react"}],
+     "remove": [{"start": 758.0, "end": 763.5}]}
   ],
   "compilation": [ same fields as shorts, in chronological order ],
   "compilation_title": "..."
 }
 start/end and every "at" are seconds from the beginning of the video (numbers, not "mm:ss").
-voiceover, music and cuts are only needed for shorts."""
+voiceover, music, cuts and remove are only needed for shorts."""
 
 
 def chat_prompt(segments: list[dict], windows: list[tuple[int, float]], cfg: Config,
@@ -277,12 +290,13 @@ def parse_reply(text: str) -> Selection:
         clip.setdefault("hashtags", [])
         clip.setdefault("score", 5)
         clip.setdefault("reason", "")
-        for key in ("effects", "voiceover", "music", "cuts"):
+        for key in ("effects", "voiceover", "music", "cuts", "remove"):
             if not isinstance(clip.get(key), list):
                 clip[key] = []
             for item in clip[key]:
-                if isinstance(item, dict) and isinstance(item.get("at"), str):
-                    item["at"] = _secs(item["at"])
+                for k in ("at", "start", "end"):
+                    if isinstance(item, dict) and isinstance(item.get(k), str):
+                        item[k] = _secs(item[k])
     try:
         return Selection.model_validate(data)
     except Exception as exc:
@@ -292,7 +306,7 @@ def parse_reply(text: str) -> Selection:
 # ---- review files: the user may edit these before rendering ----
 
 FIELDS = ["kind", "start", "end", "title", "hook", "description", "hashtags", "score", "reason",
-          "effects", "voiceover", "music", "cuts"]
+          "effects", "voiceover", "music", "cuts", "remove"]
 
 
 def effects_to_text(effects: list[Effect]) -> str:
@@ -352,6 +366,20 @@ def cuts_from_text(text: str) -> list[Cut]:
     return out
 
 
+def remove_to_text(spans: list[Span]) -> str:
+    """'758-763.5; 780-782' (start-end)."""
+    return "; ".join(f"{round(r.start, 2)}-{round(r.end, 2)}" for r in spans)
+
+
+def remove_from_text(text: str) -> list[Span]:
+    out = []
+    for item in (text or "").split(";"):
+        if item.strip():
+            a, _, b = item.strip().partition("-")
+            out.append(Span(start=_secs(a), end=_secs(b)))
+    return out
+
+
 def save(sel: Selection, json_path: Path, csv_path: Path) -> None:
     json_path.write_text(sel.model_dump_json(indent=2), encoding="utf-8")
     with csv_path.open("w", newline="", encoding="utf-8-sig") as f:  # utf-8-sig opens cleanly in Excel
@@ -365,6 +393,7 @@ def save(sel: Selection, json_path: Path, csv_path: Path) -> None:
                 row["voiceover"] = voiceover_to_text(c.voiceover)
                 row["music"] = music_to_text(c.music)
                 row["cuts"] = cuts_to_text(c.cuts)
+                row["remove"] = remove_to_text(c.remove)
                 row["kind"] = kind
                 w.writerow({k: row[k] for k in FIELDS})
 
@@ -382,7 +411,8 @@ def load_csv(csv_path: Path, compilation_title: str = "Stream highlights") -> Se
                         effects=effects_from_text(row.get("effects", "")),
                         voiceover=voiceover_from_text(row.get("voiceover", "")),
                         music=music_from_text(row.get("music", "")),
-                        cuts=cuts_from_text(row.get("cuts", "")))
+                        cuts=cuts_from_text(row.get("cuts", "")),
+                        remove=remove_from_text(row.get("remove", "")))
             (comp if row["kind"].strip().lower().startswith("comp") else shorts).append(clip)
     return Selection(shorts=shorts, compilation=comp, compilation_title=compilation_title)
 

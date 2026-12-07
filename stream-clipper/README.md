@@ -103,9 +103,14 @@ On by default (turn each off in `config.yaml`):
   a shake on impacts, and cuts to the streamer's facecam or avatar to show the reaction (needs
   the `facecam` box in `config.yaml`).
 
+- **No dead space** (`cut_dead_space: true`, `cut_silence: true`): jump cuts remove the
+  boring parts inside each short (walking, swimming, menus, waiting) that Claude marks, plus long
+  quiet pauses. Effects, narrator lines and camera moves are never cut, and everything is
+  re-timed to the shorter video.
+
 In `highlights.csv` you can change them by hand: `voiceover` (`time/text`), `music`
-(`time/mood`) and `cuts` (`time/seconds/type`, type = zoom, push, shake or react), several
-separated by `;`.
+(`time/mood`), `cuts` (`time/seconds/type`, type = zoom, push, shake or react) and `remove`
+(`start-end`, the parts to cut out), several separated by `;`.
 
 ## Tips
 

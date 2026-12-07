@@ -44,6 +44,11 @@ camera: true                # zoom-ins, push-ins, shakes and cuts to the facecam
 zoom_max: 1.3               # strongest zoom (1.3 = 30% closer)
 auto_cuts: true             # if Claude wrote no camera cuts, zoom in on each effect
 hook_top: 180               # how far from the top the hook / narrator text sits
+# --- dead space ---
+cut_dead_space: true        # jump-cut the boring parts Claude marks (walking, swimming, menus, waiting)
+cut_silence: true           # also cut long quiet pauses automatically (never on effects or narrator lines)
+silence_seconds: 1.2        # shortest quiet pause that gets cut
+jump_zoom: true             # slightly closer on every other piece, so the jump cuts feel intentional
 captions:
   font: Arial Black
   size: 78

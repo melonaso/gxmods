@@ -73,6 +73,10 @@ class Config:
     camera: bool = True                   # zoom-ins, push-ins, shakes and cuts to the facecam
     zoom_max: float = 1.3                 # strongest zoom-in (1.3 = 30% closer)
     auto_cuts: bool = True                # no cuts from Claude: zoom in on each effect automatically
+    cut_dead_space: bool = True           # jump-cut the dead parts Claude marks (walking, waiting, menus)
+    cut_silence: bool = False             # also cut long quiet pauses automatically
+    silence_seconds: float = 1.2          # shortest quiet pause that gets cut
+    jump_zoom: bool = True                # slight zoom on every other piece so jump cuts feel intentional
     loudnorm: bool = True
     video_crf: int = 20
     preset: str = "medium"
@@ -115,7 +119,7 @@ def apply_donut(cfg: Config, data: dict) -> None:
     """Dr. Donut-style clips: facecam/game split 50/50, glowing captions at the seam,
     punchier colours. Only fills in settings the user did not set themselves."""
     has_boxes = cfg.facecam.w and cfg.gameplay.w
-    top = {"split_ratio": 0.5, "color_boost": True, "music": "music"}
+    top = {"split_ratio": 0.5, "color_boost": True, "music": "music", "cut_silence": True}
     if has_boxes:
         top["short_layout"] = "split"
     for key, value in top.items():

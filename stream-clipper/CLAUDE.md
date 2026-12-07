@@ -18,7 +18,8 @@ When the user asks to clip a VOD (a link or a video file):
    Add 1-3 `effects` per short on the punchline, using only the sound/sticker names the prompt lists.
    For every short also write `voiceover` (opening hook line spoken by the narrator, optional
    second line before the climax), `music` (mood cues that change on the turning point) and
-   `cuts` (3-6 zooms/push-ins/shakes; `react` only if the prompt says a facecam is available).
+   `cuts` (3-6 zooms/push-ins/shakes; `react` only if the prompt says a facecam is available)
+   and `remove` (dead parts to jump-cut out: walking, swimming, menus, waiting).
 4. Run: `.venv\Scripts\python -m clipper import "output\<vod>" -c config.yaml`
 5. Show the user the picked clips (times, titles) and ask if they want to drop or change any.
    Apply changes by editing `output\<vod>\highlights.csv` (times can be `12:34`).

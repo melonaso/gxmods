@@ -39,9 +39,12 @@ def _zoom_expr(cuts, zmax: float) -> str:
         elif kind == "push":  # ease in and out toward the subject, then cut back
             p = f"clip(({T}-{a})/{b - a:.3f},0,1)"
             terms.append(f"{(zmax - 1) * 0.75:.3f}*between({T},{a},{b})*{p}*{p}*(3-2*{p})")
+        elif kind == "jump":  # every other piece after a jump cut, slightly closer
+            terms.append(f"{(zmax - 1) * 0.45:.3f}*between({T},{a},{b})")
         elif kind == "shake":  # a little zoom so the shake never shows the frame's edge
             terms.append(f"0.06*between({T},{a},{b})")
-    return "1" + "".join(f"+{t}" for t in terms)
+    # stacked moves never go further than the strongest zoom (plus room for a shake)
+    return f"min(1{''.join(f'+{t}' for t in terms)},{zmax + 0.06:.3f})"
 
 
 def _shake_expr(cuts, axis: str) -> str:
@@ -54,7 +57,7 @@ def _shake_expr(cuts, axis: str) -> str:
 
 def move_filter(cuts, zmax: float = 1.3) -> str:
     """perspective filter for zooms/pushes/shakes, or '' when there are none."""
-    moves = [c for c in cuts if c[2] in ("zoom", "push", "shake")]
+    moves = [c for c in cuts if c[2] in ("zoom", "push", "shake", "jump")]
     if not moves:
         return ""
     z = f"({_zoom_expr(moves, zmax)})"
@@ -64,6 +67,11 @@ def move_filter(cuts, zmax: float = 1.3) -> str:
     t, b = f"{cy}-H/(2*{z})", f"{cy}+H/(2*{z})"
     return (f"perspective=x0='{l}':y0='{t}':x1='{r}':y1='{t}':x2='{l}':y2='{b}':"
             f"x3='{r}':y3='{b}':interpolation=linear:eval=frame")
+
+
+def jump_cuts(pieces) -> list[tuple[float, float, str]]:
+    """Gentle zoom on every other piece of a jump-cut clip (output times)."""
+    return [(a, b, "jump") for i, (a, b) in enumerate(pieces) if i % 2 == 1]
 
 
 def react_windows(cuts) -> list[tuple[float, float]]:

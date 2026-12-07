@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-from . import camera, ffmpeg
+from . import camera, ffmpeg, timeline
 from . import music as moods
 from .captions import build_ass
 from .config import Config
@@ -224,15 +224,23 @@ def audio_graph(cfg: Config, voice: bool, music: Path | None, dur: float,
 def short_args(src: Path, clip: Clip, out: Path, cfg: Config, info: dict,
                ass_name: str | None, music: Path | None = None, voice: bool | None = None,
                fx: dict | None = None, music_parts: list | None = None,
-               narration: list | None = None, cuts: list | None = None) -> list[str]:
+               narration: list | None = None, cuts: list | None = None,
+               keep: list[tuple[float, float]] | None = None) -> list[str]:
+    """ffmpeg arguments for one short. keep: clip-relative pieces to keep (jump cuts);
+    every other timing (fx, music, narration, cuts) is already on the shortened timeline."""
     voice = info["has_audio"] if voice is None else voice
     fx = fx or {}
-    dur = clip.end - clip.start
+    span = clip.end - clip.start            # what is read from the source
+    dur = sum(b - a for a, b in keep) if keep else span   # how long the short is
     vf = vertical_filter(cfg, info["width"], info["height"], cuts)[: -len("[v]")]
+    if keep:
+        vf = vf.replace("[0:v]fps=30,", f"[0:v]fps=30,{timeline.video_select(keep)},", 1)
     if cfg.color_boost:
         vf += ",eq=saturation=1.25:contrast=1.06:brightness=0.02"
     extra, ag = audio_graph(cfg, voice, music, dur, sfx=fx.get("sfx"),
                             music_parts=music_parts, narration=narration)
+    if keep and voice:
+        ag = timeline.audio_pieces(keep) + ";" + ag.replace("[0:a]", "[gcut]", 1)
     n_inputs = 1 + extra.count("-i")
     stickers = fx.get("stickers", [])
     if stickers:
@@ -250,7 +258,7 @@ def short_args(src: Path, clip: Clip, out: Path, cfg: Config, info: dict,
         vf += f";{cur}" + (f"ass={ass_name}" if ass_name else "null") + "[v]"
     else:
         vf += (f",ass={ass_name}" if ass_name else "") + "[v]"
-    args = ["-ss", f"{clip.start:.2f}", "-t", f"{dur:.2f}", "-i", str(src.resolve()), *extra,
+    args = ["-ss", f"{clip.start:.2f}", "-t", f"{span:.2f}", "-i", str(src.resolve()), *extra,
             "-filter_complex", f"{vf};{ag}", "-map", "[v]", "-map", "[a]",
             "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-t", f"{dur:.2f}",
             "-c:v", "libx264", "-preset", cfg.preset, "-crf", str(cfg.video_crf),
@@ -273,16 +281,25 @@ def render_shorts(src: Path, sel: Selection, segments: list[dict], out_dir: Path
     tracks = [] if lib else music_files(cfg)
     out_dir.mkdir(parents=True, exist_ok=True)
     results = []
-    for i, clip in enumerate(sel.shorts, 1):
-        name = safe_name(i, clip.title)
+    for i, original in enumerate(sel.shorts, 1):
+        name = safe_name(i, original.title)
+        keep = timeline.keep_spans(original, cfg, src if voice else None)
+        clip = timeline.condense(original, keep) if keep else original
         dur = clip.end - clip.start
+        if keep:
+            print(f"[cuts] {original.title}: {original.end - original.start:.1f}s -> {dur:.1f}s "
+                  f"({len(keep) - 1} jump cuts)")
         fx = resolve_effects(cfg, clip.start, clip.end, clip.effects)
         parts = moods.plan(cfg, clip, i - 1, lib) if lib else []
         narration, spoken = narrate(clip, cfg, out_dir / "voice")
         cuts = camera.clip_cuts(clip, cfg) if cfg.camera else []
+        if cfg.camera and keep and cfg.jump_zoom:
+            cuts = sorted(cuts + camera.jump_cuts(timeline.out_pieces(keep)))
         ass_name = None
         if cfg.burn_captions or cfg.watermark or fx["texts"] or spoken:
-            words = words_between(segments, clip.start, clip.end) if cfg.burn_captions else []
+            words = words_between(segments, original.start, original.end) if cfg.burn_captions else []
+            if keep:
+                words = timeline.remap_words(words, keep)
             # the narrator's opening line is the hook: show it while it is spoken
             hook = clip.hook if cfg.burn_captions and not (spoken and spoken[0][0] < 0.5) else ""
             ass_name = f"{name}.ass"
@@ -293,12 +310,14 @@ def render_shorts(src: Path, sel: Selection, segments: list[dict], out_dir: Path
             # run ffmpeg from out_dir so the subtitle path needs no escaping (Windows drive letters)
             (out_dir / ass_name).write_text(ass, encoding="utf-8")
         out = out_dir / f"{name}.mp4"
-        print(f"[render] short {i}/{len(sel.shorts)}: {clip.title} ({fmt_ts(clip.start)}-{fmt_ts(clip.end)})")
+        print(f"[render] short {i}/{len(sel.shorts)}: {original.title} "
+              f"({fmt_ts(original.start)}-{fmt_ts(original.end)})")
         music = tracks[(i - 1) % len(tracks)] if tracks else None
-        ffmpeg.run(short_args(src, clip, out, cfg, info, ass_name, music, voice, fx,
-                              music_parts=parts, narration=narration, cuts=cuts), cwd=out_dir)
+        ffmpeg.run(short_args(src, original, out, cfg, info, ass_name, music, voice, fx,
+                              music_parts=parts, narration=narration, cuts=cuts, keep=keep), cwd=out_dir)
         songs = [p[2].name for p in parts] or ([music.name] if music else [])
-        results.append({"file": out.name, **clip.model_dump(), "songs": songs})
+        results.append({"file": out.name, **original.model_dump(), "songs": songs,
+                        "length": round(dur, 1)})
     return results
 
 
