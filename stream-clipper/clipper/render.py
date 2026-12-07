@@ -5,7 +5,8 @@ import json
 import re
 from pathlib import Path
 
-from . import ffmpeg
+from . import camera, ffmpeg
+from . import music as moods
 from .captions import build_ass
 from .config import Config
 from .effects import resolve as resolve_effects
@@ -39,64 +40,91 @@ BUBBLE_POS = {"top-left": ("60", "170"), "top-right": ("W-w-60", "170"),
 def hook_y(cfg: Config) -> int:
     """Keep the hook text clear of a facecam bubble at the top of the frame."""
     if cfg.short_layout == "bubble" and cfg.bubble_position.startswith("top"):
-        return 170 + int(cfg.bubble_size) + 40
-    return 180
+        return max(cfg.hook_top, 170 + int(cfg.bubble_size) + 40)
+    return cfg.hook_top
 
 
-def vertical_filter(cfg: Config, src_w: int, src_h: int) -> str:
-    """Filtergraph from [0:v] to [v] producing a 1080x1920 frame."""
+def vertical_filter(cfg: Config, src_w: int, src_h: int,
+                    cuts: list[tuple[float, float, str]] | None = None) -> str:
+    """Filtergraph from [0:v] to [v] producing a 1080x1920 frame at 30 fps.
+
+    cuts: camera moves (start, end, type) relative to the clip: zoom/push/shake move the
+    gameplay, react cuts to the facecam full screen.
+    """
+    cuts = cuts if cfg.camera else []
+    move = camera.move_filter(cuts or [], cfg.zoom_max)
+    mv = f",{move}" if move else ""
+    react = camera.react_windows(cuts or [])
+    f, g = cfg.facecam, cfg.gameplay
+    if react and not (f.w and f.h):
+        print("[camera] skipping 'react' cuts: set the facecam box in the config to use them")
+        react = []
+    src = "[vin]" if react else "[0:v]fps=30,"
+    out = "[vm]" if react else "[v]"
     layout = cfg.short_layout
     if src_w and src_h and src_h / src_w >= 1.7 and layout not in ("split", "bubble"):
         # already vertical (phone recording, vertical stream): just fit it to 1080x1920
-        return (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=decrease,"
-                f"pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1[v]")
-    if layout == "crop":
-        return f"[0:v]scale=-2:{H},crop={W}:{H},setsar=1[v]"
-    if layout in ("split", "bubble"):
-        f, g = cfg.facecam, cfg.gameplay
+        graph = (f"{src}scale={W}:{H}:force_original_aspect_ratio=decrease,"
+                 f"pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1{mv}{out}")
+    elif layout == "crop":
+        graph = f"{src}scale=-2:{H},crop={W}:{H},setsar=1{mv}{out}"
+    elif layout in ("split", "bubble"):
         if not (f.w and f.h and g.w and g.h):
             raise ValueError(f"{layout} layout needs facecam and gameplay boxes in the config "
                              "(x, y, w, h in source pixels)")
-    if layout == "split":
-        cam_h = cam_height(cfg)
-        return (f"[0:v]split[a][b];"
-                f"[a]crop={f.w}:{f.h}:{f.x}:{f.y},scale={W}:{cam_h}:force_original_aspect_ratio=increase,"
-                f"crop={W}:{cam_h}[cam];"
-                f"[b]crop={g.w}:{g.h}:{g.x}:{g.y},scale={W}:{H - cam_h}:force_original_aspect_ratio=increase,"
-                f"crop={W}:{H - cam_h}[game];"
-                f"[cam][game]vstack,setsar=1[v]")
-    if layout == "bubble":
-        s = int(cfg.bubble_size) // 2 * 2
-        x, y = BUBBLE_POS.get(cfg.bubble_position, BUBBLE_POS["top-left"])
-        r = "hypot(X-W/2,Y-H/2)"
-        return (f"[0:v]split[a][b];"
-                f"[b]crop={g.w}:{g.h}:{g.x}:{g.y},scale={W}:{H}:force_original_aspect_ratio=increase,"
-                f"crop={W}:{H},setsar=1[game];"
-                f"[a]crop={f.w}:{f.h}:{f.x}:{f.y},scale={s}:{s}:force_original_aspect_ratio=increase,"
-                f"crop={s}:{s},format=yuva444p,"
-                f"geq=lum='if(gt({r},W/2-9),235,lum(X,Y))':cb='if(gt({r},W/2-9),128,cb(X,Y))':"
-                f"cr='if(gt({r},W/2-9),128,cr(X,Y))':a='if(lte({r},W/2-1),255,0)'[cam];"
-                f"[game][cam]overlay={x}:{y},setsar=1[v]")
-    if layout == "blur":
-        return (f"[0:v]split[a][b];"
-                f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-                f"boxblur=25:2,eq=brightness=-0.08[bg];"
-                f"[b]scale={W}:-2[fg];"
-                f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1[v]")
-    raise ValueError(f"unknown short_layout '{layout}' (use blur, crop, split or bubble)")
+        if layout == "split":
+            cam_h = cam_height(cfg)
+            graph = (f"{src}split[a][b];"
+                     f"[a]crop={f.w}:{f.h}:{f.x}:{f.y},scale={W}:{cam_h}:force_original_aspect_ratio=increase,"
+                     f"crop={W}:{cam_h}[cam];"
+                     f"[b]crop={g.w}:{g.h}:{g.x}:{g.y},scale={W}:{H - cam_h}:force_original_aspect_ratio=increase,"
+                     f"crop={W}:{H - cam_h}{mv}[game];"
+                     f"[cam][game]vstack,setsar=1{out}")
+        else:
+            s_ = int(cfg.bubble_size) // 2 * 2
+            x, y = BUBBLE_POS.get(cfg.bubble_position, BUBBLE_POS["top-left"])
+            r = "hypot(X-W/2,Y-H/2)"
+            graph = (f"{src}split[a][b];"
+                     f"[b]crop={g.w}:{g.h}:{g.x}:{g.y},scale={W}:{H}:force_original_aspect_ratio=increase,"
+                     f"crop={W}:{H},setsar=1{mv}[game];"
+                     f"[a]crop={f.w}:{f.h}:{f.x}:{f.y},scale={s_}:{s_}:force_original_aspect_ratio=increase,"
+                     f"crop={s_}:{s_},format=yuva444p,"
+                     f"geq=lum='if(gt({r},W/2-9),235,lum(X,Y))':cb='if(gt({r},W/2-9),128,cb(X,Y))':"
+                     f"cr='if(gt({r},W/2-9),128,cr(X,Y))':a='if(lte({r},W/2-1),255,0)'[cam];"
+                     f"[game][cam]overlay={x}:{y},setsar=1{out}")
+    elif layout == "blur":
+        graph = (f"{src}split[a][b];"
+                 f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                 f"boxblur=25:2,eq=brightness=-0.08[bg];"
+                 f"[b]scale={W}:-2[fg];"
+                 f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1{mv}{out}")
+    else:
+        raise ValueError(f"unknown short_layout '{layout}' (use blur, crop, split or bubble)")
+    if not react:
+        return graph
+    push = camera.react_push(react)
+    when = "+".join(f"between(t,{a},{b})" for a, b in react)
+    return (f"[0:v]fps=30,split[vin][fin];{graph};"
+            f"[fin]crop={f.w}:{f.h}:{f.x}:{f.y},scale={W}:{H}:force_original_aspect_ratio=increase,"
+            f"crop={W}:{H},setsar=1{',' + push if push else ''}[face];"
+            f"[vm][face]overlay=0:0:enable='{when}'[v]")
 
 
-MUSIC_EXT = (".mp3", ".m4a", ".wav", ".ogg", ".flac", ".aac")
+MUSIC_EXT = moods.MUSIC_EXT
 
 
 def music_files(cfg: Config) -> list[Path]:
-    """The configured background track, or every audio file in the configured folder."""
+    """The configured background track, or the audio files in the configured folder
+    (with mood folders: the chill songs, else the default mood's)."""
     if not cfg.music:
         return []
     from .effects import folder
     path = folder(cfg.music) or Path(cfg.music)
     if path.is_dir():
         files = sorted(f for f in path.iterdir() if f.suffix.lower() in MUSIC_EXT)
+        lib = moods.library(cfg)
+        if not files and lib:
+            files = lib.get("chill") or lib.get(cfg.default_mood.lower()) or next(iter(lib.values()))
     else:
         files = [path] if path.exists() else []
     if not files:
@@ -105,62 +133,106 @@ def music_files(cfg: Config) -> list[Path]:
     return files
 
 
+FMT = "aformat=sample_rates=48000:channel_layouts=stereo"
+
+
 def audio_graph(cfg: Config, voice: bool, music: Path | None, dur: float,
-                fade: float = 0.0, sfx: list[tuple[float, Path]] | None = None
-                ) -> tuple[list[str], str]:
+                fade: float = 0.0, sfx: list[tuple[float, Path]] | None = None,
+                music_parts: list[tuple[float, float, Path]] | None = None,
+                narration: list[tuple[float, Path]] | None = None) -> tuple[list[str], str]:
     """Extra ffmpeg inputs (after the video, input 0) and the filtergraph ending in [a].
 
-    voice: the source has real (non-silent) audio. music: optional background track
-    (input 1, looped). With both, the music is ducked under the voice (sidechain).
+    voice: the source has real (non-silent) audio. music: one background track (looped), or
+    music_parts: (start, end, song) parts that change with the mood. The music is ducked under
+    the streamer's voice; everything is ducked under the narrator. sfx go on top.
     """
     inputs: list[str] = []
-    if music:
-        inputs = ["-stream_loop", "-1", "-i", str(music.resolve())]
-        m = f"[1:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo"
-        if voice:
-            graph = (f"{m},volume={cfg.music_volume}[m0];"
-                     f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[v1][v2];"
-                     f"[m0][v1]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[md];"
-                     f"[v2][md]amix=inputs=2:duration=first:normalize=0[mix]")
-        else:  # silent source: the music is the whole soundtrack
-            graph = f"{m}[mix]"
+    graph: list[str] = []
+    count = [1]
+
+    def add(*args: str) -> int:
+        inputs.extend(args)
+        count[0] += 1
+        return count[0] - 1
+
+    mus = False
+    if music_parts:
+        labels = []
+        for k, (a, b, song) in enumerate(music_parts):
+            last = k == len(music_parts) - 1
+            length = (b - a) + (0.0 if last else 0.25)  # tiny overlap so a mood change has no gap
+            i = add("-stream_loop", "-1", "-t", f"{length + 0.5:.2f}", "-i", str(Path(song).resolve()))
+            ms = int(a * 1000)
+            fade_in = "afade=t=in:d=0.04," if k else ""
+            graph.append(f"[{i}:a]{FMT},atrim=0:{length:.2f},asetpts=PTS-STARTPTS,{fade_in}"
+                         f"afade=t=out:st={max(0.0, length - 0.3):.2f}:d=0.3,adelay={ms}|{ms}[mp{k}]")
+            labels.append(f"[mp{k}]")
+        graph.append(f"{''.join(labels)}amix=inputs={len(labels)}:duration=longest:normalize=0,"
+                     f"volume={cfg.music_volume}[mus]")
+        mus = True
+    elif music:
+        i = add("-stream_loop", "-1", "-i", str(music.resolve()))
+        graph.append(f"[{i}:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,{FMT},volume={cfg.music_volume}[mus]")
+        mus = True
+
+    if voice and mus:
+        graph.append(f"[0:a]{FMT},asplit=2[v1][v2];"
+                     f"[mus][v1]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[md];"
+                     f"[v2][md]amix=inputs=2:duration=first:normalize=0[bed]")
     elif voice:
-        graph = "[0:a]aformat=sample_rates=48000:channel_layouts=stereo[mix]"
+        graph.append(f"[0:a]{FMT}[bed]")
+    elif mus:  # silent source: the music is the whole soundtrack
+        graph.append(f"[mus]apad=whole_dur={dur:.2f}[bed]")
     else:
-        inputs = ["-f", "lavfi", "-t", f"{dur:.2f}", "-i", "anullsrc=r=48000:cl=stereo"]
-        graph = "[1:a]anull[mix]"
+        i = add("-f", "lavfi", "-t", f"{dur:.2f}", "-i", "anullsrc=r=48000:cl=stereo")
+        graph.append(f"[{i}:a]anull[bed]")
+    mix = "[bed]"
+
+    if narration:  # narrator on top, game and music ducked hard while it talks
+        labels = []
+        for k, (t, wav) in enumerate(narration):
+            i = add("-i", str(Path(wav).resolve()))
+            ms = int(t * 1000)
+            graph.append(f"[{i}:a]{FMT},volume={cfg.narrator_volume},adelay={ms}|{ms}[vo{k}]")
+            labels.append(f"[vo{k}]")
+        graph.append(f"{''.join(labels)}amix=inputs={len(labels)}:duration=longest:normalize=0,"
+                     f"apad=whole_dur={dur:.2f},asplit=2[vok][vom];"
+                     f"[bed]apad=whole_dur={dur:.2f}[bedp];"
+                     f"[bedp][vok]sidechaincompress=threshold=0.01:ratio=12:attack=15:release=250[bedd];"
+                     f"[bedd][vom]amix=inputs=2:duration=first:normalize=0[nar]")
+        mix = "[nar]"
+
     if sfx:  # sound effects on top of everything, each delayed to its moment
-        first = 1 + (1 if inputs else 0)
         labels = []
         for n, (t, f) in enumerate(sfx):
-            inputs += ["-i", str(Path(f).resolve())]
+            i = add("-i", str(Path(f).resolve()))
             ms = int(t * 1000)
-            graph += (f";[{first + n}:a]aformat=sample_rates=48000:channel_layouts=stereo,"
-                      f"volume=0.9,adelay={ms}|{ms}[fx{n}]")
+            graph.append(f"[{i}:a]{FMT},volume=0.9,adelay={ms}|{ms}[fx{n}]")
             labels.append(f"[fx{n}]")
-        graph += f";[mix]{''.join(labels)}amix=inputs={len(sfx) + 1}:duration=first:normalize=0[mix2]"
-        mix = "[mix2]"
-    else:
-        mix = "[mix]"
+        graph.append(f"{mix}{''.join(labels)}amix=inputs={len(sfx) + 1}:duration=first:normalize=0[fxm]")
+        mix = "[fxm]"
+
     post = []
     if fade:
         post.append(f"afade=t=in:st=0:d={fade:.2f},afade=t=out:st={max(0.0, dur - fade):.2f}:d={fade:.2f}")
-    if cfg.loudnorm and (voice or music or sfx):
+    if cfg.loudnorm and (voice or mus or sfx or narration):
         post.append("loudnorm=I=-14:TP=-1.5:LRA=11")
     post.append("aresample=48000")
-    return inputs, f"{graph};{mix}{','.join(post)}[a]"
+    return inputs, ";".join(graph) + f";{mix}{','.join(post)}[a]"
 
 
 def short_args(src: Path, clip: Clip, out: Path, cfg: Config, info: dict,
                ass_name: str | None, music: Path | None = None, voice: bool | None = None,
-               fx: dict | None = None) -> list[str]:
+               fx: dict | None = None, music_parts: list | None = None,
+               narration: list | None = None, cuts: list | None = None) -> list[str]:
     voice = info["has_audio"] if voice is None else voice
     fx = fx or {}
     dur = clip.end - clip.start
-    vf = vertical_filter(cfg, info["width"], info["height"])[: -len("[v]")]
+    vf = vertical_filter(cfg, info["width"], info["height"], cuts)[: -len("[v]")]
     if cfg.color_boost:
         vf += ",eq=saturation=1.25:contrast=1.06:brightness=0.02"
-    extra, ag = audio_graph(cfg, voice, music, dur, sfx=fx.get("sfx"))
+    extra, ag = audio_graph(cfg, voice, music, dur, sfx=fx.get("sfx"),
+                            music_parts=music_parts, narration=narration)
     n_inputs = 1 + extra.count("-i")
     stickers = fx.get("stickers", [])
     if stickers:
@@ -197,29 +269,55 @@ def render_shorts(src: Path, sel: Selection, segments: list[dict], out_dir: Path
                   cfg: Config) -> list[dict]:
     info = ffmpeg.video_info(src)
     voice = source_has_voice(src, info)
-    tracks = music_files(cfg)
+    lib = moods.library(cfg)
+    tracks = [] if lib else music_files(cfg)
     out_dir.mkdir(parents=True, exist_ok=True)
     results = []
     for i, clip in enumerate(sel.shorts, 1):
         name = safe_name(i, clip.title)
+        dur = clip.end - clip.start
         fx = resolve_effects(cfg, clip.start, clip.end, clip.effects)
+        parts = moods.plan(cfg, clip, i - 1, lib) if lib else []
+        narration, spoken = narrate(clip, cfg, out_dir / "voice")
+        cuts = camera.clip_cuts(clip, cfg) if cfg.camera else []
         ass_name = None
-        if cfg.burn_captions or cfg.watermark or fx["texts"]:
+        if cfg.burn_captions or cfg.watermark or fx["texts"] or spoken:
             words = words_between(segments, clip.start, clip.end) if cfg.burn_captions else []
+            # the narrator's opening line is the hook: show it while it is spoken
+            hook = clip.hook if cfg.burn_captions and not (spoken and spoken[0][0] < 0.5) else ""
             ass_name = f"{name}.ass"
-            ass = build_ass(words, cfg.captions, clip.hook if cfg.burn_captions else "",
+            ass = build_ass(words, cfg.captions, hook,
                             center_y=caption_y(cfg, info["width"], info["height"]),
                             texts=fx["texts"], watermark=cfg.watermark,
-                            duration=clip.end - clip.start, hook_y=hook_y(cfg))
+                            duration=dur, hook_y=hook_y(cfg), narration=spoken)
             # run ffmpeg from out_dir so the subtitle path needs no escaping (Windows drive letters)
             (out_dir / ass_name).write_text(ass, encoding="utf-8")
         out = out_dir / f"{name}.mp4"
         print(f"[render] short {i}/{len(sel.shorts)}: {clip.title} ({fmt_ts(clip.start)}-{fmt_ts(clip.end)})")
         music = tracks[(i - 1) % len(tracks)] if tracks else None
-        ffmpeg.run(short_args(src, clip, out, cfg, info, ass_name, music, voice, fx), cwd=out_dir)
-        results.append({"file": out.name, **clip.model_dump(),
-                        "music": music.name if music else None})
+        ffmpeg.run(short_args(src, clip, out, cfg, info, ass_name, music, voice, fx,
+                              music_parts=parts, narration=narration, cuts=cuts), cwd=out_dir)
+        songs = [p[2].name for p in parts] or ([music.name] if music else [])
+        results.append({"file": out.name, **clip.model_dump(), "songs": songs})
     return results
+
+
+def narrate(clip: Clip, cfg: Config, voice_dir: Path
+            ) -> tuple[list[tuple[float, Path]], list[tuple[float, float, str]]]:
+    """Speak the clip's voiceover lines: ([(time, wav)], [(start, end, text)]) relative to the clip."""
+    if not (cfg.narrator and clip.voiceover):
+        return [], []
+    from .voice import synthesize
+    dur = clip.end - clip.start
+    audio, spoken = [], []
+    for line in sorted(clip.voiceover, key=lambda l: l.at):
+        t = max(0.0, line.at - clip.start)
+        if not line.text.strip() or t >= dur - 0.5:
+            continue
+        wav, secs = synthesize(line.text.strip(), cfg, voice_dir)
+        audio.append((round(t, 2), wav))
+        spoken.append((round(t, 2), round(min(dur, t + secs), 2), line.text.strip()))
+    return audio, spoken
 
 
 def render_compilation(src: Path, sel: Selection, out_dir: Path, cfg: Config) -> dict | None:

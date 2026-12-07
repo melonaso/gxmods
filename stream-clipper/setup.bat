@@ -35,6 +35,11 @@ if errorlevel 1 (
   exit /b
 )
 
+if not exist music\hype (
+  echo Downloading the free background music library...
+  python tools\get_music.py
+)
+
 if not exist config.yaml copy config.example.yaml config.yaml >nul
 echo.
 echo Setup done. Open config.yaml in Notepad and describe the streamer in streamer_notes.

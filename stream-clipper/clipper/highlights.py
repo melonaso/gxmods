@@ -19,6 +19,22 @@ class Effect(BaseModel):
     text: str = Field(default="", description="Short narrator pop-up text (max ~5 words), or empty")
 
 
+class MusicCue(BaseModel):
+    at: float = Field(description="Seconds from the beginning of the VOD where this music starts")
+    mood: str = Field(description="Music mood folder name from the list (tension, hype...)")
+
+
+class Line(BaseModel):
+    at: float = Field(description="Seconds from the beginning of the VOD where the narrator speaks")
+    text: str = Field(description="What the narrator says (short hook, 3-9 words)")
+
+
+class Cut(BaseModel):
+    at: float = Field(description="Seconds from the beginning of the VOD")
+    dur: float = Field(default=1.0, description="How long it lasts, seconds")
+    type: str = Field(default="zoom", description="zoom | push | shake | react")
+
+
 class Clip(BaseModel):
     start: float = Field(description="Clip start, seconds from the beginning of the VOD")
     end: float = Field(description="Clip end, seconds from the beginning of the VOD")
@@ -30,6 +46,12 @@ class Clip(BaseModel):
     reason: str = Field(description="Why this moment works")
     effects: list[Effect] = Field(default_factory=list,
                                   description="1-3 punchline effects for shorts (sound/sticker/text)")
+    voiceover: list[Line] = Field(default_factory=list,
+                                  description="Narrator lines for shorts: the opening hook, maybe one more")
+    music: list[MusicCue] = Field(default_factory=list,
+                                  description="Background music moods for shorts, changing with the story")
+    cuts: list[Cut] = Field(default_factory=list,
+                            description="Camera moves for shorts: zoom-ins, push-ins, shakes, facecam reactions")
 
 
 class Selection(BaseModel):
@@ -57,6 +79,24 @@ Effects for shorts: when sound effects or stickers are listed, add 1-3 effects p
 on the punchline, a scream, a fail or a big reaction (a 'boom' on the payoff, a heart on a \
 wholesome moment, a short narrator text like "they were so happy"). Use only names from the \
 lists. Less is more: never more than one effect every 4 seconds.
+
+Narrator (when enabled): a voice that opens the short with the hook, like story-time gaming \
+and rap clip channels. 1-2 lines per short, 3-9 words each, in the streamer's language, \
+building curiosity without spoiling the payoff: a question or a bold claim ("¿Cómo sobrevivió \
+a esto?", "Nadie esperaba que lograra este trickshot", "Pensó que estaba a salvo..."). The first \
+line starts at the clip start; an optional second line goes right before the climax ("Y entonces..."). \
+Never talk over the punchline itself. Use the opening line as the "hook" text too.
+
+Music (when moods are listed): background music that follows the story. Start with the mood \
+of the setup (tension while hunting or in danger, chill while looting or talking) and switch \
+exactly on the turning point (hype on the play or the kill, funny on a fail or a troll, epic on \
+a win, sad on a loss). 1-3 music cues per short; the first one at the clip start.
+
+Camera (cuts): 3-6 per short to keep the eye busy. "zoom" = instant punch-in (0.5-2 s) on an \
+important action or line; "push" = slow move toward the action (2-5 s) during build-up; \
+"shake" = 0.3-0.5 s on an impact or explosion; "react" = cut to the streamer's facecam or avatar \
+(1-2 s) right after a big moment to show the reaction, only when the prompt says a facecam is \
+available. Do not stack two cuts at the same moment except a shake inside a zoom.
 
 Rules for the compilation: pick a larger set of good moments (shorts may be reused), \
 in chronological order, each 20-120 s, totaling close to the target length.
@@ -90,6 +130,15 @@ def build_prompt(segments: list[dict], windows: list[tuple[int, float]], cfg: Co
     if sfx or stickers:
         notes += (f"\nSound effects available: {', '.join(sfx) or 'none'}"
                   f"\nStickers available: {', '.join(stickers) or 'none'}\n")
+    from .music import moods
+    found = moods(cfg)
+    if found:
+        notes += f"\nMusic moods available: {', '.join(found)}\n"
+    notes += f"\nNarrator: {'on (write voiceover lines)' if cfg.narrator else 'off (leave voiceover empty)'}\n"
+    if cfg.camera:
+        cam = cfg.facecam.w and cfg.facecam.h
+        notes += ("Camera cuts: on (write cuts); facecam " +
+                  ("available, use 'react' cuts\n" if cam else "NOT available, do not use 'react'\n"))
     return f"""VOD length: {fmt_ts(duration)} ({duration:.0f} s).{notes}
 Pick up to {cfg.max_shorts} shorts, each {lo:.0f}-{hi:.0f} seconds, best first. Then pick moments for a ~{cfg.compilation_target_minutes:.0f} minute YouTube compilation.
 
@@ -187,12 +236,17 @@ REPLY_FORMAT = """Reply with ONLY one JSON object, no other text, in exactly thi
   "shorts": [
     {"start": 754.2, "end": 789.0, "title": "...", "hook": "...", "description": "...",
      "hashtags": ["#...", "#..."], "score": 9, "reason": "...",
-     "effects": [{"at": 771.5, "sfx": "boom", "sticker": "", "text": ""}]}
+     "effects": [{"at": 771.5, "sfx": "boom", "sticker": "", "text": ""}],
+     "voiceover": [{"at": 754.2, "text": "Nadie esperaba lo que hizo después"}],
+     "music": [{"at": 754.2, "mood": "tension"}, {"at": 771.3, "mood": "hype"}],
+     "cuts": [{"at": 765.0, "dur": 4.0, "type": "push"}, {"at": 771.4, "dur": 1.2, "type": "zoom"},
+              {"at": 771.5, "dur": 0.4, "type": "shake"}, {"at": 773.0, "dur": 1.5, "type": "react"}]}
   ],
   "compilation": [ same fields as shorts, in chronological order ],
   "compilation_title": "..."
 }
-start/end are seconds from the beginning of the video (numbers, not "mm:ss")."""
+start/end and every "at" are seconds from the beginning of the video (numbers, not "mm:ss").
+voiceover, music and cuts are only needed for shorts."""
 
 
 def chat_prompt(segments: list[dict], windows: list[tuple[int, float]], cfg: Config,
@@ -223,11 +277,12 @@ def parse_reply(text: str) -> Selection:
         clip.setdefault("hashtags", [])
         clip.setdefault("score", 5)
         clip.setdefault("reason", "")
-        if not isinstance(clip.get("effects"), list):
-            clip["effects"] = []
-        for fx in clip["effects"]:
-            if isinstance(fx, dict) and isinstance(fx.get("at"), str):
-                fx["at"] = _secs(fx["at"])
+        for key in ("effects", "voiceover", "music", "cuts"):
+            if not isinstance(clip.get(key), list):
+                clip[key] = []
+            for item in clip[key]:
+                if isinstance(item, dict) and isinstance(item.get("at"), str):
+                    item["at"] = _secs(item["at"])
     try:
         return Selection.model_validate(data)
     except Exception as exc:
@@ -237,7 +292,7 @@ def parse_reply(text: str) -> Selection:
 # ---- review files: the user may edit these before rendering ----
 
 FIELDS = ["kind", "start", "end", "title", "hook", "description", "hashtags", "score", "reason",
-          "effects"]
+          "effects", "voiceover", "music", "cuts"]
 
 
 def effects_to_text(effects: list[Effect]) -> str:
@@ -255,6 +310,48 @@ def effects_from_text(text: str) -> list[Effect]:
     return out
 
 
+def voiceover_to_text(lines: list[Line]) -> str:
+    """'754.2/Nadie esperaba esto; 770/Y entonces...' (time/text)."""
+    return "; ".join(f"{round(x.at, 2)}/{x.text}" for x in lines)
+
+
+def voiceover_from_text(text: str) -> list[Line]:
+    out = []
+    for item in (text or "").split(";"):
+        if item.strip():
+            at, _, words = item.strip().partition("/")
+            out.append(Line(at=_secs(at), text=words.strip()))
+    return out
+
+
+def music_to_text(cues: list[MusicCue]) -> str:
+    """'754.2/tension; 771/hype' (time/mood)."""
+    return "; ".join(f"{round(c.at, 2)}/{c.mood}" for c in cues)
+
+
+def music_from_text(text: str) -> list[MusicCue]:
+    out = []
+    for item in (text or "").split(";"):
+        if item.strip():
+            at, _, mood = item.strip().partition("/")
+            out.append(MusicCue(at=_secs(at), mood=mood.strip()))
+    return out
+
+
+def cuts_to_text(cuts: list[Cut]) -> str:
+    """'765/4/push; 771.4/1.2/zoom' (time/seconds/type)."""
+    return "; ".join(f"{round(c.at, 2)}/{round(c.dur, 2)}/{c.type}" for c in cuts)
+
+
+def cuts_from_text(text: str) -> list[Cut]:
+    out = []
+    for item in (text or "").split(";"):
+        if item.strip():
+            at, dur, kind = (item.strip().split("/", 2) + ["", ""])[:3]
+            out.append(Cut(at=_secs(at), dur=float(dur or 1), type=kind.strip() or "zoom"))
+    return out
+
+
 def save(sel: Selection, json_path: Path, csv_path: Path) -> None:
     json_path.write_text(sel.model_dump_json(indent=2), encoding="utf-8")
     with csv_path.open("w", newline="", encoding="utf-8-sig") as f:  # utf-8-sig opens cleanly in Excel
@@ -265,6 +362,9 @@ def save(sel: Selection, json_path: Path, csv_path: Path) -> None:
                 row = c.model_dump()
                 row["hashtags"] = " ".join(c.hashtags)
                 row["effects"] = effects_to_text(c.effects)
+                row["voiceover"] = voiceover_to_text(c.voiceover)
+                row["music"] = music_to_text(c.music)
+                row["cuts"] = cuts_to_text(c.cuts)
                 row["kind"] = kind
                 w.writerow({k: row[k] for k in FIELDS})
 
@@ -279,7 +379,10 @@ def load_csv(csv_path: Path, compilation_title: str = "Stream highlights") -> Se
                         hook=row.get("hook", ""), description=row.get("description", ""),
                         hashtags=row.get("hashtags", "").split(), score=int(row.get("score") or 5),
                         reason=row.get("reason", ""),
-                        effects=effects_from_text(row.get("effects", "")))
+                        effects=effects_from_text(row.get("effects", "")),
+                        voiceover=voiceover_from_text(row.get("voiceover", "")),
+                        music=music_from_text(row.get("music", "")),
+                        cuts=cuts_from_text(row.get("cuts", "")))
             (comp if row["kind"].strip().lower().startswith("comp") else shorts).append(clip)
     return Selection(shorts=shorts, compilation=comp, compilation_title=compilation_title)
 

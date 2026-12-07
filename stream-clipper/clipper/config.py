@@ -57,12 +57,22 @@ class Config:
     bubble_size: int = 420                # bubble layout: circle diameter in pixels
     color_boost: bool = False             # brighter, more saturated image
     watermark: str = ""                   # your clipper name, shown small on every short
+    hook_top: int = 180                   # distance from the top for the hook / narrator text
     sfx: str | None = "sfx"               # folder with sound effects Claude can place (boom, ding...)
     stickers: str | None = "stickers"     # folder with PNG stickers Claude can place (heart, star...)
     captions: CaptionStyle = field(default_factory=CaptionStyle)
     burn_captions: bool = True
-    music: str | None = None              # background music: a file, or a folder of files (royalty-free!)
+    music: str | None = None              # background music: a file, a folder of files, or a folder of
+                                          # mood folders (music/tension, music/hype...) - royalty-free only!
     music_volume: float = 0.25            # music level under the streamer's voice (0-1)
+    default_mood: str = "hype"            # mood used when Claude gave no music plan for a short
+    narrator: bool = True                 # speak the short's voiceover lines (Claude writes them)
+    narrator_voice: str = "es_ES-davefx-medium"  # Piper voice, e.g. es_MX-ald-medium (Mexican accent)
+    narrator_speed: float = 1.06          # 1 = normal speed
+    narrator_volume: float = 1.0
+    camera: bool = True                   # zoom-ins, push-ins, shakes and cuts to the facecam
+    zoom_max: float = 1.3                 # strongest zoom-in (1.3 = 30% closer)
+    auto_cuts: bool = True                # no cuts from Claude: zoom in on each effect automatically
     loudnorm: bool = True
     video_crf: int = 20
     preset: str = "medium"
@@ -105,7 +115,7 @@ def apply_donut(cfg: Config, data: dict) -> None:
     """Dr. Donut-style clips: facecam/game split 50/50, glowing captions at the seam,
     punchier colours. Only fills in settings the user did not set themselves."""
     has_boxes = cfg.facecam.w and cfg.gameplay.w
-    top = {"split_ratio": 0.5, "color_boost": True}
+    top = {"split_ratio": 0.5, "color_boost": True, "music": "music"}
     if has_boxes:
         top["short_layout"] = "split"
     for key, value in top.items():

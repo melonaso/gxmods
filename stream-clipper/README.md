@@ -86,6 +86,27 @@ streamer clip channels:
   You can see and change them in the `effects` column of `highlights.csv`
   (format `time/sound/sticker/text`, several separated by `;`).
 
+## Narrator, mood music and camera
+
+On by default (turn each off in `config.yaml`):
+
+- **Narrator** (`narrator: true`): a voice opens each short with a hook, like story-time gaming
+  channels: *"¿Cómo sobrevivió?"*, *"Nadie esperaba que lograra este trickshot"*. Claude writes the
+  lines; the voice is made on your PC with Piper (free, offline; the voice is downloaded once,
+  ~60 MB). The game and music go quieter while it talks, and the line appears on screen.
+- **Music that follows the story** (`music: music`): the `music` folder has songs sorted by mood
+  (`tension`, `hype`, `funny`, `epic`, `sad`, `chill`). Claude says where the mood changes
+  (tension while hunting, hype on the kill, funny on a fail). All songs are public domain (CC0):
+  fine for monetized videos, no credit needed. `python tools\get_music.py` downloads them again
+  if the folder is missing; add your own songs to any mood folder.
+- **Camera** (`camera: true`): punch-in zooms on key moments, slow push-ins during the build-up,
+  a shake on impacts, and cuts to the streamer's facecam or avatar to show the reaction (needs
+  the `facecam` box in `config.yaml`).
+
+In `highlights.csv` you can change them by hand: `voiceover` (`time/text`), `music`
+(`time/mood`) and `cuts` (`time/seconds/type`, type = zoom, push, shake or react), several
+separated by `;`.
+
 ## Tips
 
 - Always watch a clip before posting. The tool suggests clips; you are the editor.

@@ -291,3 +291,88 @@ def test_prompt_lists_available_effects():
     cfg = Config()  # bundled sfx/ and stickers/ folders
     p = highlights.build_prompt([], [(5, 1.0)], cfg, 60)
     assert "boom" in p and "heart" in p
+
+
+# ---- narrator, mood music, camera ----
+
+def test_reply_with_voiceover_music_cuts_round_trips_csv(tmp_path):
+    reply = ('{"shorts":[{"start":10,"end":30,"title":"a","voiceover":[{"at":"0:10","text":"¿Cómo sobrevivió?"}],'
+             '"music":[{"at":10,"mood":"tension"},{"at":21,"mood":"hype"}],'
+             '"cuts":[{"at":20,"dur":1.2,"type":"zoom"},{"at":21,"dur":0.4,"type":"shake"}]}]}')
+    sel = highlights.parse_reply(reply)
+    c = sel.shorts[0]
+    assert c.voiceover[0].at == 10 and c.music[1].mood == "hype" and c.cuts[1].type == "shake"
+    assert highlights.parse_reply('{"shorts":[{"start":1,"end":20,"title":"a","cuts":null}]}').shorts[0].cuts == []
+    highlights.save(sel, tmp_path / "h.json", tmp_path / "h.csv")
+    back = highlights.load_csv(tmp_path / "h.csv").shorts[0]
+    assert back.voiceover == c.voiceover and back.music == c.music and back.cuts == c.cuts
+
+
+def mood_lib(tmp_path):
+    for mood in ("tension", "hype", "funny"):
+        (tmp_path / "m" / mood).mkdir(parents=True)
+        for n in (1, 2):
+            (tmp_path / "m" / mood / f"{mood}{n}.mp3").write_bytes(b"x")
+    return Config(music=str(tmp_path / "m"))
+
+
+def test_music_plan_follows_moods(tmp_path):
+    from clipper import music
+    from clipper.highlights import MusicCue
+    cfg = mood_lib(tmp_path)
+    assert music.moods(cfg) == ["funny", "hype", "tension"]
+    c = clip(100, 124).model_copy(update={"music": [
+        MusicCue(at=100, mood="tension"), MusicCue(at=116, mood="hype"),
+        MusicCue(at=119, mood="hype"), MusicCue(at=122, mood="nope")]})
+    parts = music.plan(cfg, c, 1)
+    # same mood twice (and an unknown mood falling back to hype) keeps one song going
+    assert [(a, b, p.name) for a, b, p in parts] == [(0.0, 16.0, "tension2.mp3"), (16.0, 24.0, "hype1.mp3")]
+    # no plan: the default mood for the whole short
+    assert [p.parent.name for _, _, p in music.plan(cfg, clip(0, 20), 0)] == ["hype"]
+
+
+def test_camera_cuts_and_react(tmp_path):
+    from clipper import camera
+    from clipper.highlights import Cut
+    cfg = Config()
+    c = clip(10, 30).model_copy(update={"effects": [highlights.Effect(at=15, sfx="boom")]})
+    assert camera.clip_cuts(c, cfg) == [(4.9, 5.9, "zoom"), (5.0, 5.4, "shake")]  # automatic
+    c = c.model_copy(update={"cuts": [Cut(at=12, dur=3, type="push"), Cut(at=20, dur=1.5, type="react"),
+                                      Cut(at=25, dur=1, type="spin")]})
+    cuts = camera.clip_cuts(c, cfg)
+    assert [k for *_, k in cuts] == ["push", "react"]
+    vf = vertical_filter(cfg, 1080, 1920, cuts)
+    assert "perspective=" in vf and "eval=frame" in vf and "overlay=0:0" not in vf  # no facecam box
+    cfg = donut_cfg(tmp_path)
+    vf = vertical_filter(cfg, 1920, 1080, cuts)
+    assert "[fin]crop=480:270:1400:0" in vf and "enable='between(t,10.0,11.5)'" in vf
+    assert vf.startswith("[0:v]fps=30,split[vin][fin];") and vf.endswith("[v]")
+    cfg.camera = False
+    assert "perspective" not in vertical_filter(cfg, 1920, 1080, cuts)
+
+
+def test_audio_graph_with_mood_parts_and_narrator(tmp_path):
+    from clipper.render import audio_graph
+    cfg = Config()
+    a, b, n = tmp_path / "a.mp3", tmp_path / "b.mp3", tmp_path / "vo.wav"
+    extra, g = audio_graph(cfg, True, None, 20, music_parts=[(0, 12, a), (12, 20, b)], narration=[(0.5, n)])
+    assert extra.count("-i") == 3 and extra.count("-stream_loop") == 2
+    assert "adelay=12000|12000" in g and "adelay=500|500" in g
+    assert g.count("sidechaincompress") == 2 and "apad=whole_dur=20.00" in g and g.endswith("[a]")
+
+
+def test_narration_shown_like_hook_and_prompt_mentions_tools(tmp_path):
+    style = CaptionStyle(glow=True, colors=["&H0000C8FF"])
+    ass = build_ass([], style, narration=[(0.0, 2.1, "¿Cómo sobrevivió?")], duration=20, hook_y=380)
+    assert "¿CÓMO SOBREVIVIÓ?" in ass and "\\pos(540,380)" in ass and "0:00:02.40" in ass
+    cfg = mood_lib(tmp_path)
+    p = highlights.build_prompt([], [(5, 1.0)], cfg, 60)
+    assert "Music moods available: funny, hype, tension" in p and "do not use 'react'" in p
+    assert '"voiceover"' in highlights.chat_prompt([], [(5, 1.0)], cfg, 60)
+
+
+def test_narrator_voice_names():
+    from clipper import voice
+    with pytest.raises(ValueError):
+        voice.model_path("davefx", Path("/nonexistent"))
+    assert "asetrate=22050*0.94" in voice.narrator_filter()

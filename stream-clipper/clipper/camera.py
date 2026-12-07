@@ -1,0 +1,77 @@
+"""Camera moves for shorts: punch-in zooms, slow push-ins, shakes and cuts to the facecam.
+
+Zooms use ffmpeg's perspective filter evaluated per frame, which interpolates sub-pixel
+positions, so slow push-ins are smooth (zoompan would wobble).
+"""
+from __future__ import annotations
+
+FPS = 30
+T = f"(in/{FPS})"  # perspective counts frames; the short is rendered at 30 fps
+
+
+def clip_cuts(clip, cfg) -> list[tuple[float, float, str]]:
+    """(start, end, type) relative to the clip. Falls back to automatic zooms on effects."""
+    dur = clip.end - clip.start
+    cuts = [(c.at - clip.start, c.dur, c.type.strip().lower()) for c in clip.cuts]
+    if not cuts and cfg.auto_cuts:
+        for e in clip.effects:
+            cuts.append((e.at - clip.start - 0.1, 1.0, "zoom"))
+            if e.sfx.strip().lower() in ("boom", "bruh"):
+                cuts.append((e.at - clip.start, 0.4, "shake"))
+    out = []
+    for t, d, kind in cuts:
+        if kind not in ("zoom", "push", "shake", "react"):
+            print(f"[camera] unknown cut type '{kind}' (use zoom, push, shake or react)")
+            continue
+        t = max(0.0, t)
+        d = max(0.2, min(d, dur - t))
+        if t < dur - 0.2:
+            out.append((round(t, 2), round(t + d, 2), kind))
+    return sorted(out)
+
+
+def _zoom_expr(cuts, zmax: float) -> str:
+    """Zoom factor as a function of time: 1 = no zoom."""
+    terms = []
+    for a, b, kind in cuts:
+        if kind == "zoom":
+            terms.append(f"{zmax - 1:.3f}*between({T},{a},{b})")
+        elif kind == "push":  # ease in and out toward the subject, then cut back
+            p = f"clip(({T}-{a})/{b - a:.3f},0,1)"
+            terms.append(f"{(zmax - 1) * 0.75:.3f}*between({T},{a},{b})*{p}*{p}*(3-2*{p})")
+        elif kind == "shake":  # a little zoom so the shake never shows the frame's edge
+            terms.append(f"0.06*between({T},{a},{b})")
+    return "1" + "".join(f"+{t}" for t in terms)
+
+
+def _shake_expr(cuts, axis: str) -> str:
+    """Offset in pixels for shakes: fast wobble that dies down."""
+    freq, amp = (57, 22) if axis == "x" else (43, 16)
+    terms = [f"{amp}*sin({T}*{freq})*between({T},{a},{b})*(1-({T}-{a})/{b - a:.3f})"
+             for a, b, kind in cuts if kind == "shake"]
+    return "+".join(terms) or "0"
+
+
+def move_filter(cuts, zmax: float = 1.3) -> str:
+    """perspective filter for zooms/pushes/shakes, or '' when there are none."""
+    moves = [c for c in cuts if c[2] in ("zoom", "push", "shake")]
+    if not moves:
+        return ""
+    z = f"({_zoom_expr(moves, zmax)})"
+    cx = f"(W/2+{_shake_expr(moves, 'x')})"
+    cy = f"(H/2+{_shake_expr(moves, 'y')})"
+    l, r = f"{cx}-W/(2*{z})", f"{cx}+W/(2*{z})"
+    t, b = f"{cy}-H/(2*{z})", f"{cy}+H/(2*{z})"
+    return (f"perspective=x0='{l}':y0='{t}':x1='{r}':y1='{t}':x2='{l}':y2='{b}':"
+            f"x3='{r}':y3='{b}':interpolation=linear:eval=frame")
+
+
+def react_windows(cuts) -> list[tuple[float, float]]:
+    return [(a, b) for a, b, kind in cuts if kind == "react"]
+
+
+def react_push(windows) -> str:
+    """Slow push-in on the face during each reaction shot."""
+    if not windows:
+        return ""
+    return move_filter([(a, b, "push") for a, b in windows], zmax=1.2)

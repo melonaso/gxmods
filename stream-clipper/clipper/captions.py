@@ -38,12 +38,14 @@ def chunk_words(words: list[dict], per_line: int) -> list[list[dict]]:
 def build_ass(words: list[dict], style: CaptionStyle, hook: str = "",
               hook_seconds: float = 2.5, center_y: int | None = None,
               texts: list[tuple[float, str]] | None = None, watermark: str = "",
-              duration: float | None = None, hook_y: int = 180) -> str:
+              duration: float | None = None, hook_y: int = 180,
+              narration: list[tuple[float, float, str]] | None = None) -> str:
     """ASS subtitles for one short.
 
     words: the clip's words (times relative to the clip). center_y: where the captions sit
     when style.position == "center" (the seam between facecam and game). texts: extra pop-up
     lines (time, text) such as "*THEY WERE SO HAPPY*". watermark: shown for the whole clip.
+    narration: the narrator's lines (start, end, text), shown like the hook while spoken.
     """
     glow = style.glow
     cy = center_y or PLAY_H // 2
@@ -86,6 +88,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                              f"\\an8\\pos(540,{hook_y})")
         else:
             lines.append(f"Dialogue: 1,{_ts(0)},{_ts(hook_seconds)},Hook,,0,0,0,,{_clean(hook)}")
+    for start, end, text in narration or []:
+        end = max(end + 0.3, start + 2.0)
+        if duration:
+            end = min(end, duration)
+        if glow:
+            lines += glowing(_clean(text).upper(), colors[0], start, end, "HookG",
+                             f"\\an8\\pos(540,{hook_y})\\fad(120,150)")
+        else:
+            lines.append(f"Dialogue: 1,{_ts(start)},{_ts(end)},Hook,,0,0,0,,{{\\fad(120,150)}}{_clean(text)}")
     for t, text in texts or []:
         body = f"*{_clean(text).strip('*').upper()}*"
         pos = f"\\an5\\q2\\fs{int(style.size * 0.7)}\\pos(540,{cy - int(style.size * 1.2)})\\fad(80,200)"
