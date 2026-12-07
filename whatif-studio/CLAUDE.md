@@ -86,6 +86,16 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
 - Suscriptores: ~1.5 por cada 1,000 vistas (igual que el del Sol doble). Gusta mucho pero convierte poco: hace falta
   una serie reconocible y un largo enlazado como video relacionado para que valga la pena suscribirse.
 
+## Short 75 «¿Y si el mar bajara 120 metros?» (datos al 7 dic 2026, ~30 h) — nuevo récord
+- **27.9 K vistas** (+26.2 K sobre lo habitual), 27,919 en 48 h; 76.6 % se quedó viendo; 105.5 h vistas (≈ 13.6 s
+  por vista de 0:23, si ya están todas contadas); 346 me gusta (1.2 %); +33 suscriptores (≈ 1.2 por cada 1,000);
+  feed 27.3 K, búsqueda 550, otros 56. Pico enorme en una sola hora del gráfico de 48 h (empujón del feed).
+- Confirma la fórmula del de mar dulce: el mar + un solo cambio simple + consecuencias que se pueden recorrer
+  (caminar de Asia a América) + «y ya pasó» (hace 20,000 años). Gemelo directo: Edad de Hielo (85), que repite
+  el mar 120 m más abajo y Bering: enlazarlo como video relacionado del 75 en cuanto se publique.
+- Sigue el punto débil: convierte poco en suscriptores. Probar comentario fijado que invite a la serie y gemelos
+  (Golfo de México seco, océanos vacíos).
+
 ## Política de YouTube 2026–2027 — ver `brand/POLITICA_2026.md` (24 nov 2026)
 - Julio 2026: no monetiza el canal que tenga demasiado contenido **genérico/intercambiable**, **insatisfactorio**
   o **falsos expertos de IA** en temas sensibles (se revisa el canal completo).
