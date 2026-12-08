@@ -2,6 +2,7 @@
 
     python -m clipper run <vod url or file>      # analyse, write prompt_for_claude.txt
     python -m clipper import <output/vod-folder> # read Claude's reply (claude_reply.txt)
+    python -m clipper sheets <output/vod-folder> # frame sheets to choose where the camera looks
     python -m clipper render <output/vod-folder> # render after you reviewed highlights.csv
 """
 from __future__ import annotations
@@ -111,6 +112,18 @@ def cmd_import(args) -> int:
     return finish_selection(work, sel, cfg, auto=args.auto)
 
 
+def cmd_sheets(args) -> int:
+    work = Path(args.workdir)
+    state = json.loads((work / "state.json").read_text(encoding="utf-8"))
+    cfg = Config.load(args.config or state.get("config"))
+    sel = highlights.load_csv(work / "highlights.csv")
+    files = render.contact_sheets(Path(state["video"]), sel, work / "sheets", cfg)
+    print(f"\n[done] {len(files)} sheets in {work / 'sheets'}: a frame every ~1 s with its VOD time;"
+          f"\n  the white box is what the centered camera shows. Where the action is outside it,"
+          f"\n  add a 'frame' keyframe in highlights.csv, e.g.  3654.2/left; 3660/center")
+    return 0
+
+
 def cmd_render(args) -> int:
     work = Path(args.workdir)
     state = json.loads((work / "state.json").read_text(encoding="utf-8"))
@@ -159,6 +172,11 @@ def main(argv: list[str] | None = None) -> int:
     i.add_argument("-c", "--config")
     i.add_argument("--auto", action="store_true", help="render right after importing")
     i.set_defaults(func=cmd_import)
+
+    s = sub.add_parser("sheets", help="frame sheets per short, to choose where the camera looks")
+    s.add_argument("workdir", help="the output/<vod-id> folder created by 'run'")
+    s.add_argument("-c", "--config")
+    s.set_defaults(func=cmd_sheets)
 
     d = sub.add_parser("render", help="render clips from a reviewed highlights.csv")
     d.add_argument("workdir", help="the output/<vod-id> folder created by 'run'")

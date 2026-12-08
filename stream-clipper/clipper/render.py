@@ -26,10 +26,33 @@ def cam_height(cfg: Config) -> int:
     return int(round(H * min(0.7, max(0.2, cfg.split_ratio)) / 2) * 2)
 
 
+def is_vertical(src_w: int, src_h: int) -> bool:
+    return bool(src_w and src_h and src_h / src_w >= 1.7)
+
+
+def pan_window(cfg: Config, src_w: int, src_h: int) -> tuple[int, int, int]:
+    """Pan layout: (crop width in source pixels, window height on screen, window top)."""
+    aspect = min(max(cfg.pan_aspect, 0.5), src_w / src_h)
+    cw = min(src_w, int(round(src_h * aspect / 2)) * 2)
+    wh = int(round(W * src_h / cw / 2)) * 2
+    top = max(0, min(int(cfg.pan_top), H - wh))
+    return cw, wh, top
+
+
+def game_size(cfg: Config, src_w: int, src_h: int) -> tuple[int, int]:
+    """The part of the source the pan layout shows: the gameplay box if set, else everything."""
+    g = cfg.gameplay
+    return (g.w, g.h) if g.w and g.h else (src_w, src_h)
+
+
 def caption_y(cfg: Config, src_w: int, src_h: int) -> int:
-    """Where centred captions go: the seam between facecam and game in split layout."""
+    """Where centred captions go: the seam between facecam and game in split layout, the
+    bottom edge of the game window in pan layout."""
     if cfg.short_layout == "split" and cfg.facecam.w:
         return cam_height(cfg)
+    if cfg.short_layout == "pan" and src_w and src_h and not is_vertical(src_w, src_h):
+        _, wh, top = pan_window(cfg, *game_size(cfg, src_w, src_h))
+        return top + wh
     return H // 2
 
 
@@ -45,11 +68,13 @@ def hook_y(cfg: Config) -> int:
 
 
 def vertical_filter(cfg: Config, src_w: int, src_h: int,
-                    cuts: list[tuple[float, float, str]] | None = None) -> str:
+                    cuts: list[tuple[float, float, str]] | None = None,
+                    frames: list[tuple[float, float]] | None = None) -> str:
     """Filtergraph from [0:v] to [v] producing a 1080x1920 frame at 30 fps.
 
     cuts: camera moves (start, end, type) relative to the clip: zoom/push/shake move the
-    gameplay, react cuts to the facecam full screen.
+    gameplay, react cuts to the facecam full screen. frames: pan layout keyframes
+    (time, -1 left .. 1 right) for where the game window looks.
     """
     cuts = cuts if cfg.camera else []
     move = camera.move_filter(cuts or [], cfg.zoom_max)
@@ -62,7 +87,7 @@ def vertical_filter(cfg: Config, src_w: int, src_h: int,
     src = "[vin]" if react else "[0:v]fps=30,"
     out = "[vm]" if react else "[v]"
     layout = cfg.short_layout
-    if src_w and src_h and src_h / src_w >= 1.7 and layout not in ("split", "bubble"):
+    if is_vertical(src_w, src_h) and layout not in ("split", "bubble"):
         # already vertical (phone recording, vertical stream): just fit it to 1080x1920
         graph = (f"{src}scale={W}:{H}:force_original_aspect_ratio=decrease,"
                  f"pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1{mv}{out}")
@@ -92,6 +117,18 @@ def vertical_filter(cfg: Config, src_w: int, src_h: int,
                      f"geq=lum='if(gt({r},W/2-9),235,lum(X,Y))':cb='if(gt({r},W/2-9),128,cb(X,Y))':"
                      f"cr='if(gt({r},W/2-9),128,cr(X,Y))':a='if(lte({r},W/2-1),255,0)'[cam];"
                      f"[game][cam]overlay={x}:{y},setsar=1{out}")
+    elif layout == "pan":
+        # a wide window of the game (not just the streamer's avatar) that pans left/right to
+        # the action, over a blurred copy of the frame; captions sit on its bottom edge
+        pre = f"crop={g.w}:{g.h}:{g.x}:{g.y}," if g.w and g.h else ""
+        gw, gh = game_size(cfg, src_w, src_h)
+        cw, wh, top = pan_window(cfg, gw, gh)
+        x = f"{gw - cw}*(1+({camera.pan_expr(frames or [])}))/2"
+        graph = (f"{src}split[a][b];"
+                 f"[a]{pre}scale=270:480:force_original_aspect_ratio=increase,crop=270:480,"
+                 f"boxblur=12:2,eq=brightness=-0.12,scale={W}:{H},setsar=1[bg];"
+                 f"[b]{pre}crop={cw}:{gh}:x='{x}':y=0,scale={W}:{wh},setsar=1{mv}[fg];"
+                 f"[bg][fg]overlay=0:{top},setsar=1{out}")
     elif layout == "blur":
         graph = (f"{src}split[a][b];"
                  f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
@@ -99,7 +136,7 @@ def vertical_filter(cfg: Config, src_w: int, src_h: int,
                  f"[b]scale={W}:-2[fg];"
                  f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1{mv}{out}")
     else:
-        raise ValueError(f"unknown short_layout '{layout}' (use blur, crop, split or bubble)")
+        raise ValueError(f"unknown short_layout '{layout}' (use blur, crop, split, bubble or pan)")
     if not react:
         return graph
     push = camera.react_push(react)
@@ -225,14 +262,15 @@ def short_args(src: Path, clip: Clip, out: Path, cfg: Config, info: dict,
                ass_name: str | None, music: Path | None = None, voice: bool | None = None,
                fx: dict | None = None, music_parts: list | None = None,
                narration: list | None = None, cuts: list | None = None,
-               keep: list[tuple[float, float]] | None = None) -> list[str]:
+               keep: list[tuple[float, float]] | None = None,
+               frames: list[tuple[float, float]] | None = None) -> list[str]:
     """ffmpeg arguments for one short. keep: clip-relative pieces to keep (jump cuts);
     every other timing (fx, music, narration, cuts) is already on the shortened timeline."""
     voice = info["has_audio"] if voice is None else voice
     fx = fx or {}
     span = clip.end - clip.start            # what is read from the source
     dur = sum(b - a for a, b in keep) if keep else span   # how long the short is
-    vf = vertical_filter(cfg, info["width"], info["height"], cuts)[: -len("[v]")]
+    vf = vertical_filter(cfg, info["width"], info["height"], cuts, frames)[: -len("[v]")]
     if keep:
         vf = vf.replace("[0:v]fps=30,", f"[0:v]fps=30,{timeline.video_select(keep)},", 1)
     if cfg.color_boost:
@@ -293,6 +331,9 @@ def render_shorts(src: Path, sel: Selection, segments: list[dict], out_dir: Path
         parts = moods.plan(cfg, clip, i - 1, lib) if lib else []
         narration, spoken = narrate(clip, cfg, out_dir / "voice")
         cuts = camera.clip_cuts(clip, cfg) if cfg.camera else []
+        frames = camera.clip_frames(clip)
+        if keep:
+            frames = camera.at_cuts(frames, [a for a, _ in timeline.out_pieces(keep)[1:]])
         if cfg.camera and keep and cfg.jump_zoom:
             cuts = sorted(cuts + camera.jump_cuts(timeline.out_pieces(keep)))
         ass_name = None
@@ -314,11 +355,45 @@ def render_shorts(src: Path, sel: Selection, segments: list[dict], out_dir: Path
               f"({fmt_ts(original.start)}-{fmt_ts(original.end)})")
         music = tracks[(i - 1) % len(tracks)] if tracks else None
         ffmpeg.run(short_args(src, original, out, cfg, info, ass_name, music, voice, fx,
-                              music_parts=parts, narration=narration, cuts=cuts, keep=keep), cwd=out_dir)
+                              music_parts=parts, narration=narration, cuts=cuts, keep=keep,
+                              frames=frames), cwd=out_dir)
         songs = [p[2].name for p in parts] or ([music.name] if music else [])
         results.append({"file": out.name, **original.model_dump(), "songs": songs,
                         "length": round(dur, 1)})
     return results
+
+
+def sheet_args(src: Path, clip: Clip, out: Path, cfg: Config, info: dict,
+               cols: int = 5, max_frames: int = 40) -> list[str]:
+    """ffmpeg arguments for one contact sheet: a frame every second or so, labelled with its
+    VOD time, and a box showing what the pan layout's centered camera sees."""
+    dur = clip.end - clip.start
+    step = max(1.0, round(dur / max_frames, 1))
+    rows = -(-(int(dur // step) + 1) // cols)
+    g = cfg.gameplay
+    pre = f"crop={g.w}:{g.h}:{g.x}:{g.y}," if g.w and g.h else ""
+    gw, gh = game_size(cfg, info["width"], info["height"])
+    frac = pan_window(cfg, gw, gh)[0] / gw if gw and gh else 1.0
+    vf = (f"{pre}fps=1/{step:g},scale=384:-2,"
+          f"drawbox=x=iw*{(1 - frac) / 2:.4f}:y=0:w=iw*{frac:.4f}:h=ih:color=white@0.7:t=2,"
+          f"drawtext=text='%{{pts\\:hms\\:{clip.start:.2f}}}':x=6:y=6:fontsize=18:"
+          f"fontcolor=yellow:box=1:boxcolor=black@0.6,tile={cols}x{rows}:padding=4")
+    return ["-ss", f"{clip.start:.2f}", "-t", f"{dur:.2f}", "-i", str(src.resolve()),
+            "-vf", vf, "-frames:v", "1", "-update", "1", str(out.resolve())]
+
+
+def contact_sheets(src: Path, sel: Selection, out_dir: Path, cfg: Config) -> list[Path]:
+    """One image per short so Claude Code (or you) can see where the action is and set
+    the pan layout's `frame` keyframes."""
+    info = ffmpeg.video_info(src)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    files = []
+    for i, clip in enumerate(sel.shorts, 1):
+        out = out_dir / f"{safe_name(i, clip.title)}.png"
+        print(f"[sheets] {i}/{len(sel.shorts)}: {clip.title}")
+        ffmpeg.run(sheet_args(src, clip, out, cfg, info))
+        files.append(out)
+    return files
 
 
 def narrate(clip: Clip, cfg: Config, voice_dir: Path

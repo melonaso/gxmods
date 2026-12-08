@@ -1,4 +1,5 @@
-"""Camera moves for shorts: punch-in zooms, slow push-ins, shakes and cuts to the facecam.
+"""Camera moves for shorts: punch-in zooms, slow push-ins, shakes, cuts to the facecam and
+pans of the game window (pan layout) to where the action is.
 
 Zooms use ffmpeg's perspective filter evaluated per frame, which interpolates sub-pixel
 positions, so slow push-ins are smooth (zoompan would wobble).
@@ -83,3 +84,63 @@ def react_push(windows) -> str:
     if not windows:
         return ""
     return move_filter([(a, b, "push") for a, b in windows], zmax=1.2)
+
+
+PAN_MOVE = 0.6  # seconds a pan from one framing to the next takes
+
+
+def clip_frames(clip) -> list[tuple[float, float]]:
+    """Pan keyframes (time relative to the clip, position -1 left .. 0 center .. 1 right)."""
+    dur = clip.end - clip.start
+    out = []
+    for f in sorted(clip.frame, key=lambda f: f.at):
+        t = max(0.0, f.at - clip.start)
+        if t < dur:
+            out.append((round(t, 2), max(-1.0, min(1.0, float(f.x)))))
+    return out
+
+
+def at_cuts(frames, cut_times, tol: float = 0.05):
+    """Keyframes that land on a jump cut switch instantly (a pan right after a cut looks off):
+    they get a move time of 0."""
+    return [(t, x, 0.0) if any(abs(t - c) <= tol for c in cut_times) else (t, x)
+            for t, x, *_ in frames]
+
+
+def _steps(frames, move: float):
+    """(time, change, move seconds) for each keyframe that changes the position, after the start."""
+    first_t, first_x = frames[0][0], frames[0][1]
+    prev = first_x if first_t <= 0.05 else 0.0
+    start, out = prev, []
+    for t, x, *rest in frames:
+        if x != prev:
+            out.append((t, x - prev, rest[0] if rest else move))
+            prev = x
+    return start, out
+
+
+def pan_expr(frames, move: float = PAN_MOVE) -> str:
+    """Camera position (-1..1) as a function of t: starts centered (or on a keyframe at 0) and
+    eases (smoothstep) to each keyframe's position in `move` seconds (instantly when 0)."""
+    if not frames:
+        return "0"
+    start, steps = _steps(frames, move)
+    expr = f"{start:g}"
+    for t, dx, m in steps:
+        if m <= 0:
+            expr += f"+({dx:g})*gte(t,{t:g})"
+        else:
+            u = f"clip((t-{t:g})/{m:g},0,1)"
+            expr += f"+({dx:g})*{u}*{u}*(3-2*{u})"
+    return expr
+
+
+def pan_at(frames, t: float, move: float = PAN_MOVE) -> float:
+    """Python twin of pan_expr (for checks and tests)."""
+    if not frames:
+        return 0.0
+    pos, steps = _steps(frames, move)
+    for k, dx, m in steps:
+        u = (1.0 if t >= k else 0.0) if m <= 0 else min(1.0, max(0.0, (t - k) / m))
+        pos += dx * u * u * (3 - 2 * u)
+    return pos

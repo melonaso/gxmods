@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 import numpy as np
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from .config import Config
 from .transcribe import fmt_ts
@@ -35,6 +35,29 @@ class Cut(BaseModel):
     type: str = Field(default="zoom", description="zoom | push | shake | react")
 
 
+# where the pan layout's camera looks: names a person may type in the CSV, and their position
+POSITIONS = {"left": -1.0, "izquierda": -1.0, "center": 0.0, "centre": 0.0, "middle": 0.0,
+             "centro": 0.0, "right": 1.0, "derecha": 1.0}
+
+
+def position(value) -> float:
+    """'left' / 'center' / 'right' (or -1..1) -> -1..1."""
+    if isinstance(value, str):
+        key = value.strip().lower()
+        value = POSITIONS[key] if key in POSITIONS else float(key or 0)
+    return max(-1.0, min(1.0, float(value)))
+
+
+class Frame(BaseModel):
+    at: float = Field(description="Seconds from the beginning of the VOD where the camera starts to move")
+    x: float = Field(default=0.0, description="Where it looks: -1 left, 0 center, 1 right (or the names)")
+
+    @field_validator("x", mode="before")
+    @classmethod
+    def _named(cls, value):
+        return position(value)
+
+
 class Span(BaseModel):
     start: float = Field(description="Seconds from the beginning of the VOD")
     end: float = Field(description="Seconds from the beginning of the VOD")
@@ -59,6 +82,8 @@ class Clip(BaseModel):
                             description="Camera moves for shorts: zoom-ins, push-ins, shakes, facecam reactions")
     remove: list[Span] = Field(default_factory=list,
                                description="Dead parts inside a short to jump-cut out")
+    frame: list[Frame] = Field(default_factory=list,
+                               description="Pan layout: where the camera looks (left/center/right) over time")
 
 
 class Selection(BaseModel):
@@ -293,7 +318,7 @@ def parse_reply(text: str) -> Selection:
         clip.setdefault("hashtags", [])
         clip.setdefault("score", 5)
         clip.setdefault("reason", "")
-        for key in ("effects", "voiceover", "music", "cuts", "remove"):
+        for key in ("effects", "voiceover", "music", "cuts", "remove", "frame"):
             if not isinstance(clip.get(key), list):
                 clip[key] = []
             for item in clip[key]:
@@ -309,7 +334,7 @@ def parse_reply(text: str) -> Selection:
 # ---- review files: the user may edit these before rendering ----
 
 FIELDS = ["kind", "start", "end", "title", "hook", "description", "hashtags", "score", "reason",
-          "effects", "voiceover", "music", "cuts", "remove"]
+          "effects", "voiceover", "music", "cuts", "remove", "frame"]
 
 
 def effects_to_text(effects: list[Effect]) -> str:
@@ -383,6 +408,21 @@ def remove_from_text(text: str) -> list[Span]:
     return out
 
 
+def frame_to_text(frames: list[Frame]) -> str:
+    """'754.2/left; 760/center; 765/0.5' (time/where)."""
+    names = {-1.0: "left", 0.0: "center", 1.0: "right"}
+    return "; ".join(f"{round(f.at, 2)}/{names.get(f.x, round(f.x, 2))}" for f in frames)
+
+
+def frame_from_text(text: str) -> list[Frame]:
+    out = []
+    for item in (text or "").split(";"):
+        if item.strip():
+            at, _, where = item.strip().partition("/")
+            out.append(Frame(at=_secs(at), x=where or 0))
+    return out
+
+
 def save(sel: Selection, json_path: Path, csv_path: Path) -> None:
     json_path.write_text(sel.model_dump_json(indent=2), encoding="utf-8")
     with csv_path.open("w", newline="", encoding="utf-8-sig") as f:  # utf-8-sig opens cleanly in Excel
@@ -397,6 +437,7 @@ def save(sel: Selection, json_path: Path, csv_path: Path) -> None:
                 row["music"] = music_to_text(c.music)
                 row["cuts"] = cuts_to_text(c.cuts)
                 row["remove"] = remove_to_text(c.remove)
+                row["frame"] = frame_to_text(c.frame)
                 row["kind"] = kind
                 w.writerow({k: row[k] for k in FIELDS})
 
@@ -415,7 +456,8 @@ def load_csv(csv_path: Path, compilation_title: str = "Stream highlights") -> Se
                         voiceover=voiceover_from_text(row.get("voiceover", "")),
                         music=music_from_text(row.get("music", "")),
                         cuts=cuts_from_text(row.get("cuts", "")),
-                        remove=remove_from_text(row.get("remove", "")))
+                        remove=remove_from_text(row.get("remove", "")),
+                        frame=frame_from_text(row.get("frame", "")))
             (comp if row["kind"].strip().lower().startswith("comp") else shorts).append(clip)
     return Selection(shorts=shorts, compilation=comp, compilation_title=compilation_title)
 

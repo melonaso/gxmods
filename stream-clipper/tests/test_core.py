@@ -453,3 +453,86 @@ def test_short_args_with_jump_cuts(tmp_path):
     from clipper import camera
     assert camera.jump_cuts([(0, 5), (5, 15), (15, 20)]) == [(5, 15, "jump")]
     assert "min(1+" in camera.move_filter([(5, 15, "jump")], 1.2)
+
+
+# ---- pan layout: a wide game window that looks left / center / right ----
+
+def test_pan_positions_ease_between_keyframes():
+    from clipper import camera
+    assert camera.pan_expr([]) == "0" and camera.pan_at([], 3) == 0
+    frames = [(2.0, -1.0), (6.0, 1.0), (9.0, 1.0)]
+    assert camera.pan_at(frames, 0) == 0 and camera.pan_at(frames, 2.3) == pytest.approx(-0.5)  # half way there
+    assert camera.pan_at(frames, 5) == -1 and camera.pan_at(frames, 7) == 1
+    expr = camera.pan_expr(frames)
+    assert expr.startswith("0+(-1)*clip((t-2)/0.6,0,1)") and expr.count("clip(") == 6  # 9.0 adds nothing
+    assert camera.pan_expr([(0.0, 1.0)]) == "1"  # a keyframe at the start: no move, just look there
+    snapped = camera.at_cuts(frames, [6.02])  # on a jump cut: switch at once, no pan
+    assert snapped[1] == (6.0, 1.0, 0.0) and "+(2)*gte(t,6)" in camera.pan_expr(snapped)
+    assert camera.pan_at(snapped, 5.99) == -1 and camera.pan_at(snapped, 6.0) == 1
+
+
+def test_pan_layout_filter_window_and_captions(tmp_path):
+    from clipper.render import caption_y, pan_window
+    cfg = Config(short_layout="pan")
+    assert pan_window(cfg, 1920, 1080) == (1080, 1080, 360)
+    assert caption_y(cfg, 1920, 1080) == 1440  # captions on the window's bottom edge
+    vf = vertical_filter(cfg, 1920, 1080, [(1.0, 2.0, "zoom")], [(3.0, 1.0)])
+    assert "crop=1080:1080:x='840*(1+(0+(1)*clip((t-3)/0.6,0,1)" in vf
+    assert "boxblur" in vf and "overlay=0:360" in vf and vf.endswith("[v]")
+    assert vf.index("perspective=") < vf.index("[fg]")  # zooms move the game window only
+    cfg.pan_aspect = 1.33
+    assert pan_window(cfg, 1920, 1080) == (1436, 812, 360)
+    cfg.gameplay.w, cfg.gameplay.h, cfg.gameplay.x = 1440, 1080, 240  # facecam cut off first
+    assert "[b]crop=1440:1080:240:0,crop=1436:1080:x='4*(1+(0))/2'" in vertical_filter(cfg, 1920, 1080)
+    assert caption_y(cfg, 1080, 1920) == 960  # vertical source: plain fit, no window
+    assert Config.load(None).short_layout == "blur"
+    p = tmp_path / "c.yaml"
+    p.write_text("style: donut\n")
+    assert Config.load(p).short_layout == "pan"  # donut without a facecam box
+
+
+def test_frame_keyframes_csv_reply_and_condense(tmp_path):
+    from clipper import camera, timeline
+    from clipper.highlights import Span, frame_from_text, frame_to_text
+    frames = frame_from_text("10/left; 12.5/derecha; 1:00/0.5; 20/centro; 30/3")
+    assert [(f.at, f.x) for f in frames] == [(10, -1), (12.5, 1), (60, 0.5), (20, 0), (30, 1)]
+    assert frame_to_text(frames) == "10.0/left; 12.5/right; 60.0/0.5; 20.0/center; 30.0/right"
+    sel = highlights.parse_reply('{"shorts": [{"start": 0, "end": 30, "title": "a", '
+                                 '"frame": [{"at": "0:05", "x": "right"}, {"at": 9}]}]}')
+    assert [(f.at, f.x) for f in sel.shorts[0].frame] == [(5, 1), (9, 0)]
+    highlights.save(sel, tmp_path / "h.json", tmp_path / "h.csv")
+    assert highlights.load_csv(tmp_path / "h.csv").shorts[0].frame == sel.shorts[0].frame
+    c = clip(100, 130).model_copy(update={"frame": frame_from_text("103/left; 112/right; 140/left"),
+                                          "remove": [Span(start=105, end=110)]})
+    assert camera.clip_frames(c) == [(3.0, -1.0), (12.0, 1.0)]  # outside the clip: dropped
+    out = timeline.condense(c, timeline.keep_spans(c, Config(cut_silence=False)))
+    assert camera.clip_frames(out) == [(3.0, -1.0), (7.0, 1.0)]
+
+
+def test_sheet_args_label_vod_time_and_show_window():
+    from clipper.render import sheet_args
+    args = sheet_args(Path("in.mp4"), clip(3654.2, 3684.2), Path("s.png"), Config(short_layout="pan"),
+                      {"width": 1920, "height": 1080})
+    vf = args[args.index("-vf") + 1]
+    assert args[:2] == ["-ss", "3654.20"] and "fps=1/1," in vf and "tile=5x7" in vf
+    assert "%{pts\\:hms\\:3654.20}" in vf and "drawbox=x=iw*0.2188" in vf
+
+
+def test_caption_phrases_never_overlap():
+    import re
+    words = [{"start": 0.0, "end": 0.4, "word": "perdón"}, {"start": 0.4, "end": 0.95, "word": "por"},
+             {"start": 0.8, "end": 1.2, "word": "llevarte"}, {"start": 1.2, "end": 1.6, "word": "maldito"}]
+    for glow in (False, True):
+        ass = build_ass(words, CaptionStyle(words_per_line=2, glow=glow))
+        spans = sorted({tuple(re.findall(r"Dialogue: \d,([\d:.]+),([\d:.]+),Cap", ass)[k])
+                        for k in range(ass.count(",Cap,"))})
+        for (a1, b1), (a2, b2) in zip(spans, spans[1:]):
+            assert b1 <= a2, (b1, a2)
+
+
+def test_chunks_do_not_mix_sentences():
+    words = [{"start": 0.0, "end": 0.3, "word": "puede"}, {"start": 0.3, "end": 0.6, "word": "ser!"},
+             {"start": 0.6, "end": 0.9, "word": "Bueno,"}, {"start": 0.9, "end": 1.2, "word": "ya"}]
+    assert [[w["word"] for w in c] for c in chunk_words(words, 3)] == [["puede", "ser!"], ["Bueno,", "ya"]]
+    words[0]["word"] = "¡Ser!"
+    assert [len(c) for c in chunk_words(words[:1] + words[2:], 3)] == [1, 2]

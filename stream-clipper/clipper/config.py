@@ -49,12 +49,15 @@ class Config:
     streamer_notes: str = ""              # e.g. "Spanish-speaking Valorant streamer, catchphrase 'vamos'"
     # rendering
     style: str = "classic"                # classic | donut (split 50/50, glowing centre captions, colour boost)
-    short_layout: str = "blur"            # blur | crop | split | bubble
+    short_layout: str = "blur"            # blur | crop | split | bubble | pan
     facecam: Box = field(default_factory=Box)   # used by split / bubble layouts
     gameplay: Box = field(default_factory=Box)  # used by split / bubble layouts
     split_ratio: float = 1 / 3            # split layout: share of the height for the facecam
     bubble_position: str = "top-left"     # bubble layout: top-left | top-right | bottom-left | bottom-right
     bubble_size: int = 420                # bubble layout: circle diameter in pixels
+    pan_aspect: float = 1.0               # pan layout: game window width/height (1 = square,
+                                          #   1.33 = more of the game but a smaller window)
+    pan_top: int = 360                    # pan layout: distance from the top to the game window
     color_boost: bool = False             # brighter, more saturated image
     watermark: str = ""                   # your clipper name, shown small on every short
     hook_top: int = 180                   # distance from the top for the hook / narrator text
@@ -120,12 +123,12 @@ DONUT_COLORS = ["&H0000C8FF", "&H00FFE14D", "&H004D4DFF", "&H0066FF66"]  # gold,
 
 
 def apply_donut(cfg: Config, data: dict) -> None:
-    """Dr. Donut-style clips: facecam/game split 50/50, glowing captions at the seam,
-    punchier colours. Only fills in settings the user did not set themselves."""
+    """Dr. Donut-style clips: facecam/game split 50/50 (no facecam: a wide game window that pans
+    to the action), glowing captions at the seam, punchier colours. Only fills in settings the
+    user did not set themselves."""
     has_boxes = cfg.facecam.w and cfg.gameplay.w
-    top = {"split_ratio": 0.5, "color_boost": True, "music": "music", "cut_silence": True}
-    if has_boxes:
-        top["short_layout"] = "split"
+    top = {"split_ratio": 0.5, "color_boost": True, "music": "music", "cut_silence": True,
+           "short_layout": "split" if has_boxes else "pan"}
     for key, value in top.items():
         if key not in data:
             setattr(cfg, key, value)

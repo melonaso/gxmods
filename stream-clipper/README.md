@@ -65,7 +65,7 @@ Claude Code runs all the steps itself, picks the clips (no copy-paste needed), a
 | `streamer_notes` | Describe the streamer; Claude uses it to pick better moments |
 | `max_shorts` | How many shorts per VOD (default 8) |
 | `min_clip_seconds` / `max_clip_seconds` | Length of each short (default 15–60 s) |
-| `short_layout` | `blur` (full frame plus blurred background, works for any stream), `crop` (center crop), `split` (facecam on top, game below; set the `facecam` / `gameplay` boxes in source pixels) |
+| `short_layout` | `blur` (full frame plus blurred background, works for any stream), `crop` (center crop), `split` (facecam on top, game below; set the `facecam` / `gameplay` boxes in source pixels), `bubble` (facecam in a circle), `pan` (a wide window of the game that looks left / center / right where the action is) |
 | `whisper_model` | Speech-to-text quality: `base` is fast, `small` is good, `medium` is better but needs a strong PC |
 | `language` | `null` detects the language automatically, or set `es` / `en` |
 | `captions` | Font, size, words per line, highlight colour |
@@ -79,12 +79,33 @@ streamer clip channels:
 
 - facecam on top, game below, split 50/50 (needs the `facecam` and `gameplay` boxes), or
   `short_layout: bubble` for the facecam in a circle over full-screen gameplay;
+- no facecam box: the **pan** layout (below), a wide game window instead of a tight crop;
 - big glowing captions in the middle, a new colour for each phrase;
 - brighter, more saturated colours;
 - Claude adds 1-3 effects per short on the punchline: a sound (`sfx\` folder), a sticker
   (`stickers\` folder) and/or a narrator text like *THEY WERE SO HAPPY*.
   You can see and change them in the `effects` column of `highlights.csv`
   (format `time/sound/sticker/text`, several separated by `;`).
+
+## Pan layout: see the game, not just the avatar (`short_layout: pan`)
+
+A plain vertical crop of a shooter (Fortnite, Valorant...) only shows the streamer's character.
+The pan layout shows a wide window of the game (square by default: more than half the width of
+the stream) with captions on its bottom edge and a blurred copy of the game above and below. The
+window looks **left, center or right** where the action is, and glides there in about half a
+second (or switches at once on a jump cut). Zooms and shakes move inside the window.
+
+Where it looks is set per moment in the `frame` column of `highlights.csv`:
+`3654.2/left; 3660/center; 3671.5/right` (time/where; `left`, `center`, `right`, the Spanish
+names, or any number from -1 = left to 1 = right). Empty = always centered (the crosshair).
+To choose, run `python -m clipper sheets "output\<vod>"`: it makes one picture per short in
+`output\<vod>\sheets\` with a frame every second, its time, and a white box showing what the
+centered window sees. Where the enemy, the loot or the menu the streamer talks about is outside
+the box, add a keyframe. Claude Code does this step itself (see `CLAUDE.md`).
+
+`pan_aspect` makes the window wider (1.33 shows 3/4 of the game, smaller on screen) and
+`pan_top` moves it up or down. If the stream has a facecam, set the `gameplay` box: the window
+then pans over the game only, and `react` cuts still show the facecam.
 
 ## Narrator, mood music and camera
 
@@ -115,8 +136,8 @@ On by default (turn each off in `config.yaml`):
   re-timed to the shorter video.
 
 In `highlights.csv` you can change them by hand: `voiceover` (`time/text`), `music`
-(`time/mood`), `cuts` (`time/seconds/type`, type = zoom, push, shake or react) and `remove`
-(`start-end`, the parts to cut out), several separated by `;`.
+(`time/mood`), `cuts` (`time/seconds/type`, type = zoom, push, shake or react), `remove`
+(`start-end`, the parts to cut out) and `frame` (`time/where`, pan layout), several separated by `;`.
 
 ## Tips
 

@@ -145,6 +145,7 @@ def condense(clip, keep):
         "voiceover": [v.model_copy(update={"at": m(v.at)}) for v in clip.voiceover],
         "music": [x.model_copy(update={"at": m(x.at)}) for x in clip.music],
         "cuts": cuts,
+        "frame": [f.model_copy(update={"at": m(f.at)}) for f in clip.frame],
         "remove": [],
     })
 

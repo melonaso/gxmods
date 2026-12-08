@@ -23,7 +23,9 @@ def chunk_words(words: list[dict], per_line: int) -> list[list[dict]]:
     """Group words into short on-screen phrases; break early on long pauses or punctuation."""
     chunks, cur = [], []
     for i, w in enumerate(words):
-        if cur and (len(cur) >= per_line or w["start"] - cur[-1]["end"] > 0.6):
+        # never put the end of one sentence and the start of the next on screen together
+        if cur and (len(cur) >= per_line or w["start"] - cur[-1]["end"] > 0.6
+                    or cur[-1]["word"].endswith((".", "?", "!"))):
             chunks.append(cur)
             cur = []
         cur.append(w)
@@ -103,13 +105,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         lines += glowing(body, "&H00FFFFFF", t, t + 1.8, "Pop", pos)
 
     center = style.position == "center"
-    for n, chunk in enumerate(chunk_words(words, style.words_per_line)):
+    chunks = chunk_words(words, style.words_per_line)
+    for n, chunk in enumerate(chunks):
         texts_ = [_clean(w["word"]).upper() if style.uppercase else _clean(w["word"]) for w in chunk]
         color = colors[n % len(colors)]
+        # a phrase leaves when the next one comes in (word timings may overlap), never on top of it
+        nxt = chunks[n + 1][0]["start"] if n + 1 < len(chunks) else float("inf")
         for i, w in enumerate(chunk):
             start = w["start"]
             # hold each word until the next one starts so captions don't flicker
-            end = chunk[i + 1]["start"] if i + 1 < len(chunk) else w["end"] + 0.15
+            end = chunk[i + 1]["start"] if i + 1 < len(chunk) else min(w["end"] + 0.15, nxt)
             if end <= start:
                 end = start + 0.05
             pop = "\\t(0,80,\\fscx108\\fscy108)\\t(80,160,\\fscx100\\fscy100)" if i == 0 else ""

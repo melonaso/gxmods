@@ -21,6 +21,13 @@ When the user asks to clip a VOD (a link or a video file):
    `cuts` (3-6 zooms/push-ins/shakes; `react` only if the prompt says a facecam is available)
    and `remove` (dead parts to jump-cut out: walking, swimming, menus, waiting).
 4. Run: `.venv\Scripts\python -m clipper import "output\<vod>" -c config.yaml`
+   If the shorts use the pan layout (`short_layout: pan`, or `style: donut` without a facecam box):
+   run `.venv\Scripts\python -m clipper sheets "output\<vod>" -c config.yaml` and look at every
+   image in `output\<vod>\sheets\` (a frame every ~1 s, labelled with its VOD time; the white box is
+   what the centered camera shows). Where the action (enemy, fight, loot, the menu or thing the
+   streamer talks about) is outside the box, write keyframes in the `frame` column of
+   `highlights.csv`: `3654.2/left; 3660/center` (left | center | right, or -1..1 for in between).
+   Keep the avatar in the window, and don't move more than every ~3 s.
 5. Show the user the picked clips (times, titles) and ask if they want to drop or change any.
    Apply changes by editing `output\<vod>\highlights.csv` (times can be `12:34`).
 6. Run: `.venv\Scripts\python -m clipper render "output\<vod>" -c config.yaml`
