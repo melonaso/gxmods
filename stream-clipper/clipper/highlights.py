@@ -92,7 +92,10 @@ and rap clip channels. 1-2 lines per short, 3-9 words each, in the streamer's la
 building curiosity without spoiling the payoff: a question or a bold claim ("¿Cómo sobrevivió \
 a esto?", "Nadie esperaba que lograra este trickshot", "Pensó que estaba a salvo..."). The first \
 line starts at the clip start; an optional second line goes right before the climax ("Y entonces..."). \
-Never talk over the punchline itself. Use the opening line as the "hook" text too.
+Never talk over the punchline itself. Use the opening line as the "hook" text too. \
+Write the lines with energy for an animated voice: short, punchy, with ¡! and ¿?, and "..." \
+for a dramatic pause. Avoid English words and gamer slang the voice may misread \
+("bug" -> "error", "clutch" -> "jugada imposible").
 
 Music (when moods are listed): background music that follows the story. Start with the mood \
 of the setup (tension while hunting or in danger, chill while looting or talking) and switch \

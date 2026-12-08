@@ -1,0 +1,4 @@
+# Optional: the animated narrator voice (Chatterbox, MIT licence). Big download (PyTorch + ~3 GB
+# voice model the first time). Without it the tool uses the Piper voice from requirements.txt.
+chatterbox-tts>=0.1.7
+setuptools<80   # Chatterbox's audio watermarker still imports pkg_resources

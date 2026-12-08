@@ -35,6 +35,12 @@ if errorlevel 1 (
   exit /b
 )
 
+echo Installing the animated narrator voice (big download, only the first time)...
+pip install -r requirements-voice.txt
+if errorlevel 1 (
+  echo The animated narrator could not be installed; the tool will use the simpler Piper voice.
+)
+
 if not exist music\hype (
   echo Downloading the free background music library...
   python tools\get_music.py

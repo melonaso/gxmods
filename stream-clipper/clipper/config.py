@@ -67,6 +67,10 @@ class Config:
     music_volume: float = 0.25            # music level under the streamer's voice (0-1)
     default_mood: str = "hype"            # mood used when Claude gave no music plan for a short
     narrator: bool = True                 # speak the short's voiceover lines (Claude writes them)
+    narrator_engine: str = "chatterbox"   # chatterbox (animated, needs requirements-voice.txt) | piper (flat)
+    narrator_energy: float = 0.9          # chatterbox: 0.5 calm, 0.9 hype narrator, 1.2+ over the top
+    narrator_ref: str = ""                # chatterbox: a .wav whose voice it copies; "builtin" = its own
+                                          # voice; empty = the Piper voice below (male, Spanish accent)
     narrator_voice: str = "es_ES-davefx-medium"  # Piper voice, e.g. es_MX-ald-medium (Mexican accent)
     narrator_speed: float = 1.06          # 1 = normal speed
     narrator_volume: float = 1.0

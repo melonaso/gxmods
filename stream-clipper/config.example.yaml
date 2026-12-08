@@ -38,7 +38,10 @@ music_volume: 0.25          # music level under the streamer's voice
 default_mood: hype          # mood for shorts where Claude gave no music plan
 # --- narrator and camera ---
 narrator: true              # a voice reads the hook at the start ("¿Cómo sobrevivió?")
-narrator_voice: es_ES-davefx-medium   # Spanish (Spain) voice; es_MX-ald-medium = Mexican accent
+narrator_engine: chatterbox # chatterbox = animated hype voice; piper = small, fast, flat
+narrator_energy: 0.9        # chatterbox: 0.5 calm, 0.9 hype narrator, 1.2+ over the top
+narrator_ref: ""            # chatterbox: empty = male Spanish voice; builtin = its own voice; or a .wav
+narrator_voice: es_ES-davefx-medium   # Piper voice (also Chatterbox's accent); es_MX-ald-medium = Mexican
 narrator_speed: 1.06
 camera: true                # zoom-ins, push-ins, shakes and cuts to the facecam reaction
 zoom_max: 1.3               # strongest zoom (1.3 = 30% closer)

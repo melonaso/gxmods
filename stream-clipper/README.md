@@ -92,8 +92,14 @@ On by default (turn each off in `config.yaml`):
 
 - **Narrator** (`narrator: true`): a voice opens each short with a hook, like story-time gaming
   channels: *"¿Cómo sobrevivió?"*, *"Nadie esperaba que lograra este trickshot"*. Claude writes the
-  lines; the voice is made on your PC with Piper (free, offline; the voice is downloaded once,
-  ~60 MB). The game and music go quieter while it talks, and the line appears on screen.
+  lines and the voice is made on your PC. The default voice is Chatterbox (MIT licence, fine for
+  monetized videos): animated and expressive, like a hype narrator. `narrator_energy` sets how
+  excited it sounds (0.5 calm, 0.9 hype, 1.2+ over the top). It needs the extra libraries in
+  `requirements-voice.txt` (setup.bat installs them) and downloads ~3 GB of voice model once;
+  without a graphics card each line takes 10-30 s to make. Every line is checked with Whisper and
+  made again if the voice garbled it. If Chatterbox is not installed, the tool uses Piper instead
+  (small and fast, but flat): set `narrator_engine: piper` to always use it. The game and music go
+  quieter while the narrator talks, and the line appears on screen.
 - **Music that follows the story** (`music: music`): the `music` folder has songs sorted by mood
   (`tension`, `hype`, `funny`, `epic`, `sad`, `chill`). Claude says where the mood changes
   (tension while hunting, hype on the kill, funny on a fail). All songs are public domain (CC0):

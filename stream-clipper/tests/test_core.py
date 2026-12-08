@@ -378,6 +378,35 @@ def test_narrator_voice_names():
     assert "asetrate=22050*0.94" in voice.narrator_filter()
 
 
+def test_narrator_line_checks():
+    from clipper import voice
+    # accents, case and punctuation don't matter; a wrong or rambling take scores low
+    assert voice.similarity(" y aun asi le dieron un premio", "Y aún así... ¡le dieron un premio!") > 0.95
+    assert voice.similarity("el book mas odiado de fortnite", "El bug más odiado de Fortnite") > 0.8
+    assert voice.similarity("por favor que alguien lo arregle hace un momento asi que alguien lo "
+                            "arregle y este sentayal unos atos", "Por favor, que alguien lo arregle") < 0.8
+    assert 3.5 < voice.max_seconds("Por favor... que alguien lo arregle.") < 5.5
+
+
+def test_narrator_engine_choice_and_fallback(monkeypatch):
+    import builtins
+    from clipper import voice
+    monkeypatch.setattr(voice, "_loaded", {})
+    assert voice.engine(Config(narrator_engine="piper")) == "piper"
+    with pytest.raises(ValueError):
+        voice.engine(Config(narrator_engine="robot"))
+    real_import = builtins.__import__
+
+    def no_chatterbox(name, *a, **k):
+        if name.startswith("chatterbox"):
+            raise ImportError("not installed")
+        return real_import(name, *a, **k)
+
+    monkeypatch.setattr(builtins, "__import__", no_chatterbox)
+    assert voice.engine(Config()) == "piper"  # default chatterbox falls back when missing
+    assert voice.reference(Config(narrator_ref="builtin")) is None
+
+
 # ---- dead space (jump cuts) ----
 
 def test_dead_space_keep_and_condense():
