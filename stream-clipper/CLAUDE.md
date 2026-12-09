@@ -30,6 +30,10 @@ When the user asks to clip a VOD (a link or a video file):
    Keep the avatar in the window, and don't move more than every ~3 s.
 5. Show the user the picked clips (times, titles) and ask if they want to drop or change any.
    Apply changes by editing `output\<vod>\highlights.csv` (times can be `12:34`).
+   **Autopilot:** if the request says "autopilot", "sin revisar", "sin preguntar", or it comes from a
+   scheduled task, do NOT ask: keep your own picks, go straight to step 6, and list the picks in the
+   final summary. Never ask questions or wait for answers in autopilot; if something fails, write what
+   failed and what you tried in `output\<vod>\autopilot_report.txt` and finish.
 6. Run: `.venv\Scripts\python -m clipper render "output\<vod>" -c config.yaml`
 7. Tell the user where the files are: `output\<vod>\shorts\`, `compilation.mp4`,
    `posting_captions.txt`, `compilation_description.txt`.
