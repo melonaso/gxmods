@@ -101,6 +101,9 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   mar de miel: 0 (a pocas horas). Tres días seguidos con el mismo patrón: el que despega saca lo normal del canal
   (~1.5 K) y el otro se queda atorado. Se confirma la regla del 23 nov: **1 Short por día, a la misma hora**.
   Los atorados no se borran ni se vuelven a subir: se les manda tráfico como video relacionado de los que sí jalan.
+- Matiz (10 dic): el 6 dic salieron tres (mar baja 120 m, Edad de Hielo 1,203, granizo 1,092) y los tres arrancaron.
+  Los tres atorados (olas ×10, mar brilla, miel) son todos de «El mar» y salieron como segundo del día. Nieve en
+  México es el mejor de la tanda (1,931 al 10 dic, sigue subiendo). Pendiente confirmar la hora de los atorados.
 
 ## Política de YouTube 2026–2027 — ver `brand/POLITICA_2026.md` (24 nov 2026)
 - Julio 2026: no monetiza el canal que tenga demasiado contenido **genérico/intercambiable**, **insatisfactorio**
