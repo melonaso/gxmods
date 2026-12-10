@@ -103,7 +103,9 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   Los atorados no se borran ni se vuelven a subir: se les manda tráfico como video relacionado de los que sí jalan.
 - Matiz (10 dic): el 6 dic salieron tres (mar baja 120 m, Edad de Hielo 1,203, granizo 1,092) y los tres arrancaron.
   Los tres atorados (olas ×10, mar brilla, miel) son todos de «El mar» y salieron como segundo del día. Nieve en
-  México es el mejor de la tanda (1,931 al 10 dic, sigue subiendo). Pendiente confirmar la hora de los atorados.
+  México es el mejor de la tanda (1,931 al 10 dic, sigue subiendo).
+- Confirmado por el dueño: el primero del día sale a las 12:00 y el segundo a las 20:00. Del 7 al 9 dic los de las
+  12:00 promedian ~1,640 vistas y los de las 20:00 ~10. **Regla: 1 Short por día, a las 12:00.**
 
 ## Política de YouTube 2026–2027 — ver `brand/POLITICA_2026.md` (24 nov 2026)
 - Julio 2026: no monetiza el canal que tenga demasiado contenido **genérico/intercambiable**, **insatisfactorio**
