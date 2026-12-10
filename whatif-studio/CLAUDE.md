@@ -96,6 +96,12 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
 - Sigue el punto débil: convierte poco en suscriptores. Probar comentario fijado que invite a la serie y gemelos
   (Golfo de México seco, océanos vacíos).
 
+## 2 Shorts por día otra vez (7–9 dic 2026): cada día despega solo uno
+- 7 dic: Everest 1,517 · olas ×10: 4. 8 dic: iceberg 1,450 · mar brilla: 20. 9 dic: nieve en México 1,456 ·
+  mar de miel: 0 (a pocas horas). Tres días seguidos con el mismo patrón: el que despega saca lo normal del canal
+  (~1.5 K) y el otro se queda atorado. Se confirma la regla del 23 nov: **1 Short por día, a la misma hora**.
+  Los atorados no se borran ni se vuelven a subir: se les manda tráfico como video relacionado de los que sí jalan.
+
 ## Política de YouTube 2026–2027 — ver `brand/POLITICA_2026.md` (24 nov 2026)
 - Julio 2026: no monetiza el canal que tenga demasiado contenido **genérico/intercambiable**, **insatisfactorio**
   o **falsos expertos de IA** en temas sensibles (se revisa el canal completo).
