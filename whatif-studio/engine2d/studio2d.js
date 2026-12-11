@@ -39,6 +39,13 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
   // "loop": segundos finales que vuelven a dibujar el primer cuadro del gancho (con su título): al repetirse el Short,
   // el último cuadro empata con el primero y casi no se nota el reinicio (más repeticiones = más retención).
   const loopL = script.loop ? (typeof script.loop === 'number' ? script.loop : 0.45) : 0;
+  // "loopBars": N alarga la última escena para que el Short dure un múltiplo exacto de N compases de la música:
+  // así, al repetirse, la canción también da la vuelta en el mismo punto del ritmo (sin salto).
+  if (script.loopBars && script.music?.bpm) {
+    const unit = script.loopBars * 4 * 60 / script.music.bpm, total = acc + loopL;
+    const pad = Math.ceil(total / unit - 1e-6) * unit - total, last = scenes[scenes.length - 1];
+    last.dur += pad; acc += pad;
+  }
   const duration = acc + (loopL || (script.tail ?? 1.5));
 
   // Efectos de sonido: "whoosh" en cada corte de escena (script.sfx) y golpes puntuales que pide
@@ -48,7 +55,8 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
     if (script.sfx && s.index > 0) sfx.push({ t: s.start, type: 'whoosh' });
     for (const f of s.fx || []) sfx.push({ t: s.start + (f.cue != null ? s.cueTimes[f.cue][0] : 0) + (f.at ?? 0), type: f.type });
   }
-  if (loopL) sfx.push({ t: acc, type: 'whoosh' });
+  // "seamLoop": la última escena ya termina en la imagen del gancho; la unión va sin whoosh ni destello.
+  if (loopL && !script.seamLoop) sfx.push({ t: acc, type: 'whoosh' });
   sfx.sort((a, b) => a.t - b.t);
 
   const out = document.getElementById('out');
@@ -86,7 +94,7 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
     const local = inLoop ? t0 - duration : t0 - s.start;
     const t = inLoop ? local : t0;
     const p = Math.min(1, Math.max(0, local / s.dur));
-    const cutAge = inLoop ? t0 - (duration - loopL) : s.index > 0 ? local : Infinity;  // tiempo desde el último corte
+    const cutAge = inLoop ? (script.seamLoop ? Infinity : t0 - (duration - loopL)) : s.index > 0 ? local : Infinity;  // tiempo desde el último corte
     ctx.setTransform(S, 0, 0, S, 0, 0);
     ctx.save();
     // "punch": al empezar cada escena la imagen entra un poco ampliada y se asienta (corte con golpe).
@@ -121,9 +129,12 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
     if (bare) return;
     // "hookTitle": la pregunta en grande, arriba, desde el fotograma 1 y durante toda la primera escena
     // (el primer segundo decide si la gente se queda o desliza).
-    if (script.hookTitle && s.index === 0) {
-      const lines = [].concat(script.hookTitle), k = 1 + 0.07 * Math.pow(Math.max(0, 1 - Math.max(0, local) / 0.18), 2);
-      ctx.save(); ctx.translate(W / 2, 250); ctx.scale(k, k);
+    // Con loop cerrado, la última escena puede pedir el mismo título ({ hookTitle: { k, a } } desde draw) para que la
+    // pregunta ya esté en pantalla, idéntica, antes de la unión.
+    const htv = s.index === 0 ? { k: 1 + 0.07 * Math.pow(Math.max(0, 1 - Math.max(0, local) / 0.18), 2), a: 1 } : ov.hookTitle;
+    if (script.hookTitle && htv && (htv.a ?? 1) > 0) {
+      const lines = [].concat(script.hookTitle), k = htv.k ?? 1.07;
+      ctx.save(); ctx.globalAlpha = Math.min(1, htv.a ?? 1); ctx.translate(W / 2, 250); ctx.scale(k, k);
       lines.forEach((ln, i) => kit.text(ctx, ln, 0, (i - (lines.length - 1) / 2) * 112, { size: 100, fill: i === lines.length - 1 ? kit.YELLOW : '#ffffff', maxW: W * 0.86 }));
       ctx.restore();
     }

@@ -83,7 +83,8 @@
           "short89-marabre",
           "short90-marmiel",
           "short91-marbrilla",
-          "short92-everest"
+          "short92-everest",
+          "short93-golfoseco"
         ]
       },
       "hielo": {
@@ -4151,6 +4152,46 @@
         "espacio"
       ],
       "next": "short66-martransparente",
+      "series": "mar"
+    },
+    {
+      "episode": "short93-golfoseco",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si se secara el Golfo de México? 🧂 #Shorts",
+      "hook": "Caminarías por un desierto de sal más hondo que dos Gran Cañones, a 60 °C. Y no es inventado: ya pasó una vez, hace 160 millones de años.",
+      "math": [
+        "🕳️ Lo más hondo del Golfo (la fosa de Sigsbee) pasa de 4 km (≈ 4,380 m). El Gran Cañón mide ≈ 1.8 km: dos juntos son ≈ 3.6 km.",
+        "🧂 El Golfo mide en promedio ≈ 1,615 m de hondo y cada m³ de agua trae ≈ 36 kg de sal → 1,615 × 36 ≈ 58,000 kg sobre cada m². La sal pesa ≈ 2,160 kg por m³ → 58,000 ÷ 2,160 ≈ 27 m de sal: 9 pisos de 3 m.",
+        "🌡️ El aire se calienta ≈ 6.5 °C por cada km que baja (gradiente medio de la atmósfera): 32 °C en la costa + 6.5 × 4.3 km ≈ 60 °C en el fondo.",
+        "🦕 Hace ≈ 160 millones de años (Jurásico), el Golfo recién nacido se secaba y se volvía a llenar: dejó capas de sal que hoy siguen bajo Veracruz y Tabasco (la Cuenca Salina del Istmo)."
+      ],
+      "question": "¿Cruzarías a pie el Golfo seco? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#GolfoDeMexico",
+        "#Mar",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si se secara el golfo de méxico",
+        "golfo de méxico",
+        "golfo de méxico seco",
+        "desierto de sal",
+        "fosa de sigsbee",
+        "sal de tabasco",
+        "jurásico",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: bajo Tabasco todavía hay sal de cuando el Golfo se secó, hace 160 millones de años 🦕 ¿Lo sabías? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short75-marbaja",
       "series": "mar"
     }
   ]

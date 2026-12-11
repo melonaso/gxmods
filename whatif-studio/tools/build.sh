@@ -25,7 +25,7 @@ if [[ "$(python3 -c "import json;print(json.load(open('episodes/$EP/script.json'
 fi
 BPM=$(python3 -c "import json;print(json.load(open('episodes/$EP/script.json')).get('music',{}).get('bpm',96))")
 # Opciones de música del guion: "music": {"bpm": 128, "drums": true, "minor": true}
-MUSIC_FLAGS=$(python3 -c "import json;m=json.load(open('episodes/$EP/script.json')).get('music',{});print(' '.join(f for f,k in (('--drums','drums'),('--minor','minor')) if m.get(k)))")
+MUSIC_FLAGS=$(python3 -c "import json;m=json.load(open('episodes/$EP/script.json')).get('music',{});print(' '.join(f for f,k in (('--drums','drums'),('--minor','minor'),('--loop','loop')) if m.get(k)))")
 mkdir -p out "$B"
 
 # "narration": false en script.json -> video solo con música y textos en pantalla.

@@ -269,6 +269,17 @@ Opciones del motor 2D en `script.json` (solo se activan si están en el guion):
   rebobinado y dato real al final (todo el hielo derretido = +70 m). Comparar su % «se quedó viendo», me gusta por vista
   y retención contra los Shorts con voz antes de cambiar la fórmula.
 
+## Loop cerrado (11 dic 2026, idea del dueño; piloto: Short 93 «¿Y si se secara el Golfo de México?», sin voz)
+El verdadero final del video es el inicio: la última escena termina en la imagen del gancho y su frase se lee de corrido
+con la primera («Si se secara otra vez…» → «…caminarías por un desierto de sal, ¡a 60 °C!»). Para saber por qué pasa lo
+del gancho hay que ver el video; el gancho es también el remate.
+- `"seamLoop": true`: la unión final va sin latigazo, destello ni whoosh (la última escena ya trae la imagen del gancho).
+- `"loopBars": 4` (con `music.bpm`): alarga la última escena para que el Short dure un múltiplo de 4 compases; con
+  `"music": { "loop": true }` la música se genera sin fundidos y su cola se suma al inicio: al repetirse, no salta.
+- La última escena dibuja la vista del gancho con tiempo propio `lh = local − dur − loop` (negativo), el mismo
+  acercamiento de `hookZoom` (con tope, p. ej. 2.2×) y devuelve `{ hookTitle: { k: 1.07, a } }` desde `draw` para que el
+  motor ponga la pregunta igual que en el tramo de bucle. Revisar el último cuadro contra el primero antes de entregar.
+
 ## Producción
 - `bash tools/build.sh <ep>`: voz (si hay `voice.mp3`) → video → música → efectos → mezcla
   (−14 LUFS en Shorts, −16 en largos).

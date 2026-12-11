@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Música de fondo procedural (libre de derechos): pad suave + arpegio ligero.
-Uso: python3 tools/music.py <segundos> <salida.wav> [--bpm 96] [--drums] [--minor]
+Uso: python3 tools/music.py <segundos> <salida.wav> [--bpm 96] [--drums] [--minor] [--loop]
 Progresión I–V–vi–IV en Do mayor (la base de miles de canciones pop: tónica, dominante,
 relativo menor y subdominante), 2 compases por acorde.
 --minor: la misma progresión empezando en La menor (vi–IV–I–V), que suena más dramática.
@@ -36,7 +36,14 @@ def main():
     ap.add_argument('--bpm', type=float, default=96)
     ap.add_argument('--drums', action='store_true')
     ap.add_argument('--minor', action='store_true')
+    ap.add_argument('--loop', action='store_true')
     a = ap.parse_args()
+    # --loop: se generan dos vueltas seguidas y se toma la segunda: empieza con las colas de las notas de la vuelta
+    # anterior y termina justo donde empezaría la siguiente. Sin fundidos: al repetirse el video, la música sigue sin
+    # corte (la duración debe ser un múltiplo de 4 compases con --drums, u 8 sin batería: ver "loopBars").
+    total = a.seconds
+    if a.loop:
+        a.seconds = 2 * total + 1.0
 
     chords = MINOR if a.minor else MAJOR
     n = int(a.seconds * SR)
@@ -111,10 +118,14 @@ def main():
         out = out + drums * 0.5
 
     # Fade in/out y normalización suave (con batería, entrada casi inmediata: el Short empieza ya).
-    fade_in = int((0.15 if a.drums else 2) * SR)
-    fade_out = int((1.2 if a.drums else 2) * SR)
-    out[:fade_in] *= np.linspace(0, 1, fade_in)
-    out[-fade_out:] *= np.linspace(1, 0, fade_out)
+    if a.loop:
+        m = int(round(total * SR))
+        out = out[m:2 * m]
+    else:
+        fade_in = int((0.15 if a.drums else 2) * SR)
+        fade_out = int((1.2 if a.drums else 2) * SR)
+        out[:fade_in] *= np.linspace(0, 1, fade_in)
+        out[-fade_out:] *= np.linspace(1, 0, fade_out)
     out = out / (np.max(np.abs(out)) + 1e-9) * 0.6
     with wave.open(a.out, 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
