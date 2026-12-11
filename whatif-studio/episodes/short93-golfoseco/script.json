@@ -3,16 +3,26 @@
   "fps": 60,
   "narration": false,
   "captions": "pop",
-  "cps": 16,
-  "cueMin": 1.5,
-  "gap": 0.05,
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
   "fadeIn": 0,
   "fadeOut": 0,
   "punch": 0.06,
   "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
   "scale": 1.3333334,
   "music": {
-    "bpm": 106.6667,
+    "bpm": 122.0,
     "drums": true,
     "minor": true,
     "loop": true
@@ -36,72 +46,112 @@
   "scenes": [
     {
       "id": "hook",
-      "min": 4.2,
       "caps": [
-        "…caminarías por un *desierto de sal*",
-        "¡a *60 °C*!"
+        "…caminarías por un *desierto de sal*…",
+        "…a *60 °C*."
+      ],
+      "say": [
+        "Caminarías por un desierto de sal…",
+        "a sesenta grados."
       ],
       "fx": [
-        { "cue": 1, "at": 0.05, "type": "pop" }
+        {
+          "cue": 1,
+          "at": 0.05,
+          "type": "pop"
+        }
       ]
     },
     {
       "id": "vacia",
-      "min": 3.6,
       "caps": [
-        "El Golfo se *evapora*…",
-        "…y deja un hueco de *4 km*"
+        "El agua se iría y quedaría un hueco de *hasta 4 km*:",
+        "más hondo que *dos veces el Gran Cañón*."
+      ],
+      "say": [
+        "El agua se iría y quedaría un hueco de hasta cuatro kilómetros:",
+        "más hondo que dos veces el Gran Cañón."
       ],
       "fx": [
-        { "cue": 1, "at": 0.6, "type": "thud" }
-      ]
-    },
-    {
-      "id": "hueco",
-      "min": 2.9,
-      "caps": [
-        "Más hondo que *dos Gran Cañones*"
-      ],
-      "fx": [
-        { "at": 0.35, "type": "thud" },
-        { "at": 0.95, "type": "thud" }
+        {
+          "cue": 1,
+          "at": 0.55,
+          "type": "thud"
+        },
+        {
+          "cue": 1,
+          "at": 1.15,
+          "type": "thud"
+        }
       ]
     },
     {
       "id": "sal",
-      "min": 4.3,
       "caps": [
-        "Pero la sal *se queda*…",
-        "*27 m*: como un edificio de *9 pisos*"
+        "Toda la sal del agua *caería al fondo*:",
+        "una capa de *unos 25 metros*,",
+        "como un edificio de *8 pisos*."
+      ],
+      "say": [
+        "Toda la sal del agua caería al fondo:",
+        "una capa de unos veinticinco metros,",
+        "como un edificio de ocho pisos."
       ],
       "fx": [
-        { "cue": 1, "at": 0.1, "type": "pop" }
+        {
+          "cue": 2,
+          "at": 0.05,
+          "type": "pop"
+        }
       ]
     },
     {
       "id": "calor",
-      "min": 3.9,
       "caps": [
-        "Entre más bajas, *más calor*",
-        "*+6.5 °C* por cada km"
+        "Y entre más bajas, *más se calienta el aire*:",
+        "*casi 10 °C más* por cada kilómetro."
+      ],
+      "say": [
+        "Y entre más bajas, más se calienta el aire:",
+        "casi diez grados más por cada kilómetro."
       ]
     },
     {
       "id": "yapaso",
-      "min": 5.1,
       "caps": [
-        "Y esto *ya pasó*: hace *160 millones de años*",
-        "y su sal sigue *bajo Tabasco*"
+        "Y *ya pasó*: hace *160 millones de años*,",
+        "con dinosaurios, el Golfo *se secó*",
+        "y dejó una capa de sal *gruesísima*.",
+        "Esa sal *sigue ahí*,",
+        "enterrada bajo *Veracruz, Tabasco y Campeche*."
+      ],
+      "say": [
+        "Y ya pasó: hace ciento sesenta millones de años,",
+        "con dinosaurios, el Golfo se secó",
+        "y dejó una capa de sal gruesísima.",
+        "Esa sal sigue ahí,",
+        "enterrada bajo Veracruz, Tabasco y Campeche."
       ],
       "fx": [
-        { "cue": 1, "at": 0.05, "type": "thud" }
+        {
+          "cue": 2,
+          "at": 0.1,
+          "type": "thud"
+        },
+        {
+          "cue": 3,
+          "at": 0.05,
+          "type": "thud"
+        }
       ]
     },
     {
       "id": "vuelta",
-      "min": 2.0,
       "caps": [
-        "Si se secara *otra vez*…"
+        "Así que si el Golfo de México *se secara de golpe*…"
+      ],
+      "say": [
+        "Así que si el Golfo de México se secara de golpe…"
       ]
     }
   ]

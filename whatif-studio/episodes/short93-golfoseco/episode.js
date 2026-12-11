@@ -1,12 +1,12 @@
 // Short 93 (piloto sin voz, loop cerrado): ¿y si se secara el Golfo de México?
 // La última escena termina en la imagen del gancho: el final («Si se secara otra vez…») se lee de corrido con la primera
 // frase («…caminarías por un desierto de sal, ¡a 60 °C!»), así que el gancho es también el remate del loop.
-// Cuentas: lo más hondo del Golfo (fosa de Sigsbee) pasa de 4 km (≈ 4,380 m). El Gran Cañón tiene ≈ 1.8 km: dos son
-// ≈ 3.6 km, menos que el hueco. Profundidad media ≈ 1,615 m y ≈ 36 kg de sal por m³ de agua → 1,615 × 36 ≈ 58,000 kg de
-// sal sobre cada m²; con densidad de la sal ≈ 2,160 kg/m³ → 58,000 / 2,160 ≈ 27 m de sal (a 3 m por piso, 9 pisos).
-// Calor: el aire se calienta ≈ 6.5 °C por cada km que baja (gradiente medio de la atmósfera); en la costa ≈ 32 °C en
-// verano → 32 + 6.5 × 4.3 ≈ 60 °C en el fondo. Hace ≈ 160 millones de años (Jurásico), el Golfo recién nacido se secaba y
-// se volvía a llenar: dejó la sal de la Cuenca Salina del Istmo, que sigue bajo Veracruz y Tabasco.
+// Cuentas: lo más hondo del Golfo (fosa de Sigsbee) llega a ≈ 4 km (≈ 4,380 m según NOAA). El Gran Cañón tiene ≈ 1.8 km:
+// dos son ≈ 3.6 km, menos que el hueco. Profundidad media ≈ 1,615 m y ≈ 35 kg de sal por m³ de agua → 1,615 × 35 ≈ 56,500 kg
+// de sal sobre cada m²; con densidad de la sal ≈ 2,160 kg/m³ → 56,500 / 2,160 ≈ 26 m («unos 25 m»; a ≈ 3.1 m por piso, 8).
+// Calor: el aire seco que baja se comprime y se calienta ≈ 9.8 °C por km («casi diez grados»); costa ≈ 25 °C (promedio del
+// año) → a 3.6 km de bajada, 25 + 3.6 × 9.8 ≈ 60 °C. Hace ≈ 160 millones de años (Jurásico), el Golfo recién nacido se
+// secaba y se volvía a llenar: dejó la sal de la Cuenca Salina del Istmo, bajo Veracruz, Tabasco y Campeche.
 import * as hq from '../../engine2d/hq.js';
 import * as kit from '../../engine2d/kit.js';
 import { TAU, INK, clamp, ease, lerp, HERO, mixc, cloud, thermometer, drop, saltCube, palm } from '../../engine2d/props.js';
@@ -246,7 +246,9 @@ const SCENES = {
 
   vacia(ctx, o) {
     const { W, H, local, cue, t, s } = o;
-    const c1 = cue(1), hc = 4 * ease(clamp((local - 0.15) / (s.dur - 0.55)));
+    const c1 = cue(1);
+    if (local >= c1) return SCENES.hueco(ctx, { ...o, local: local - c1 });
+    const hc = 4 * ease(clamp((local - 0.1) / (c1 - 0.45)));
     const k1 = clamp(hc / 0.35), k2 = clamp((hc - 0.35) / 2.0), k3 = clamp((hc - 2.6) / 1.3);
     mapSea(ctx, W, H, t);
     const P = proj(540, 880, 68, -89.6, 24.6);
@@ -265,7 +267,7 @@ const SCENES = {
     kit.text(ctx, 'GOLFO DE MÉXICO', ...P(-90.2, 25.6), { size: 44, fill: `rgba(224,242,254,${0.8 * (1 - k2)})`, stroke: 'rgba(0,0,0,0)' });
     kit.text(ctx, 'MÉXICO', ...P(-89.3, 20.0), { size: 40 });
     kit.text(ctx, 'EE. UU.', ...P(-91.5, 30.9), { size: 40 });
-    if (local > c1 + 0.3) pin(ctx, ...P(-92.0, 24.1), '4 km', { t, color: '#ef4444', size: 44 });
+    if (hc >= 3.99) pin(ctx, ...P(-92.0, 24.1), '4 km', { t, color: '#ef4444', size: 44 });
     ctx.restore();
     counter(ctx, hc >= 3.99 ? '4 km' : `${hc.toFixed(1)} km`, hc >= 3.99 ? 'DE HONDO' : 'EL AGUA YA BAJÓ');
   },
@@ -273,7 +275,7 @@ const SCENES = {
   hueco(ctx, o) {
     const { W, H, local, t } = o;
     const SL = 600, BOT = 1640, sky = '#fed7aa';
-    ctx.save(); hq.camera(ctx, 1.12 - 0.12 * ease(clamp(local / 2.4)), 540, 1100);
+    ctx.save(); hq.camera(ctx, 1.12 - 0.12 * ease(clamp(local / 1.8)), 540, 1100);
     skyGrad(ctx, W, -200, BOT, [[0, '#fb923c'], [0.35, '#fde68a'], [1, '#fff7ed']]);
     // Corte del terreno: costa a los lados, el hueco en medio.
     const prof = [[-200, SL], [70, SL], [150, SL + 120], [250, BOT - 60], [330, BOT], [820, BOT + 10], [900, BOT - 80], [990, SL + 140], [1050, SL], [W + 200, SL]];
@@ -298,12 +300,12 @@ const SCENES = {
     hq.toon(ctx, 820, BOT - wp.bob * 0.1, 80, { ...HEROC, t, seed: 4, legs: wp.legs, armL: wp.armL, armR: wp.armR, eyes: 'wide', mouth: 'o' });
     ctx.globalAlpha = clamp((local - 0.3) * 2); ruler(ctx, 960, BOT, BOT - SL, 251, '', { w: 56 }); ctx.globalAlpha = 1;
     ctx.restore();
-    counter(ctx, 'MÁS DE 4 km', 'DE HONDO');
+    counter(ctx, '2 VECES', 'MÁS HONDO QUE EL GRAN CAÑÓN', { color: '#fdba74' });
   },
 
   sal(ctx, o) {
     const { W, H, local, cue, t } = o;
-    const c1 = cue(1);
+    const c1 = cue(1), c2 = cue(2);
     if (local < c1) {
       // Corte: la columna de agua se evapora; la sal baja y se junta en el fondo.
       const e = ease(clamp(local / (c1 - 0.1))), FL = 1640, wy = lerp(470, FL - 90, e), sh = 18 + 70 * e;
@@ -322,26 +324,26 @@ const SCENES = {
       for (const [x0, x1] of [[-60, 170], [910, W + 60]]) { ctx.save(); ctx.beginPath(); ctx.rect(x0, 380, x1 - x0, H); ctx.clip(); strata(ctx, x0, x1, 380, H + 60, ['#d6a46b', '#b7793a', '#c98b4c', '#92562a', '#78350f'], 7); ctx.restore(); }
       ctx.fillStyle = hq.vgrad(ctx, 0, FL, H, [[0, '#92562a'], [1, '#78350f']]); ctx.fillRect(-60, FL, W + 120, H);
       ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.beginPath(); ctx.moveTo(170, 380); ctx.lineTo(170, FL); ctx.lineTo(910, FL); ctx.lineTo(910, 380); ctx.stroke();
-      counter(ctx, 'LA SAL NO', 'EL AGUA SE VA');
+      counter(ctx, 'AL FONDO', 'LA SAL CAE', { color: '#f8fafc' });
     } else {
-      // De cerca: la capa de sal mide lo mismo que un edificio de 9 pisos.
-      const u = local - c1, TOP = 990, BOT = 1690, fh = (BOT - TOP) / 9, n = Math.min(9, Math.ceil(9 * ease(clamp(u / 0.9))));
+      // De cerca: la capa de sal mide lo mismo que un edificio de 8 pisos (crece con la frase del edificio).
+      const TOP = 990, BOT = 1690, fh = (BOT - TOP) / 8, n = Math.min(8, Math.ceil(8 * ease(clamp((local - c2 + 0.15) / 0.9))));
       skyGrad(ctx, W, -60, BOT, [[0, '#fb923c'], [0.55, '#fde68a'], [1, '#fff7ed']]);
       cloud(ctx, 300 + 20 * Math.sin(t * 0.3), 560, 0.9, '#fff7ed', 0.7);
       ctx.fillStyle = hq.vgrad(ctx, 0, BOT, H, [[0, '#92562a'], [1, '#78350f']]); ctx.fillRect(-60, BOT, W + 120, H);
       saltBand(ctx, -60, 560, TOP, BOT, 9);
       ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.beginPath(); ctx.moveTo(-60, TOP); ctx.lineTo(560, TOP); ctx.lineTo(560, BOT); ctx.lineTo(W + 60, BOT); ctx.stroke();
-      building(ctx, 700, BOT, 230, fh, 9, n);
+      building(ctx, 700, BOT, 230, fh, 8, n);
       ruler(ctx, 590, BOT, BOT - TOP, fh, '', { w: 50, every: 1 });
       hq.toon(ctx, 330, TOP, 170, { ...HEROC, t, seed: 5, armL: [0.4, 0.3], armR: [1.4, 0.3], eyes: 'wide', mouth: 'o', look: [1, 0] });
-      if (n >= 9) hq.tag(ctx, 280, 1340, '27 m DE SAL', { size: 48, fill: '#e2e8f0' });
-      counter(ctx, `${n} PISOS`, 'DE SAL', { color: '#f8fafc' });
+      hq.tag(ctx, 280, 1400, '25 m DE SAL', { size: 48, fill: '#e2e8f0' });
+      counter(ctx, n > 0 ? `${n} PISOS` : '25 m', n > 0 ? 'COMO UN EDIFICIO DE' : 'UNA CAPA DE SAL DE', { color: '#f8fafc' });
     }
   },
 
   calor(ctx, o) {
     const { W, H, local, s, t } = o;
-    const d = 4.3 * ease(clamp((local - 0.15) / (s.dur - 0.35))), heat = d / 4.3;
+    const d = 3.6 * ease(clamp((local - 0.15) / (s.dur - 0.35))), heat = d / 3.6;
     const SX = 640, SY = 520, gy = (x) => (x <= 0 ? 0 : (x * SY) / SX + 22 * Math.sin(x * 0.008));
     const hx = d * SX, hy = gy(hx);
     skyGrad(ctx, W, -60, H, [[0, mixc('#38bdf8', '#dc2626', heat)], [0.6, mixc('#bae6fd', '#fb923c', heat)], [1, mixc('#f0f9ff', '#fde68a', heat)]]);
@@ -356,13 +358,13 @@ const SCENES = {
     ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.beginPath(); for (let x = x0; x <= x1; x += 20) ctx.lineTo(x, gy(x)); ctx.stroke();
     // La costa de antes, arriba.
     if (x0 < 200) { palm(ctx, -320, 0, 1); palm(ctx, -120, 0, 0.8); hq.tag(ctx, -80, -330, 'AQUÍ ERA PLAYA', { size: 34, fill: '#bae6fd' }); }
-    // Letreros de profundidad y el "+6.5 °C" que sale al pasar cada uno.
+    // Letreros de profundidad y el "+10 °C" que sale al pasar cada uno.
     for (let m = 1; m <= 4; m++) {
       const mx = m * SX, my = gy(mx); if (mx < x0 - 200 || mx > x1 + 200) continue;
       ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.beginPath(); ctx.moveTo(mx + 70, my + 4); ctx.lineTo(mx + 70, my - 170); ctx.stroke();
       hq.tag(ctx, mx + 70, my - 190, `-${m} km`, { size: 40, fill: '#fde68a' });
       const k = clamp((d - m) / 0.55);
-      if (k > 0 && k < 1) { ctx.save(); ctx.globalAlpha = 1 - k; kit.text(ctx, '+6.5 °C', mx - 40, my - 300 - 160 * k, { size: 64, fill: '#fca5a5' }); ctx.restore(); }
+      if (k > 0 && k < 1) { ctx.save(); ctx.globalAlpha = 1 - k; kit.text(ctx, '+10 °C', mx - 40, my - 300 - 160 * k, { size: 64, fill: '#fca5a5' }); ctx.restore(); }
     }
     ctx.restore();
     const wp = walkPose(t, 1);
@@ -370,12 +372,12 @@ const SCENES = {
     if (heat > 0.2) sweat(ctx, 540, 760, t, 2 + Math.round(heat * 3), clamp((heat - 0.2) * 3));
     ctx.fillStyle = `rgba(239,68,68,${0.14 * heat})`; ctx.fillRect(-60, -60, W + 120, H + 120);
     thermometer(ctx, 110, 1720, 440, 0.15 + 0.8 * heat, '#ef4444');
-    counter(ctx, `${Math.round(32 + 6.5 * d)} °C`, 'AL BAJAR', { color: heat > 0.5 ? '#fca5a5' : '#fde68a' });
+    counter(ctx, `${Math.round(25 + 9.8 * d)} °C`, 'AL BAJAR', { color: heat > 0.5 ? '#fca5a5' : '#fde68a' });
   },
 
   yapaso(ctx, o) {
     const { W, H, local, cue, t } = o;
-    const c1 = cue(1);
+    const c1 = cue(3), c2 = cue(2);
     if (local < c1) {
       // Jurásico: el Golfo recién nacido era un salar; dinosaurios caminando sobre la sal.
       skyGrad(ctx, W, -80, HZ + 10, [[0, '#7c2d12'], [0.5, '#f97316'], [1, '#fde68a']]);
@@ -390,7 +392,16 @@ const SCENES = {
       for (let i = 0; i < 3; i++) ptero(ctx, fr(i * 0.37 + t * 0.06) * (W + 400) - 200, 520 + i * 90, 0.5 + 0.15 * i, t + i);
       dino(ctx, 860 - 40 * local, 1090, 0.55, t, '#a3a3a3', '#57534e', -1);
       dino(ctx, 260 + 70 * local, 1520, 1.15, t + 1, '#65a30d', '#3f6212', 1);
-      counter(ctx, '160 MILLONES', 'HACE', { color: '#fde68a' });
+      // «…una capa de sal gruesísima»: el suelo se corta y se ve la sal debajo.
+      const kc = ease(clamp((local - c2) / 0.6));
+      if (kc > 0) {
+        const y0 = lerp(H + 40, 1380, kc);
+        ctx.fillStyle = '#9a3412'; ctx.fillRect(-60, y0 - 26, W + 120, 30);
+        saltBand(ctx, -60, W + 60, y0, H + 60, 31);
+        ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.beginPath(); ctx.moveTo(-60, y0); ctx.lineTo(W + 60, y0); ctx.stroke();
+        hq.tag(ctx, 540, y0 + 230, 'CAPA DE SAL', { size: 50, fill: '#e2e8f0' });
+      }
+      counter(ctx, kc > 0 ? 'GRUESÍSIMA' : '160 MILLONES', kc > 0 ? 'UNA CAPA DE SAL' : 'HACE · DE AÑOS', { color: kc > 0 ? '#f8fafc' : '#fde68a' });
     } else {
       // Hoy: Tabasco encima; abajo, la sal de ese mar seco (domos que suben).
       const u = local - c1, g = ease(clamp(u / 1.1)), SURF = 760;
@@ -414,9 +425,9 @@ const SCENES = {
       // Torre de petróleo en tierra (el petróleo se junta junto a la sal).
       ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(630, SURF); ctx.lineTo(680, SURF - 230); ctx.lineTo(730, SURF); ctx.moveTo(645, SURF - 70); ctx.lineTo(715, SURF - 70); ctx.moveTo(660, SURF - 150); ctx.lineTo(700, SURF - 150); ctx.stroke();
       hq.toon(ctx, 560, SURF, 150, { ...HEROC, t, seed: 7, armL: [0.3, 0.3], armR: [0.9, 0.2], eyes: 'wide', mouth: 'o', look: [0, 1] });
-      hq.tag(ctx, 540, SURF - 300, 'TABASCO HOY', { size: 46, fill: '#bbf7d0' });
+      hq.tag(ctx, 540, SURF - 300, 'VERACRUZ · TABASCO · CAMPECHE', { size: 40, fill: '#bbf7d0' });
       if (g > 0.5) hq.tag(ctx, 560, 1700, 'SAL DE AQUEL MAR SECO', { size: 40, fill: '#e2e8f0' });
-      counter(ctx, 'BAJO TABASCO', 'LA SAL SIGUE AHÍ', { color: '#f8fafc' });
+      counter(ctx, 'SIGUE AHÍ', 'LA SAL, ENTERRADA', { color: '#f8fafc' });
     }
   },
 
