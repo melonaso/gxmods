@@ -1,0 +1,145 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 122.0,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": true,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si el norte y el sur se voltearan?",
+  "hookTitle": [
+    "¿Y SI EL NORTE Y EL SUR",
+    "SE VOLTEARAN?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "…tu brújula *apuntaría al sur*…",
+        "…y verías *auroras* en el cielo de *Monterrey*."
+      ],
+      "say": [
+        "Tu brújula apuntaría al sur…",
+        "y verías auroras en el cielo de Monterrey."
+      ]
+    },
+    {
+      "id": "escudo",
+      "caps": [
+        "El *escudo magnético* de la Tierra",
+        "bajaría hasta *una décima parte*",
+        "durante *miles de años*."
+      ],
+      "say": [
+        "El escudo magnético de la Tierra",
+        "bajaría hasta una décima parte",
+        "durante miles de años."
+      ]
+    },
+    {
+      "id": "particulas",
+      "caps": [
+        "Sin él, las *partículas del Sol*",
+        "entrarían *casi hasta el ecuador*,",
+        "y en los aviones habría *más radiación*."
+      ],
+      "say": [
+        "Sin él, las partículas del Sol",
+        "entrarían casi hasta el ecuador,",
+        "y en los aviones habría más radiación."
+      ]
+    },
+    {
+      "id": "gps",
+      "caps": [
+        "El *GPS y los satélites* fallarían seguido,",
+        "y una *tormenta solar* fuerte",
+        "podría *apagar ciudades enteras*."
+      ],
+      "say": [
+        "El GPS y los satélites fallarían seguido,",
+        "y una tormenta solar fuerte",
+        "podría apagar ciudades enteras."
+      ],
+      "fx": [
+        {
+          "cue": 2,
+          "at": 0.3,
+          "type": "thud"
+        }
+      ]
+    },
+    {
+      "id": "tortugas",
+      "caps": [
+        "Las *tortugas y las aves*",
+        "que se guían con el campo magnético",
+        "*se perderían*."
+      ],
+      "say": [
+        "Las tortugas y las aves",
+        "que se guían con el campo magnético",
+        "se perderían."
+      ]
+    },
+    {
+      "id": "yapaso",
+      "caps": [
+        "Y *ya pasó*: la última vez fue hace *780,000 años*,",
+        "y la Tierra lo ha hecho *cientos de veces*."
+      ],
+      "say": [
+        "Y ya pasó: la última vez fue hace setecientos ochenta mil años,",
+        "y la Tierra lo ha hecho cientos de veces."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.05,
+          "type": "pop"
+        }
+      ]
+    },
+    {
+      "id": "vuelta",
+      "caps": [
+        "Así que si el norte y el sur *se voltearan*…"
+      ],
+      "say": [
+        "Así que si el norte y el sur se voltearan…"
+      ]
+    }
+  ]
+}

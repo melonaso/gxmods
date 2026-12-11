@@ -5191,3 +5191,255 @@ qué pasaría si se secara el golfo de méxico, golfo de méxico, golfo de méxi
 - Archivo: `out/subir/y-si-se-secara-el-golfo-de-mexico.mp4`
 - Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
 - Video relacionado (debajo del Short): «¿Y si el mar bajara 120 metros? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 92 — `out/short94-paricutin.mp4` (vertical)
+
+**Título** (46/100):
+```
+¿Y si naciera un volcán en tu milpa? 🌋 #Shorts
+```
+
+**Descripción** (950/5000):
+```
+Solo la torre de la iglesia asomaría entre la lava. Y no es inventado: pasó en Michoacán en 1943.
+
+Lo que pasa de verdad:
+🌽 El 20 de febrero de 1943 se abrió una grieta en la milpa de Dionisio Pulido, cerca de San Juan Parangaricutiro (Michoacán): salía humo y olía a azufre.
+🏢 En 24 horas el cono ya medía ≈ 50 m. Un piso mide ≈ 3 m → 50 ÷ 3 ≈ 16 pisos.
+🗼 Al año medía ≈ 336 m. La Torre Latinoamericana mide ≈ 183 m (hasta la antena) → 336 ÷ 183 ≈ 1.8: casi dos torres.
+🌫️ La ceniza llegó a la Ciudad de México, a ≈ 320 km. La lava cubrió los pueblos de Paricutín y San Juan Parangaricutiro; de San Juan solo quedó la torre de la iglesia. Hizo erupción 9 años (hasta 1952) y llegó a 424 m.
+
+¿Irías a ver un volcán recién nacido? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Paricutin #Volcanes #Michoacan #Curiosidades
+```
+
+**Etiquetas** (167/500):
+```
+qué pasaría si naciera un volcán, paricutín, volcán paricutín, dionisio pulido, san juan parangaricutiro, michoacán, volcanes de méxico, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el Paricutín es el único volcán que se ha visto nacer desde el primer día 🌋 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-naciera-un-volcan-en-tu-milpa.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si los mamuts volvieran a México? 🦣» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 93 — `out/short95-mamuts.mp4` (vertical)
+
+**Título** (46/100):
+```
+¿Y si los mamuts volvieran a México? 🦣 #Shorts
+```
+
+**Descripción** (873/5000):
+```
+Verías una manada cruzando la pista del aeropuerto, tan altos como un camión. Y no es inventado: hace 15,000 años vivían ahí.
+
+Lo que pasa de verdad:
+⚖️ Un mamut colombino pesaba ≈ 10 toneladas = 10,000 kg. Un coche pesa ≈ 1,400 kg → 10,000 ÷ 1,400 ≈ 7 coches.
+🌾 Comía ≈ 150 kg de pasto al día. Masticaba ≈ 8 kg por hora → 150 ÷ 8 ≈ 18 horas al día comiendo.
+🦷 Sus colmillos llegaban a ≈ 4 m de largo, casi lo que mide un coche (≈ 4.3 m).
+🕳️ En Tultepec (Estado de México) se hallaron trampas de ≈ 1.7 m de hondo con huesos de mamut de hace ≈ 15,000 años. Al construir el AIFA (Santa Lucía) aparecieron restos de más de 200 mamuts.
+
+¿Te subirías a un mamut? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mamuts #AIFA #Prehistoria #Curiosidades
+```
+
+**Etiquetas** (169/500):
+```
+qué pasaría si volvieran los mamuts, mamuts en méxico, mamut colombino, mamuts aifa, trampas de tultepec, santa lucía mamuts, prehistoria, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: bajo el aeropuerto Felipe Ángeles salieron huesos de más de 200 mamuts 🦣 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-los-mamuts-volvieran-a-mexico.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si volviera el megalodón? 🦈» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 94 — `out/short96-megalodon.mp4` (vertical)
+
+**Título** (38/100):
+```
+¿Y si volviera el megalodón? 🦈 #Shorts
+```
+
+**Descripción** (942/5000):
+```
+Verías una aleta más alta que tú junto a tu lancha, en Baja California. Y no es inventado: hasta hace 3.5 millones de años nadaba ahí.
+
+Lo que pasa de verdad:
+📏 Medía hasta ≈ 16 m: lo mismo que un tráiler con caja (≈ 16 a 18 m).
+🦷 Su mordida se calcula en ≈ 108,000 a 182,000 newtons; la del tiburón blanco, ≈ 18,000 → 182,000 ÷ 18,000 ≈ 10 veces más fuerte.
+🐋 Cazaba ballenas pequeñas de ≈ 8 m. Con la grasa de una sola podía aguantar ≈ 2 meses sin comer (según un estudio de 2022).
+🌊 Nadaba a ≈ 5 km/h sin parar: 5 × 24 = 120 km al día → cruzaría el Pacífico (≈ 9,000 km) en ≈ 75 días. Sus dientes, de hasta 18 cm, aparecen en Baja California y otras costas de México.
+
+¿Te meterías al mar con un megalodón cerca? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Megalodon #Tiburones #BajaCalifornia #Curiosidades
+```
+
+**Etiquetas** (162/500):
+```
+qué pasaría si volviera el megalodón, megalodón, megalodon, tiburón gigante, dientes de megalodón, baja california, tiburón blanco, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: un diente de megalodón puede medir 18 cm, más que tu mano 🦈 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-volviera-el-megalodon.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si Baja California se separara de México? 🏝️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 95 — `out/short97-bajaisla.mp4` (vertical)
+
+**Título** (55/100):
+```
+¿Y si Baja California se separara de México? 🏝️ #Shorts
+```
+
+**Descripción** (1083/5000):
+```
+Baja California sería una isla y Tijuana quedaría junto a San Francisco. Y no es inventado: ya está pasando, a 5 cm por año.
+
+Lo que pasa de verdad:
+🧭 La península va sobre la placa del Pacífico, que se mueve al noroeste ≈ 5 cm al año respecto a Norteamérica. Tus uñas crecen ≈ 0.1 mm al día × 365 ≈ 3.7 cm al año: casi lo mismo.
+📐 En un millón de años: 5 cm × 1,000,000 = 5,000,000 cm. Como 100,000 cm = 1 km → 5,000,000 ÷ 100,000 = 50 km (de Tijuana a Tecate).
+⚡ La placa no se desliza suave: se atora y se suelta de golpe. Cada jalón es un sismo (por ejemplo, el de Mexicali de 2010, de magnitud 7.2).
+🗺️ Hace ≈ 6 millones de años el sur de la península estaba junto a Jalisco y al separarse nació el mar de Cortés. De Tijuana a San Francisco hay ≈ 750 km = 75,000,000 cm → 75,000,000 ÷ 5 = 15 millones de años.
+
+¿Vivirías en la isla de Baja California? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #BajaCalifornia #Tijuana #MarDeCortes #Curiosidades
+```
+
+**Etiquetas** (196/500):
+```
+qué pasaría si baja california se separara, baja california isla, placa del pacífico, falla de san andrés, mar de cortés, tijuana san francisco, tectónica de placas, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: Baja California se aleja de México unos 5 cm cada año, lo que crecen tus uñas 🏝️ ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-baja-california-se-separara-de-mexico.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el Sahara volviera a ser verde? 🦛» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 96 — `out/short98-saharaverde.mp4` (vertical)
+
+**Título** (47/100):
+```
+¿Y si el Sahara volviera a ser verde? 🦛 #Shorts
+```
+
+**Descripción** (1062/5000):
+```
+Verías hipopótamos nadando en medio del desierto, junto a cocodrilos. Y no es inventado: hace 6,000 años el Sahara era verde.
+
+Lo que pasa de verdad:
+🌧️ El Sahara se vuelve verde cuando el monzón de África sube cientos de km al norte. Pasa por un pequeño bamboleo del eje de la Tierra, en ciclos de ≈ 20,000 años.
+📏 El Sahara mide ≈ 9.2 millones de km²; EE. UU. sin Alaska, ≈ 8.1 millones → 8.1 ÷ 9.2 ≈ 0.88: casi del mismo tamaño.
+🌊 En Chad estaba el lago Megachad, de ≈ 350,000 a 400,000 km². El mar Caspio mide ≈ 371,000 km²: del mismo tamaño.
+🌪️ Hoy el fondo seco de ese lago (Bodélé) es la mayor fuente de polvo del planeta: cruza el Atlántico hasta el Caribe y Yucatán, y deja en el Amazonas ≈ 22,000 toneladas de fósforo (abono) al año. La «Cueva de los Nadadores», en Egipto, tiene pinturas de gente nadando.
+
+¿Visitarías el Sahara verde? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Sahara #Africa #Desiertos #Curiosidades
+```
+
+**Etiquetas** (185/500):
+```
+qué pasaría si el sahara fuera verde, sahara verde, periodo húmedo africano, lago megachad, polvo del sahara, cueva de los nadadores, desierto del sahara, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el polvo del Sahara cruza el Atlántico y abona la selva del Amazonas 🌪️ ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-sahara-volviera-a-ser-verde.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el norte y el sur se voltearan? 🧭» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 97 — `out/short99-polos.mp4` (vertical)
+
+**Título** (47/100):
+```
+¿Y si el norte y el sur se voltearan? 🧭 #Shorts
+```
+
+**Descripción** (1107/5000):
+```
+Tu brújula apuntaría al sur y verías auroras en el cielo de Monterrey. Y no es inventado: la Tierra lo ha hecho cientos de veces.
+
+Lo que pasa de verdad:
+🛡️ El campo magnético nos protege de las partículas del Sol. Durante una inversión puede bajar a ≈ 10 % de su fuerza (una décima parte) por miles de años: el cambio tarda de ≈ 1,000 a 10,000 años.
+🌌 Con el escudo débil, las partículas entran hasta latitudes bajas: habría auroras cerca del ecuador, y a 10 km de altura (los aviones) llegaría más radiación.
+🛰️ Los satélites y el GPS fallarían más seguido. Una tormenta solar fuerte puede apagar ciudades: en 1989 Quebec se quedó sin luz 9 horas.
+🐢 Tortugas marinas y aves migratorias se guían con el campo magnético. La última inversión fue hace ≈ 780,000 años, y las rayas magnéticas del fondo del mar registran cientos de inversiones.
+
+¿Qué harías si tu brújula apuntara al sur? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Brujula #Auroras #CampoMagnetico #Curiosidades
+```
+
+**Etiquetas** (191/500):
+```
+qué pasaría si se invirtieran los polos, inversión de los polos, campo magnético de la tierra, auroras en méxico, brújula, tormenta solar, polo norte magnético, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: la última vez que el norte y el sur se voltearon fue hace 780,000 años 🧭 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-norte-y-el-sur-se-voltearan.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si se secara el Golfo de México? 🧂» (súbelo antes si aún no está publicado)

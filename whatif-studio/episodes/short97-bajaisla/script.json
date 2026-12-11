@@ -1,0 +1,134 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 131.0,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": true,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si Baja California se separara de México?",
+  "hookTitle": [
+    "¿Y SI BAJA CALIFORNIA",
+    "SE SEPARARA DE MÉXICO?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "…Baja California sería *una isla*…",
+        "…y *Tijuana* quedaría junto a *San Francisco*."
+      ],
+      "say": [
+        "Baja California sería una isla…",
+        "y Tijuana quedaría junto a San Francisco."
+      ]
+    },
+    {
+      "id": "mueve",
+      "caps": [
+        "Toda la península *se mueve* hacia el noroeste",
+        "unos *5 cm al año*:",
+        "más o menos lo que *crecen tus uñas*."
+      ],
+      "say": [
+        "Toda la península se mueve hacia el noroeste",
+        "unos cinco centímetros al año:",
+        "más o menos lo que crecen tus uñas."
+      ]
+    },
+    {
+      "id": "millon",
+      "caps": [
+        "Parece poco,",
+        "pero en *un millón de años* son *50 km*."
+      ],
+      "say": [
+        "Parece poco,",
+        "pero en un millón de años son cincuenta kilómetros."
+      ]
+    },
+    {
+      "id": "placa",
+      "caps": [
+        "Va montada en la *placa del Pacífico*,",
+        "y cada jalón es *un terremoto*."
+      ],
+      "say": [
+        "Va montada en la placa del Pacífico,",
+        "y cada jalón es un terremoto."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.35,
+          "type": "thud"
+        }
+      ]
+    },
+    {
+      "id": "yapaso",
+      "caps": [
+        "Y *ya está pasando*: hace *6 millones de años*",
+        "estaba *pegada a Jalisco*,",
+        "y al separarse nació el *mar de Cortés*."
+      ],
+      "say": [
+        "Y ya está pasando: hace seis millones de años",
+        "estaba pegada a Jalisco,",
+        "y al separarse nació el mar de Cortés."
+      ]
+    },
+    {
+      "id": "futuro",
+      "caps": [
+        "En *15 millones de años*,",
+        "*Tijuana* llegaría a *San Francisco*."
+      ],
+      "say": [
+        "En quince millones de años,",
+        "Tijuana llegaría a San Francisco."
+      ]
+    },
+    {
+      "id": "vuelta",
+      "caps": [
+        "Así que si Baja California *se separara de México*…"
+      ],
+      "say": [
+        "Así que si Baja California se separara de México…"
+      ]
+    }
+  ]
+}

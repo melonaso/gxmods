@@ -1,0 +1,153 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 133.0,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": true,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si volviera el megalodón?",
+  "hookTitle": [
+    "¿Y SI VOLVIERA",
+    "EL MEGALODÓN?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "…verías una *aleta más alta que tú* junto a tu lancha…",
+        "…en *Baja California*."
+      ],
+      "say": [
+        "Verías una aleta más alta que tú junto a tu lancha…",
+        "en Baja California."
+      ]
+    },
+    {
+      "id": "tamano",
+      "caps": [
+        "Sería un tiburón de *16 metros*:",
+        "tan largo como *un tráiler*."
+      ],
+      "say": [
+        "Sería un tiburón de dieciséis metros:",
+        "tan largo como un tráiler."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.05,
+          "type": "pop"
+        }
+      ]
+    },
+    {
+      "id": "mordida",
+      "caps": [
+        "Su mordida sería *hasta 10 veces* más fuerte",
+        "que la de un *tiburón blanco*."
+      ],
+      "say": [
+        "Su mordida sería hasta diez veces más fuerte",
+        "que la de un tiburón blanco."
+      ],
+      "fx": [
+        {
+          "cue": 0,
+          "at": 1.0,
+          "type": "thud"
+        }
+      ]
+    },
+    {
+      "id": "ballena",
+      "caps": [
+        "Se comería una *ballena de 8 metros*,",
+        "y con eso aguantaría *2 meses sin comer*."
+      ],
+      "say": [
+        "Se comería una ballena de ocho metros,",
+        "y con eso aguantaría dos meses sin comer."
+      ],
+      "fx": [
+        {
+          "cue": 0,
+          "at": 1.2,
+          "type": "thud"
+        }
+      ]
+    },
+    {
+      "id": "nada",
+      "caps": [
+        "Nadaría a *5 km/h* sin parar,",
+        "cruzando *océanos enteros*."
+      ],
+      "say": [
+        "Nadaría a cinco kilómetros por hora sin parar,",
+        "cruzando océanos enteros."
+      ]
+    },
+    {
+      "id": "yapaso",
+      "caps": [
+        "Y *ya pasó*: hasta hace *3.5 millones de años* nadaba aquí,",
+        "y en las costas de México *aparecen sus dientes*,",
+        "del tamaño de *tu mano*."
+      ],
+      "say": [
+        "Y ya pasó: hasta hace tres millones y medio de años nadaba aquí,",
+        "y en las costas de México aparecen sus dientes,",
+        "del tamaño de tu mano."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.05,
+          "type": "pop"
+        }
+      ]
+    },
+    {
+      "id": "vuelta",
+      "caps": [
+        "Así que si el megalodón *volviera*…"
+      ],
+      "say": [
+        "Así que si el megalodón volviera…"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 126.0,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": true,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si los mamuts volvieran a México?",
+  "hookTitle": [
+    "¿Y SI LOS MAMUTS",
+    "VOLVIERAN A MÉXICO?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "…verías una *manada de mamuts* cruzando la pista del aeropuerto…",
+        "…tan altos como *un camión*."
+      ],
+      "say": [
+        "Verías una manada de mamuts cruzando la pista del aeropuerto…",
+        "tan altos como un camión."
+      ]
+    },
+    {
+      "id": "peso",
+      "caps": [
+        "Cada uno pesaría unas *10 toneladas*:",
+        "lo mismo que *7 coches juntos*."
+      ],
+      "say": [
+        "Cada uno pesaría unas diez toneladas:",
+        "lo mismo que siete coches juntos."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.05,
+          "type": "thud"
+        }
+      ]
+    },
+    {
+      "id": "come",
+      "caps": [
+        "Comería unos *150 kilos de pasto* al día,",
+        "y pasaría *casi todo el día* masticando."
+      ],
+      "say": [
+        "Comería unos ciento cincuenta kilos de pasto al día,",
+        "y pasaría casi todo el día masticando."
+      ]
+    },
+    {
+      "id": "colmillos",
+      "caps": [
+        "Sus colmillos medirían *hasta 4 metros*:",
+        "casi lo que mide *un coche*."
+      ],
+      "say": [
+        "Sus colmillos medirían hasta cuatro metros:",
+        "casi lo que mide un coche."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.05,
+          "type": "pop"
+        }
+      ]
+    },
+    {
+      "id": "trampas",
+      "caps": [
+        "Y *ya pasó*: hace *15,000 años* vivían aquí,",
+        "y en *Tultepec* los cazaban",
+        "con trampas de *casi 2 metros* de hondo."
+      ],
+      "say": [
+        "Y ya pasó: hace quince mil años vivían aquí,",
+        "y en Tultepec los cazaban",
+        "con trampas de casi dos metros de hondo."
+      ],
+      "fx": [
+        {
+          "cue": 2,
+          "at": 0.05,
+          "type": "thud"
+        }
+      ]
+    },
+    {
+      "id": "aifa",
+      "caps": [
+        "Al construir el aeropuerto *Felipe Ángeles*",
+        "aparecieron los huesos de *más de 200 mamuts*."
+      ],
+      "say": [
+        "Al construir el aeropuerto Felipe Ángeles",
+        "aparecieron los huesos de más de doscientos mamuts."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.05,
+          "type": "pop"
+        }
+      ]
+    },
+    {
+      "id": "vuelta",
+      "caps": [
+        "Así que si los mamuts *volvieran a México*…"
+      ],
+      "say": [
+        "Así que si los mamuts volvieran a México…"
+      ]
+    }
+  ]
+}
