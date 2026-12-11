@@ -4115,7 +4115,7 @@ qué pasaría si el mar subiera, nivel del mar, subida del mar, estatua de la li
 ¿Y si cayera un asteroide en el mar? ☄️ #Shorts
 ```
 
-**Descripción** (1533/5000):
+**Descripción** (1578/5000):
 ```
 Si cayera un asteroide en el mar, en 10 minutos se levantaría una ola de 1.5 km. Y ya pasó: hace 66 millones de años, en Yucatán.
 
@@ -4139,6 +4139,7 @@ Lo que pasa de verdad:
 ▫️ 8. ¿Y si el mar fuera de miel? 🍯
 ▫️ 9. ¿Y si todo el mar brillara de noche? ✨
 ▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4170,7 +4171,7 @@ qué pasaría si cayera un asteroide en el mar, asteroide, tsunami, chicxulub, y
 ¿Y si el mar bajara 120 metros? 🌊 #Shorts
 ```
 
-**Descripción** (1670/5000):
+**Descripción** (1715/5000):
 ```
 Si el mar bajara 120 metros, podrías caminar de Asia a América y de Inglaterra a Francia. Y ya pasó: hace 20,000 años.
 
@@ -4195,6 +4196,7 @@ Lo que pasa de verdad:
 ▫️ 8. ¿Y si el mar fuera de miel? 🍯
 ▫️ 9. ¿Y si todo el mar brillara de noche? ✨
 ▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4226,7 +4228,7 @@ qué pasaría si bajara el mar, nivel del mar, era de hielo, estrecho de bering,
 ¿Y si la Luna estuviera a la mitad de distancia? 🌕 #Shorts
 ```
 
-**Descripción** (1609/5000):
+**Descripción** (1654/5000):
 ```
 Si la Luna estuviera a la mitad de distancia, se vería el doble de grande y las mareas serían 8 veces más fuertes. Y ya pasó, a medias.
 
@@ -4250,6 +4252,7 @@ Lo que pasa de verdad:
 ▫️ 8. ¿Y si el mar fuera de miel? 🍯
 ▫️ 9. ¿Y si todo el mar brillara de noche? ✨
 ▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4281,7 +4284,7 @@ qué pasaría si la luna estuviera más cerca, luna, mareas, la luna se aleja, l
 ¿Y si los continentes se volvieran a juntar? 🌍 #Shorts
 ```
 
-**Descripción** (1437/5000):
+**Descripción** (1482/5000):
 ```
 Si los continentes se volvieran a juntar, podrías ir a pie de México a África. Y ya pasó: Pangea. Y va a volver a pasar.
 
@@ -4304,6 +4307,7 @@ Lo que pasa de verdad:
 ▫️ 8. ¿Y si el mar fuera de miel? 🍯
 ▫️ 9. ¿Y si todo el mar brillara de noche? ✨
 ▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4335,7 +4339,7 @@ qué pasaría si los continentes se juntaran, pangea, supercontinente, placas te
 ¿Y si el mar dejara de moverse? 🌊 #Shorts
 ```
 
-**Descripción** (1671/5000):
+**Descripción** (1716/5000):
 ```
 Si el mar dejara de moverse, Europa se congelaría y los peces se asfixiarían. Y la corriente que nace en el Golfo de México ya se está frenando.
 
@@ -4358,6 +4362,7 @@ Lo que pasa de verdad:
 ▫️ 8. ¿Y si el mar fuera de miel? 🍯
 ▫️ 9. ¿Y si todo el mar brillara de noche? ✨
 ▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4389,7 +4394,7 @@ qué pasaría si el mar dejara de moverse, corriente del golfo, golfo de méxico
 ¿Y si las olas fueran 10 veces más grandes? 🌊 #Shorts
 ```
 
-**Descripción** (1356/5000):
+**Descripción** (1401/5000):
 ```
 Si las olas fueran 10 veces más grandes, una ola normal mediría 20 metros y pegaría 100 veces más fuerte. Y existen olas así.
 
@@ -4412,6 +4417,7 @@ Lo que pasa de verdad:
 ▫️ 8. ¿Y si el mar fuera de miel? 🍯
 ▫️ 9. ¿Y si todo el mar brillara de noche? ✨
 ▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4920,7 +4926,7 @@ qué pasaría si la ciudad de méxico volviera a ser lago, lago de texcoco, teno
 ¿Y si el mar se abriera en dos? 🌊 #Shorts
 ```
 
-**Descripción** (1401/5000):
+**Descripción** (1446/5000):
 ```
 Podrías ir a pie de Yucatán a Cuba: más de 200 km entre paredes de agua de casi 3 km de alto. Y en Corea el mar se abre de verdad.
 
@@ -4943,6 +4949,7 @@ Lo que pasa de verdad:
 ▫️ 8. ¿Y si el mar fuera de miel? 🍯
 ▫️ 9. ¿Y si todo el mar brillara de noche? ✨
 ▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -4974,7 +4981,7 @@ qué pasaría si el mar se abriera, mar se abre, yucatán cuba, canal de yucatá
 ¿Y si el mar fuera de miel? 🍯 #Shorts
 ```
 
-**Descripción** (1322/5000):
+**Descripción** (1367/5000):
 ```
 Flotarías con un tercio del cuerpo afuera, pero casi no podrías moverte. Y en 1919 una ola de melaza corrió por Boston a 56 km/h.
 
@@ -4997,6 +5004,7 @@ Lo que pasa de verdad:
 👉 8. ¿Y si el mar fuera de miel? 🍯
 ▫️ 9. ¿Y si todo el mar brillara de noche? ✨
 ▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -5028,7 +5036,7 @@ qué pasaría si el mar fuera de miel, mar de miel, miel, inundación de melaza 
 ¿Y si todo el mar brillara de noche? ✨ #Shorts
 ```
 
-**Descripción** (1314/5000):
+**Descripción** (1359/5000):
 ```
 Cada ola sería una línea de luz azul y los océanos se verían encendidos desde el espacio. Y existe: en Holbox el mar brilla cuando lo tocas.
 
@@ -5051,6 +5059,7 @@ Lo que pasa de verdad:
 ▫️ 8. ¿Y si el mar fuera de miel? 🍯
 👉 9. ¿Y si todo el mar brillara de noche? ✨
 ▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -5082,7 +5091,7 @@ qué pasaría si el mar brillara de noche, bioluminiscencia, holbox, plancton, m
 ¿Y si metiéramos el Everest en el fondo del mar? 🏔️ #Shorts
 ```
 
-**Descripción** (1335/5000):
+**Descripción** (1380/5000):
 ```
 No se asomaría: le sobrarían más de 2 km de agua encima. Ahí abajo el agua aprieta mil veces más, como un coche sobre tu uña.
 
@@ -5105,6 +5114,7 @@ Lo que pasa de verdad:
 ▫️ 8. ¿Y si el mar fuera de miel? 🍯
 ▫️ 9. ¿Y si todo el mar brillara de noche? ✨
 👉 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+▫️ 11. ¿Y si se secara el Golfo de México? 🧂
 
 💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
 🔔 Suscríbete: @cuentaslocasloquisimas
@@ -5126,3 +5136,58 @@ qué pasaría si metiéramos el everest en el mar, fosa de las marianas, everest
 - Archivo: `out/subir/y-si-metieramos-el-everest-en-el-fondo-del-mar.mp4`
 - Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
 - Video relacionado (debajo del Short): «¿Y si el mar fuera transparente? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 91 — `out/short93-golfoseco.mp4` (vertical)
+
+**Título** (45/100):
+```
+¿Y si se secara el Golfo de México? 🧂 #Shorts
+```
+
+**Descripción** (1601/5000):
+```
+Caminarías por un desierto de sal más hondo que dos Gran Cañones, a 60 °C. Y no es inventado: ya pasó una vez, hace 160 millones de años.
+
+Lo que pasa de verdad:
+🕳️ Lo más hondo del Golfo (la fosa de Sigsbee) pasa de 4 km (≈ 4,380 m). El Gran Cañón mide ≈ 1.8 km: dos juntos son ≈ 3.6 km.
+🧂 El Golfo mide en promedio ≈ 1,615 m de hondo y cada m³ de agua trae ≈ 36 kg de sal → 1,615 × 36 ≈ 58,000 kg sobre cada m². La sal pesa ≈ 2,160 kg por m³ → 58,000 ÷ 2,160 ≈ 27 m de sal: 9 pisos de 3 m.
+🌡️ El aire se calienta ≈ 6.5 °C por cada km que baja (gradiente medio de la atmósfera): 32 °C en la costa + 6.5 × 4.3 km ≈ 60 °C en el fondo.
+🦕 Hace ≈ 160 millones de años (Jurásico), el Golfo recién nacido se secaba y se volvía a llenar: dejó capas de sal que hoy siguen bajo Veracruz y Tabasco (la Cuenca Salina del Istmo).
+
+¿Cruzarías a pie el Golfo seco? 👇
+
+📺 Serie «El mar» · parte 11:
+▫️ 1. ¿Y si cayera un asteroide en el mar? ☄️
+▫️ 2. ¿Y si el mar bajara 120 metros? 🌊
+▫️ 3. ¿Y si la Luna estuviera a la mitad de distancia? 🌕
+▫️ 4. ¿Y si los continentes se volvieran a juntar? 🌍
+▫️ 5. ¿Y si el mar dejara de moverse? 🌊
+▫️ 6. ¿Y si las olas fueran 10 veces más grandes? 🌊
+▫️ 7. ¿Y si el mar se abriera en dos? 🌊
+▫️ 8. ¿Y si el mar fuera de miel? 🍯
+▫️ 9. ¿Y si todo el mar brillara de noche? ✨
+▫️ 10. ¿Y si metiéramos el Everest en el fondo del mar? 🏔️
+👉 11. ¿Y si se secara el Golfo de México? 🧂
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #GolfoDeMexico #Mar #Curiosidades
+```
+
+**Etiquetas** (174/500):
+```
+qué pasaría si se secara el golfo de méxico, golfo de méxico, golfo de méxico seco, desierto de sal, fosa de sigsbee, sal de tabasco, jurásico, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: bajo Tabasco todavía hay sal de cuando el Golfo se secó, hace 160 millones de años 🦕 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-se-secara-el-golfo-de-mexico.mp4`
+- Listas: «Serie: ¿Y si el mar…?» · «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el mar bajara 120 metros? 🌊» (súbelo antes si aún no está publicado)
