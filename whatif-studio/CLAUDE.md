@@ -282,6 +282,14 @@ del gancho hay que ver el video; el gancho es también el remate.
 - La última escena dibuja la vista del gancho con tiempo propio `lh = local − dur − loop` (negativo), el mismo
   acercamiento de `hookZoom` (con tope, p. ej. 2.2×) y devuelve `{ hookTitle: { k: 1.07, a } }` desde `draw` para que el
   motor ponga la pregunta igual que en el tramo de bucle. Revisar el último cuadro contra el primero antes de entregar.
+- Tanda de loop cerrado con voz (Shorts 94–99, 1 por día a las 12:00 desde el 13 dic): volcán en la milpa 13 dic,
+  mamuts 14 dic, megalodón 15, Baja isla 16, Sahara verde 17, polos 18.
+- **Lista de Studio al 14 dic, 2:03 p. m.:** mar de miel (9 dic) 2 · Tierra congelada (10 dic) 100 (atorada aunque salió
+  sola a las 12:00) · CDMX lago (11) 1,507 · agua del cielo (12) 1,991 · volcán en la milpa (13, ~26 h, primer loop
+  cerrado) 953 · mamuts (14, ~2 h) 569. El piso de los maduros sigue en ~1.5–2 K; lo que falta son éxitos grandes
+  (el último fue mar baja 120 m, 6 dic). Hipótesis a revisar con «se quedaron viendo» y % visto del volcán y los mamuts:
+  temas de México (volcán, mamuts) tienen menos alcance que los de escala planeta, que salen a todo el mundo hispano.
+  Hay un borrador duplicado «y si volviera el megalodon» (sin descripción): no publicarlo.
 
 ## Producción
 - `bash tools/build.sh <ep>`: voz (si hay `voice.mp3`) → video → música → efectos → mezcla
