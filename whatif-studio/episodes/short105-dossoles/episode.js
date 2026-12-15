@@ -83,7 +83,7 @@ const SCENES = {
       ctx.fillStyle = hq.vgrad(ctx, 0, 900, H, [[0, '#0ea5e9'], [1, '#075985']]); ctx.fillRect(-60, 900, W + 120, H);
       const R = kit.rng(3);
       for (let i = 0; i < 70; i++) { const x = R() * W, sp = 0.6 + R(), p = (t * sp + R()) % 1, y = lerp(1900, 900, p), r = 6 + R() * 18 * p; ctx.beginPath(); ctx.arc(x + 8 * Math.sin(t * 5 + i), y, r, 0, TAU); ctx.strokeStyle = 'rgba(255,255,255,0.8)'; ctx.lineWidth = 3; ctx.stroke(); }
-      for (let i = 0; i < 8; i++) { const p = (t * 0.4 + i / 8) % 1; ctx.save(); ctx.globalAlpha = 0.7 * (1 - p); cloud(ctx, 80 + i * 130, 900 - p * 360, 0.6 + p, '#f8fafc', 1); ctx.restore(); }
+      for (let i = 0; i < 8; i++) { const p = (t * 0.4 + (i * 0.61) % 1) % 1; ctx.save(); ctx.globalAlpha = 0.7 * (1 - p); cloud(ctx, 80 + i * 130, 930 - p * 260, 0.22 + 0.3 * p, '#f8fafc', 1); ctx.restore(); }
       ctx.strokeStyle = 'rgba(255,255,255,0.9)'; ctx.lineWidth = 7; ctx.beginPath(); for (let x = -60; x <= W + 60; x += 20) ctx.lineTo(x, 900 + 14 * Math.sin(x * 0.05 + t * 9)); ctx.stroke();
       counter(ctx, '¡HIERVEN!', 'LOS MARES', { color: '#f97316' });
     }
