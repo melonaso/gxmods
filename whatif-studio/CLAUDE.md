@@ -312,6 +312,10 @@ del gancho hay que ver el video; el gancho es también el remate.
   la voz del inicio; si no, el tema o la imagen del gancho.
 
 ## Producción
+- Trampas del motor 2D (15 dic 2026): `cloud()` de `props.js` recibe el **tamaño en píxeles** (no una escala: con 0.8
+  sale un puntito); **no usar `ctx.filter`** en escenas (el render es por procesador y un `brightness()` deja un tramo
+  atorado decenas de minutos): oscurecer con un rectángulo translúcido encima. El acercamiento del gancho (`hookZoom`)
+  recorta los bordes: lo importante del gancho va entre y ≈ 150 y 1780.
 - `bash tools/build.sh <ep>`: voz (si hay `voice.mp3`) → video → música → efectos → mezcla
   (−14 LUFS en Shorts, −16 en largos).
 - Renders largos: `tools/render_parts.sh` por tramos y en segundo plano con `setsid nohup`.
