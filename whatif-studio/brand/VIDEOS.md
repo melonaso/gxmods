@@ -5443,3 +5443,297 @@ qué pasaría si se invirtieran los polos, inversión de los polos, campo magné
 - Archivo: `out/subir/y-si-el-norte-y-el-sur-se-voltearan.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
 - Video relacionado (debajo del Short): «¿Y si todo el mar brillara de noche? ✨» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 98 — `out/short100-marvacio.mp4` (vertical)
+
+**Título** (39/100):
+```
+¿Y si vaciáramos todo el mar? 🌊 #Shorts
+```
+
+**Descripción** (1063/5000):
+```
+Los barcos quedarían tirados en el lodo y podrías ir caminando de Cancún a Cuba. El fondo del mar esconde la cordillera más larga del mundo.
+
+Lo que pasa de verdad:
+🚶 El canal de Yucatán, entre Cancún y Cuba, mide unos 200 km y tiene ≈ 2 a 2.8 km de profundidad: sin agua sería un valle que se baja y se vuelve a subir.
+⛰️ La cordillera oceánica (dorsal) mide ≈ 65,000 km; la vuelta a la Tierra son ≈ 40,000 km: 65,000 ÷ 40,000 ≈ 1.6 vueltas.
+🔥 En el fondo hay chimeneas (fumarolas hidrotermales, grietas que echan agua calentada por el magma) a ≈ 400 °C, con gusanos y cangrejos que viven sin luz del Sol.
+✈️ La fosa de las Marianas baja ≈ 10.9 km: casi lo que sube un avión (≈ 11 km). Hoy solo ≈ 1 de cada 4 partes del fondo marino está bien mapeada (Seabed 2030); de la Luna tenemos mapas completos.
+
+¿A dónde caminarías primero si se vaciara el mar? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Oceano #FondoDelMar #Curiosidades
+```
+
+**Etiquetas** (152/500):
+```
+qué pasaría si vaciáramos el mar, fondo del mar, fosa de las marianas, dorsal oceánica, cancún cuba caminando, fumarolas, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: conocemos mejor el mapa de la Luna que el del fondo del mar 🌊 ¿Te lo imaginabas? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-vaciaramos-todo-el-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el mar bajara 120 metros? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 99 — `out/short101-doslunas.mp4` (vertical)
+
+**Título** (45/100):
+```
+¿Y si la Tierra tuviera dos lunas? 🌕🌕 #Shorts
+```
+
+**Descripción** (965/5000):
+```
+Verías dos lunas llenas, una junto a la otra, y las noches tendrían el doble de luz. Y ya pasó: en 2024 la Tierra atrapó una segunda luna.
+
+Lo que pasa de verdad:
+🌕 Con una segunda luna igual a la nuestra, la luz reflejada de noche se duplicaría: ×2.
+🌊 La marea la causa sobre todo la Luna (el Sol pone menos de la mitad). Con dos lunas alineadas, la parte de la Luna se sumaría y las mareas vivas (las más altas) subirían mucho más.
+🪸 Muchos corales sueltan sus huevos unas noches después de la luna llena: con dos lunas que no coinciden, perderían la señal.
+🪨 2024 PT5: una roca de ≈ 10 m (un autobús mide ≈ 12 m) dio media vuelta alrededor de la Tierra del 29 de septiembre al 25 de noviembre de 2024: 57 días.
+
+¿Qué harías en una noche con dos lunas llenas? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Luna #Espacio #Curiosidades
+```
+
+**Etiquetas** (124/500):
+```
+qué pasaría si la tierra tuviera dos lunas, dos lunas, minilunas, 2024 PT5, mareas, eclipses, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en 2024 la Tierra tuvo una minilunita del tamaño de un autobús durante 57 días 🌕 ¿La viste en las noticias? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-la-tierra-tuviera-dos-lunas.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si la Luna estuviera a la mitad de distancia? 🌕» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 100 — `out/short102-mareafundy.mp4` (vertical)
+
+**Título** (43/100):
+```
+¿Y si la marea subiera 16 metros? 🌊 #Shorts
+```
+
+**Descripción** (990/5000):
+```
+Tu barco amanecería en el lodo y en la tarde flotaría a la altura de un quinto piso. Y ya pasa: en la bahía de Fundy, en Canadá, dos veces al día.
+
+Lo que pasa de verdad:
+🏢 Un piso mide ≈ 3.2 m: 16 ÷ 3.2 = 5 pisos.
+⏱️ Hay dos mareas altas por día porque la Tierra gira bajo dos «abultamientos» de agua (uno del lado de la Luna y otro del lado opuesto): una cada ≈ 12 h 25 min.
+🪨 En las rocas de Hopewell («macetas» de piedra con árboles arriba) se camina en marea baja y 6 horas después se recorren en kayak.
+💧 En cada marea entran ≈ 100 mil millones de toneladas de agua a la bahía: más que lo que llevan todos los ríos del mundo en ese mismo tiempo. En el río Petitcodiac la marea sube como una ola que la gente surfea.
+
+¿Te atreverías a caminar por el fondo sabiendo que el mar regresa? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Marea #Mar #Curiosidades
+```
+
+**Etiquetas** (153/500):
+```
+qué pasaría si la marea subiera 16 metros, bahía de fundy, mareas más altas del mundo, hopewell rocks, marea, surf en río, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en la bahía de Fundy el mar sube 16 metros dos veces al día 🌊 ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-la-marea-subiera-16-metros.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si la Tierra tuviera dos lunas? 🌕🌕» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 101 — `out/short104-cascadamar.mp4` (vertical)
+
+**Título** (53/100):
+```
+¿Y si hubiera una cascada en medio del mar? 🌊 #Shorts
+```
+
+**Descripción** (897/5000):
+```
+Tu barco llegaría a la orilla de un precipicio de agua: la cascada más alta del mundo. Y ya existe, bajo el mar, entre Groenlandia e Islandia.
+
+Lo que pasa de verdad:
+📏 La catarata del estrecho de Dinamarca cae ≈ 3,505 m; el Salto Ángel, 979 m: 3,505 ÷ 979 ≈ 3.6 veces.
+💧 Lleva ≈ 5 millones de m³ por segundo; el Niágara, ≈ 2,400: 5,000,000 ÷ 2,400 ≈ 2,000 Niágaras. Todos los ríos del mundo juntos suman ≈ 1.2 millones de m³/s.
+🧊 Pasa porque el agua que baja del Ártico es más fría y más densa (pesa más por cada litro): pasa sobre un umbral del fondo y se desliza pendiente abajo, por debajo del agua más tibia.
+🔇 Por eso no se ve ni se oye: es agua cayendo dentro del agua.
+
+¿La conocías? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Oceano #Cascada #Curiosidades
+```
+
+**Etiquetas** (194/500):
+```
+qué pasaría si hubiera una cascada en el mar, catarata del estrecho de dinamarca, cascada más alta del mundo, salto ángel, cascada submarina, groenlandia islandia, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: la cascada más grande del mundo está bajo el mar y casi nadie la conoce 🌊 ¿Habías oído de ella? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-hubiera-una-cascada-en-medio-del-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si vaciáramos todo el mar? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 102 — `out/short105-dossoles.mp4` (vertical)
+
+**Título** (40/100):
+```
+¿Y si tuviéramos dos soles? ☀️☀️ #Shorts
+```
+
+**Descripción** (946/5000):
+```
+Tendrías dos sombras y verías dos atardeceres el mismo día. Y ya existen: hay más de una docena de planetas que giran alrededor de dos soles.
+
+Lo que pasa de verdad:
+☀️ Dos soles iguales dan el doble de luz. La luz baja con el cuadrado de la distancia, así que para recibir lo mismo que hoy la Tierra tendría que estar √2 ≈ 1.41 veces más lejos.
+📅 El año: el tiempo de una vuelta crece con la distancia elevada a 1.5 y baja con la raíz de la masa: 1.41^1.5 ÷ √2 ≈ 1.19 → 365 × 1.19 ≈ 434 días.
+🌑 Si un sol pasa frente al otro, tapa parte de su luz: el día se queda a media luz.
+🔭 Cerca de la mitad de las estrellas como el Sol tienen compañera. El primer planeta con dos soles confirmado fue Kepler-16b (2011).
+
+¿Te gustaría tener dos sombras? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Sol #Espacio #Curiosidades
+```
+
+**Etiquetas** (146/500):
+```
+qué pasaría si tuviéramos dos soles, dos soles, estrellas binarias, kepler-16b, planeta circumbinario, dos sombras, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: Kepler-16b fue el primer planeta encontrado con dos soles, en 2011 ☀️☀️ ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-tuvieramos-dos-soles.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el Sol fuera el doble de grande? ☀️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 103 — `out/short106-amazonas.mp4` (vertical)
+
+**Título** (42/100):
+```
+¿Y si se secara el río Amazonas? 🌳 #Shorts
+```
+
+**Descripción** (964/5000):
+```
+Verías barcos atorados en la arena, en medio de la selva. Y ya empezó: en 2023 el río bajó tanto que salieron caras talladas hace hasta 2,000 años.
+
+Lo que pasa de verdad:
+💧 El Amazonas lleva ≈ 200,000 m³ por segundo: casi 1 de cada 5 gotas de río que llegan al mar en todo el mundo.
+🐬 En la sequía de 2023 el lago de Tefé llegó a ≈ 39–40 °C (agua de tina) y murieron más de 150 delfines rosados.
+🛶 Muchos pueblos de la selva no tienen carreteras: el río es la calle, la ruta de la comida, las medicinas y la escuela.
+🌧️ La selva «suda» agua que forma nubes y viaja al sur («ríos voladores»): sin ella llovería menos en buena parte de Sudamérica. En Ponta das Lajes (Manaus) aparecieron rostros grabados en la roca.
+
+¿Sabías que en la selva el río es la calle? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Amazonas #Rio #Curiosidades
+```
+
+**Etiquetas** (165/500):
+```
+qué pasaría si se secara el río amazonas, sequía amazonas 2023, delfines rosados, caras talladas manaus, río amazonas, ríos voladores, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en 2023 el Amazonas bajó tanto que salieron caras talladas en las rocas 🌳 ¿Te imaginas encontrarlas? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-se-secara-el-rio-amazonas.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si la Ciudad de México volviera a ser un lago? 🛶» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 104 — `out/short107-sinverano.mp4` (vertical)
+
+**Título** (42/100):
+```
+¿Y si un año no hubiera verano? ❄️ #Shorts
+```
+
+**Descripción** (954/5000):
+```
+Nevaría en junio y el maíz se congelaría antes de crecer. Y ya pasó: en 1816, después de un volcán en Indonesia.
+
+Lo que pasa de verdad:
+🌋 El Tambora (Indonesia) explotó en abril de 1815 y lanzó gases de azufre muy alto: hicieron un velo alrededor del planeta que tapó parte del Sol.
+🌡️ La Tierra se enfrió menos de 1 °C en promedio (≈ 0.4–0.7 °C), pero bastó para heladas en pleno verano: nevó en junio de 1816 en el noreste de Estados Unidos.
+🌽 Se perdieron cosechas y hubo hambre en Europa y América del Norte.
+🎨 Los atardeceres fueron rojos y naranjas (los pintó William Turner). En junio de 1816, encerrada por la lluvia junto al lago de Ginebra, Mary Shelley, de 18 años, empezó a escribir Frankenstein.
+
+¿Sabías de dónde salió Frankenstein? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Volcan #Historia #Curiosidades
+```
+
+**Etiquetas** (169/500):
+```
+qué pasaría si un año no hubiera verano, año sin verano 1816, volcán tambora, frankenstein mary shelley, nieve en junio, volcanes y clima, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: Frankenstein nació en el verano frío de 1816 ❄️ ¿Lo habías leído? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-un-ano-no-hubiera-verano.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si toda la Tierra se congelara? 🌍❄️» (súbelo antes si aún no está publicado)
