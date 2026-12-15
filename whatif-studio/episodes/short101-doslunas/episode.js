@@ -4,7 +4,9 @@
 // 2024 PT5: roca de ≈ 10 m atrapada por la Tierra del 29 sep al 25 nov de 2024 (57 días); un autobús mide ≈ 12 m.
 import * as hq from '../../engine2d/hq.js';
 import * as kit from '../../engine2d/kit.js';
-import { TAU, INK, clamp, ease, lerp, HERO, cloud, mixc } from '../../engine2d/props.js';
+import { TAU, INK, clamp, ease, lerp, HERO, cloud as cloudPx, mixc } from '../../engine2d/props.js';
+// cloud() de props recibe el tamaño en píxeles; aquí se usa en «escala» (1 ≈ 220 px).
+const cloud = (ctx, x, y, s, fill, a) => cloudPx(ctx, x, y, s * 220, fill, a);
 import { counter, moon, skyline } from '../../engine2d/sea.js';
 import { skyGrad, ridge } from '../../engine2d/fx.js';
 import { drawGlobe } from '../../engine2d/earth.js';

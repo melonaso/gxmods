@@ -5,7 +5,9 @@
 // detalle (2024); la Luna tiene mapa completo.
 import * as hq from '../../engine2d/hq.js';
 import * as kit from '../../engine2d/kit.js';
-import { TAU, INK, clamp, ease, lerp, HERO, cloud, fish } from '../../engine2d/props.js';
+import { TAU, INK, clamp, ease, lerp, HERO, cloud as cloudPx, fish } from '../../engine2d/props.js';
+// cloud() de props recibe el tamaño en píxeles; aquí se usa en «escala» (1 ≈ 220 px).
+const cloud = (ctx, x, y, s, fill, a) => cloudPx(ctx, x, y, s * 220, fill, a);
 import { counter, moon } from '../../engine2d/sea.js';
 import { skyGrad, ridge } from '../../engine2d/fx.js';
 import { drawGlobe, project } from '../../engine2d/earth.js';
