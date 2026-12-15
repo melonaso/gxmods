@@ -44,7 +44,8 @@ function hookView(ctx, o, u) {
   // Bahía con el reflejo y la ciudad.
   ctx.fillStyle = hq.vgrad(ctx, 0, 1240, H, [[0, '#1e3a8a'], [1, '#0b1640']]); ctx.fillRect(-60, 1240, W + 120, H);
   moonPath(ctx, 360, 1260, 1520, 260, u); moonPath(ctx, 760, 1260, 1520, 220, u + 1);
-  ctx.save(); ctx.filter = 'brightness(0.62)'; skyline(ctx, -20, 1250, 12, 5, 1.1); ctx.restore();
+  // Ciudad en penumbra (sin ctx.filter: en el procesador es muy lento).
+  skyline(ctx, -20, 1250, 12, 5, 1.1); ctx.fillStyle = hq.vgrad(ctx, 0, 700, 1252, [[0, 'rgba(11,22,64,0)'], [0.5, 'rgba(11,22,64,0.4)'], [1, 'rgba(11,22,64,0.45)']]); ctx.fillRect(-60, 700, W + 120, 552);
   ctx.fillStyle = '#1e293b'; ctx.fillRect(-60, 1520, W + 120, H);
   ctx.fillStyle = '#334155'; ctx.fillRect(-60, 1520, W + 120, 18);
   hq.toon(ctx, 230, 1860, 430, { ...HERO, t: u, seed: 2, armL: [2.75, 0.4], armR: [0.6, 1.0], eyes: 'wide', mouth: 'o', look: [0.6, -1], brows: 1 });
@@ -87,11 +88,11 @@ const SCENES = {
     nightSky(ctx, W, H, 1250, t, { top: mixc('#0b1640', '#1e3a8a', k), bottom: mixc('#1e3a8a', '#3b82f6', k) });
     moon(ctx, 330, 560, 120, { glowK: 0.8 + k });
     if (k > 0) { ctx.save(); ctx.globalAlpha = k; moon(ctx, 760, 520, 120, { glowK: 1 + k }); ctx.restore(); }
-    ctx.save(); ctx.filter = `brightness(${bright})`;
+   
     ridge(ctx, W, H, 1250, 200, { seed: 4, top: '#4d7c0f', bottom: '#14532d', lw: 3 });
     ctx.fillStyle = hq.vgrad(ctx, 0, 1300, H, [[0, '#4d7c0f'], [1, '#14532d']]); ctx.fillRect(-60, 1300, W + 120, H);
     house(ctx, 760, 1480, 1.3, 1); kit.tree(ctx, 180, 1520, 300, { leaf: '#16a34a' });
-    ctx.restore();
+    ctx.fillStyle = `rgba(2,6,23,${0.9 * (1 - bright)})`; ctx.fillRect(-60, 1052, W + 120, H);
     // Dos sombras del protagonista cuando salen las dos lunas.
     const hx = 520, hy = 1820;
     ctx.save(); ctx.globalAlpha = 0.35; ctx.fillStyle = '#020617';
