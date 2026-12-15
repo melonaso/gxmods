@@ -111,6 +111,10 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   arrancaron los tres); del 7 al 9 dic (12:00 y 20:00) el de las 20:00 sacó ~8 vistas (≈ 1.65 K por día). Lo que falló
   fue separarlos (o el horario de las 20:00), no subir dos. **Regla nueva: 2 por día, los dos a las 12:00**, de temas
   distintos (nunca dos de la misma serie). Hacen falta ~14 Shorts por semana.
+- **Guiones 100–107 (15 dic, esperan voz):** estructura nueva desde cero: la primera línea dice la pregunta del título
+  + la imagen más fuerte; la última es el dato real; bucle normal (0.45 s), sin «Así que si…». Temas de escala planeta:
+  vaciar el mar + dos lunas · marea de 16 m + explotar una estrella · cascada en el mar + dos soles · Amazonas seco +
+  año sin verano (por pares, en ese orden).
 
 ## Política de YouTube 2026–2027 — ver `brand/POLITICA_2026.md` (24 nov 2026)
 - Julio 2026: no monetiza el canal que tenga demasiado contenido **genérico/intercambiable**, **insatisfactorio**
