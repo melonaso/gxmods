@@ -5316,7 +5316,7 @@ qué pasaría si volviera el megalodón, megalodón, megalodon, tiburón gigante
 **Antes de publicar:**
 - Archivo: `out/subir/y-si-volviera-el-megalodon.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
-- Video relacionado (debajo del Short): «¿Y si Baja California se separara de México? 🏝️» (súbelo antes si aún no está publicado)
+- Video relacionado (debajo del Short): «¿Y si el mar fuera de miel? 🍯» (súbelo antes si aún no está publicado)
 
 ---
 
@@ -5358,7 +5358,7 @@ qué pasaría si baja california se separara, baja california isla, placa del pa
 **Antes de publicar:**
 - Archivo: `out/subir/y-si-baja-california-se-separara-de-mexico.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
-- Video relacionado (debajo del Short): «¿Y si el Sahara volviera a ser verde? 🦛» (súbelo antes si aún no está publicado)
+- Video relacionado (debajo del Short): «¿Y si naciera un volcán en tu milpa? 🌋» (súbelo antes si aún no está publicado)
 
 ---
 
@@ -5400,7 +5400,7 @@ qué pasaría si el sahara fuera verde, sahara verde, periodo húmedo africano, 
 **Antes de publicar:**
 - Archivo: `out/subir/y-si-el-sahara-volviera-a-ser-verde.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
-- Video relacionado (debajo del Short): «¿Y si el norte y el sur se voltearan? 🧭» (súbelo antes si aún no está publicado)
+- Video relacionado (debajo del Short): «¿Y si toda la Tierra se congelara? 🌍❄️» (súbelo antes si aún no está publicado)
 
 ---
 
@@ -5442,4 +5442,4 @@ qué pasaría si se invirtieran los polos, inversión de los polos, campo magné
 **Antes de publicar:**
 - Archivo: `out/subir/y-si-el-norte-y-el-sur-se-voltearan.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
-- Video relacionado (debajo del Short): «¿Y si se secara el Golfo de México? 🧂» (súbelo antes si aún no está publicado)
+- Video relacionado (debajo del Short): «¿Y si todo el mar brillara de noche? ✨» (súbelo antes si aún no está publicado)
