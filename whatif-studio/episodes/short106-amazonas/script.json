@@ -1,0 +1,123 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 122.5,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": false,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si se secara el río Amazonas?",
+  "hookTitle": [
+    "¿Y SI SE SECARA",
+    "EL RÍO AMAZONAS?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Y si se secara el *río Amazonas*?…",
+        "Verías *barcos atorados en la arena*,",
+        "en medio de *la selva*."
+      ],
+      "say": [
+        "¿Y si se secara el río Amazonas?…",
+        "Verías barcos atorados en la arena,",
+        "en medio de la selva."
+      ]
+    },
+    {
+      "id": "grande",
+      "caps": [
+        "Se perdería el *río con más agua* del mundo:",
+        "casi *1 de cada 5 gotas* de río que llegan al mar sale de ahí."
+      ],
+      "say": [
+        "Se perdería el río con más agua del mundo:",
+        "casi una de cada cinco gotas de río que llegan al mar sale de ahí."
+      ]
+    },
+    {
+      "id": "delfines",
+      "caps": [
+        "Los *delfines rosados* quedarían atrapados en lagos a *casi 40 grados*,",
+        "como *agua de tina*."
+      ],
+      "say": [
+        "Los delfines rosados quedarían atrapados en lagos a casi cuarenta grados,",
+        "como agua de tina."
+      ]
+    },
+    {
+      "id": "pueblos",
+      "caps": [
+        "Los pueblos de la selva se quedarían *aislados*:",
+        "ahí no hay carreteras, *el río es la calle*."
+      ],
+      "say": [
+        "Los pueblos de la selva se quedarían aislados:",
+        "ahí no hay carreteras, el río es la calle."
+      ]
+    },
+    {
+      "id": "lluvia",
+      "caps": [
+        "Y sin río, la selva haría *menos lluvia*…",
+        "y llovería menos en *buena parte de Sudamérica*."
+      ],
+      "say": [
+        "Y sin río, la selva haría menos lluvia…",
+        "y llovería menos en buena parte de Sudamérica."
+      ]
+    },
+    {
+      "id": "empezo",
+      "caps": [
+        "Y *ya empezó*: en *2023* el agua bajó tanto",
+        "que salieron *caras talladas en las piedras* hace hasta *2,000 años*."
+      ],
+      "say": [
+        "Y ya empezó: en dos mil veintitrés el agua bajó tanto",
+        "que salieron caras talladas en las piedras hace hasta dos mil años."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.05,
+          "type": "pop"
+        }
+      ]
+    }
+  ]
+}

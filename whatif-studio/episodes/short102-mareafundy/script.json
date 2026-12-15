@@ -1,0 +1,123 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 125.0,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": false,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si la marea subiera 16 metros?",
+  "hookTitle": [
+    "¿Y SI LA MAREA",
+    "SUBIERA 16 METROS?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Y si la marea subiera *16 metros*?…",
+        "Tu barco *amanecería en el lodo*…",
+        "y en la tarde flotaría a la altura de *un quinto piso*."
+      ],
+      "say": [
+        "¿Y si la marea subiera dieciséis metros?…",
+        "Tu barco amanecería en el lodo…",
+        "y en la tarde flotaría a la altura de un quinto piso."
+      ]
+    },
+    {
+      "id": "fondo",
+      "caps": [
+        "*Dos veces al día* el mar se retiraría kilómetros:",
+        "caminarías por el fondo entre *rocas gigantes*."
+      ],
+      "say": [
+        "Dos veces al día el mar se retiraría kilómetros:",
+        "caminarías por el fondo entre rocas gigantes."
+      ]
+    },
+    {
+      "id": "rocas",
+      "caps": [
+        "*Seis horas* después,",
+        "esas mismas rocas estarían *bajo el agua*."
+      ],
+      "say": [
+        "Seis horas después,",
+        "esas mismas rocas estarían bajo el agua."
+      ]
+    },
+    {
+      "id": "rios",
+      "caps": [
+        "Los ríos correrían *al revés*:",
+        "el mar los empujaría tierra adentro, con *olas que la gente surfea*."
+      ],
+      "say": [
+        "Los ríos correrían al revés:",
+        "el mar los empujaría tierra adentro, con olas que la gente surfea."
+      ]
+    },
+    {
+      "id": "caudal",
+      "caps": [
+        "En cada marea entraría, *al mismo tiempo*,",
+        "más agua que *todos los ríos del mundo*."
+      ],
+      "say": [
+        "En cada marea entraría, al mismo tiempo,",
+        "más agua que la que llevan todos los ríos del mundo."
+      ]
+    },
+    {
+      "id": "yapasa",
+      "caps": [
+        "Y *ya pasa*: en la *bahía de Fundy*, en Canadá, el mar sube *16 metros*…",
+        "*dos veces al día*."
+      ],
+      "say": [
+        "Y ya pasa: en la bahía de Fundy, en Canadá, el mar sube dieciséis metros…",
+        "dos veces al día."
+      ],
+      "fx": [
+        {
+          "cue": 1,
+          "at": 0.05,
+          "type": "pop"
+        }
+      ]
+    }
+  ]
+}
