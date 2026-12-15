@@ -178,7 +178,7 @@ function rainBand(ctx, o, P, lat, t) {
 }
 
 const SCENES = {
-  hook(ctx, o) { hookView(ctx, o, o.local, o.cue(1)); },
+  hook(ctx, o) { hookView(ctx, o, o.local, o.cue(2)); },
 
   lluvias(ctx, o) {
     const { W, H, local, cue, t } = o;

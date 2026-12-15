@@ -290,6 +290,17 @@ del gancho hay que ver el video; el gancho es también el remate.
   (el último fue mar baja 120 m, 6 dic). Hipótesis a revisar con «se quedaron viendo» y % visto del volcán y los mamuts:
   temas de México (volcán, mamuts) tienen menos alcance que los de escala planeta, que salen a todo el mundo hispano.
   Hay un borrador duplicado «y si volviera el megalodon» (sin descripción): no publicarlo.
+- **Resultado del loop cerrado (Studio, 14 dic):** volcán (~25 h) 957 vistas, 383 usuarios únicos (≈ 2.5 vistas por
+  persona: el que se queda lo repite), **43.6 % se quedaron viendo**, 0:19 de 0:32, 12 me gusta, 0 suscriptores; casi
+  todas las vistas llegaron en la primera hora y luego se cortó (YouTube no lo pasó del grupo de prueba). Mamuts (~47 min)
+  829 vistas, **45.1 % se quedaron viendo**, 0:19 de 0:31, 7 me gusta. Lo normal del canal es ~70 % y los récords 78–81 %.
+  Televisión: 38–48 % del tiempo visto (dato raro; comparar con otros Shorts).
+  Lectura: falla el primer segundo. La voz arrancaba a media frase («…solo la torre de la iglesia…»), sin decir la
+  pregunta. **Cambio (megalodón, Baja, Sahara, polos):** la última frase («Así que si el megalodón volviera…») pasa al
+  inicio (`voice-inicio.mp3`, hecha recortando la última frase del mp3 original y poniéndola al principio), sin escena
+  `vuelta`, con `seamLoop: false` y el bucle normal de 0.45 s. El Short termina en el dato real y al repetirse se lee
+  «…del tamaño de tu mano. Así que si el megalodón volviera…». Si «se quedaron viendo» vuelve a ≥ 65–70 %, el problema era
+  la voz del inicio; si no, el tema o la imagen del gancho.
 
 ## Producción
 - `bash tools/build.sh <ep>`: voz (si hay `voice.mp3`) → video → música → efectos → mezcla

@@ -11,7 +11,7 @@
   "punch": 0.06,
   "sfx": true,
   "voice": {
-    "file": "voice.mp3",
+    "file": "voice-inicio.mp3",
     "tempo": 1.15,
     "semitones": 2,
     "pause": 0.12,
@@ -22,7 +22,7 @@
   },
   "scale": 1.3333334,
   "music": {
-    "bpm": 133.0,
+    "bpm": 135.0,
     "drums": true,
     "minor": true,
     "loop": true
@@ -35,7 +35,7 @@
   "whip": 60,
   "cuePunch": 0.035,
   "loop": 0.45,
-  "seamLoop": true,
+  "seamLoop": false,
   "loopBars": 4,
   "hookZoom": 0.12,
   "title": "¿Y si volviera el megalodón?",
@@ -47,11 +47,13 @@
     {
       "id": "hook",
       "caps": [
+        "Así que si el megalodón *volviera*…",
         "…verías una *aleta más alta que tú* junto a tu lancha…",
         "…en *Baja California*."
       ],
       "say": [
-        "Verías una aleta más alta que tú junto a tu lancha…",
+        "Así que si el megalodón volviera…",
+        "verías una aleta más alta que tú junto a tu lancha…",
         "en Baja California."
       ]
     },
@@ -138,15 +140,6 @@
           "at": 0.05,
           "type": "pop"
         }
-      ]
-    },
-    {
-      "id": "vuelta",
-      "caps": [
-        "Así que si el megalodón *volviera*…"
-      ],
-      "say": [
-        "Así que si el megalodón volviera…"
       ]
     }
   ]

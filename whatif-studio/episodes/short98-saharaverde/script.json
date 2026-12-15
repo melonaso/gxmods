@@ -11,7 +11,7 @@
   "punch": 0.06,
   "sfx": true,
   "voice": {
-    "file": "voice.mp3",
+    "file": "voice-inicio.mp3",
     "tempo": 1.15,
     "semitones": 2,
     "pause": 0.12,
@@ -22,7 +22,7 @@
   },
   "scale": 1.3333334,
   "music": {
-    "bpm": 129.0,
+    "bpm": 130.5,
     "drums": true,
     "minor": true,
     "loop": true
@@ -35,7 +35,7 @@
   "whip": 60,
   "cuePunch": 0.035,
   "loop": 0.45,
-  "seamLoop": true,
+  "seamLoop": false,
   "loopBars": 4,
   "hookZoom": 0.12,
   "title": "¿Y si el Sahara volviera a ser verde?",
@@ -47,11 +47,13 @@
     {
       "id": "hook",
       "caps": [
+        "Así que si *volviera a llover* en el Sahara…",
         "…verías *hipopótamos* nadando en medio del desierto…",
         "…junto a *cocodrilos*."
       ],
       "say": [
-        "Verías hipopótamos nadando en medio del desierto…",
+        "Así que si volviera a llover en el Sahara…",
+        "verías hipopótamos nadando en medio del desierto…",
         "junto a cocodrilos."
       ]
     },
@@ -131,15 +133,6 @@
           "at": 0.05,
           "type": "thud"
         }
-      ]
-    },
-    {
-      "id": "vuelta",
-      "caps": [
-        "Así que si *volviera a llover* en el Sahara…"
-      ],
-      "say": [
-        "Así que si volviera a llover en el Sahara…"
       ]
     }
   ]

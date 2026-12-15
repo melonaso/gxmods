@@ -11,7 +11,7 @@
   "punch": 0.06,
   "sfx": true,
   "voice": {
-    "file": "voice.mp3",
+    "file": "voice-inicio.mp3",
     "tempo": 1.15,
     "semitones": 2,
     "pause": 0.12,
@@ -22,7 +22,7 @@
   },
   "scale": 1.3333334,
   "music": {
-    "bpm": 131.0,
+    "bpm": 132.5,
     "drums": true,
     "minor": true,
     "loop": true
@@ -35,7 +35,7 @@
   "whip": 60,
   "cuePunch": 0.035,
   "loop": 0.45,
-  "seamLoop": true,
+  "seamLoop": false,
   "loopBars": 4,
   "hookZoom": 0.12,
   "title": "¿Y si Baja California se separara de México?",
@@ -47,10 +47,12 @@
     {
       "id": "hook",
       "caps": [
+        "Así que si Baja California *se separara de México*…",
         "…Baja California sería *una isla*…",
         "…y *Tijuana* quedaría junto a *San Francisco*."
       ],
       "say": [
+        "Así que si Baja California se separara de México…",
         "Baja California sería una isla…",
         "y Tijuana quedaría junto a San Francisco."
       ]
@@ -119,15 +121,6 @@
       "say": [
         "En quince millones de años,",
         "Tijuana llegaría a San Francisco."
-      ]
-    },
-    {
-      "id": "vuelta",
-      "caps": [
-        "Así que si Baja California *se separara de México*…"
-      ],
-      "say": [
-        "Así que si Baja California se separara de México…"
       ]
     }
   ]
