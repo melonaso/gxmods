@@ -106,6 +106,11 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   México es el mejor de la tanda (1,931 al 10 dic, sigue subiendo).
 - Confirmado por el dueño: el primero del día sale a las 12:00 y el segundo a las 20:00. Del 7 al 9 dic los de las
   12:00 promedian ~1,640 vistas y los de las 20:00 ~10. **Regla: 1 Short por día, a las 12:00.**
+- **Corrección (15 dic, el dueño):** cuando subía 2 **a la misma hora** sacaba más vistas que con 2 a horas distintas.
+  Encaja con los datos: del 25 nov al 6 dic arrancaban los dos (~1.6–1.7 K cada uno, ≈ 3.3 K por día; el 6 dic, tres y
+  arrancaron los tres); del 7 al 9 dic (12:00 y 20:00) el de las 20:00 sacó ~8 vistas (≈ 1.65 K por día). Lo que falló
+  fue separarlos (o el horario de las 20:00), no subir dos. **Regla nueva: 2 por día, los dos a las 12:00**, de temas
+  distintos (nunca dos de la misma serie). Hacen falta ~14 Shorts por semana.
 
 ## Política de YouTube 2026–2027 — ver `brand/POLITICA_2026.md` (24 nov 2026)
 - Julio 2026: no monetiza el canal que tenga demasiado contenido **genérico/intercambiable**, **insatisfactorio**
