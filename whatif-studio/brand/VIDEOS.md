@@ -5572,7 +5572,50 @@ qué pasaría si la marea subiera 16 metros, bahía de fundy, mareas más altas 
 
 ---
 
-## Short 101 — `out/short104-cascadamar.mp4` (vertical)
+## Short 101 — `out/short103-supernova.mp4` (vertical)
+
+**Título** (47/100):
+```
+¿Y si viéramos explotar una estrella? 💥 #Shorts
+```
+
+**Descripción** (1257/5000):
+```
+Brillaría tanto que la verías de día y de noche haría sombras. Y ya pasó: en 1054 una estrella explotó y se vio de día durante 23 días.
+
+Lo que pasa de verdad:
+⭐ La estrella que más se espera que explote es Betelgeuse (supernova: la explosión de una estrella gigante al final de su vida), a ≈ 550–700 años luz (un año luz es lo que recorre la luz en un año: ≈ 9.5 billones de km). Por eso su luz tarda más de 500 años en llegar.
+🌗 Brillaría más o menos como la media luna: suficiente para verla de día y para que tu cuerpo haga sombra de noche, porque toda la luz sale de un solo punto.
+🛡️ Una explosión así solo dañaría la vida a menos de ≈ 50 años luz: 550 ÷ 50 = 11 veces más lejos de lo peligroso.
+📜 En 1054 los astrónomos chinos anotaron una «estrella invitada»: 23 días visible de día y casi 2 años de noche. Lo que quedó es la nebulosa del Cangrejo.
+🔭 Para encontrarla: en diciembre, Orión sale por el este al anochecer. Las Tres Marías son las tres estrellas en fila; Betelgeuse es la estrella roja de arriba.
+
+¿Ya encontraste a Betelgeuse? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Supernova #Espacio #Curiosidades
+```
+
+**Etiquetas** (151/500):
+```
+qué pasaría si explotara una estrella, supernova, betelgeuse, tres marías, orión, nebulosa del cangrejo, supernova 1054, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en 1054 una estrella explotó y se vio de día durante 23 días 💥 ¿Viste esta noche a Betelgeuse? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-vieramos-explotar-una-estrella.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si el Sol fuera mil veces más grande? ☀️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 102 — `out/short104-cascadamar.mp4` (vertical)
 
 **Título** (53/100):
 ```
@@ -5614,7 +5657,7 @@ qué pasaría si hubiera una cascada en el mar, catarata del estrecho de dinamar
 
 ---
 
-## Short 102 — `out/short105-dossoles.mp4` (vertical)
+## Short 103 — `out/short105-dossoles.mp4` (vertical)
 
 **Título** (40/100):
 ```
@@ -5656,7 +5699,7 @@ qué pasaría si tuviéramos dos soles, dos soles, estrellas binarias, kepler-16
 
 ---
 
-## Short 103 — `out/short106-amazonas.mp4` (vertical)
+## Short 104 — `out/short106-amazonas.mp4` (vertical)
 
 **Título** (42/100):
 ```
@@ -5698,7 +5741,7 @@ qué pasaría si se secara el río amazonas, sequía amazonas 2023, delfines ros
 
 ---
 
-## Short 104 — `out/short107-sinverano.mp4` (vertical)
+## Short 105 — `out/short107-sinverano.mp4` (vertical)
 
 **Título** (42/100):
 ```

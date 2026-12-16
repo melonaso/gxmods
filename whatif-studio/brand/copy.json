@@ -4549,6 +4549,46 @@
       "next": "short101-doslunas"
     },
     {
+      "episode": "short103-supernova",
+      "isShort": true,
+      "factsTitle": "Lo que pasa de verdad:",
+      "title": "¿Y si viéramos explotar una estrella? 💥 #Shorts",
+      "hook": "Brillaría tanto que la verías de día y de noche haría sombras. Y ya pasó: en 1054 una estrella explotó y se vio de día durante 23 días.",
+      "math": [
+        "⭐ La estrella que más se espera que explote es Betelgeuse (supernova: la explosión de una estrella gigante al final de su vida), a ≈ 550–700 años luz (un año luz es lo que recorre la luz en un año: ≈ 9.5 billones de km). Por eso su luz tarda más de 500 años en llegar.",
+        "🌗 Brillaría más o menos como la media luna: suficiente para verla de día y para que tu cuerpo haga sombra de noche, porque toda la luz sale de un solo punto.",
+        "🛡️ Una explosión así solo dañaría la vida a menos de ≈ 50 años luz: 550 ÷ 50 = 11 veces más lejos de lo peligroso.",
+        "📜 En 1054 los astrónomos chinos anotaron una «estrella invitada»: 23 días visible de día y casi 2 años de noche. Lo que quedó es la nebulosa del Cangrejo.",
+        "🔭 Para encontrarla: en diciembre, Orión sale por el este al anochecer. Las Tres Marías son las tres estrellas en fila; Betelgeuse es la estrella roja de arriba."
+      ],
+      "question": "¿Ya encontraste a Betelgeuse? 👇",
+      "hashtags": [
+        "#Shorts",
+        "#QuePasariaSi",
+        "#CuentasLocas",
+        "#Supernova",
+        "#Espacio",
+        "#Curiosidades"
+      ],
+      "tags": [
+        "qué pasaría si explotara una estrella",
+        "supernova",
+        "betelgeuse",
+        "tres marías",
+        "orión",
+        "nebulosa del cangrejo",
+        "supernova 1054",
+        "ciencia",
+        "shorts",
+        "cuentas locas"
+      ],
+      "pinned": "📌 Dato: en 1054 una estrella explotó y se vio de día durante 23 días 💥 ¿Viste esta noche a Betelgeuse? 👇",
+      "themes": [
+        "espacio"
+      ],
+      "next": "short52-solgigante"
+    },
+    {
       "episode": "short104-cascadamar",
       "isShort": true,
       "factsTitle": "Lo que pasa de verdad:",
