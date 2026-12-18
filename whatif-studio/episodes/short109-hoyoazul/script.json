@@ -1,0 +1,110 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 126.0,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": false,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si se abriera un hoyo en medio del mar?",
+  "hookTitle": [
+    "¿Y SI SE ABRIERA UN HOYO",
+    "EN MEDIO DEL MAR?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Y si se abriera *un hoyo en medio del mar*?…",
+        "Verías un círculo azul oscuro, *como un ojo* en el agua."
+      ],
+      "say": [
+        "¿Y si se abriera un hoyo en medio del mar?…",
+        "Verías un círculo azul oscuro, como un ojo en el agua."
+      ]
+    },
+    {
+      "id": "asoma",
+      "caps": [
+        "Si te asomaras, *no le verías el fondo*."
+      ],
+      "say": [
+        "Si te asomaras, no le verías el fondo."
+      ]
+    },
+    {
+      "id": "torres",
+      "caps": [
+        "Cabrían *dos Torres Latinoamericanas*, una encima de la otra."
+      ],
+      "say": [
+        "Cabrían dos Torres Latinoamericanas, una encima de la otra."
+      ]
+    },
+    {
+      "id": "oxigeno",
+      "caps": [
+        "Adentro *casi no hay oxígeno*:",
+        "casi nada vive en lo más hondo."
+      ],
+      "say": [
+        "Adentro casi no hay oxígeno:",
+        "casi nada vive en lo más hondo."
+      ]
+    },
+    {
+      "id": "existe",
+      "caps": [
+        "*Y ya existe*: está en México, en la bahía de Chetumal,",
+        "y se llama *Taam Ja'*."
+      ],
+      "say": [
+        "Y ya existe: está en México, en la bahía de Chetumal,",
+        "y se llama Taam Ja'."
+      ]
+    },
+    {
+      "id": "hondo",
+      "caps": [
+        "Es el hoyo azul *más hondo del mundo*…",
+        "y todavía *no le encuentran el fondo*."
+      ],
+      "say": [
+        "Es el hoyo azul más hondo del mundo…",
+        "y todavía no le encuentran el fondo."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 125.7,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": false,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si hubiera un lago en el fondo del mar?",
+  "hookTitle": [
+    "¿Y SI HUBIERA UN LAGO",
+    "EN EL FONDO DEL MAR?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Y si hubiera *un lago en el fondo del mar*?…",
+        "Verías una laguna con orilla y olas, *a mil metros bajo el agua*."
+      ],
+      "say": [
+        "¿Y si hubiera un lago en el fondo del mar?…",
+        "Verías una laguna con orilla y olas, a mil metros bajo el agua."
+      ]
+    },
+    {
+      "id": "salada",
+      "caps": [
+        "Su agua sería *tan salada* que no se mezclaría con el mar."
+      ],
+      "say": [
+        "Su agua sería tan salada que no se mezclaría con el mar."
+      ]
+    },
+    {
+      "id": "trampa",
+      "caps": [
+        "*No tendría oxígeno*:",
+        "el pez que cayera adentro *no volvería a salir*."
+      ],
+      "say": [
+        "No tendría oxígeno:",
+        "el pez que cayera adentro no volvería a salir."
+      ]
+    },
+    {
+      "id": "orilla",
+      "caps": [
+        "En la orilla vivirían *cangrejos y almejas*, comiendo lo que cae."
+      ],
+      "say": [
+        "En la orilla vivirían cangrejos y almejas, comiendo lo que cae."
+      ]
+    },
+    {
+      "id": "existe",
+      "caps": [
+        "*Y ya existe*: está en el fondo del *Golfo de México*."
+      ],
+      "say": [
+        "Y ya existe: está en el fondo del Golfo de México."
+      ]
+    },
+    {
+      "id": "nombre",
+      "caps": [
+        "Los científicos le pusieron nombre:",
+        "el *jacuzzi de la desesperación*."
+      ],
+      "say": [
+        "Los científicos le pusieron nombre:",
+        "el jacuzzi de la desesperación."
+      ]
+    }
+  ]
+}
