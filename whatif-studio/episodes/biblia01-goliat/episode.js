@@ -6,7 +6,9 @@
 import * as hq from '../../engine2d/hq.js';
 
 const BG = '#0b0b0d', INK = '#f3f0e8', RED = '#e3393c';
-const FONT = '"DejaVu Sans", Inter, sans-serif';
+// Letra a mano: Permanent Marker (títulos y números, Apache 2.0) y Kalam Bold (subtítulos y rótulos, OFL).
+const MARK = '"Marker", "DejaVu Sans", sans-serif', HAND = '"Kalam", "DejaVu Sans", sans-serif';
+const FDIR = new URL('../../biblia/fuentes/', import.meta.url);
 const DIR = new URL('../../biblia/dibujos/personaje/', import.meta.url);
 const NAMES = ['01-neutral', '03-manos-en-la-cabeza', '04-asustado', '08-confundido-busto', '12-explicando',
   '13-leyendo', 'cara-sorpresa', 'extra-signos-pregunta'];
@@ -14,6 +16,10 @@ const IMG = {};
 let FACE;   // cara de sorpresa con halo negro (para la versión exagerada)
 
 export async function setup() {
+  for (const [fam, file, weight] of [['Marker', 'permanent-marker.woff2', '400'], ['Kalam', 'kalam-700.woff2', '700']]) {
+    const f = new FontFace(fam, `url(${new URL(file, FDIR).href})`, { weight });
+    await f.load(); document.fonts.add(f);
+  }
   await Promise.all(NAMES.map((n) => new Promise((ok, ko) => {
     const im = new Image();
     im.onload = () => { IMG[n] = im; ok(); };
@@ -48,7 +54,7 @@ const boil = (t) => Math.floor(t * 8);
 
 // Trazo tembloroso: parte cada tramo en pedazos de ~28 px y mueve cada punto un poco a los lados (cambia en cada
 // «boil»). prog (0–1) dibuja solo la primera parte del trazo: el efecto de «se está dibujando».
-function ln(ctx, pts, t, seed, { w = 7, col = INK, prog = 1, close = false, j = 2.4, dash = null } = {}) {
+function ln(ctx, pts, t, seed, { w = 7, col = INK, prog = 1, close = false, j = 2.4, dash = null, fill = null } = {}) {
   if (prog <= 0) return;
   const P = close ? [...pts, pts[0]] : pts, b = boil(t), out = [];
   for (let i = 0; i < P.length - 1; i++) {
@@ -65,6 +71,7 @@ function ln(ctx, pts, t, seed, { w = 7, col = INK, prog = 1, close = false, j = 
   for (let i = 1; i < out.length; i++) { tot += Math.hypot(out[i][0] - out[i - 1][0], out[i][1] - out[i - 1][1]); cum.push(tot); }
   const lim = tot * clamp(prog);
   ctx.save(); ctx.strokeStyle = col; ctx.lineWidth = w; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  if (fill) { ctx.fillStyle = fill; ctx.beginPath(); out.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.fill(); }
   if (dash) ctx.setLineDash(dash);
   ctx.beginPath(); ctx.moveTo(out[0][0], out[0][1]);
   for (let i = 1; i < out.length; i++) {
@@ -100,10 +107,10 @@ function pic(ctx, name, cx, footY, h, t, seed, { pop = 9, rot = 0, alpha = 1, im
 
 // Texto «a mano»: fuente gruesa, ligeramente torcida y con hervor; lo que va entre *asteriscos* sale en rojo.
 // prog revela de izquierda a derecha (como si se escribiera).
-function txt(ctx, str, x, y, size, t, seed, { col = INK, prog = 1, maxW = 960, align = 'center', weight = 900 } = {}) {
+function txt(ctx, str, x, y, size, t, seed, { col = INK, prog = 1, maxW = 960, align = 'center', weight = 900, outline = 0 } = {}) {
   if (prog <= 0) return;
   const segs = str.split('*').map((s, i) => ({ s, red: i % 2 === 1 })).filter((g) => g.s);
-  ctx.save(); ctx.font = `${weight} ${size}px ${FONT}`;
+  ctx.save(); ctx.font = weight >= 900 ? `400 ${size}px ${MARK}` : `700 ${size * 1.12}px ${HAND}`;
   let W0 = segs.reduce((a, g) => a + ctx.measureText(g.s).width, 0);
   const k = W0 > maxW ? maxW / W0 : 1, b = boil(t);
   ctx.translate(x, y); ctx.rotate((hz(seed + b * 2.7) - 0.5) * 0.02); ctx.scale(k, k);
@@ -111,6 +118,10 @@ function txt(ctx, str, x, y, size, t, seed, { col = INK, prog = 1, maxW = 960, a
   ctx.beginPath(); ctx.rect(x0 - 20, -size, (W0 + 40) * clamp(prog), size * 2); ctx.clip();
   ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
   let cx = x0;
+  if (outline) {
+    ctx.strokeStyle = BG; ctx.lineWidth = size * outline; ctx.lineJoin = 'round';
+    let ox = x0; for (const g of segs) { ctx.strokeText(g.s, ox, size * 0.04); ox += ctx.measureText(g.s).width; }
+  }
   for (const g of segs) { ctx.fillStyle = g.red ? RED : col; ctx.fillText(g.s, cx, size * 0.04); cx += ctx.measureText(g.s).width; }
   ctx.restore();
 }
@@ -122,7 +133,7 @@ function caption(ctx, s, local, t) {
   for (let k = 0; k < s.cues.length; k++) if (local >= s.cueTimes[k][0]) i = k;
   if (i < 0) return;
   const age = local - s.cueTimes[i][0], text = s.cues[i];
-  ctx.save(); ctx.font = `900 64px ${FONT}`;
+  ctx.save(); ctx.font = `700 ${68 * 1.12}px ${HAND}`;
   // Corte en líneas de ≤ 940 px (midiendo sin asteriscos).
   const words = text.split(' '), lines = []; let cur = '';
   for (const wd of words) {
@@ -135,64 +146,97 @@ function caption(ctx, s, local, t) {
   ctx.restore();
   const k = 1 + 0.08 * Math.pow(clamp(1 - age / 0.14), 2);
   ctx.save(); ctx.translate(540, 1345); ctx.scale(k, k);
-  lines.forEach((l, n) => txt(ctx, l, 0, (n - (lines.length - 1) / 2) * 78, 64, t, 500 + n));
+  lines.forEach((l, n) => txt(ctx, l, 0, (n - (lines.length - 1) / 2) * 84, 68, t, 500 + n, { weight: 700, outline: 0.28 }));
   ctx.restore();
 }
 
 // ---------- Goliat (unidades: alto = 1, pie en 0, hacia arriba negativo) ----------
-function goliath(ctx, x, footY, h, t, { prog = 1, fall = 0, seed = 40 } = {}) {
+// fall: 0 de pie; −1 caído de cara hacia la izquierda (1 Samuel 17:49: «cayó sobre su rostro en tierra»).
+function goliath(ctx, x, footY, h, t, { prog = 1, fall = 0, seed = 40, shadow = true, lance = true } = {}) {
   const P = (u, v) => [u * h, v * h], L = (...a) => a.map(([u, v]) => P(u, v));
-  const R = (cx, cy, r, a0, a1, n) => ring(cx * h, cy * h, r * h, r * h, a0, a1, n);
-  const thin = { w: 5 };
+  const R = (cx, cy, rx, a0 = 0, a1 = Math.PI * 2, n = 16, ry = rx) => ring(cx * h, cy * h, rx * h, ry * h, a0, a1, n);
+  const W = Math.max(7, h * 0.011), thin = { w: Math.max(4.5, W * 0.6) };
   const scales = [];
-  for (let r = 0; r < 5; r++) {
-    const y = -0.72 + r * 0.05, hw = 0.15 - r * 0.004;
-    for (let u = -hw + 0.02; u < hw - 0.01; u += 0.045) scales.push([R(u + 0.0225, y, 0.0225, 0, Math.PI, 6), thin]);
+  for (let r = 0; r < 6; r++) {
+    const y = -0.73 + r * 0.045, hw = 0.185 - r * 0.008;
+    for (let u = -hw + 0.02; u < hw - 0.01; u += 0.042) scales.push([R(u + 0.021, y, 0.021, 0, Math.PI, 6), thin]);
   }
+  const eye = (u) => [R(u, -0.843, 0.01, 0, Math.PI * 2, 8), { fill: RED, col: RED, w: 3 }];
   const list = [
-    R(0, -0.865, 0.066, 0, Math.PI * 2, 24),                                   // cabeza
-    R(0, -0.875, 0.078, Math.PI, Math.PI * 2, 14),                             // casco
-    L([-0.09, -0.873], [0.09, -0.873]),
-    L([0, -0.953], [0, -0.985]), L([-0.06, -0.975], [0, -1.0], [0.07, -0.978]), // cresta
-    [L([-0.045, -0.866], [-0.012, -0.852]), thin], [L([0.045, -0.866], [0.012, -0.852]), thin], // cejas de enojo
-    [R(-0.026, -0.84, 0.006, 0, Math.PI * 2, 6), thin], [R(0.026, -0.84, 0.006, 0, Math.PI * 2, 6), thin],
-    L([-0.062, -0.84], [-0.045, -0.80], [-0.022, -0.818], [0, -0.775], [0.022, -0.818], [0.045, -0.80], [0.062, -0.84]), // barba
-    L([-0.03, -0.77], [-0.16, -0.75], [-0.14, -0.47], [0.14, -0.47], [0.16, -0.75], [0.03, -0.77]),            // coraza
+    L([-0.13, -0.36], [-0.14, -0.03], [-0.2, 0], [-0.03, 0], [-0.035, -0.03], [-0.03, -0.36]),          // piernas
+    L([0.13, -0.36], [0.14, -0.03], [0.2, 0], [0.03, 0], [0.035, -0.03], [0.03, -0.36]),
+    [L([-0.14, -0.25], [-0.032, -0.25]), thin], [L([-0.14, -0.08], [-0.034, -0.08]), thin],             // grebas de bronce
+    [L([0.14, -0.25], [0.032, -0.25]), thin], [L([0.14, -0.08], [0.034, -0.08]), thin],
+    L([-0.17, -0.47], [-0.2, -0.35], [0.2, -0.35], [0.17, -0.47]),                                       // faldón
+    ...[-0.13, -0.065, 0, 0.065, 0.13].map((u) => [L([u, -0.465], [u * 1.15, -0.355]), thin]),
+    L([-0.04, -0.775], [-0.21, -0.75], [-0.17, -0.47], [0.17, -0.47], [0.21, -0.75], [0.04, -0.775]),   // coraza
     ...scales,
-    L([-0.14, -0.47], [-0.165, -0.355], [0.165, -0.355], [0.14, -0.47]),       // faldón
-    ...[-0.1, -0.05, 0, 0.05, 0.1].map((u) => [L([u, -0.465], [u * 1.12, -0.36]), thin]),
-    L([-0.105, -0.355], [-0.115, -0.025], [-0.16, 0], [-0.035, 0], [-0.04, -0.025], [-0.035, -0.355]),       // piernas
-    L([0.105, -0.355], [0.115, -0.025], [0.16, 0], [0.035, 0], [0.04, -0.025], [0.035, -0.355]),
-    [L([-0.11, -0.22], [-0.038, -0.22]), thin], [L([0.11, -0.22], [0.038, -0.22]), thin],                    // grebas
-    L([-0.16, -0.75], [-0.225, -0.53], [-0.215, -0.44]), L([-0.14, -0.67], [-0.175, -0.53], [-0.165, -0.44]),  // brazo libre
-    R(-0.19, -0.42, 0.03, 0, Math.PI * 2, 12),
-    L([0.16, -0.75], [0.245, -0.63], [0.255, -0.56]), L([0.14, -0.67], [0.2, -0.61], [0.21, -0.56]),          // brazo de la lanza
-    L([0.235, -1.13], [0.235, 0]),                                             // lanza
-    [L([0.235, -1.22], [0.212, -1.13], [0.258, -1.13]), { close: true, col: RED }],
-    R(0.233, -0.545, 0.033, 0, Math.PI * 2, 12),
+    R(-0.215, -0.735, 0.065, Math.PI * 0.95, Math.PI * 2.05, 10, 0.045),                                 // hombreras
+    R(0.215, -0.735, 0.065, Math.PI * 0.95, Math.PI * 2.05, 10, 0.045),
+    L([0.275, -0.73], [0.305, -0.62], [0.31, -0.55]), L([0.2, -0.68], [0.235, -0.6], [0.245, -0.55]),    // brazo de la lanza
+    [L([0.24, -0.61], [0.305, -0.61]), thin],
+    L([-0.035, -0.8], [-0.04, -0.775]), L([0.035, -0.8], [0.04, -0.775]),                                // cuello
+    R(0, -0.86, 0.07, 0, Math.PI * 2, 24),                                                               // cabeza
+    L([-0.07, -0.85], [-0.05, -0.795], [-0.025, -0.815], [0, -0.76], [0.025, -0.815], [0.05, -0.795], [0.07, -0.85]), // barba
+    [L([-0.055, -0.878], [-0.01, -0.852]), { w: W * 1.3 }], [L([0.055, -0.878], [0.01, -0.852]), { w: W * 1.3 }], // cejas
+    eye(-0.027), eye(0.027),
+    R(0, -0.875, 0.084, Math.PI, Math.PI * 2, 14),                                                       // casco
+    L([-0.097, -0.872], [0.097, -0.872]),
+    L([-0.084, -0.872], [-0.08, -0.818], [-0.058, -0.812]), L([0.084, -0.872], [0.08, -0.818], [0.058, -0.812]), // carrilleras
+    [L([0, -0.872], [0, -0.832]), thin],                                                                 // nasal
+    L([0, -0.959], [0, -0.99]), L([-0.08, -0.978], [0, -1.0], [0.09, -0.98]),                           // cresta
+    ...(lance ? spearList(h) : []),
+    [R(0.275, -0.53, 0.042, 0, Math.PI * 2, 12), { fill: BG }],                                         // puño
+    L([-0.275, -0.73], [-0.3, -0.68]),
+    [R(-0.235, -0.56, 0.15, 0, Math.PI * 2, 26), { fill: BG, w: W * 1.1 }],                              // escudo
+    [R(-0.235, -0.56, 0.117, 0, Math.PI * 2, 22), thin],
+    [R(-0.235, -0.56, 0.032, 0, Math.PI * 2, 10), { fill: INK }],
   ];
+  if (shadow && prog > 0) {
+    ctx.save(); ctx.globalAlpha = 0.45 * clamp(prog * 2);
+    for (let u = -0.34; u <= 0.34; u += 0.045) ln(ctx, [[x + u * h, footY + 8], [x + u * h - 22, footY + 30]], t, 600 + u * 50, { w: 3 });
+    ctx.restore();
+  }
   ctx.save(); ctx.translate(x, footY); ctx.rotate(fall * 1.48);
-  strokes(ctx, list, t, seed, prog, { w: 7 });
+  strokes(ctx, list, t, seed, prog, { w: W });
   ctx.restore();
 }
 
-// Personaje de palitos para David, con la honda girando (ang) y la piedra en la bolsa (si stone).
-function david(ctx, x, footY, h, t, { ang = 0, stone = true, released = false } = {}) {
-  const P = (u, v) => [x + u * h, footY + v * h];
-  ln(ctx, ring(x, footY - 0.86 * h, 0.1 * h, 0.1 * h, 0, Math.PI * 2, 18), t, 81);
-  strokes(ctx, [
-    [P(0, -0.76), P(0, -0.38)], [P(0, -0.38), P(-0.14, 0)], [P(0, -0.38), P(0.14, 0)],
-    [P(0, -0.66), P(-0.18, -0.5), P(-0.2, -0.38)],
-  ], t, 82);
-  const hand = P(0.17, -0.98);
-  ln(ctx, [P(0, -0.66), P(0.12, -0.82), hand], t, 86);
-  if (released) { ln(ctx, [hand, [hand[0] + 0.3 * h, hand[1] + 0.05 * h]], t, 87, { w: 4 }); return; }
-  const r = 0.32 * h, px = hand[0] + Math.cos(ang) * r, py = hand[1] + Math.sin(ang) * r * 0.35;
-  ln(ctx, [hand, [px, py]], t, 88, { w: 4 });
-  ln(ctx, ring(px, py, 14, 10, 0, Math.PI * 2, 10), t, 89, { w: 4 });
-  if (stone) { ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(px, py, 7, 0, Math.PI * 2); ctx.fill(); }
-  ctx.save(); ctx.globalAlpha = 0.5; ln(ctx, ring(hand[0], hand[1], r, r * 0.35, ang - 1.4, ang - 0.25, 10), t, 90, { w: 3 }); ctx.restore();
+// Lanza «como un rodillo de telar» (1 Samuel 17:7): asta doble y punta roja. Pivote en el pie del asta.
+function spearList(h) {
+  const L = (...a) => a.map(([u, v]) => [u * h, v * h]);
+  return [L([0.255, -1.12], [0.255, 0]), L([0.287, -1.12], [0.287, 0]),
+    [L([0.271, -1.25], [0.232, -1.12], [0.31, -1.12]), { close: true, col: RED, fill: RED }]];
 }
+function spear(ctx, x, footY, h, t, rot) {
+  ctx.save(); ctx.translate(x + 0.271 * h, footY); ctx.rotate(rot); ctx.translate(-0.271 * h, 0);
+  strokes(ctx, spearList(h), t, 700, 1, { w: Math.max(7, h * 0.011) });
+  ctx.restore();
+}
+
+// David (palitos), con la honda girando: ang = ángulo de la bolsa; pouch=false → ya soltó la piedra.
+function david(ctx, x, footY, h, t, { ang = 0, pouch = true, stone = true } = {}) {
+  const P = (u, v) => [x + u * h, footY + v * h];
+  ln(ctx, ring(x, footY - 0.86 * h, 0.1 * h, 0.1 * h, 0, Math.PI * 2, 18), t, 81, { w: 7 });
+  strokes(ctx, [
+    [P(0, -0.76), P(0, -0.38)], [P(0, -0.38), P(-0.16, 0)], [P(0, -0.38), P(0.16, 0)],
+    [P(0, -0.66), P(-0.2, -0.52), P(-0.24, -0.4)],
+  ], t, 82, 1, { w: 7 });
+  const hand = P(0.15, -1.02);
+  ln(ctx, [P(0, -0.66), P(0.1, -0.84), hand], t, 86, { w: 7 });
+  if (!pouch) { ln(ctx, [hand, [hand[0] + 0.32 * h, hand[1] + 0.16 * h]], t, 87, { w: 4 }); return; }
+  const r = 0.44 * h, sq = 0.38, pos = (a) => [hand[0] + Math.cos(a) * r, hand[1] + Math.sin(a) * r * sq];
+  for (let g = 1; g <= 3; g++) {                                     // estela del giro
+    ctx.save(); ctx.globalAlpha = 0.5 - g * 0.13;
+    ln(ctx, ring(hand[0], hand[1], r, r * sq, ang - 0.55 * g - 0.1, ang - 0.55 * (g - 1) - 0.12, 8), t, 90 + g, { w: 6 });
+    ctx.restore();
+  }
+  const [px, py] = pos(ang);
+  ln(ctx, [hand, [px - 9, py]], t, 88, { w: 4 }); ln(ctx, [hand, [px + 9, py]], t, 89, { w: 4 });
+  ln(ctx, ring(px, py, 19, 12, 0, Math.PI * 2, 10), t, 95, { w: 5, fill: BG });
+  if (stone) { ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(px, py - 2, 9, 0, Math.PI * 2); ctx.fill(); }
+}
+const slingPos = (x, footY, h, a) => [x + 0.15 * h + Math.cos(a) * 0.44 * h, footY - 1.02 * h + Math.sin(a) * 0.44 * h * 0.38];
 
 // Corchete de medida con etiqueta (rojo).
 function measure(ctx, a, b, label, t, seed, prog, { off = 0, size = 96, lx, ly } = {}) {
@@ -222,33 +266,33 @@ function heightLine(ctx, m, label, t, prog) {
 }
 
 function goal(ctx, t, prog) {
-  const top = GY - 2.44 * PPM, xl = 820;
+  const top = GY - 2.44 * PPM, xl = 930;
   const list = [[[xl, GY], [xl, top], [1100, top]], [[xl + 22, GY], [xl + 22, top + 22], [1100, top + 22]]];
   for (let k = 1; k < 7; k++) list.push([[[xl + 22 + k * 40, top + 22], [xl + 60 + k * 40, GY]], { w: 3, col: 'rgba(243,240,232,0.45)' }]);
   for (let k = 1; k < 10; k++) list.push([[[xl + 22, top + 22 + k * 72], [1100, top + 40 + k * 72]], { w: 3, col: 'rgba(243,240,232,0.45)' }]);
   strokes(ctx, list, t, 340, prog);
-  txt(ctx, '2.44 m', 960, top - 40, 40, t, 360, { weight: 700, prog: clamp(prog * 2 - 1) });
+  txt(ctx, '2.44 m', 1000, top - 40, 40, t, 360, { weight: 700, prog: clamp(prog * 2 - 1) });
 }
 
 // ---------- escenas ----------
 const SCENES = {
   hook(ctx, { t, local }) {
-    const L = Math.max(0, local);
-    goliath(ctx, 380, 1250, 760, t);
-    pic(ctx, '03-manos-en-la-cabeza', 850, 1255, 560, t, 3, { pop: L - 0.3 });
+    const L = Math.max(0, local), NX = 200, NF = 1268, NH = 620;
+    goliath(ctx, 750, 1268, 900, t);
+    pic(ctx, '03-manos-en-la-cabeza', NX, NF, NH, t, 3, { pop: L - 0.3 });
     // Cara exagerada encima de la cabeza (1.7× el ancho de la cabeza).
     const k = L < 0.3 ? 0 : back((L - 0.3) / 0.3), im = IMG['03-manos-en-la-cabeza'];
     if (k > 0) {
-      const bw = 560 * im.width / im.height, fx = 850 - bw / 2 + bw * 0.47, fy = 1255 - 560 + 560 * 0.205;
+      const bw = NH * im.width / im.height, fx = NX - bw / 2 + bw * 0.47, fy = NF - NH + NH * 0.205;
       const fw = bw * 0.26 * 1.7 * k, fh = fw * FACE.height / FACE.width;
       ctx.save(); ctx.fillStyle = BG; ctx.beginPath(); ctx.ellipse(fx, fy, fw * 0.4, fh * 0.4, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
       pic(ctx, '', fx, fy + fh / 2, fh, t, 9, { img: FACE });
     }
-    txt(ctx, '¿CUÁNTO MEDÍA', 540, 130, 92, t, 1);
-    txt(ctx, '*GOLIAT?*', 540, 240, 118, t, 2);
-    // Sacudida de piso al «pisar» Goliat (detrás de todo, líneas de polvo).
+    txt(ctx, '¿CUÁNTO MEDÍA', 500, 120, 88, t, 1, { outline: 0.25 });
+    txt(ctx, '*GOLIAT?*', 500, 235, 128, t, 2, { outline: 0.25 });
+    // Polvo al «pisar» Goliat.
     const sh = clamp(1 - Math.abs(L - 0.35) / 0.25);
-    if (sh > 0) for (let i = 0; i < 4; i++) ln(ctx, [[260 + i * 90, 1262], [230 + i * 90 - 30, 1290]], t, 20 + i, { w: 5, prog: sh });
+    if (sh > 0) for (let i = 0; i < 5; i++) ln(ctx, [[480 + i * 100, 1275], [450 + i * 100 - 30, 1305]], t, 20 + i, { w: 5, prog: sh });
   },
 
   verso(ctx, { t, local, s }) {
@@ -301,9 +345,9 @@ const SCENES = {
   escala(ctx, { t, local }) {
     tape(ctx, t, local / 0.5);
     goal(ctx, t, (local - 0.25) / 0.6);
-    pic(ctx, '01-neutral', 255, GY + 6, 1.75 * PPM, t, 8, { pop: local - 0.1 });
-    txt(ctx, '1.75 m', 255, GY - 1.75 * PPM - 40, 40, t, 61, { weight: 700, prog: (local - 0.4) / 0.3 });
-    goliath(ctx, 590, GY, 2.92 * PPM, t, { prog: (local - 0.2) / 0.7 });
+    pic(ctx, '01-neutral', 225, GY + 6, 1.75 * PPM, t, 8, { pop: local - 0.1 });
+    txt(ctx, '1.75 m', 225, GY - 1.75 * PPM - 40, 40, t, 61, { weight: 700, prog: (local - 0.4) / 0.3 });
+    goliath(ctx, 640, GY, 2.92 * PPM, t, { prog: (local - 0.2) / 0.7 });
     heightLine(ctx, 2.92, '2.92 m', t, (local - 0.9) / 0.5);
   },
 
@@ -329,9 +373,9 @@ const SCENES = {
     const g = 2.92 - 0.9 * easeOut((local - 0.5) / 0.9);
     tape(ctx, t, 1);
     goal(ctx, t, 1);
-    pic(ctx, '01-neutral', 255, GY + 6, 1.75 * PPM, t, 8);
-    txt(ctx, '1.75 m', 255, GY - 1.75 * PPM - 40, 40, t, 61, { weight: 700 });
-    goliath(ctx, 590, GY, g * PPM, t);
+    pic(ctx, '01-neutral', 225, GY + 6, 1.75 * PPM, t, 8);
+    txt(ctx, '1.75 m', 225, GY - 1.75 * PPM - 40, 40, t, 61, { weight: 700 });
+    goliath(ctx, 640, GY, g * PPM, t);
     heightLine(ctx, g, `${g.toFixed(2)} m`, t, 1);
     txt(ctx, '4 × 45 + 22 = *202*', 540, 170, 92, t, 81, { prog: (local - 0.05) / 0.8 });
   },
@@ -352,23 +396,50 @@ const SCENES = {
   },
 
   david(ctx, { t, local, s }) {
-    const c1 = s.cueTimes[1][0], rel = c1 + 1.0, hit = rel + 0.6;
-    const shake = clamp(1 - Math.abs(local - hit) / 0.25) * 10;
-    ctx.save(); ctx.translate((hz(boil(t * 3)) - 0.5) * shake, (hz(boil(t * 3) + 5) - 0.5) * shake);
-    ln(ctx, [[40, GY], [1040, GY]], t, 400);
-    const fall = easeIn((local - hit - 0.12) / 0.7);
-    goliath(ctx, 760, GY, 2.02 * PPM, t, { fall });
-    const ang = local * 16;
-    david(ctx, 240, GY, 380, t, { ang, stone: local < rel, released: local >= rel });
-    if (local >= rel && local < hit) {
-      const u = (local - rel) / (hit - rel), x0 = 240 + 0.17 * 380, y0 = GY - 0.98 * 380 - 40, x1 = 760, y1 = GY - 0.84 * 2.02 * PPM;
-      ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(x0 + (x1 - x0) * u, y0 + (y1 - y0) * u - Math.sin(u * Math.PI) * 120, 11, 0, Math.PI * 2); ctx.fill();
+    const c1 = s.cueTimes[1][0], rel = c1 + 1.0, hit = rel + 0.6, land = hit + 0.12 + 0.7;
+    const GX = 880, gh = 2.02 * PPM, DX = 130, DH = 440, head = [GX, GY - 0.86 * gh];
+    const ang = 5 * local + 2.5 * local * local;                      // la honda gira cada vez más rápido
+    const angRel = 5 * rel + 2.5 * rel * rel, from = slingPos(DX, GY, DH, angRel);
+    // Cámara: se acerca a la cabeza de Goliat mientras vuela la piedra y se aleja cuando cae.
+    const zin = easeOut((local - rel) / 0.55) * (1 - easeOut((local - hit - 0.3) / 0.6));
+    const bump = (a) => clamp(1 - Math.abs(local - a) / 0.25);
+    const sh = Math.max(bump(hit), bump(land)) * 16, b = boil(t * 3);
+    ctx.save();
+    ctx.translate((hz(b) - 0.5) * sh + (540 - head[0]) * 0.6 * zin, (hz(b + 5) - 0.5) * sh + (700 - head[1]) * 0.6 * zin);
+    ctx.translate(head[0], head[1]); ctx.scale(1 + 0.55 * zin, 1 + 0.55 * zin); ctx.translate(-head[0], -head[1]);
+    ln(ctx, [[-200, GY], [1280, GY]], t, 400);
+    let fall = easeIn((local - hit - 0.12) / 0.7);
+    if (local > land) fall = 1 - 0.035 * Math.exp(-(local - land) * 7) * Math.abs(Math.sin((local - land) * 16));
+    const sfall = easeIn((local - hit - 0.25) / 0.65);               // la lanza cae después, junto a él
+    spear(ctx, GX, GY, gh, t, -sfall * 1.5 * (local > hit + 0.9 ? 1 - 0.03 * Math.exp(-(local - hit - 0.9) * 7) * Math.abs(Math.sin((local - hit) * 16)) : 1));
+    goliath(ctx, GX, GY, gh, t, { fall: -fall, shadow: fall < 0.05, lance: false });
+    david(ctx, DX, GY, DH, t, { ang, pouch: local < rel });
+    if (local >= rel && local < hit) {                                // piedra con estela
+      const pt = (u) => [from[0] + (head[0] - from[0]) * u, from[1] + (head[1] - from[1]) * u - Math.sin(u * Math.PI) * 140];
+      const u = (local - rel) / (hit - rel);
+      for (let g = 6; g >= 0; g--) {
+        const [x, y] = pt(Math.max(0, u - g * 0.035));
+        ctx.fillStyle = g ? `rgba(227,57,60,${0.5 - g * 0.06})` : INK;
+        ctx.beginPath(); ctx.arc(x, y, 11 - g * 1.1, 0, Math.PI * 2); ctx.fill();
+      }
     }
-    if (local >= hit && local < hit + 0.4) {
-      const x1 = 760, y1 = GY - 0.84 * 2.02 * PPM, a = 1 - (local - hit) / 0.4;
-      for (let i = 0; i < 8; i++) { const r = (i / 8) * Math.PI * 2; ln(ctx, [[x1 + Math.cos(r) * 30, y1 + Math.sin(r) * 30], [x1 + Math.cos(r) * (60 + 40 * (1 - a)), y1 + Math.sin(r) * (60 + 40 * (1 - a))]], t, 410 + i, { col: RED, w: 6 }); }
+    if (local >= hit && local < hit + 0.45) {                         // golpe
+      const a = (local - hit) / 0.45;
+      for (let i = 0; i < 10; i++) {
+        const r = (i / 10) * Math.PI * 2 + 0.2, r0 = 26 + 30 * a, r1 = 70 + 70 * a;
+        ln(ctx, [[head[0] + Math.cos(r) * r0, head[1] + Math.sin(r) * r0], [head[0] + Math.cos(r) * r1, head[1] + Math.sin(r) * r1]], t, 410 + i, { col: i % 2 ? INK : RED, w: 7 });
+      }
+      txt(ctx, '*¡TOC!*', head[0] + 40, head[1] - 150, 110, t, 419, { outline: 0.2 });
     }
-    if (fall >= 1) for (let i = 0; i < 5; i++) ln(ctx, [[700 + i * 80, GY - 8], [680 + i * 80, GY - 40 - (i % 2) * 20]], t, 420 + i, { w: 5 });
+    if (local > land - 0.05) {                                        // nube de polvo al caer
+      const a = clamp((local - land + 0.05) / 1.0);
+      ctx.save(); ctx.globalAlpha = 1 - a;
+      for (let i = 0; i < 9; i++) {
+        const cx = 260 + i * 70, r = 16 + 46 * easeOut(a) * (0.7 + 0.3 * hz(i));
+        ln(ctx, ring(cx + (i - 4) * 18 * a, GY - r * 0.6, r, r * 0.65, 0, Math.PI * 2, 12), t, 430 + i, { w: 5 });
+      }
+      ctx.restore();
+    }
     ctx.restore();
     txt(ctx, '1 Samuel 17:49', 540, 220, 50, t, 430, { prog: (local - c1) / 0.5, weight: 700 });
   },
@@ -377,9 +448,9 @@ const SCENES = {
     const c = s.cueTimes.map((x) => x[0]);
     pic(ctx, '12-explicando', 320, 1240, 640, t, 12, { pop: local });
     pic(ctx, 'extra-signos-pregunta', 430, 560, 170, t, 13, { pop: local - 0.2 });
-    txt(ctx, '2 m', 790, 470, 170, t, 101, { prog: (local - c[1]) / 0.4 });
-    txt(ctx, 'o', 790, 610, 80, t, 102, { prog: (local - c[1] - 0.3) / 0.3 });
-    txt(ctx, '*3 m*', 790, 750, 170, t, 103, { prog: (local - c[1] - 0.5) / 0.4 });
+    txt(ctx, '2 m', 770, 470, 150, t, 101, { prog: (local - c[1]) / 0.4 });
+    txt(ctx, 'o', 770, 610, 80, t, 102, { prog: (local - c[1] - 0.3) / 0.3 });
+    txt(ctx, '*3 m*', 770, 750, 150, t, 103, { prog: (local - c[1] - 0.5) / 0.4 });
   },
 };
 
