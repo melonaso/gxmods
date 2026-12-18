@@ -19,8 +19,10 @@ así que no se anuncia «0 % IA».
   dos cosas con respeto.
 - Nada de fechas del fin del mundo ni de «Dios te hará rico / te sanará si…» (promesas de dinero o salud: además de
   delicado, YouTube lo castiga).
-- **Representación:** Dios nunca se dibuja (se representa con luz o con texto). Para Jesús, el dueño decide: stickman
-  con túnica y una marca sencilla (p. ej. un trazo de luz) o representarlo solo con texto.
+- **Representación:** Dios nunca se dibuja (se representa con luz o con texto). **Jesús (decidido el 18 dic): stickman
+  con túnica** y **manto rojo**, lo único en color del personaje. Así se reconoce en cualquier escena, y el rojo se liga
+  a las Biblias «de letra roja», que imprimen en rojo las palabras de Jesús. Sus palabras en pantalla también van en
+  rojo. Jesús no hace chistes visuales ni se usa en escenas cómicas; el tono cómico queda para el presentador.
 - Si un dato se discute entre estudiosos, decirlo: «probablemente», «hay dos versiones».
 
 ## 3. Formatos
@@ -60,6 +62,10 @@ grosor de línea y mismo tamaño en todas, solo tinta negra. Nombre de archivo =
 
 **Accesorios aparte (9), para vestir al mismo stickman como personaje bíblico:** túnica · barba · manto · bastón ·
 corona · casco romano · pergamino · red de pescar · honda (David).
+
+**Jesús (5):** túnica + manto rojo como accesorio (sirve sobre las poses 1, 12, 19, 21–22) y 4 poses propias:
+enseñando sentado · brazos abiertos · partiendo el pan · extendiendo la mano (sanando o levantando a alguien).
+El manto se puede dibujar en negro: el rojo se le pone aquí.
 
 Si cada dibujo se hace **dos veces** con pequeñas diferencias, se usa para el «temblor de línea» (opcional, mejora mucho
 el acabado).
