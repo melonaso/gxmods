@@ -314,10 +314,10 @@ const SCENES = {
     // Cara exagerada encima de la cabeza (1.7× el ancho de la cabeza).
     const k = L < 0.3 ? 0 : back((L - 0.3) / 0.3), im = IMG['03-manos-en-la-cabeza'];
     if (k > 0) {
-      const bw = NH * im.width / im.height, fx = NX - bw / 2 + bw * 0.479, fy = NF - NH + NH * 0.15;
-      const fw = bw * 0.26 * 1.7 * k, fh = fw * FACE.height / FACE.width;
-      ctx.save(); ctx.fillStyle = BG; ctx.beginPath(); ctx.ellipse(fx, fy, fw * 0.4, fh * 0.4, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
-      pic(ctx, '', fx, fy + fh / 2, fh, t, 9, { img: FACE });
+      const bw = NH * im.width / im.height, fx = NX - bw / 2 + bw * 0.482, fy = NF - NH + NH * 0.138;   // hueco de la cara (dibujo v2)
+      const fw = bw * 0.2 * 1.5 * k, fh = fw * FACE.height / FACE.width;
+      ctx.save(); ctx.fillStyle = BG; ctx.beginPath(); ctx.ellipse(fx, fy + fh * 0.14, fw * 0.4, fh * 0.36, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+      pic(ctx, '', fx, fy + fh * 0.64, fh, t, 9, { img: FACE });   // un poco abajo: no tapa el copete
     }
     txt(ctx, '¿CUÁNTO MEDÍA', 500, 120, 88, t, 1, { outline: 0.25 });
     txt(ctx, '*GOLIAT?*', 500, 235, 128, t, 2, { outline: 0.25 });

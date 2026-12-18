@@ -198,3 +198,7 @@ el acabado).
   rodillas · 15 brazos cruzados · 16 festejando · 17 cansado · 18 sentado · 20 de espaldas · 21–22 caminando ·
   23–24 corriendo · caras de frente: triste, llorando, enojado (nueva, del mismo estilo) · bocas (cerrada, abierta, «o») ·
   accesorios (túnica, barba, manto, bastón, corona, casco romano, pergamino, red, honda) · Jesús (manto + 4 poses).
+- **En uso (18 dic):** `biblia/armar_v2.py` arma desde `png/v2/` los dibujos de `personaje/` que usa Goliat: 01 neutral,
+  03 manos en la cabeza (cara-sorpresa nueva, de la misma hoja), 08 confundido (cara de su hoja), 12 explicando y
+  13 leyendo (cara feliz). Los anteriores quedan en `personaje/v1/`. 04 asustado y 15 busto siguen siendo los de la
+  primera tanda. En el gancho, la cara exagerada va 1.5× y un poco abajo para no tapar el copete.

@@ -28,7 +28,7 @@ cv2.floodFill(ff, fm, (0, 0), 1)
 sheet = (sheet > 0) | (ff == 0)
 # Fuera de la hoja: color del papel (por si la caja deja esquinas de mesa).
 col = np.median(im[sheet], axis=0)
-im[~sheet] = col
+im[~sheet & (g < 0.45 * paper)] = col   # solo la mesa (muy oscura); el lápiz que toca la orilla se queda
 ys, xs = np.nonzero(sheet)
 inset = 12
 im = im[ys.min() + inset:ys.max() - inset, xs.min() + inset:xs.max() - inset]

@@ -29,9 +29,9 @@ for i in range(1, n):
         continue
     head[max(0, y - int(h * 0.25)):y + int(h * frac), max(0, x - 20):x + w + 20] = True   # también arriba: el copete puede ir suelto
 near = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (181, 181))).astype(bool)   # cubre todo el interior del copete
-take = head & near
-out = A.copy()
-out[take] = np.maximum(A[take], B[take])
+take = (head & near).astype(np.float32)
+wgt = cv2.GaussianBlur(take, (0, 0), 14)          # borde suave: sin cortes rectos donde termina la zona del copete
+out = np.maximum(A.astype(np.float32), B.astype(np.float32) * wgt).astype(np.uint8)
 ys, xs = np.nonzero(out > 20)
 p = 20
 y0, y1, x0, x1 = max(0, ys.min() - p), ys.max() + p, max(0, xs.min() - p), xs.max() + p
