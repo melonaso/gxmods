@@ -1,6 +1,8 @@
 """Limpia la foto de un dibujo a lápiz: tinta BLANCA sobre transparente (para fondo negro).
 
-Uso: python3 limpiar_dibujo.py foto.jpg salida.png [giro] [umbral]
+Uso: python3 limpiar_dibujo.py foto.jpg salida.png [giro] [umbral] [hueco]
+  Completa contornos (sigue el trazo y cierra huecos de hasta [hueco] px, 9 por defecto) excepto en zonas densas
+  como cabello y ojos, que se dejan tal cual.
   giro: grados en sentido antihorario (90 = la cabeza estaba a la derecha; -90 = estaba a la izquierda).
   umbral: qué tan oscura debe ser una línea para quedarse (0–255, menor = solo las más marcadas; por defecto 150).
 Quita las líneas claras de boceto y las manchas sueltas; guarda también salida-prev.jpg sobre negro.
@@ -36,10 +38,23 @@ edge = (x <= 2) | (y <= 2) | (x + w >= W - 2) | (y + h >= H - 2)
 fill = st[:, cv2.CC_STAT_AREA] / np.maximum(w * h, 1)
 blob = (fill > 0.45) & (st[:, cv2.CC_STAT_AREA] > hard.size * 0.04)
 keep &= ~edge & ~blob
-mask = keep[lab]
-# 4) Borde suave alrededor del trazo (sin recuperar líneas claras sueltas).
-grow = cv2.dilate(mask.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
-alpha = np.where(grow, np.clip(d * 1.4, 0, 255), 0).astype(np.uint8)
+mask = keep[lab].astype(np.uint8)
+orig = mask.copy()
+# Zonas con mucho trazo junto (cabello rizado, ojos, rayado): ahí NO se completa nada, se deja tal cual el original.
+dens = cv2.blur(orig.astype(np.float32), (25, 25))
+protect = cv2.dilate((dens > 0.28).astype(np.uint8), np.ones((9, 9), np.uint8)).astype(bool)
+# 3b) Completar contornos: (a) seguir un trazo fuerte por donde continúa más claro (hasta ~20 px), sin traer
+#     líneas de boceto sueltas; (b) cerrar huecos chicos entre trazos (hasta ~9 px).
+weak = (d > 55).astype(np.uint8)
+k3 = np.ones((3, 3), np.uint8)
+for _ in range(20):
+    mask = cv2.dilate(mask, k3) & weak | mask
+gap = int(sys.argv[5]) if len(sys.argv) > 5 else 9
+mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (gap, gap)))
+mask = np.where(protect, orig, mask).astype(bool)
+# 4) Borde suave alrededor del trazo; lo completado se pinta con fuerza para que no quede gris.
+grow = cv2.dilate(mask.astype(np.uint8), k3).astype(bool)
+alpha = np.where(grow, np.clip(np.maximum(d * 1.4, mask * 225.0), 0, 255), 0).astype(np.uint8)
 alpha = cv2.GaussianBlur(alpha, (3, 3), 0)
 ys, xs = np.nonzero(alpha > 20)
 pad = 20
