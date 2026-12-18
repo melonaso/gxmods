@@ -70,6 +70,19 @@ El manto se puede dibujar en negro: el rojo se le pone aquí.
 Si cada dibujo se hace **dos veces** con pequeñas diferencias, se usa para el «temblor de línea» (opcional, mejora mucho
 el acabado).
 
+### Primera tanda recibida (18 dic 2026) — `biblia/dibujos/fotos/`
+- El personaje real **no es un stickman**: es una caricatura con copete, camiseta de cuello en V, pantalón ancho y
+  zapatos redondos. Se queda así (es más original). **Caras aparte**, en cuadros (feliz, sorprendido, enojado,
+  preocupado, confundido, llorando): cuerpo sin cara + cara encima, como recorte. Mantener este sistema.
+- Recibidos: 01 neutral · 03 sorprendido (manos en la cabeza) · 04 asustado (temblando) · 05 triste · 06 llorando ·
+  08 confundido · 09 pensando · 10/12/15 señalando, manos abiertas y brazos cruzados · caras 02, 03, 07.
+  No se identificaron 11 (señalando arriba), 13 (leyendo) ni 14 (orando).
+- Limpieza: `python3 biblia/limpiar_dibujo.py foto.jpg salida.png <giro>` (aplana la luz, quita el papel, deja la tinta
+  sobre transparente). El 01 salió bien (`biblia/prueba-01-neutral.jpg`); las líneas de lápiz claro y las fotos movidas
+  se pierden.
+- Para las siguientes: repasar con pluma o plumón negro fino, una pose por hoja, foto de día junto a la ventana, con
+  el celular paralelo a la hoja, o con «Escanear documento» de Google Drive o Microsoft Lens (gratis).
+
 ## 6. Primeros guiones (borrador, voz del dueño)
 
 ### Short 1 — «¿Cuánto medía Goliat?» (~35 s)
