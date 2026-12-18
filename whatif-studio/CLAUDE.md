@@ -311,6 +311,14 @@ del gancho hay que ver el video; el gancho es también el remate.
   «…del tamaño de tu mano. Así que si el megalodón volviera…». Si «se quedaron viendo» vuelve a ≥ 65–70 %, el problema era
   la voz del inicio; si no, el tema o la imagen del gancho.
 
+## Nichos 2027 (18 dic 2026) — ver `brand/NICHOS_2027.md`
+- Video de referencia del dueño: sobrevive el nicho con **un grupo concreto + un problema real (o entretenimiento en
+  serie) + algo que venderles**, con «para quién» (no «salud», sino «salud para mayores de 50»). Mueren: falsos expertos
+  de IA y «hazte rico», historias de IA sin cambio real, tutoriales genéricos, recopilaciones y top 10 sin presentador.
+- Cuentas Locas ya es «programa de TV» (personaje fijo, series, cuentas reales); le faltan producto y horas de largos.
+- Propuesta de nicho nuevo (pendiente de que el dueño decida): canal aparte de **matemáticas para el examen de admisión
+  a la universidad en México** (UNAM, IPN, EXANI-II), con simulador en línea como producto. COMIPEMS ya no tiene examen.
+
 ## Producción
 - Trampas del motor 2D (15 dic 2026): `cloud()` de `props.js` recibe el **tamaño en píxeles** (no una escala: con 0.8
   sale un puntito); **no usar `ctx.filter`** en escenas (el render es por procesador y un `brightness()` deja un tramo
