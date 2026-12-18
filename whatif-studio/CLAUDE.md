@@ -334,6 +334,9 @@ del gancho hay que ver el video; el gancho es también el remate.
   sale un puntito); **no usar `ctx.filter`** en escenas (el render es por procesador y un `brightness()` deja un tramo
   atorado decenas de minutos): oscurecer con un rectángulo translúcido encima. El acercamiento del gancho (`hookZoom`)
   recorta los bordes: lo importante del gancho va entre y ≈ 150 y 1780.
+- **Tempo y `loopBars` (18 dic 2026):** el Short dura un múltiplo de 4 compases; si el bpm no cuadra, queda una cola muda de
+  hasta 7 s al final. Elegir `music.bpm = 2880 / (voz + 1.05)` (3 bloques de 4 compases; ver `tools/qa/st.py` para la voz).
+  Piezas de la tanda del mar 108–115 (mamut, cangrejo, remolino, columna volcánica, Nautilus…) en `engine2d/sea3.js`.
 - `bash tools/build.sh <ep>`: voz (si hay `voice.mp3`) → video → música → efectos → mezcla
   (−14 LUFS en Shorts, −16 en largos).
 - Renders largos: `tools/render_parts.sh` por tramos y en segundo plano con `setsid nohup`.

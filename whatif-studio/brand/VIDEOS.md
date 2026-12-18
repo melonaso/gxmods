@@ -5780,3 +5780,339 @@ qué pasaría si un año no hubiera verano, año sin verano 1816, volcán tambor
 - Archivo: `out/subir/y-si-un-ano-no-hubiera-verano.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Espacio y planeta Tierra»
 - Video relacionado (debajo del Short): «¿Y si toda la Tierra se congelara? 🌍❄️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 106 — `out/short108-doggerland.mp4` (vertical)
+
+**Título** (56/100):
+```
+¿Y si pudieras caminar de Inglaterra a Europa? 🚶 #Shorts
+```
+
+**Descripción** (1056/5000):
+```
+Cruzarías por un valle verde donde hoy hay barcos. Y ya pasó: hace 10,000 años ahí vivía gente, hasta que el mar se lo tragó.
+
+Lo que pasa de verdad:
+🌊 El sur del mar del Norte mide en su mayor parte menos de ≈ 50 m de hondo (el banco de Dogger, 15–36 m). Si el mar bajara 50 m, Inglaterra quedaría unida a Holanda y Dinamarca.
+🗺️ A esa tierra se le llama Doggerland: se calcula que llegó a medir lo que Reino Unido, con ríos, lagos, bosques, mamuts y venados.
+🧊 Al final de la última glaciación (cuando había mucho más hielo en los polos) el mar estaba más bajo. Al derretirse el hielo, el mar subió y Doggerland quedó bajo el agua; lo último se cubrió hace ≈ 8,000 años.
+🦣 Las redes de los pescadores siguen sacando huesos de mamut y herramientas; en 1931 un barco sacó un arpón de hueso tallado.
+
+¿Sabías que se podía caminar de Inglaterra a Europa? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Historia #Curiosidades
+```
+
+**Etiquetas** (151/500):
+```
+qué pasaría si pudieras caminar de inglaterra a europa, doggerland, mar del norte, mamuts, edad de hielo, nivel del mar, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: los pescadores del mar del Norte todavía sacan huesos de mamut en sus redes 🦣 ¿A dónde te gustaría caminar si bajara el mar? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-pudieras-caminar-de-inglaterra-a-europa.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si el mar bajara 120 metros? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 107 — `out/short109-hoyoazul.mp4` (vertical)
+
+**Título** (53/100):
+```
+¿Y si se abriera un hoyo en medio del mar? 🕳️ #Shorts
+```
+
+**Descripción** (898/5000):
+```
+Verías un círculo azul oscuro, como un ojo en el agua. Y ya existe: está en México y no le encuentran el fondo.
+
+Lo que pasa de verdad:
+🕳️ Se llama Taam Ja' (en maya, «agua profunda») y está en la bahía de Chetumal, Quintana Roo. Es un hoyo azul: una cueva del fondo del mar cuyo techo se cayó.
+📏 En 2023 un sensor bajó 420 m y no tocó el fondo. La Torre Latinoamericana mide ≈ 182 m: 420 ÷ 182 ≈ 2.3, así que caben dos torres completas, una encima de la otra, y sobra.
+🐟 Arriba hay peces y agua clara; abajo de ≈ 400 m casi no hay oxígeno y casi nada vive.
+🏆 Es el hoyo azul más hondo que se conoce (el anterior récord, el de Sansha Yongle en China, mide ≈ 300 m).
+
+¿Te asomarías a ver el fondo? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Mexico #Curiosidades
+```
+
+**Etiquetas** (175/500):
+```
+qué pasaría si se abriera un hoyo en el mar, taam ja, hoyo azul chetumal, hoyo azul más profundo del mundo, quintana roo, torre latinoamericana, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: al hoyo azul de Chetumal le caben dos Torres Latinoamericanas y todavía no le encuentran el fondo 🕳️ ¿Bucearías ahí? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-se-abriera-un-hoyo-en-medio-del-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si se secara el Golfo de México? 🧂» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 108 — `out/short110-olalituya.mp4` (vertical)
+
+**Título** (58/100):
+```
+¿Y si una ola fuera más alta que un rascacielos? 🌊 #Shorts
+```
+
+**Descripción** (1005/5000):
+```
+La verías venir más alta que la Torre Latinoamericana. Y ya pasó: en 1958, en Alaska, una ola subió 524 metros.
+
+Lo que pasa de verdad:
+⛰️ El 9 de julio de 1958 un terremoto tiró ≈ 30 millones de m³ de roca a la bahía Lituya, en Alaska. No fue el viento: fue una montaña cayendo al agua, como aventar una piedra en una tina.
+📏 El agua subió por la ladera de enfrente hasta 524 m y arrancó los árboles. La Torre Latinoamericana mide ≈ 182 m: 524 ÷ 182 ≈ 2.9 torres.
+🚤 Howard Ulrich y su hijo de 7 años estaban en su barco dentro de la bahía: la ola los subió como en un elevador, los pasó por encima de los árboles y sobrevivieron.
+🌊 Es la ola más alta que se haya medido. Un tsunami (ola gigante que provoca un terremoto bajo el mar) normal mide de 10 a 30 m en la costa.
+
+¿Te habrías quedado en el barco? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Olas #Curiosidades
+```
+
+**Etiquetas** (175/500):
+```
+qué pasaría si una ola fuera más alta que un rascacielos, ola más alta del mundo, bahía lituya 1958, megatsunami, alaska, torre latinoamericana, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: un papá y su hijo de 7 años sobrevivieron a la ola de 524 m dentro de su barco 🌊 ¿Qué habrías hecho tú? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-una-ola-fuera-mas-alta-que-un-rascacielos.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si las olas fueran 10 veces más grandes? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 109 — `out/short111-aral.mp4` (vertical)
+
+**Título** (45/100):
+```
+¿Y si un mar entero desapareciera? 🏜️ #Shorts
+```
+
+**Descripción** (954/5000):
+```
+Verías barcos oxidados en medio de un desierto. Y ya pasó: el mar de Aral perdió casi toda su agua en 50 años.
+
+Lo que pasa de verdad:
+🗺️ El mar de Aral, entre Kazajistán y Uzbekistán (Asia), medía ≈ 68,000 km² en 1960: era el 4.º lago más grande del mundo.
+🚜 Desde los años sesenta se desviaron sus dos ríos (el Amu Daria y el Sir Daria) para regar campos de algodón. Sin el agua de los ríos, el sol lo fue secando.
+📉 Hacia 2010 le quedaba ≈ 10 % del agua. El puerto de Moynaq quedó a más de 100 km de la orilla y los barcos se quedaron en la arena.
+🌪️ El fondo seco está lleno de sal y polvo que el viento levanta en tormentas. El Aral del Norte se está recuperando un poco gracias a una presa construida en 2005.
+
+¿Sabías que un mar se podía secar? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Planeta #Curiosidades
+```
+
+**Etiquetas** (140/500):
+```
+qué pasaría si un mar desapareciera, mar de aral, cementerio de barcos, moynaq, desastre ambiental, mar seco, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el puerto de Moynaq quedó a más de 100 km del agua y sus barcos siguen en la arena 🏜️ ¿Te gustaría visitarlo? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-un-mar-entero-desapareciera.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si vaciáramos todo el mar? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 110 — `out/short112-mediterraneo.mp4` (vertical)
+
+**Título** (54/100):
+```
+¿Y si el mar entrara de golpe a un desierto? 🌊 #Shorts
+```
+
+**Descripción** (1021/5000):
+```
+Verías una cascada mil veces más grande que el Amazonas. Y ya pasó: hace 5 millones de años, el Mediterráneo estaba seco.
+
+Lo que pasa de verdad:
+🏜️ Hace ≈ 6 millones de años se cerró el paso entre el Atlántico y el Mediterráneo, y el sol lo fue secando: quedó un desierto de sal, miles de metros más abajo que el océano.
+🌊 Hace ≈ 5.3 millones de años el Atlántico rompió el paso de Gibraltar. Se calcula que entraron hasta ≈ 100 millones de m³ de agua por segundo; el Amazonas lleva ≈ 0.2 millones: 100 ÷ 0.2 ≈ 500, es decir, cientos o mil veces el Amazonas.
+📈 En lo peor, el nivel subía hasta ≈ 10 m por día y la cuenca se llenó en meses o pocos años. Las montañas de la cuenca quedaron como islas.
+🔬 La prueba: bajo el fondo del Mediterráneo hay capas de sal de hasta 2 km de grueso.
+
+¿Te imaginas ver esa cascada? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Historia #Curiosidades
+```
+
+**Etiquetas** (181/500):
+```
+qué pasaría si el mar entrara a un desierto, inundación zancliense, mediterráneo seco, estrecho de gibraltar, crisis del messiniense, cascada gigante, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: bajo el Mediterráneo hay capas de sal de hasta 2 km, restos de cuando estaba seco 🏜️ ¿Lo sabías? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-entrara-de-golpe-a-un-desierto.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si se secara el mar Mediterráneo? 🏜️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 111 — `out/short113-surtsey.mp4` (vertical)
+
+**Título** (50/100):
+```
+¿Y si naciera una isla en medio del mar? 🌋 #Shorts
+```
+
+**Descripción** (959/5000):
+```
+Verías el agua hervir y una columna de humo salir de las olas. Y ya pasó: en 1963 nació Surtsey, frente a Islandia.
+
+Lo que pasa de verdad:
+🌋 El 14 de noviembre de 1963 unos pescadores vieron humo saliendo del mar: un volcán estaba haciendo erupción a ≈ 130 m bajo el agua. En días salió una isla negra.
+🪨 Al principio solo había ceniza y roca caliente. En 1967, al terminar la erupción, medía ≈ 2.7 km².
+🌱 La vida llegó sola: semillas en el agua y el viento, insectos sobre troncos y pájaros que traen semillas en las patas. Hoy tiene decenas de especies de plantas.
+🔬 Desde 1965 es reserva natural: solo la pisan científicos con permiso, para estudiar cómo llega la vida a una tierra nueva. Es Patrimonio de la Humanidad.
+
+¿Te gustaría ver nacer una isla? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Volcan #Mar #Curiosidades
+```
+
+**Etiquetas** (132/500):
+```
+qué pasaría si naciera una isla, surtsey, isla nueva, volcán submarino, islandia, erupción en el mar, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: a Surtsey solo la pueden pisar científicos con permiso 🌋 ¿Te dejarían entrar a ti? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-naciera-una-isla-en-medio-del-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si naciera un volcán en tu milpa? 🌋» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 112 — `out/short114-lagofondo.mp4` (vertical)
+
+**Título** (53/100):
+```
+¿Y si hubiera un lago en el fondo del mar? 🏞️ #Shorts
+```
+
+**Descripción** (874/5000):
+```
+Verías una laguna con orilla y olas, a mil metros bajo el agua. Y ya existe: está en el Golfo de México.
+
+Lo que pasa de verdad:
+🏞️ Es una laguna de salmuera (agua con muchísima sal) a ≈ 1,000 m de profundidad, de ≈ 30 m de ancho y 3–4 m de hondo.
+🧂 Su agua es ≈ 4 veces más salada que el mar. Por eso pesa más y no se mezcla: tiene orilla y hasta olitas, como un lago dentro del mar.
+☠️ No tiene oxígeno y tiene metano: los animales que caen adentro mueren y ya no salen.
+🦀 En la orilla viven mejillones, cangrejos y gusanos que se alimentan de lo que cae. Los científicos que la exploraron en 2015 le pusieron «el jacuzzi de la desesperación».
+
+¿Le pondrías otro nombre? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Mexico #Curiosidades
+```
+
+**Etiquetas** (180/500):
+```
+qué pasaría si hubiera un lago en el fondo del mar, jacuzzi de la desesperación, laguna de salmuera, golfo de méxico, lago bajo el mar, mar profundo, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el agua de ese lago es 4 veces más salada que el mar y por eso no se mezcla 🧂 ¿Qué nombre le pondrías tú? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-hubiera-un-lago-en-el-fondo-del-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si el mar fuera 10 veces más salado? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 113 — `out/short115-remolino.mp4` (vertical)
+
+**Título** (54/100):
+```
+¿Y si hubiera un remolino gigante en el mar? 🌀 #Shorts
+```
+
+**Descripción** (892/5000):
+```
+Verías el agua girar y hundirse como en una coladera. Y ya existe: está en Noruega y lo llaman el Maelstrom.
+
+Lo que pasa de verdad:
+🌀 En el estrecho de Saltstraumen (Noruega) la marea mete y saca ≈ 400 millones de m³ de agua por un paso de 150 m. La corriente llega a ≈ 40 km/h: en la ciudad un coche va a 30–50 km/h.
+📏 Se forman remolinos de hasta ≈ 10 m de ancho y 5 m de hondo.
+🌊 La marea sube y baja dos veces al día, así que los remolinos se «prenden» y se «apagan» varias veces al día.
+📖 El Moskstraumen, en las islas Lofoten, es el Maelstrom que Julio Verne puso en «Veinte mil leguas de viaje submarino» (1870): casi se traga al submarino Nautilus.
+
+¿Pasarías en kayak por ahí? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Curiosidad #Curiosidades
+```
+
+**Etiquetas** (150/500):
+```
+qué pasaría si hubiera un remolino gigante, maelstrom, saltstraumen, remolino en el mar, julio verne nautilus, noruega, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el Maelstrom de Noruega sale en «Veinte mil leguas de viaje submarino» de Julio Verne 📖 ¿Lo leíste? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-hubiera-un-remolino-gigante-en-el-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si el mar se abriera en dos? 🌊» (súbelo antes si aún no está publicado)
