@@ -179,7 +179,7 @@ el acabado).
   (entran ×1.22 y se asientan). El gancho entra suave (30 %) para que el título y los personajes se vean desde el cuadro 1.
   **Aprobado por el dueño (18 dic): este es el nivel de movimiento para los videos de la Biblia.**
 
-## Imagen del canal (18 dic)
+## Imagen del canal (18 dic) — aprobada por el dueño
 - `biblia/canal/perfil.png` (800×800, se ve en círculo): el dibujo 13 leyendo la Biblia, cara feliz.
 - `biblia/canal/banner.png` (2560×1440): dibujo 13 + «BIBLIA A LÁPIZ» (Permanent Marker) + garabato y lápiz +
   «La Biblia explicada fácil, dibujada a mano.» (Kalam). Todo lo importante dentro de la zona segura de YouTube
