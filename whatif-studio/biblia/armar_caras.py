@@ -7,7 +7,7 @@ líneas que haya debajo.
 - 03 manos en la cabeza → cara-sorpresa (la de frente, la del meme).
 - 08 confundido → la cara que el dueño dibujó suelta a la izquierda del busto en la misma hoja (ceja arriba, ojo «^»).
 - 12 explicando → cara-feliz (la completa de la foto caras-c).
-- 13 leyendo → cuerpo redibujado por el dueño con cuello + la cabeza del 12 (con cara) alineada al cuello.
+- 13 leyendo → cuerpo redibujado por el dueño (sus líneas son los lados de la cabeza) + copete del 12 + cara feliz.
 - 15 busto de otro ángulo → cara-sorpresa-otro-angulo exagerada (sale de la cabeza), un poco a la derecha.
 - 04 asustado → la cara que el dueño le dibujó (cara-asustado, de fotos/04-asustado-cara.jpg).
 """
@@ -18,6 +18,7 @@ import cv2
 from PIL import Image
 
 D = Path(__file__).resolve().parent / 'dibujos'
+HAIR_Y, FACE13_W, FACE13_DX, FACE13_DY = 150, 250, 5, 105   # copete y cara del 13
 CX04, CY04, W04 = 240, 418, 172     # cara del 04 (centro y ancho)
 P, SIN = D / 'personaje', D / 'personaje' / 'sin-cara'
 SIN.mkdir(exist_ok=True)
@@ -109,28 +110,26 @@ c12 = paste(b12, cara_feliz, 336, 200, w=128, r=6)
 c12.save(P / '12-explicando.png')
 
 # 13: el dueño redibujó el cuerpo con cuello (fotos/13-leyendo-cuello.jpg → png/13-leyendo-cuello.png, umbral 180
-# para no perder la línea derecha del cuello). Encima va la cabeza del 12 (con cara), sin su cuello, escalada para que
-# sus lados caigan justo en las dos líneas del cuello.
+# para no perder la línea derecha). Sus dos líneas de arriba son los lados de la cabeza: no se pega otra cabeza.
 b13 = Image.open(D / 'png' / '13-leyendo-cuello.png').convert('RGBA')
 _a = np.array(b13)                              # con umbral 180 el trazo sale granulado: se alisa
 _m = cv2.medianBlur(cv2.morphologyEx(_a[:, :, 3], cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8)), 7)
 _a[:, :, 3] = _m; _a[:, :, :3] = 245
 b13 = Image.fromarray(_a)
-NECK_L, NECK_R, NECK_Y = 452, 780, 70          # arriba de las líneas del cuello en el 13
-H12_L, H12_R, H12_Y = 245, 415, 262            # dónde bajan los lados de la cara en el 12 (de ahí para abajo es cuello)
-k = (NECK_R - NECK_L) / (H12_R - H12_L)
-head = c12.crop((190, 0, 470, H12_Y + 6))
-head = head.resize((round(head.width * k), round(head.height * k)), Image.LANCZOS)
-ha = np.array(head); fade = round(5 * k)
-ha[-fade:, :, 3] = (ha[-fade:, :, 3] * np.linspace(1, 0, fade)[:, None]).astype(np.uint8)
-head = Image.fromarray(ha)
-hx = round((NECK_L + NECK_R) / 2 - ((H12_L + H12_R) / 2 - 190) * k)
-hy = NECK_Y - round((H12_Y + 6) * k) + round(30 * k)   # los lados de la cara se enciman con el cuello
+NECK_L, NECK_R, NECK_Y = 452, 780, 45          # arriba de las dos líneas que dibujó el dueño (son los lados de la cabeza)
+# Solo el copete (del 12 sin cara, hasta el fleco) y la cara feliz; los lados de la cabeza son las líneas del dueño.
+hair = base('12-explicando.png').crop((205, 0, 455, HAIR_Y))
+k = (NECK_R - NECK_L + 70) / hair.width
+hair = hair.resize((round(hair.width * k), round(hair.height * k)), Image.LANCZOS)
+hx = round((NECK_L + NECK_R) / 2 - hair.width / 2)
+hy = NECK_Y + 40 - hair.height                  # el fleco tapa la punta de las líneas
 top = max(0, -hy)
 canvas = Image.new('RGBA', (b13.width, b13.height + top), (0, 0, 0, 0))
 canvas.alpha_composite(b13, (0, top))
-canvas.alpha_composite(head, (hx, hy + top))
-crop_ink(canvas, 20).save(P / '13-leyendo.png')
+canvas.alpha_composite(hair, (hx, hy + top))
+c13 = paste(canvas, cara_feliz, (NECK_L + NECK_R) // 2 + FACE13_DX, NECK_Y + 40 + FACE13_DY + top, w=FACE13_W, r=6)
+crop_ink(c13, 20).save(P / '13-leyendo.png')
+
 # 04: asustado. El dueño le dibujó su propia cara en la hoja (fotos/04-asustado-cara.jpg → png/04-asustado-cara.png):
 # ojo entrecerrado, el otro muy abierto, boca abierta. Se toma solo lo de adentro de la cabeza (elipse) y se pega
 # sobre la cabeza del 04; se borra la rayita que traía.
