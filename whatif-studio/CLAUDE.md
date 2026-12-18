@@ -313,6 +313,12 @@ del gancho hay que ver el video; el gancho es también el remate.
   «…del tamaño de tu mano. Así que si el megalodón volviera…». Si «se quedaron viendo» vuelve a ≥ 65–70 %, el problema era
   la voz del inicio; si no, el tema o la imagen del gancho.
 
+## Lista de Studio al 17 dic 2026, 10:49 p. m.
+- Megalodón (15 dic, voz con la pregunta al inicio) 2,254 · Sahara verde (16) 1,098 · polos al revés (16) 1,021 ·
+  Amazonas (17, ~11 h) 1,081 · año sin verano (17, ~11 h) 956. Programados: cascada y dos soles 18 dic, dos lunas 19 dic.
+- Lectura con el video «señales antes de despegar»: no hay «1 de 10» desde mar baja 120 m (6 dic). Los tres éxitos
+  grandes (24–29 K) fueron del mar; el mejor de la semana también (megalodón). Siguiente tanda: gemelos del mar.
+
 ## Nichos 2027 (18 dic 2026) — ver `brand/NICHOS_2027.md`
 - Video de referencia del dueño: sobrevive el nicho con **un grupo concreto + un problema real (o entretenimiento en
   serie) + algo que venderles**, con «para quién» (no «salud», sino «salud para mayores de 50»). Mueren: falsos expertos
