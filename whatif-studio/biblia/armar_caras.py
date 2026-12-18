@@ -102,7 +102,7 @@ paste(b03, cara_sorpresa, 515, 318, h=235, r=7).save(P / '03-manos-en-la-cabeza.
 
 # 08: hueco ≈ x 350–700, y 330–660 (cabeza un poco girada) → centro (525, 490)
 b08 = base('08-confundido-busto.png')
-paste(b08, cara_conf, 490, 482, w=315, r=7).save(P / '08-confundido-busto.png')
+paste(b08, cara_conf, 492, 490, w=370, r=7).save(P / '08-confundido-busto.png')
 
 # 12: hueco ≈ x 265–405, y 110–270 → centro (335, 195)
 b12 = base('12-explicando.png')
