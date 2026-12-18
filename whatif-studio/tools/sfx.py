@@ -5,6 +5,8 @@ y genera una pista con cada efecto en su lugar.
 Uso: python3 tools/sfx.py <starts.json> <salida.wav>
 Tipos: whoosh (corte de escena), boom (golpe grave), click (interruptor), pop (algo que desaparece),
        splash (algo que cae al agua), crack (algo que se rompe).
+       Canal de la Biblia: lapiz (se dibuja algo), papel (corte de escena), giro (honda girando), zum (piedra
+       volando), baja (algo que se encoge), ding (sale un resultado).
 """
 import json, sys, wave
 import numpy as np
@@ -104,9 +106,72 @@ def jet():
     return lowpass_var(x, a) * np.sin(np.pi * tt / 2.5) ** 2 * 6
 
 
+# ---- Sonidos del canal de la Biblia (estilo cuaderno) ----
+def band(x, lo, hi):
+    """Pasa-banda sencillo: quita lo grave (resta un pasa-bajos) y lo muy agudo (pasa-bajos suave)."""
+    n = len(x)
+    y = x - lowpass_var(x, np.full(n, lo))
+    return lowpass_var(y, np.full(n, hi))
+
+
+def lapiz():
+    """Lápiz rayando papel (0.7 s): ruido agudo que sube y baja con cada trazo (~9 por segundo)."""
+    n = int(0.7 * SR)
+    tt = np.arange(n) / SR
+    x = band(rng.standard_normal(n), 0.55, 0.25)
+    strokes = 0.55 + 0.45 * np.sin(2 * np.pi * (9 * tt + 0.8 * np.sin(2 * np.pi * 1.3 * tt))) ** 2
+    grain = 0.7 + 0.3 * (rng.random(n) > 0.6)
+    return x * strokes * grain * np.clip(tt / 0.03, 0, 1) * np.clip((0.7 - tt) / 0.12, 0, 1)
+
+
+def papel():
+    """Hoja que se voltea (0.35 s): crujido de papel, ráfagas cortas de ruido agudo."""
+    n = int(0.35 * SR)
+    tt = np.arange(n) / SR
+    x = band(rng.standard_normal(n), 0.4, 0.1)
+    bursts = np.repeat(rng.random(n // 300 + 1) ** 3, 300)[:n]
+    return x * (0.3 + bursts) * np.sin(np.pi * tt / 0.35) ** 0.7
+
+
+def giro():
+    """Honda girando (1.05 s): un «fiu» por vuelta, cada vez más rápido (de 3 a 7 vueltas por segundo)."""
+    n = int(1.05 * SR)
+    tt = np.arange(n) / SR
+    ph = 2 * np.pi * (3 * tt + 2 * tt ** 2)
+    x = lowpass_var(rng.standard_normal(n), 0.93 - 0.05 * (0.5 + 0.5 * np.sin(ph)))
+    return x * (0.5 + 0.5 * np.sin(ph)) ** 3 * (0.4 + 0.6 * tt / 1.05) * 4
+
+
+def zum():
+    """Piedra volando (0.6 s): silbido que baja un poco y se aleja."""
+    n = int(0.6 * SR)
+    tt = np.arange(n) / SR
+    f = 1500 - 500 * tt / 0.6
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.35
+    air = lowpass_var(rng.standard_normal(n), np.full(n, 0.8)) * 1.5
+    return (tone + air) * np.sin(np.pi * np.clip(tt / 0.6, 0, 1)) ** 1.2
+
+
+def baja():
+    """Silbato que baja (1.0 s): algo que se encoge (Goliat de 2.9 m a 2 m)."""
+    n = int(1.0 * SR)
+    tt = np.arange(n) / SR
+    f = 950 * (380 / 950) ** (tt / 1.0) * (1 + 0.012 * np.sin(2 * np.pi * 6 * tt))
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.clip(tt / 0.04, 0, 1) * np.clip((1.0 - tt) / 0.15, 0, 1)
+
+
+def ding():
+    """Campanita suave (1.3 s): cuando sale un resultado."""
+    n = int(1.3 * SR)
+    tt = np.arange(n) / SR
+    return sum(a * np.sin(2 * np.pi * f * tt) * np.exp(-tt * d) for f, a, d in ((1318.5, 1, 3.2), (2637, 0.3, 5), (3955.5, 0.12, 7)))
+
+
 KINDS = {'thud': (thud, 0.75), 'alarm': (alarm, 0.4), 'jet': (jet, 0.6),
          'whoosh': (whoosh, 0.55), 'boom': (boom, 0.9), 'click': (click, 0.6), 'pop': (pop, 0.35),
-         'splash': (splash, 0.7), 'crack': (crack, 0.7)}
+         'splash': (splash, 0.7), 'crack': (crack, 0.7),
+         'lapiz': (lapiz, 0.32), 'papel': (papel, 0.4), 'giro': (giro, 0.9), 'zum': (zum, 0.45),
+         'baja': (baja, 0.16), 'ding': (ding, 0.28)}
 
 
 def main():

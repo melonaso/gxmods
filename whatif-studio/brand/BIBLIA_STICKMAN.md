@@ -164,3 +164,6 @@ el acabado).
 - Fotos libres de Commons pasadas a dibujo con `biblia/foto_a_dibujo.py` (rollo de Qumrán, escamas, honda): ver
   `biblia/stock/FUENTES.md` (el rollo pide crédito en la descripción).
 - En la animación, Goliat cambia de cara (enojado → susto al ver la piedra → ojos en X) y David tiene cara (firme → feliz).
+- **Sonido (18 dic):** música tranquila (`"music": {"bpm": 76, "minor": true}`, sin batería) y efectos de cuaderno en
+  `tools/sfx.py`: `lapiz` (se dibuja algo), `papel` (cada corte: `"sfx": "papel"`), `giro` (honda), `zum` (piedra),
+  `baja` (Goliat se encoge), `ding` (resultado), más `thud`/`boom` de la pelea. Con voz, la música baja sola.

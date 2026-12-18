@@ -48,15 +48,15 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
   }
   const duration = acc + (loopL || (script.tail ?? 1.5));
 
-  // Efectos de sonido: "whoosh" en cada corte de escena (script.sfx) y golpes puntuales que pide
+  // Efectos de sonido: "whoosh" en cada corte de escena (script.sfx; si es texto, ese tipo, p. ej. "papel") y golpes que pide
   // cada escena en "fx": [{ type, cue, at }] (cue = índice de la frase; at = segundos extra).
-  const sfx = [];
+  const sfx = [], cut = typeof script.sfx === 'string' ? script.sfx : 'whoosh';
   for (const s of scenes) {
-    if (script.sfx && s.index > 0) sfx.push({ t: s.start, type: 'whoosh' });
+    if (script.sfx && s.index > 0) sfx.push({ t: s.start, type: cut });
     for (const f of s.fx || []) sfx.push({ t: s.start + (f.cue != null ? s.cueTimes[f.cue][0] : 0) + (f.at ?? 0), type: f.type });
   }
   // "seamLoop": la última escena ya termina en la imagen del gancho; la unión va sin whoosh ni destello.
-  if (loopL && !script.seamLoop) sfx.push({ t: acc, type: 'whoosh' });
+  if (loopL && !script.seamLoop) sfx.push({ t: acc, type: cut });
   sfx.sort((a, b) => a.t - b.t);
 
   const out = document.getElementById('out');
