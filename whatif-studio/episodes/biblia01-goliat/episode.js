@@ -103,16 +103,19 @@ function pic(ctx, name, cx, footY, h, t, seed, { pop = 9, rot = 0, alpha = 1, im
   if (k <= 0.001) return;
   ctx.save(); ctx.globalAlpha = alpha * clamp(pop / 0.08);
   ctx.translate(cx + (hz(seed + b * 3.3) - 0.5) * 4, footY + (hz(seed + b * 5.1) - 0.5) * 3);
-  ctx.rotate(rot + (hz(seed + b * 7.7) - 0.5) * 0.012); ctx.scale(k, k);
+  // respiración (sube y baja un poco) y vaivén lento: nunca se quedan quietos
+  ctx.rotate(rot + (hz(seed + b * 7.7) - 0.5) * 0.012 + 0.018 * Math.sin(t * 1.3 + seed)); ctx.scale(k, k * (1 + 0.014 * Math.sin(t * 2.6 + seed * 1.7)));
   ctx.drawImage(im, -w / 2, -h, w, h);
   ctx.restore();
 }
 
-// Texto «a mano»: fuente gruesa, ligeramente torcida y con hervor; lo que va entre *asteriscos* sale en rojo.
+// Texto «a mano»: fuente gruesa, ligeramente torcida y con hervor. Todo el texto va en blanco; *asteriscos* = énfasis
+// (sigue blanco) y ~tildes~ = rojo, reservado para cuando se habla de Jesús (como las Biblias de letra roja).
 // prog revela de izquierda a derecha (como si se escribiera).
 function txt(ctx, str, x, y, size, t, seed, { col = INK, prog = 1, maxW = 960, align = 'center', weight = 900, outline = 0 } = {}) {
   if (prog <= 0) return;
-  const segs = str.split('*').map((s, i) => ({ s, red: i % 2 === 1 })).filter((g) => g.s);
+  const segs = str.split(/(~[^~]*~)/).filter(Boolean)
+    .map((p) => (p[0] === '~' ? { s: p.slice(1, -1), red: true } : { s: p.replace(/\*/g, ''), red: false })).filter((g) => g.s);
   ctx.save(); ctx.font = weight >= 900 ? `400 ${size}px ${MARK}` : `700 ${size * 1.12}px ${HAND}`;
   let W0 = segs.reduce((a, g) => a + ctx.measureText(g.s).width, 0);
   const k = W0 > maxW ? maxW / W0 : 1, b = boil(t);
@@ -129,7 +132,7 @@ function txt(ctx, str, x, y, size, t, seed, { col = INK, prog = 1, maxW = 960, a
   ctx.restore();
 }
 
-// Subtítulo propio (blanco, palabras clave en rojo), debajo del dibujo y arriba de la zona que tapa YouTube.
+// Subtítulo propio (blanco), debajo de los dibujos (y ≈ 1450) y arriba de la zona que tapa YouTube.
 function caption(ctx, s, local, t) {
   if (local < 0) return;
   let i = -1;
@@ -148,7 +151,7 @@ function caption(ctx, s, local, t) {
   for (let k = 0; k < lines.length - 1; k++) if ((lines[k].match(/\*/g) || []).length % 2) { lines[k] += '*'; lines[k + 1] = '*' + lines[k + 1]; }
   ctx.restore();
   const k = 1 + 0.08 * Math.pow(clamp(1 - age / 0.14), 2);
-  ctx.save(); ctx.translate(540, 1345); ctx.scale(k, k);
+  ctx.save(); ctx.translate(540, 1450); ctx.scale(k, k);
   lines.forEach((l, n) => txt(ctx, l, 0, (n - (lines.length - 1) / 2) * 84, 68, t, 500 + n, { weight: 700, outline: 0.28 }));
   ctx.restore();
 }
@@ -161,6 +164,7 @@ function goliath(ctx, x, footY, h, t, { prog = 1, fall = 0, seed = 40, shadow = 
   const P = (u, v) => [u * h, v * h], L = (...a) => a.map(([u, v]) => P(u, v));
   const R = (cx, cy, rx, a0 = 0, a1 = Math.PI * 2, n = 16, ry = rx) => ring(cx * h, cy * h, rx * h, ry * h, a0, a1, n);
   const W = Math.max(7, h * 0.011), thin = { w: Math.max(4.5, W * 0.6) };
+  const af = Math.abs(fall), SX = -0.235 + 0.17 * af;   // al caer, el escudo queda pegado al cuerpo (no atraviesa el piso)
   const scales = [];
   for (let r = 0; r < 6; r++) {
     const y = -0.73 + r * 0.045, hw = 0.185 - r * 0.008;
@@ -203,16 +207,17 @@ function goliath(ctx, x, footY, h, t, { prog = 1, fall = 0, seed = 40, shadow = 
     ...(lance ? spearList(h) : []),
     [R(0.275, -0.53, 0.042, 0, Math.PI * 2, 12), { fill: BG }],                                         // puño
     L([-0.275, -0.73], [-0.3, -0.68]),
-    [R(-0.235, -0.56, 0.15, 0, Math.PI * 2, 26), { fill: BG, w: W * 1.1 }],                              // escudo
-    [R(-0.235, -0.56, 0.117, 0, Math.PI * 2, 22), thin],
-    [R(-0.235, -0.56, 0.032, 0, Math.PI * 2, 10), { fill: INK }],
+    [R(SX, -0.56, 0.15, 0, Math.PI * 2, 26), { fill: BG, w: W * 1.1 }],                                  // escudo
+    [R(SX, -0.56, 0.117, 0, Math.PI * 2, 22), thin],
+    [R(SX, -0.56, 0.032, 0, Math.PI * 2, 10), { fill: INK }],
   ];
   if (shadow && prog > 0) {
     ctx.save(); ctx.globalAlpha = 0.45 * clamp(prog * 2);
     for (let u = -0.34; u <= 0.34; u += 0.045) ln(ctx, [[x + u * h, footY + 8], [x + u * h - 22, footY + 30]], t, 600 + u * 50, { w: 3 });
     ctx.restore();
   }
-  ctx.save(); ctx.translate(x, footY); ctx.rotate(fall * 1.48);
+  // Caído de lado, el ancho del cuerpo queda vertical: se sube medio ancho para que quede acostado sobre el piso.
+  ctx.save(); ctx.translate(x, footY - 0.2 * h * af); ctx.rotate(fall * 1.48);
   strokes(ctx, list, t, seed, prog, { w: W });
   ctx.restore();
 }
@@ -269,7 +274,7 @@ function measure(ctx, a, b, label, t, seed, prog, { off = 0, size = 96, lx, ly }
   const dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy), nx = -dy / L * 26, ny = dx / L * 26;
   if (prog > 0.05) ln(ctx, [[a[0] - nx, a[1] - ny], [a[0] + nx, a[1] + ny]], t, seed + 1, { col: RED, w: 6 });
   if (prog > 0.98) ln(ctx, [[b[0] - nx, b[1] - ny], [b[0] + nx, b[1] + ny]], t, seed + 2, { col: RED, w: 6 });
-  txt(ctx, label, lx ?? (a[0] + b[0]) / 2, ly ?? (a[1] + b[1]) / 2 + off, size, t, seed + 3, { col: RED, prog: clamp((prog - 0.6) / 0.4) });
+  txt(ctx, label, lx ?? (a[0] + b[0]) / 2, ly ?? (a[1] + b[1]) / 2 + off, size, t, seed + 3, { prog: clamp((prog - 0.6) / 0.4) });
 }
 
 // Cinta métrica vertical + piso, para comparar alturas. PPM = píxeles por metro.
@@ -287,7 +292,7 @@ function tape(ctx, t, prog) {
 function heightLine(ctx, m, label, t, prog) {
   const y = GY - m * PPM;
   ln(ctx, [[150, y], [990, y]], t, 330, { col: RED, w: 4, prog, dash: [18, 16] });
-  txt(ctx, label, 300, y - 50, 60, t, 331, { col: RED, prog: clamp((prog - 0.5) / 0.5) });
+  txt(ctx, label, 300, y - 50, 60, t, 331, { prog: clamp((prog - 0.5) / 0.5) });
 }
 
 function goal(ctx, t, prog) {
@@ -322,11 +327,11 @@ const SCENES = {
 
   verso(ctx, { t, local, s }) {
     const c = s.cueTimes.map((x) => x[0]);
-    pic(ctx, '13-leyendo', 280, 1250, 660, t, 4, { pop: local });
-    txt(ctx, '«…y tenía de altura', 540, 300, 62, t, 11, { prog: (local - 0.1) / 0.6 });
-    txt(ctx, '*SEIS CODOS*', 540, 450, 132, t, 12, { prog: (local - c[1]) / 0.6 });
-    txt(ctx, '*Y UN PALMO»*', 540, 590, 96, t, 13, { prog: (local - c[1] - 0.5) / 0.5 });
-    txt(ctx, '1 Samuel 17:4 · RV 1909', 540, 720, 46, t, 14, { prog: (local - c[2]) / 0.5, weight: 700 });
+    pic(ctx, '13-leyendo', 300, 1250, 560, t, 4, { pop: local });
+    txt(ctx, '«…y tenía de altura', 540, 230, 62, t, 11, { prog: (local - 0.1) / 0.6 });
+    txt(ctx, 'SEIS CODOS', 540, 365, 132, t, 12, { prog: (local - c[1]) / 0.6 });
+    txt(ctx, 'Y UN PALMO»', 540, 495, 96, t, 13, { prog: (local - c[1] - 0.5) / 0.5 });
+    txt(ctx, '1 Samuel 17:4 · RV 1909', 760, 800, 42, t, 14, { prog: (local - c[2]) / 0.5, weight: 700, maxW: 560 });
   },
 
   codo(ctx, { t, local, s }) {
@@ -438,8 +443,9 @@ const SCENES = {
     const bump = (a) => clamp(1 - Math.abs(local - a) / 0.25);
     const sh = Math.max(bump(hit), bump(land)) * 16, b = boil(t * 3);
     ctx.save();
-    ctx.translate((hz(b) - 0.5) * sh + (540 - head[0]) * 0.6 * zin, (hz(b + 5) - 0.5) * sh + (700 - head[1]) * 0.6 * zin);
-    ctx.translate(head[0], head[1]); ctx.scale(1 + 0.55 * zin, 1 + 0.55 * zin); ctx.translate(-head[0], -head[1]);
+    // (acercamiento ×1.35 y la cabeza sube a y ≈ 600: así el piso no baja hasta los subtítulos)
+    ctx.translate((hz(b) - 0.5) * sh + (540 - head[0]) * 0.6 * zin, (hz(b + 5) - 0.5) * sh + (600 - head[1]) * 0.6 * zin);
+    ctx.translate(head[0], head[1]); ctx.scale(1 + 0.35 * zin, 1 + 0.35 * zin); ctx.translate(-head[0], -head[1]);
     ln(ctx, [[-200, GY], [1280, GY]], t, 400);
     let fall = easeIn((local - hit - 0.12) / 0.7);
     if (local > land) fall = 1 - 0.035 * Math.exp(-(local - land) * 7) * Math.abs(Math.sin((local - land) * 16));
@@ -493,10 +499,35 @@ const SCENES = {
   },
 };
 
+// Cámara de cada escena (lo que hace la edición «movida»):
+// - entrada: cada corte llega acercado (×1.14) y un poco girado, y se asienta en 0.3 s (golpe de cámara);
+// - en cada frase nueva, un golpecito (×1.045 que se suelta en 0.22 s);
+// - durante la escena, acercamiento lento (+6 %) hacia el punto que importa y un vaivén pequeño.
+// Los subtítulos y el acabado de papel quedan fijos (fuera de la cámara).
+// Punto hacia donde se acerca la cámara: a la altura de los personajes (y ≈ 900), para que al acercarse los pies no
+// bajen hasta los subtítulos ni los títulos de arriba se salgan del cuadro.
+const FOCUS = { hook: [620, 880], verso: [520, 900], codo: [540, 820], palmo: [540, 820], cuenta: [540, 860],
+  escala: [560, 950], rollo: [540, 900], dosmetros: [600, 950], armadura: [540, 900], david: [540, 950], cierre: [540, 900] };
+function camera(ctx, W, H, s, local, t) {
+  const [fx, fy] = FOCUS[s.id] || [W / 2, H * 0.4];
+  const e = Math.pow(1 - clamp(local / 0.3), 3), dir = s.index % 2 ? 1 : -1;
+  let k = (1 + 0.14 * e) * (1 + 0.06 * clamp(local / (s.dur || 5)));
+  for (let i = 1; i < s.cueTimes.length; i++) {
+    const a = local - s.cueTimes[i][0];
+    if (a >= 0 && a < 0.22) k *= 1 + 0.045 * Math.pow(1 - a / 0.22, 2);
+  }
+  ctx.translate(fx + 10 * Math.sin(t * 0.7) + dir * 60 * e, fy + 8 * Math.sin(t * 0.9 + 1));
+  ctx.rotate(dir * 0.035 * e + 0.004 * Math.sin(t * 0.8));
+  ctx.scale(k, k);
+  ctx.translate(-fx, -fy);
+}
+
 export function draw(ctx, C, { t, scene: s, local }) {
   const { W, H } = C;
-  ctx.fillStyle = BG; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = BG; ctx.fillRect(-W, -H, 3 * W, 3 * H);
+  ctx.save(); camera(ctx, W, H, s, local, t);
   SCENES[s.id]?.(ctx, { ...C, t, local, s });
+  ctx.restore();
   caption(ctx, s, local, t);
   hq.finish(ctx, W, H, { paper: 0.035, vig: 0.4 });
   return { subtitle: null };

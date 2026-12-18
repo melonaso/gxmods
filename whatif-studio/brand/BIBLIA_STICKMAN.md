@@ -167,3 +167,9 @@ el acabado).
 - **Sonido (18 dic):** música tranquila (`"music": {"bpm": 76, "minor": true}`, sin batería) y efectos de cuaderno en
   `tools/sfx.py`: `lapiz` (se dibuja algo), `papel` (cada corte: `"sfx": "papel"`), `giro` (honda), `zum` (piedra),
   `baja` (Goliat se encoge), `ding` (resultado), más `thud`/`boom` de la pelea. Con voz, la música baja sola.
+- **Texto (18 dic, el dueño):** todo el texto en **blanco**; el **rojo solo cuando se hable de Jesús** (como las Biblias
+  de letra roja). En `episode.js`: `*palabra*` = énfasis (blanco), `~palabra~` = rojo. Los acentos de dibujo (punta de la
+  lanza, ojos de Goliat, medidas) pueden seguir en rojo.
+- **Edición movida:** cámara propia en `episode.js` (cada corte entra acercado y girado y se asienta en 0.3 s, golpecito
+  en cada frase, acercamiento lento durante la escena) y personajes que respiran y se mecen. Subtítulos en y ≈ 1450 y
+  la cámara se acerca hacia y ≈ 900, para que nada choque con los personajes.
