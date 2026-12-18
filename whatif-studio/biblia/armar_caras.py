@@ -18,7 +18,7 @@ import cv2
 from PIL import Image
 
 D = Path(__file__).resolve().parent / 'dibujos'
-FACE13_X, FACE13_Y, FACE13_W = 690, 446, 215                   # cara del 13 (centro y ancho)
+FACE13_X, FACE13_Y, FACE13_W = 690, 452, 255                   # cara del 13 (centro y ancho)
 CX04, CY04, W04 = 240, 418, 172     # cara del 04 (centro y ancho)
 P, SIN = D / 'personaje', D / 'personaje' / 'sin-cara'
 SIN.mkdir(exist_ok=True)
