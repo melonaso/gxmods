@@ -84,6 +84,12 @@ el acabado).
   excepto ojos y cabello**, que se dejan como los dibujó el dueño). Resultado en `biblia/dibujos/png/`
   y `biblia/prueba-negro.jpg`. Salen bien 01, 03, 04, la hoja 10–13 y las caras; 05, 06, 08 y 09 (lápiz claro o foto
   movida) se rompen: hay que repasarlos con pluma y volver a fotografiarlos.
+- **Juego limpio del personaje:** `biblia/dibujos/personaje/` (una pieza por archivo, sin rayas sueltas ni marcas fuera
+  del personaje; `biblia/separar.py` separa una hoja en piezas y descarta lo que queda lejos del personaje). Hoja de
+  muestra: `biblia/prueba-personaje.jpg`.
+- **Caras exageradas (decisión del dueño):** las de asombro, miedo o enojo fuerte pueden salirse de la cabeza (hasta
+  ~1.8× su ancho) para darle tono caricaturesco. Se ponen con un borde negro de ~15 px y el interior de ojos y boca en
+  negro, para que queden «encima» del cuerpo sin encimarse con sus líneas (`biblia/prueba-cara-exagerada.jpg`).
 - Para las siguientes: repasar con pluma o plumón negro fino, una pose por hoja, foto de día junto a la ventana, con
   el celular paralelo a la hoja, o con «Escanear documento» de Google Drive o Microsoft Lens (gratis).
 
