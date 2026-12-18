@@ -80,8 +80,8 @@ cara_sorpresa = Image.open(P / 'cara-sorpresa.png').convert('RGBA')
 hojac = Image.open(D / 'png' / 'caras-c.png').convert('RGBA')
 cara_feliz = piece(hojac, (1110, 320, 1680, 850), drop=lambda x, y, w, h: x < 200 and y > 380 and w > 60)
 cara_feliz.save(P / 'cara-feliz.png')
-# Otra cara de la misma foto (cejas caídas, boca abierta hacia abajo): falta que el dueño diga qué emoción es.
-piece(hojac, (560, 880, 1040, 1410)).save(P / 'cara-sin-nombre.png')
+# Otra cara de la misma foto (cejas caídas, boca abierta hacia abajo): miedo / preocupación (dicho por el dueño).
+piece(hojac, (560, 880, 1040, 1410)).save(P / 'cara-miedo.png')
 # Cara de confundido: está en la hoja limpia del 08, a la izquierda del busto.
 hoja08 = Image.open(D / 'png' / '08-confundido.png').convert('RGBA')
 cara_conf = crop_ink(hoja08.crop((0, 560, 520, 1000)))

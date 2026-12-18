@@ -97,7 +97,7 @@ el acabado).
   izquierda del busto en su hoja); 12 → `cara-feliz` (ahora la completa de la foto `caras-c`, la anterior estaba
   cortada en la orilla); 13 (venía sin cabeza) → la cabeza del 12, inclinada hacia el libro. Muestra:
   `biblia/prueba-caras.jpg`. En `caras-c` hay otra cara (cejas caídas, boca abierta hacia abajo) guardada como
-  `cara-sin-nombre.png`: falta que el dueño diga qué emoción es.
+  `cara-miedo.png` (miedo o preocupación, según el dueño).
 - **Busto de otro ángulo (15):** `personaje/15-busto-otro-angulo.png` (sin cara) y ya armado con su cara
   `15-busto-otro-angulo-sorpresa.png` (`biblia/prueba-otro-angulo.jpg`: normal y exagerada). Se limpió con
   `limpiar_dibujo.py ... 0 150 9 max`: con el dibujo tan de cerca, el modo normal dejaba el copete casi vacío.
