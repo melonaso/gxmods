@@ -185,3 +185,13 @@ el acabado).
   «La Biblia explicada fácil, dibujada a mano.» (Kalam). Todo lo importante dentro de la zona segura de YouTube
   (1546×423 al centro); las citas de las esquinas solo se ven en TV.
 - Se regeneran con `node biblia/canal/exportar.cjs` (dibuja `biblia/canal/canal.html`; `?m=banner&guia=1` muestra las zonas).
+
+## Segunda tanda: siluetas marcadas (18 dic) — `fotos/*-v2.jpg` → `png/v2/`
+- Recibidos con línea fuerte (se limpian bien, muestra `biblia/prueba-v2.jpg`): 01 neutral · 03 sorprendido (manos en
+  la cabeza + cara de susto aparte) · 08 confundido (busto rascándose + cara) · 09 pensando (de perfil, mano en la
+  barbilla) · 12 explicando · 13 leyendo · dos de perfil: enojado mirando abajo (7) y mano en la cara con rayitas de
+  tristeza (5 triste).
+- **Faltan:** 6 llorando · 10 señalando al lado (cuerpo entero) · 11 señalando arriba (cuerpo entero) · 14 orando de
+  rodillas · 15 brazos cruzados · 16 festejando · 17 cansado · 18 sentado · 20 de espaldas · 21–22 caminando ·
+  23–24 corriendo · caras de frente: triste, llorando, enojado (nueva, del mismo estilo) · bocas (cerrada, abierta, «o») ·
+  accesorios (túnica, barba, manto, bastón, corona, casco romano, pergamino, red, honda) · Jesús (manto + 4 poses).
