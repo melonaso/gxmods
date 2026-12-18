@@ -104,7 +104,7 @@ function pic(ctx, name, cx, footY, h, t, seed, { pop = 9, rot = 0, alpha = 1, im
   ctx.save(); ctx.globalAlpha = alpha * clamp(pop / 0.08);
   ctx.translate(cx + (hz(seed + b * 3.3) - 0.5) * 4, footY + (hz(seed + b * 5.1) - 0.5) * 3);
   // respiración (sube y baja un poco) y vaivén lento: nunca se quedan quietos
-  ctx.rotate(rot + (hz(seed + b * 7.7) - 0.5) * 0.012 + 0.018 * Math.sin(t * 1.3 + seed)); ctx.scale(k, k * (1 + 0.014 * Math.sin(t * 2.6 + seed * 1.7)));
+  ctx.rotate(rot + (hz(seed + b * 7.7) - 0.5) * 0.012 + 0.03 * Math.sin(t * 1.5 + seed)); ctx.scale(k, k * (1 + 0.022 * Math.sin(t * 2.8 + seed * 1.7)));
   ctx.drawImage(im, -w / 2, -h, w, h);
   ctx.restore();
 }
@@ -119,7 +119,8 @@ function txt(ctx, str, x, y, size, t, seed, { col = INK, prog = 1, maxW = 960, a
   ctx.save(); ctx.font = weight >= 900 ? `400 ${size}px ${MARK}` : `700 ${size * 1.12}px ${HAND}`;
   let W0 = segs.reduce((a, g) => a + ctx.measureText(g.s).width, 0);
   const k = W0 > maxW ? maxW / W0 : 1, b = boil(t);
-  ctx.translate(x, y); ctx.rotate((hz(seed + b * 2.7) - 0.5) * 0.02); ctx.scale(k, k);
+  const stamp = 1 + 0.22 * Math.pow(1 - clamp(prog / 0.6), 2);   // entra grande y se asienta (golpe de sello)
+  ctx.translate(x, y); ctx.rotate((hz(seed + b * 2.7) - 0.5) * 0.02); ctx.scale(k * stamp, k * stamp);
   const x0 = align === 'center' ? -W0 / 2 : align === 'right' ? -W0 : 0;
   ctx.beginPath(); ctx.rect(x0 - 20, -size, (W0 + 40) * clamp(prog), size * 2); ctx.clip();
   ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
@@ -500,9 +501,10 @@ const SCENES = {
 };
 
 // Cámara de cada escena (lo que hace la edición «movida»):
-// - entrada: cada corte llega acercado (×1.14) y un poco girado, y se asienta en 0.3 s (golpe de cámara);
-// - en cada frase nueva, un golpecito (×1.045 que se suelta en 0.22 s);
-// - durante la escena, acercamiento lento (+6 %) hacia el punto que importa y un vaivén pequeño.
+// - entrada: cada corte llega acercado (×1.26), girado y de lado, y se asienta en 0.3 s (golpe de cámara), con rayas
+//   de velocidad dibujadas a mano;
+// - en cada frase nueva, un golpe (×1.08 que se suelta en 0.28 s) con temblor corto;
+// - durante la escena, acercamiento (+10 %) hacia el punto que importa y vaivén de cámara en mano.
 // Los subtítulos y el acabado de papel quedan fijos (fuera de la cámara).
 // Punto hacia donde se acerca la cámara: a la altura de los personajes (y ≈ 900), para que al acercarse los pies no
 // bajen hasta los subtítulos ni los títulos de arriba se salgan del cuadro.
@@ -511,13 +513,17 @@ const FOCUS = { hook: [620, 880], verso: [520, 900], codo: [540, 820], palmo: [5
 function camera(ctx, W, H, s, local, t) {
   const [fx, fy] = FOCUS[s.id] || [W / 2, H * 0.4];
   const e = Math.pow(1 - clamp(local / 0.3), 3), dir = s.index % 2 ? 1 : -1;
-  let k = (1 + 0.14 * e) * (1 + 0.06 * clamp(local / (s.dur || 5)));
+  const ent = s.index ? 1 : 0.3;   // el gancho entra más suave: desde el cuadro 1 se ve todo (título y los dos personajes)
+  let k = (1 + 0.26 * ent * e) * (1 + 0.1 * clamp(local / (s.dur || 5))), kick = 0;
   for (let i = 1; i < s.cueTimes.length; i++) {
     const a = local - s.cueTimes[i][0];
-    if (a >= 0 && a < 0.22) k *= 1 + 0.045 * Math.pow(1 - a / 0.22, 2);
+    if (a >= 0 && a < 0.28) { const q = Math.pow(1 - a / 0.28, 2); k *= 1 + 0.08 * q; kick = Math.max(kick, q); }
   }
-  ctx.translate(fx + 10 * Math.sin(t * 0.7) + dir * 60 * e, fy + 8 * Math.sin(t * 0.9 + 1));
-  ctx.rotate(dir * 0.035 * e + 0.004 * Math.sin(t * 0.8));
+  // cámara en mano: vaivén más amplio + temblor corto en cada golpe
+  const sx = 22 * Math.sin(t * 0.9) + 9 * Math.sin(t * 2.3 + 1) + kick * 14 * (hz(boil(t * 3)) - 0.5);
+  const sy = 16 * Math.sin(t * 1.1 + 1) + kick * 14 * (hz(boil(t * 3) + 7) - 0.5);
+  ctx.translate(fx + sx + dir * 150 * ent * e, fy + sy);
+  ctx.rotate(dir * 0.07 * ent * e + 0.01 * Math.sin(t * 0.8) + kick * 0.012 * (hz(boil(t * 3) + 3) - 0.5));
   ctx.scale(k, k);
   ctx.translate(-fx, -fy);
 }
@@ -528,6 +534,15 @@ export function draw(ctx, C, { t, scene: s, local }) {
   ctx.save(); camera(ctx, W, H, s, local, t);
   SCENES[s.id]?.(ctx, { ...C, t, local, s });
   ctx.restore();
+  if (s.index > 0 && local >= 0 && local < 0.22) {             // rayas de velocidad a mano en el corte
+    const a = 1 - local / 0.22, dir = s.index % 2 ? 1 : -1;
+    ctx.save(); ctx.globalAlpha = 0.8 * a;
+    for (let i = 0; i < 14; i++) {
+      const y = 80 + hz(s.index * 13 + i) * 1500, x0 = (hz(i * 7 + s.index) * 1400 - 200) + dir * 900 * (1 - a), L = 180 + hz(i + 3) * 320;
+      ln(ctx, [[x0, y], [x0 + dir * L, y + (hz(i + 9) - 0.5) * 20]], t, 900 + i, { w: 5 + hz(i) * 5 });
+    }
+    ctx.restore();
+  }
   caption(ctx, s, local, t);
   hq.finish(ctx, W, H, { paper: 0.035, vig: 0.4 });
   return { subtitle: null };

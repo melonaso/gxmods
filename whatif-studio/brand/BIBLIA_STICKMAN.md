@@ -173,3 +173,7 @@ el acabado).
 - **Edición movida:** cámara propia en `episode.js` (cada corte entra acercado y girado y se asienta en 0.3 s, golpecito
   en cada frase, acercamiento lento durante la escena) y personajes que respiran y se mecen. Subtítulos en y ≈ 1450 y
   la cámara se acerca hacia y ≈ 900, para que nada choque con los personajes.
+- **«Más movimiento» (18 dic):** cada corte entra deslizado 150 px, girado 4° y acercado ×1.26, con rayas de velocidad
+  dibujadas a mano (0.22 s); golpe ×1.08 con sacudida en cada frase; cámara «en mano» (vaivén suave constante);
+  acercamiento de +10 % a lo largo de la escena; personajes que se mecen y respiran más; títulos que caen «sellados»
+  (entran ×1.22 y se asientan). El gancho entra suave (30 %) para que el título y los personajes se vean desde el cuadro 1.
