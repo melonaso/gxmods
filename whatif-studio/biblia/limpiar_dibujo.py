@@ -83,6 +83,9 @@ ys, xs = np.nonzero(alpha > 20)
 pad = 20
 y0, y1 = max(0, ys.min() - pad), min(alpha.shape[0], ys.max() + pad)
 x0, x1 = max(0, xs.min() - pad), min(alpha.shape[1], xs.max() + pad)
+import os
+if os.environ.get('SIN_RECORTE'):   # para combinar dos limpiezas de la misma foto (copete.py)
+    y0, y1, x0, x1 = 0, alpha.shape[0], 0, alpha.shape[1]
 a = alpha[y0:y1, x0:x1]
 rgba = np.dstack([np.full_like(a, 245)] * 3 + [a])
 cv2.imwrite(out, rgba)

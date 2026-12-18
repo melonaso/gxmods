@@ -187,6 +187,9 @@ el acabado).
 - Se regeneran con `node biblia/canal/exportar.cjs` (dibuja `biblia/canal/canal.html`; `?m=banner&guia=1` muestra las zonas).
 
 ## Segunda tanda: siluetas marcadas (18 dic) — `fotos/*-v2.jpg` → `png/v2/`
+- **Copete con sus rayas (pedido del dueño):** `preparar_foto.py` (gira, recorta a la hoja y agrega margen de papel para
+  que el copete pegado a la orilla no se borre) → `limpiar_dibujo.py` normal y `max` con `SIN_RECORTE=1` →
+  `copete.py normal.png max.png salida.png <fracción de la cabeza>` (toma las rayas del método `max` solo en la cabeza).
 - Recibidos con línea fuerte (se limpian bien, muestra `biblia/prueba-v2.jpg`): 01 neutral · 03 sorprendido (manos en
   la cabeza + cara de susto aparte) · 08 confundido (busto rascándose + cara) · 09 pensando (de perfil, mano en la
   barbilla) · 12 explicando · 13 leyendo · dos de perfil: enojado mirando abajo (7) y mano en la cara con rayitas de
