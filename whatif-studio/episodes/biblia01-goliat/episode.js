@@ -283,7 +283,7 @@ const SCENES = {
     // Cara exagerada encima de la cabeza (1.7× el ancho de la cabeza).
     const k = L < 0.3 ? 0 : back((L - 0.3) / 0.3), im = IMG['03-manos-en-la-cabeza'];
     if (k > 0) {
-      const bw = NH * im.width / im.height, fx = NX - bw / 2 + bw * 0.47, fy = NF - NH + NH * 0.205;
+      const bw = NH * im.width / im.height, fx = NX - bw / 2 + bw * 0.479, fy = NF - NH + NH * 0.15;
       const fw = bw * 0.26 * 1.7 * k, fh = fw * FACE.height / FACE.width;
       ctx.save(); ctx.fillStyle = BG; ctx.beginPath(); ctx.ellipse(fx, fy, fw * 0.4, fh * 0.4, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
       pic(ctx, '', fx, fy + fh / 2, fh, t, 9, { img: FACE });
@@ -297,7 +297,7 @@ const SCENES = {
 
   verso(ctx, { t, local, s }) {
     const c = s.cueTimes.map((x) => x[0]);
-    pic(ctx, '13-leyendo', 280, 1250, 500, t, 4, { pop: local });
+    pic(ctx, '13-leyendo', 280, 1250, 660, t, 4, { pop: local });
     txt(ctx, '«…y tenía de altura', 540, 300, 62, t, 11, { prog: (local - 0.1) / 0.6 });
     txt(ctx, '*SEIS CODOS*', 540, 450, 132, t, 12, { prog: (local - c[1]) / 0.6 });
     txt(ctx, '*Y UN PALMO»*', 540, 590, 96, t, 13, { prog: (local - c[1] - 0.5) / 0.5 });
