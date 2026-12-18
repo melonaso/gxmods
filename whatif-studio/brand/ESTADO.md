@@ -1,0 +1,38 @@
+# Estado del proyecto (para empezar un chat nuevo) — 18 dic 2026
+
+Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este archivo resume dónde quedó el trabajo.
+
+## Cómo trabajar con el dueño
+- Español breve, directo y formal (de «usted»). Explicar las cuentas como proceso y, entre paréntesis, cualquier
+  concepto técnico. Usar «they/them» si se habla del dueño en tercera persona.
+- No mencionar TikTok ni Instagram. No subir canciones comerciales al repositorio. Nunca pedir claves en el chat.
+- Rama de trabajo: `claude/eager-lovelace-lirq6o`. Hacer commit y push al terminar cada cosa; no crear PR.
+- Un Short en 0 vistas no se borra ni se vuelve a subir.
+
+## Flujo de un Short con voz
+1. Guion en `brand/guiones/` (campo `say` con números en palabras). El dueño lo graba en lovevoice.ai y manda el mp3.
+2. `episodes/<ep>/voice.mp3` + `script.json` (copiar uno reciente, p. ej. `short103-supernova`: `tempo 1.15`,
+   `semitones 2`, `loop 0.45`, `hookZoom 0.12`, `whip`, `grade`) + `episode.js` (una función por escena).
+3. `python3 tools/voice.py <ep>` → `python3 tools/qa/st.py <ep>` (inicio y frases de cada escena).
+4. Vista previa: `bash tools/qa/pv.sh <ep> 0.3,2.8,... out/qa/pv.jpg` (cuadros sueltos a 1080×1920).
+5. Construir: `setsid nohup bash tools/qa/qy.sh <ep> > /dev/null 2>&1 &` (cola con candado; avisa en `out/qa/qy.txt`,
+   registro en `out/qa/build-<ep>.log`). Tarda ~5–10 min por Short.
+6. Revisar: `bash tools/qa/seam.sh <ep>` (duración, unión final–inicio, volumen ≈ −17 dB medio) y
+   `bash tools/qa/finalsheet.sh <ep>` → `out/qa/final_<ep>.jpg` (3 cuadros por escena).
+7. Textos: entrada en `brand/copy.json` (indent 2) → `python3 brand/build_copy.py` → `brand/VIDEOS.md` y
+   `out/subir/<título>.mp4`. Mandar al dueño el mp4 y su bloque de `VIDEOS.md`.
+- `out/` y `build/` no están en git: en una máquina nueva hay que correr `npm install` y volver a construir.
+
+## Último trabajo
+- Shorts 100–107 terminados y entregados (con textos). Orden de publicación, 2 por día a las 12:00:
+  día 1 vaciar el mar + dos lunas · día 2 marea 16 m + explotar una estrella · día 3 cascada en el mar + dos soles ·
+  día 4 Amazonas seco + año sin verano.
+- Nichos 2027: resumen del video de referencia y propuesta en `brand/NICHOS_2027.md`.
+
+## Pendiente
+- **Decisión del dueño:** nicho nuevo. Propuesta: canal aparte de matemáticas para el examen de admisión a la
+  universidad en México (UNAM, IPN, EXANI-II) con un simulador en línea como producto; alternativa: astronomía
+  «qué ver esta noche desde México». Primer paso: la prueba de comentarios (la hace el dueño).
+- Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
+  promedio (~70 %) y anotarlo en `CLAUDE.md`.
+- Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.

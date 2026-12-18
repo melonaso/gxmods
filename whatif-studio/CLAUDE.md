@@ -1,5 +1,7 @@
 # Cuentas Locas — reglas del proyecto
 
+> Al empezar un chat nuevo, leer también `brand/ESTADO.md` (dónde quedó el trabajo y cómo se construye un Short).
+
 Canal de YouTube en español: animaciones «¿Qué pasaría si…?» con cuentas reales.
 Responder al dueño del canal en español, de forma breve, directa y formal; explicar el proceso de
 las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico que se mencione.
