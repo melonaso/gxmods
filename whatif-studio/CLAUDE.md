@@ -326,6 +326,8 @@ del gancho hay que ver el video; el gancho es también el remate.
 - Cuentas Locas ya es «programa de TV» (personaje fijo, series, cuentas reales); le faltan producto y horas de largos.
 - Propuesta de nicho nuevo (pendiente de que el dueño decida): canal aparte de **matemáticas para el examen de admisión
   a la universidad en México** (UNAM, IPN, EXANI-II), con simulador en línea como producto. COMIPEMS ya no tiene examen.
+- **Decisión (18 dic):** canal aparte de **la Biblia explicada con stickman dibujado por el dueño** (fotos reales gratis,
+  estilo cuaderno, voz del dueño). Ver `brand/BIBLIA_STICKMAN.md`.
 
 ## Producción
 - Trampas del motor 2D (15 dic 2026): `cloud()` de `props.js` recibe el **tamaño en píxeles** (no una escala: con 0.8
