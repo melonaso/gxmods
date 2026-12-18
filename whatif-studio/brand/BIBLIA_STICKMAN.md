@@ -1,0 +1,114 @@
+# Canal nuevo: la Biblia explicada con stickman (propuesta, 18 dic 2026)
+
+Canal aparte de Cuentas Locas. El dueño es cristiano y estudia la Biblia a fondo; dibuja el personaje a mano y pone la
+voz. Lo que no es IA (dibujos, fotos reales, voz) es lo que el público ve; guiones y edición se arman con apoyo de IA,
+así que no se anuncia «0 % IA».
+
+## 1. Identidad
+- **Para quién:** hispanohablantes de 16–35 años que nunca han leído la Biblia o la empezaron y la dejaron.
+- **Promesa:** «La Biblia explicada fácil, dibujada a mano.»
+- **Nombres posibles** (el dueño revisa que estén libres en YouTube): *Biblia a Lápiz* · *La Biblia en Palitos* ·
+  *Palitos y Profetas*. Recomendado: **Biblia a Lápiz** (dice el tema y el estilo hecho a mano).
+- **Presentador:** el stickman del dueño, en ropa moderna, que «viaja» a cada historia. El nombre lo elige el dueño
+  (evitar nombres bíblicos para no confundirlo con los personajes).
+
+## 2. Reglas de contenido
+- Cada dato lleva su cita en pantalla (libro capítulo:versículo). Texto exacto: **Reina-Valera 1909** (dominio público).
+  Si se prefiere la RVR1960, revisar antes su política de citas (tiene derechos de autor).
+- **Sin pleitos entre denominaciones.** Donde católicos y evangélicos difieren (p. ej. 66 vs. 73 libros), se dicen las
+  dos cosas con respeto.
+- Nada de fechas del fin del mundo ni de «Dios te hará rico / te sanará si…» (promesas de dinero o salud: además de
+  delicado, YouTube lo castiga).
+- **Representación:** Dios nunca se dibuja (se representa con luz o con texto). Para Jesús, el dueño decide: stickman
+  con túnica y una marca sencilla (p. ej. un trazo de luz) o representarlo solo con texto.
+- Si un dato se discute entre estudiosos, decirlo: «probablemente», «hay dos versiones».
+
+## 3. Formatos
+| Formato | Duración | Ejemplos |
+|---|---|---|
+| Short «Lo que no te contaron de…» | 30–45 s | Jonás no huyó a cualquier lado; cuánto medía Goliat |
+| Short «Palabra de la Biblia» | 25–35 s | evangelio, amén, aleluya, Mesías: qué significaban entonces |
+| Largo «Explicado fácil» | 10–20 min | Cómo leer la Biblia si nunca la has leído; Génesis explicado |
+| Largo en serie | 10–15 min c/u | Toda la Biblia en orden, un libro por episodio |
+
+Cada Short manda al largo del mismo tema («la historia completa, en el video del enlace»).
+
+## 4. Estilo de edición (distinto de Cuentas Locas)
+- **Cuaderno real:** fondo de papel escaneado por el dueño (una hoja de su cuaderno, con textura y renglones).
+- **Stickman sobre fotos reales:** el personaje recortado encima de fotos gratis de lugares reales (desierto de Judea,
+  mar de Galilea, Jerusalén, ruinas de Nínive). Fuentes: Pexels, Unsplash, Pixabay; guardar el enlace de cada foto.
+- **Mapas y flechas a mano** (dibujados por el dueño), con el recorrido animado como si se trazara con lápiz.
+- **Letra:** tipografía de mano (Google Fonts: *Patrick Hand* para textos, *Caveat* para notas). Versículos en
+  «tinta roja».
+- **Colores:** papel crema, tinta negra, un solo color de acento (rojo).
+- **Sonido:** lápiz, hoja que se voltea, música tranquila sin derechos. Nada de latigazos, destellos ni zoom suave.
+- **Movimiento:** cuadro por cuadro con «temblor de línea» (el dibujo cambia ligeramente 8 veces por segundo, como
+  animación hecha a mano). Cortes secos en cada frase.
+
+## 5. Hoja del personaje (lo que dibuja el dueño)
+**Formato:** PNG con fondo transparente (o fondo blanco liso: se recorta aquí), ~2000 px de alto, cuerpo completo, mismo
+grosor de línea y mismo tamaño en todas, solo tinta negra. Nombre de archivo = número + nombre (p. ej. `03-sorprendido.png`).
+
+**Poses y expresiones (24):**
+1 neutral de frente · 2 feliz · 3 sorprendido · 4 asustado · 5 triste · 6 llorando · 7 enojado · 8 confundido
+(rascándose la cabeza) · 9 pensando (mano en la barbilla) · 10 señalando a la derecha · 11 señalando arriba ·
+12 explicando con las manos abiertas · 13 leyendo un libro · 14 orando de rodillas · 15 brazos cruzados ·
+16 festejando (brazos arriba) · 17 cansado · 18 sentado · 19 de perfil · 20 de espaldas · 21–22 caminando (2 cuadros) ·
+23–24 corriendo (2 cuadros).
+
+**Bocas aparte (3):** cerrada, abierta, en «o» (para mover la boca con la voz).
+
+**Accesorios aparte (9), para vestir al mismo stickman como personaje bíblico:** túnica · barba · manto · bastón ·
+corona · casco romano · pergamino · red de pescar · honda (David).
+
+Si cada dibujo se hace **dos veces** con pequeñas diferencias, se usa para el «temblor de línea» (opcional, mejora mucho
+el acabado).
+
+## 6. Primeros guiones (borrador, voz del dueño)
+
+### Short 1 — «¿Cuánto medía Goliat?» (~35 s)
+- La Biblia dice que Goliat medía «seis codos y un palmo» (1 Samuel 17:4).
+- Un codo es lo que mide un brazo del codo a la punta de los dedos: unos cuarenta y cinco centímetros. Un palmo, unos
+  veintidós.
+- Seis codos son doscientos setenta centímetros; más el palmo… casi tres metros. Más alto que la portería de futbol.
+- Pero hay un detalle: los manuscritos más antiguos, como uno de los rollos del mar Muerto, dicen «cuatro codos y un
+  palmo»: unos dos metros.
+- Aun así, su armadura pesaba cinco mil siclos de bronce: unos cincuenta y siete kilos. Como cargar a otra persona.
+- Y David lo enfrentó con una honda y una piedra.
+- *Cuentas (descripción):* 6 × 45 cm = 270 cm; 270 + 22 = 292 cm ≈ 2.9 m. 4 × 45 = 180; 180 + 22 = 202 cm ≈ 2 m.
+  Armadura: 1 siclo ≈ 11.4 g → 5,000 × 11.4 g = 57,000 g = 57 kg.
+
+### Short 2 — «Jonás no huyó a cualquier lado» (~35 s)
+- Dios le dijo a Jonás que fuera a Nínive (Jonás 1:2), una ciudad que hoy estaría en Irak.
+- Jonás se subió a un barco… a Tarsis (Jonás 1:3). Probablemente en el sur de España: el otro extremo del mundo que
+  conocían.
+- Era como si te mandaran al este y compraras boleto lo más lejos posible al oeste.
+- Y otro detalle: la Biblia nunca dice «ballena». Dice «un gran pez» (Jonás 1:17).
+- *Descripción:* la ubicación de Tarsis se discute; la más aceptada es Tartessos, en el sur de España.
+
+### Short 3 — «¿Qué significa “evangelio”?» (~30 s)
+- «Evangelio» viene de una palabra griega que significa «buena noticia».
+- En tiempos de Roma, esa palabra se usaba para anunciar una victoria o el cumpleaños del emperador.
+- Por eso, cuando Marcos empieza «Principio del evangelio de Jesucristo» (Marcos 1:1), sus lectores entendían: «llegó
+  la noticia más importante».
+
+### Largo 1 — «Cómo leer la Biblia si nunca la has leído» (12–15 min)
+1. Gancho: «Es el libro más vendido de la historia y casi nadie lo ha leído completo. Esto es lo que necesitas saber
+   antes de abrirlo.»
+2. No es un libro, es una biblioteca: 66 libros en las Biblias evangélicas, 73 en las católicas (por qué la diferencia,
+   sin pleito).
+3. Escrita en unos 1,500 años, por unos 40 autores, en tres idiomas: hebreo, arameo y griego.
+4. Antiguo y Nuevo Testamento: qué hay en cada uno (mapa dibujado de la «biblioteca» por secciones).
+5. Los capítulos y versículos se agregaron después: capítulos hacia el año 1200 (Esteban Langton) y versículos en
+   1551 (Roberto Estienne). Cómo leer una cita: «Juan 3:16».
+6. Por dónde empezar: Marcos (corto y directo) o Juan; no empezar por Levítico.
+7. Plan sencillo: un capítulo al día. Cierre: invitación al siguiente video de la serie (Marcos explicado).
+- Producto que nace de aquí: **plan de lectura de 90 días en PDF** (gratis al principio, para juntar suscriptores;
+  después guías de estudio de pago).
+
+## 7. Fases
+1. **Esta semana (el dueño):** prueba de comentarios en los 3 videos más vistos de «Biblia explicada» en español;
+   elegir nombre y dibujar la hoja del personaje (sección 5).
+2. **Prueba técnica (aquí):** con 3–4 dibujos ya basta para armar el Short 1 y ver el estilo antes de dibujar el resto.
+3. **Piloto (4 semanas):** 1 Short diario + 1 largo por semana. Cuentas Locas sigue igual.
+4. **Revisión a las 4 semanas:** suscriptores por cada 1,000 vistas, % visto de los largos y comentarios con preguntas.

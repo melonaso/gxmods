@@ -30,9 +30,10 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 - Nichos 2027: resumen del video de referencia y propuesta en `brand/NICHOS_2027.md`.
 
 ## Pendiente
-- **Decisión del dueño:** nicho nuevo. Propuesta: canal aparte de matemáticas para el examen de admisión a la
-  universidad en México (UNAM, IPN, EXANI-II) con un simulador en línea como producto; alternativa: astronomía
-  «qué ver esta noche desde México». Primer paso: la prueba de comentarios (la hace el dueño).
+- **Nicho nuevo (18 dic):** el dueño eligió un canal aparte de **la Biblia explicada con su stickman dibujado a mano**
+  (es cristiano y estudia la Biblia; descartó derecho, fitness, dinero, ajedrez y dibujo por no dominarlos). Propuesta
+  completa en `brand/BIBLIA_STICKMAN.md`. Esperando: nombre del canal, hoja del personaje (24 poses + bocas +
+  accesorios) y prueba de comentarios. Con 3–4 dibujos se arma el Short de Goliat como prueba de estilo.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
