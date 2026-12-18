@@ -8,7 +8,7 @@ así que no se anuncia «0 % IA».
 - **Para quién:** hispanohablantes de 16–35 años que nunca han leído la Biblia o la empezaron y la dejaron.
 - **Promesa:** «La Biblia explicada fácil, dibujada a mano.»
 - **Nombres posibles** (el dueño revisa que estén libres en YouTube): *Biblia a Lápiz* · *La Biblia en Palitos* ·
-  *Palitos y Profetas*. Recomendado: **Biblia a Lápiz** (dice el tema y el estilo hecho a mano).
+  *Palitos y Profetas*. Recomendado: **Biblia a Lápiz** (dice el tema y el estilo hecho a mano). **Elegido por el dueño (18 dic).**
 - **Presentador:** el stickman del dueño, en ropa moderna, que «viaja» a cada historia. El nombre lo elige el dueño
   (evitar nombres bíblicos para no confundirlo con los personajes).
 
@@ -178,3 +178,10 @@ el acabado).
   acercamiento de +10 % a lo largo de la escena; personajes que se mecen y respiran más; títulos que caen «sellados»
   (entran ×1.22 y se asientan). El gancho entra suave (30 %) para que el título y los personajes se vean desde el cuadro 1.
   **Aprobado por el dueño (18 dic): este es el nivel de movimiento para los videos de la Biblia.**
+
+## Imagen del canal (18 dic)
+- `biblia/canal/perfil.png` (800×800, se ve en círculo): el dibujo 13 leyendo la Biblia, cara feliz.
+- `biblia/canal/banner.png` (2560×1440): dibujo 13 + «BIBLIA A LÁPIZ» (Permanent Marker) + garabato y lápiz +
+  «La Biblia explicada fácil, dibujada a mano.» (Kalam). Todo lo importante dentro de la zona segura de YouTube
+  (1546×423 al centro); las citas de las esquinas solo se ven en TV.
+- Se regeneran con `node biblia/canal/exportar.cjs` (dibuja `biblia/canal/canal.html`; `?m=banner&guia=1` muestra las zonas).

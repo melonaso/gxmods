@@ -1,0 +1,77 @@
+<!doctype html><meta charset="utf-8">
+<body style="margin:0;background:#000">
+<canvas id="c"></canvas>
+<script type="module">
+// Imagen del canal «Biblia a Lápiz»: foto de perfil (800×800) y banner (2560×1440).
+// Dibujo del dueño (13-leyendo), letra de los videos (Permanent Marker + Kalam), blanco sobre negro.
+const P = new URLSearchParams(location.search), MODE = P.get('m') || 'perfil';
+const F = '../fuentes/';
+for (const [fam, file, w] of [['Marker', 'permanent-marker.woff2', '400'], ['Kalam', 'kalam-700.woff2', '700']]) {
+  const f = new FontFace(fam, `url(${F + file})`, { weight: w }); await f.load(); document.fonts.add(f);
+}
+const img = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = '../dibujos/personaje/13-leyendo.png'; });
+const INK = '#f4f1ea', BG = '#0b0b0b';
+let s = 7; const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+
+// Trazo «a lápiz»: dos pasadas con temblor.
+function line(pts, w = 7, col = INK) {
+  ctx.save(); ctx.strokeStyle = col; ctx.lineCap = ctx.lineJoin = 'round';
+  for (let p = 0; p < 2; p++) {
+    ctx.lineWidth = w * (p ? 0.6 : 1); ctx.globalAlpha = p ? 0.7 : 1; ctx.beginPath();
+    pts.forEach(([x, y], i) => { const jx = x + (rnd() - 0.5) * w * 0.8, jy = y + (rnd() - 0.5) * w * 0.8; i ? ctx.lineTo(jx, jy) : ctx.moveTo(jx, jy); });
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+const seg = (x1, y1, x2, y2, n = 8) => Array.from({ length: n + 1 }, (_, i) => [x1 + (x2 - x1) * i / n, y1 + (y2 - y1) * i / n]);
+function text(str, x, y, size, { font = 'Marker', rot = -0.02, align = 'center', maxW = 1e9 } = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.fillStyle = INK; ctx.textAlign = align; ctx.textBaseline = 'middle';
+  ctx.font = font === 'Marker' ? `400 ${size}px Marker` : `700 ${size}px Kalam`;
+  const m = ctx.measureText(str).width; if (m > maxW) ctx.scale(maxW / m, maxW / m); ctx.fillText(str, 0, 0);
+  const w = ctx.measureText(str).width; ctx.restore(); return w;
+}
+// Lápiz dibujado a mano (de punta a la izquierda), largo L, en (x, y), girado a.
+function pencil(x, y, L, a, w = 6) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(a); const h = L * 0.13, tip = L * 0.18;
+  ctx.fillStyle = BG; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(tip, -h / 2); ctx.lineTo(L, -h / 2); ctx.lineTo(L, h / 2); ctx.lineTo(tip, h / 2); ctx.closePath(); ctx.fill();
+  line([[0, 0], [tip, -h / 2], ...seg(tip, -h / 2, L, -h / 2, 6), [L, h / 2], ...seg(L, h / 2, tip, h / 2, 6), [0, 0]], w);
+  line(seg(tip, -h / 2, tip, h / 2, 2), w * 0.8);
+  line(seg(L - h * 0.9, -h / 2, L - h * 0.9, h / 2, 2), w * 0.8);           // casquillo de la goma
+  line(seg(tip, -h / 6, L - h * 0.9, -h / 6, 6), w * 0.45);                  // aristas
+  ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(tip * 0.35, -h * 0.18); ctx.lineTo(tip * 0.35, h * 0.18); ctx.fill();
+  ctx.restore();
+}
+// Garabato del lápiz (rayita ondulada que deja al escribir).
+function squiggle(x, y, L, w = 6) {
+  const pts = []; for (let i = 0; i <= 40; i++) pts.push([x + L * i / 40, y + Math.sin(i * 0.9) * 10 * (1 - i / 60)]); line(pts, w);
+}
+
+if (MODE === 'perfil') {
+  c.width = c.height = 800;
+  ctx.fillStyle = BG; ctx.fillRect(0, 0, 800, 800);
+  // Recorte: cabeza + Biblia abierta (YouTube lo muestra en círculo).
+  const sx = 0, sy = 0, sw = img.width, sh = img.width * 1.0;
+  const k = 700 / sw; ctx.drawImage(img, sx, sy, sw, sh, 400 - sw * k / 2, 90, sw * k, sh * k);
+} else {
+  c.width = 2560; c.height = 1440;
+  ctx.fillStyle = BG; ctx.fillRect(0, 0, 2560, 1440);
+  // Zona segura (se ve en todos los aparatos): x 507–2053, y 508–931. Todo lo importante va ahí.
+  const h = 530, w = h * img.width / img.height;
+  ctx.drawImage(img, 0, 0, img.width, img.height * 0.79, 590, 506, w, h * 0.79);   // corte a la cintura
+  const tx = 1040, TW = 990;                                                      // texto entre x 1040 y 2030
+  text('BIBLIA A LÁPIZ', tx, 650, 150, { align: 'left', maxW: TW });
+  squiggle(tx + 8, 752, 720, 8);
+  pencil(tx + 745, 748, 230, Math.PI * 0.96, 7);
+  text('La Biblia explicada fácil, dibujada a mano.', tx + 4, 850, 54, { font: 'Kalam', rot: -0.01, align: 'left', maxW: TW });
+  // Adornos fuera de la zona segura (solo se ven en computadora y TV).
+  ctx.globalAlpha = 0.55;
+  text('1 Samuel 17:4', 240, 300, 54, { font: 'Kalam', rot: -0.06 });
+  text('Génesis 1:1', 2300, 1140, 54, { font: 'Kalam', rot: 0.05 });
+  text('Juan 3:16', 330, 1160, 54, { font: 'Kalam', rot: 0.04 });
+  text('Salmo 23', 2260, 290, 54, { font: 'Kalam', rot: -0.05 });
+  ctx.globalAlpha = 1;
+  if (P.get('guia')) { ctx.strokeStyle = '#e33'; ctx.lineWidth = 3; ctx.strokeRect(507, 508, 1546, 423); ctx.strokeRect(0, 0, 2560, 1440); ctx.strokeRect(312, 0, 1936, 1440); }
+}
+document.title = 'listo';
+</script>
