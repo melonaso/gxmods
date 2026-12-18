@@ -13,6 +13,9 @@ const DIR = new URL('../../biblia/dibujos/personaje/', import.meta.url);
 const NAMES = ['01-neutral', '03-manos-en-la-cabeza', '04-asustado', '08-confundido-busto', '12-explicando',
   '13-leyendo', 'cara-sorpresa', 'extra-signos-pregunta', '15-busto-otro-angulo-sorpresa'];
 const IMG = {};
+// Fotos libres de Wikimedia Commons pasadas a línea blanca con biblia/foto_a_dibujo.py (fuentes en stock/FUENTES.md).
+const SDIR = new URL('../../biblia/stock/', import.meta.url);
+const STOCK = ['rollo-4q175', 'escamas-bronce', 'honda'];
 let FACE;   // cara de sorpresa con halo negro (para la versión exagerada)
 
 export async function setup() {
@@ -20,11 +23,11 @@ export async function setup() {
     const f = new FontFace(fam, `url(${new URL(file, FDIR).href})`, { weight });
     await f.load(); document.fonts.add(f);
   }
-  await Promise.all(NAMES.map((n) => new Promise((ok, ko) => {
+  await Promise.all([...NAMES.map((n) => [n, DIR]), ...STOCK.map((n) => [n, SDIR])].map(([n, dir]) => new Promise((ok, ko) => {
     const im = new Image();
     im.onload = () => { IMG[n] = im; ok(); };
     im.onerror = () => ko(new Error('Falta el dibujo ' + n));
-    im.src = new URL(n + '.png', DIR).href;
+    im.src = new URL(n + '.png', dir).href;
   })));
   FACE = halo(IMG['cara-sorpresa'], 16);
 }
@@ -152,7 +155,9 @@ function caption(ctx, s, local, t) {
 
 // ---------- Goliat (unidades: alto = 1, pie en 0, hacia arriba negativo) ----------
 // fall: 0 de pie; −1 caído de cara hacia la izquierda (1 Samuel 17:49: «cayó sobre su rostro en tierra»).
-function goliath(ctx, x, footY, h, t, { prog = 1, fall = 0, seed = 40, shadow = true, lance = true } = {}) {
+// face: 'enojado' (cejas hacia abajo, ojos rojos), 'susto' (ve venir la piedra: cejas arriba, ojos grandes, boca en O),
+// 'ko' (después del golpe: ojos en X, boca chueca).
+function goliath(ctx, x, footY, h, t, { prog = 1, fall = 0, seed = 40, shadow = true, lance = true, face = 'enojado' } = {}) {
   const P = (u, v) => [u * h, v * h], L = (...a) => a.map(([u, v]) => P(u, v));
   const R = (cx, cy, rx, a0 = 0, a1 = Math.PI * 2, n = 16, ry = rx) => ring(cx * h, cy * h, rx * h, ry * h, a0, a1, n);
   const W = Math.max(7, h * 0.011), thin = { w: Math.max(4.5, W * 0.6) };
@@ -161,7 +166,18 @@ function goliath(ctx, x, footY, h, t, { prog = 1, fall = 0, seed = 40, shadow = 
     const y = -0.73 + r * 0.045, hw = 0.185 - r * 0.008;
     for (let u = -hw + 0.02; u < hw - 0.01; u += 0.042) scales.push([R(u + 0.021, y, 0.021, 0, Math.PI, 6), thin]);
   }
-  const eye = (u) => [R(u, -0.843, 0.01, 0, Math.PI * 2, 8), { fill: RED, col: RED, w: 3 }];
+  const fine = { w: Math.max(3.5, W * 0.45) };
+  const brows = face === 'enojado'
+    ? [[L([-0.055, -0.878], [-0.01, -0.852]), { w: W * 1.3 }], [L([0.055, -0.878], [0.01, -0.852]), { w: W * 1.3 }]]
+    : [[L([-0.058, -0.884], [-0.035, -0.898], [-0.012, -0.889]), { w: W * 1.1 }], [L([0.058, -0.884], [0.035, -0.898], [0.012, -0.889]), { w: W * 1.1 }]];
+  const eyes = face === 'susto'
+    ? [-0.029, 0.029].flatMap((u) => [[R(u, -0.85, 0.017, 0, Math.PI * 2, 10), { ...fine, fill: BG }], [R(u, -0.848, 0.006, 0, Math.PI * 2, 6), { fill: RED, col: RED, w: 2 }]])
+    : face === 'ko'
+      ? [-0.029, 0.029].flatMap((u) => [[L([u - 0.014, -0.862], [u + 0.014, -0.836]), fine], [L([u - 0.014, -0.836], [u + 0.014, -0.862]), fine]])
+      : [-0.027, 0.027].map((u) => [R(u, -0.843, 0.01, 0, Math.PI * 2, 8), { fill: RED, col: RED, w: 3 }]);
+  const mouth = face === 'susto' ? [[R(0, -0.822, 0.012, 0, Math.PI * 2, 10, 0.015), { ...fine, fill: BG }]]
+    : face === 'ko' ? [[L([-0.022, -0.821], [-0.01, -0.828], [0.002, -0.819], [0.013, -0.829], [0.024, -0.822]), fine]]
+      : [[L([-0.02, -0.82], [0, -0.827], [0.02, -0.82]), fine]];
   const list = [
     L([-0.13, -0.36], [-0.14, -0.03], [-0.2, 0], [-0.03, 0], [-0.035, -0.03], [-0.03, -0.36]),          // piernas
     L([0.13, -0.36], [0.14, -0.03], [0.2, 0], [0.03, 0], [0.035, -0.03], [0.03, -0.36]),
@@ -178,8 +194,7 @@ function goliath(ctx, x, footY, h, t, { prog = 1, fall = 0, seed = 40, shadow = 
     L([-0.035, -0.8], [-0.04, -0.775]), L([0.035, -0.8], [0.04, -0.775]),                                // cuello
     R(0, -0.86, 0.07, 0, Math.PI * 2, 24),                                                               // cabeza
     L([-0.07, -0.85], [-0.05, -0.795], [-0.025, -0.815], [0, -0.76], [0.025, -0.815], [0.05, -0.795], [0.07, -0.85]), // barba
-    [L([-0.055, -0.878], [-0.01, -0.852]), { w: W * 1.3 }], [L([0.055, -0.878], [0.01, -0.852]), { w: W * 1.3 }], // cejas
-    eye(-0.027), eye(0.027),
+    ...brows, ...eyes, ...mouth,                                                                         // cara
     R(0, -0.875, 0.084, Math.PI, Math.PI * 2, 14),                                                       // casco
     L([-0.097, -0.872], [0.097, -0.872]),
     L([-0.084, -0.872], [-0.08, -0.818], [-0.058, -0.812]), L([0.084, -0.872], [0.08, -0.818], [0.058, -0.812]), // carrilleras
@@ -215,9 +230,19 @@ function spear(ctx, x, footY, h, t, rot) {
 }
 
 // David (palitos), con la honda girando: ang = ángulo de la bolsa; pouch=false → ya soltó la piedra.
-function david(ctx, x, footY, h, t, { ang = 0, pouch = true, stone = true } = {}) {
+// mood: 'firme' (cejas hacia abajo, boca recta: mira a Goliat) o 'feliz' (después del golpe).
+function david(ctx, x, footY, h, t, { ang = 0, pouch = true, stone = true, mood = 'firme' } = {}) {
   const P = (u, v) => [x + u * h, footY + v * h];
   ln(ctx, ring(x, footY - 0.86 * h, 0.1 * h, 0.1 * h, 0, Math.PI * 2, 18), t, 81, { w: 7 });
+  // Cara mirando a la derecha (hacia Goliat): todo cargado a ese lado del círculo.
+  for (const u of [0.012, 0.058]) { ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(...P(u, -0.872), 0.013 * h, 0, Math.PI * 2); ctx.fill(); }
+  const fw = { w: 4.5 };
+  if (mood === 'firme') {
+    strokes(ctx, [[P(-0.016, -0.918), P(0.03, -0.9)], [P(0.042, -0.9), P(0.084, -0.918)], [P(0.012, -0.812), P(0.066, -0.818)]], t, 83, 1, fw);
+  } else {
+    strokes(ctx, [[P(-0.016, -0.912), P(0.012, -0.922), P(0.03, -0.914)], [P(0.042, -0.914), P(0.062, -0.922), P(0.086, -0.912)],
+      ring(x + 0.038 * h, footY - 0.84 * h, 0.036 * h, 0.03 * h, Math.PI * 0.1, Math.PI * 0.9, 8)], t, 83, 1, fw);
+  }
   strokes(ctx, [
     [P(0, -0.76), P(0, -0.38)], [P(0, -0.38), P(-0.16, 0)], [P(0, -0.38), P(0.16, 0)],
     [P(0, -0.66), P(-0.2, -0.52), P(-0.24, -0.4)],
@@ -369,6 +394,9 @@ const SCENES = {
     if (local < c[2] + 0.35) pic(ctx, '08-confundido-busto', 540, 1240, 470, t, 9, { pop: local - 0.15 });
     else pic(ctx, '15-busto-otro-angulo-sorpresa', 540, 1250, 500, t, 14, { pop: local - c[2] - 0.35 });
     pic(ctx, 'extra-signos-pregunta', 860, 900, 190, t, 10, { pop: local - c[1] });
+    // Un rollo real de Qumrán (foto pasada a línea blanca), de lado, cuando se nombran los rollos del mar Muerto.
+    pic(ctx, '', 175, 1010, 300, t, 17, { img: IMG['rollo-4q175'], pop: local - c[1] - 0.15, rot: -0.07 });
+    txt(ctx, 'rollo de Qumrán', 178, 1050, 34, t, 18, { weight: 700, prog: (local - c[1] - 0.4) / 0.4 });
   },
 
   dosmetros(ctx, { t, local }) {
@@ -387,12 +415,15 @@ const SCENES = {
     txt(ctx, '5,000 siclos × 11.4 g', 540, 210, 74, t, 91, { prog: (local - 0.05) / 0.8 });
     txt(ctx, '= *57 kg*', 540, 340, 150, t, 92, { prog: (local - c[1]) / 0.5 });
     const d = local - c[2], land = easeIn(d / 0.35), sq = d > 0.35 ? 1 - 0.05 * Math.exp(-(d - 0.35) * 8) * Math.cos((d - 0.35) * 30) : 1;
-    ctx.save(); ctx.translate(540, 1240); ctx.scale(1 / sq, sq); ctx.translate(-540, -1240);
-    pic(ctx, '04-asustado', 540, 1240, 600, t, 11, { pop: local });
+    // Inserto: escamas de bronce de una armadura antigua (foto real pasada a dibujo); «cota de escamas», 1 Samuel 17:5.
+    pic(ctx, '', 870, 800, 290, t, 19, { img: IMG['escamas-bronce'], pop: local - 0.3 });
+    txt(ctx, 'escamas de bronce', 870, 838, 36, t, 93, { weight: 700, prog: (local - 0.55) / 0.4 });
+    ctx.save(); ctx.translate(450, 1240); ctx.scale(1 / sq, sq); ctx.translate(-450, -1240);
+    pic(ctx, '04-asustado', 450, 1240, 600, t, 11, { pop: local });
     ctx.restore();
     if (d > 0) {
       const y = -200 + (610 - -200) * land, im = IMG['01-neutral'], hh = 540, ww = hh * im.width / im.height;
-      ctx.save(); ctx.translate(540, y); ctx.rotate(-Math.PI / 2 + (hz(boil(t)) - 0.5) * 0.01);
+      ctx.save(); ctx.translate(450, y); ctx.rotate(-Math.PI / 2 + (hz(boil(t)) - 0.5) * 0.01);
       ctx.drawImage(im, -ww / 2, -hh / 2, ww, hh); ctx.restore();
     }
   },
@@ -414,8 +445,8 @@ const SCENES = {
     if (local > land) fall = 1 - 0.035 * Math.exp(-(local - land) * 7) * Math.abs(Math.sin((local - land) * 16));
     const sfall = easeIn((local - hit - 0.25) / 0.65);               // la lanza cae después, junto a él
     spear(ctx, GX, GY, gh, t, -sfall * 1.5 * (local > hit + 0.9 ? 1 - 0.03 * Math.exp(-(local - hit - 0.9) * 7) * Math.abs(Math.sin((local - hit) * 16)) : 1));
-    goliath(ctx, GX, GY, gh, t, { fall: -fall, shadow: fall < 0.05, lance: false });
-    david(ctx, DX, GY, DH, t, { ang, pouch: local < rel });
+    goliath(ctx, GX, GY, gh, t, { fall: -fall, shadow: fall < 0.05, lance: false, face: local < rel + 0.08 ? 'enojado' : local < hit ? 'susto' : 'ko' });
+    david(ctx, DX, GY, DH, t, { ang, pouch: local < rel, mood: local < hit + 0.5 ? 'firme' : 'feliz' });
     if (local >= rel && local < hit) {                                // piedra con estela
       const pt = (u) => [from[0] + (head[0] - from[0]) * u, from[1] + (head[1] - from[1]) * u - Math.sin(u * Math.PI) * 140];
       const u = (local - rel) / (hit - rel);
@@ -443,6 +474,12 @@ const SCENES = {
       ctx.restore();
     }
     ctx.restore();
+    // Inserto: una honda real (ilustración libre pasada a línea blanca) mientras se dice «con una honda»; se va al soltar.
+    const ho = clamp((rel - 0.05 - local) / 0.2);
+    if (ho > 0) {
+      pic(ctx, '', 500, 680, 350, t, 20, { img: IMG.honda, pop: local - c1 + 0.1, alpha: ho, rot: 0.06 });
+      txt(ctx, '*HONDA*', 500, 725, 52, t, 21, { prog: (local - c1) / 0.35 });
+    }
     txt(ctx, '1 Samuel 17:49', 540, 220, 50, t, 430, { prog: (local - c1) / 0.5, weight: 700 });
   },
 

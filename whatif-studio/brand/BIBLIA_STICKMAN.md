@@ -155,3 +155,12 @@ el acabado).
 2. **Prueba técnica (aquí):** con 3–4 dibujos ya basta para armar el Short 1 y ver el estilo antes de dibujar el resto.
 3. **Piloto (4 semanas):** 1 Short diario + 1 largo por semana. Cuentas Locas sigue igual.
 4. **Revisión a las 4 semanas:** suscriptores por cada 1,000 vistas, % visto de los largos y comentarios con preguntas.
+
+## Correcciones del 18 dic (Goliat)
+- Caras nuevas dibujadas por el dueño: **cara feliz** sin líneas alrededor (`fotos/cara-feliz.jpg`, la usan 12 y 13) y
+  **cara del asustado** (`fotos/04-asustado-cara.jpg` → `cara-asustado.png`, pegada en el 04).
+- 13 leyendo: cuerpo redibujado con cuello (`fotos/13-leyendo-cuello.jpg`) + cabeza del 12 alineada a las líneas del cuello.
+- 08: cara corrida a la izquierda. 15: ya no pasa la línea de la cabeza por dentro del ojo (`paste(..., fill=True)`).
+- Fotos libres de Commons pasadas a dibujo con `biblia/foto_a_dibujo.py` (rollo de Qumrán, escamas, honda): ver
+  `biblia/stock/FUENTES.md` (el rollo pide crédito en la descripción).
+- En la animación, Goliat cambia de cara (enojado → susto al ver la piedra → ojos en X) y David tiene cara (firme → feliz).
