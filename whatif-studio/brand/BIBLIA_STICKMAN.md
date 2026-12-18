@@ -177,3 +177,4 @@ el acabado).
   dibujadas a mano (0.22 s); golpe ×1.08 con sacudida en cada frase; cámara «en mano» (vaivén suave constante);
   acercamiento de +10 % a lo largo de la escena; personajes que se mecen y respiran más; títulos que caen «sellados»
   (entran ×1.22 y se asientan). El gancho entra suave (30 %) para que el título y los personajes se vean desde el cuadro 1.
+  **Aprobado por el dueño (18 dic): este es el nivel de movimiento para los videos de la Biblia.**
