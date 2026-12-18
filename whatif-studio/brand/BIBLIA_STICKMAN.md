@@ -42,7 +42,8 @@ Cada Short manda al largo del mismo tema («la historia completa, en el video de
 - **Mapas y flechas a mano** (dibujados por el dueño), con el recorrido animado como si se trazara con lápiz.
 - **Letra:** tipografía de mano (Google Fonts: *Patrick Hand* para textos, *Caveat* para notas). Versículos en
   «tinta roja».
-- **Colores:** papel crema, tinta negra, un solo color de acento (rojo).
+- **Colores (decisión del dueño, 18 dic):** **fondo negro con el dibujo en línea blanca**, sin las líneas claras de boceto;
+  un solo color de acento (rojo). El papel escaneado queda solo como textura opcional muy tenue.
 - **Sonido:** lápiz, hoja que se voltea, música tranquila sin derechos. Nada de latigazos, destellos ni zoom suave.
 - **Movimiento:** cuadro por cuadro con «temblor de línea» (el dibujo cambia ligeramente 8 veces por segundo, como
   animación hecha a mano). Cortes secos en cada frase.
@@ -76,10 +77,12 @@ el acabado).
   preocupado, confundido, llorando): cuerpo sin cara + cara encima, como recorte. Mantener este sistema.
 - Recibidos: 01 neutral · 03 sorprendido (manos en la cabeza) · 04 asustado (temblando) · 05 triste · 06 llorando ·
   08 confundido · 09 pensando · 10/12/15 señalando, manos abiertas y brazos cruzados · caras 02, 03, 07.
-  No se identificaron 11 (señalando arriba), 13 (leyendo) ni 14 (orando).
-- Limpieza: `python3 biblia/limpiar_dibujo.py foto.jpg salida.png <giro>` (aplana la luz, quita el papel, deja la tinta
-  sobre transparente). El 01 salió bien (`biblia/prueba-01-neutral.jpg`); las líneas de lápiz claro y las fotos movidas
-  se pierden.
+  En la hoja girada (`11-12-15-…jpg`) vienen 12 (manos abiertas), 13 (leyendo un libro) y dos brazos sueltos: 10
+  (señalando al lado) y 11 (señalando arriba). Falta 14 (orando).
+- Limpieza: `python3 biblia/limpiar_dibujo.py foto.jpg salida.png <giro> [umbral]` → línea **blanca** sobre transparente
+  (aplana la luz, quita líneas claras de boceto, manchas, orillas de la hoja y sombras). Resultado en `biblia/dibujos/png/`
+  y `biblia/prueba-negro.jpg`. Salen bien 01, 03, 04, la hoja 10–13 y las caras; 05, 06, 08 y 09 (lápiz claro o foto
+  movida) se rompen: hay que repasarlos con pluma y volver a fotografiarlos.
 - Para las siguientes: repasar con pluma o plumón negro fino, una pose por hoja, foto de día junto a la ventana, con
   el celular paralelo a la hoja, o con «Escanear documento» de Google Drive o Microsoft Lens (gratis).
 

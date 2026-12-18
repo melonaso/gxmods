@@ -1,17 +1,52 @@
+"""Limpia la foto de un dibujo a lápiz: tinta BLANCA sobre transparente (para fondo negro).
+
+Uso: python3 limpiar_dibujo.py foto.jpg salida.png [giro] [umbral]
+  giro: grados en sentido antihorario (90 = la cabeza estaba a la derecha; -90 = estaba a la izquierda).
+  umbral: qué tan oscura debe ser una línea para quedarse (0–255, menor = solo las más marcadas; por defecto 150).
+Quita las líneas claras de boceto y las manchas sueltas; guarda también salida-prev.jpg sobre negro.
+"""
 import sys
-from PIL import Image, ImageFilter, ImageOps, ImageChops
-src, out, rot = sys.argv[1], sys.argv[2], int(sys.argv[3])
-im = Image.open(src).convert('L')
-if rot: im = im.rotate(rot, expand=True)
-bg = im.filter(ImageFilter.GaussianBlur(40))
-# divide by background to flatten uneven light
+import cv2
 import numpy as np
-norm = Image.fromarray(np.clip(np.asarray(im,float)/np.maximum(np.asarray(bg,float),1)*255,0,255).astype('uint8'))
-norm = ImageOps.autocontrast(norm, cutoff=1)
-# alpha: darker -> more opaque
-a = norm.point(lambda v: 0 if v > 200 else (255 if v < 120 else int((200-v)*255/80)))
-ink = Image.new('RGBA', im.size, (20,20,20,255)); ink.putalpha(a)
-bbox = a.getbbox(); ink = ink.crop(bbox)
-ink.save(out)
-# preview on cream paper
-p = Image.new('RGBA', ink.size, (245,238,220,255)); p.alpha_composite(ink); p.convert('RGB').save(out.replace('.png','-prev.jpg'))
+
+src, out = sys.argv[1], sys.argv[2]
+rot = int(sys.argv[3]) if len(sys.argv) > 3 else 0
+thr = int(sys.argv[4]) if len(sys.argv) > 4 else 150
+
+g = cv2.imread(src, cv2.IMREAD_GRAYSCALE).astype(np.float32)
+if rot % 360:
+    k = (rot // 90) % 4  # np.rot90 gira en sentido antihorario
+    g = np.ascontiguousarray(np.rot90(g, k))
+# 1) Aplanar la luz: dividir entre el fondo (el papel con sus sombras) estimado con un desenfoque grande.
+bg = cv2.GaussianBlur(g, (0, 0), 35)
+n = np.clip(g / np.maximum(bg, 1) * 255, 0, 255)
+# 2) Oscuridad de cada punto (0 = papel, 255 = tinta).
+d = 255 - n
+d = np.clip((d - 10) * 255 / max(1, 255 - thr - 10), 0, 255)
+# 3) Quedarse solo con trazos fuertes: máscara dura + quitar manchas chicas.
+hard = (d > 128).astype(np.uint8)
+num, lab, st, _ = cv2.connectedComponentsWithStats(hard, 8)
+minarea = max(40, int(hard.size * 0.00004))
+keep = np.zeros(num, bool); keep[1:] = st[1:, cv2.CC_STAT_AREA] >= minarea
+# Quitar lo que toca el borde de la foto (orillas de la hoja, mesa, sombras).
+H, W = hard.shape
+x, y, w, h = st[:, 0], st[:, 1], st[:, 2], st[:, 3]
+edge = (x <= 2) | (y <= 2) | (x + w >= W - 2) | (y + h >= H - 2)
+# y manchas enormes y rellenas (sombras): más de 45 % de su caja llena y más de 4 % de la foto
+fill = st[:, cv2.CC_STAT_AREA] / np.maximum(w * h, 1)
+blob = (fill > 0.45) & (st[:, cv2.CC_STAT_AREA] > hard.size * 0.04)
+keep &= ~edge & ~blob
+mask = keep[lab]
+# 4) Borde suave alrededor del trazo (sin recuperar líneas claras sueltas).
+grow = cv2.dilate(mask.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
+alpha = np.where(grow, np.clip(d * 1.4, 0, 255), 0).astype(np.uint8)
+alpha = cv2.GaussianBlur(alpha, (3, 3), 0)
+ys, xs = np.nonzero(alpha > 20)
+pad = 20
+y0, y1 = max(0, ys.min() - pad), min(alpha.shape[0], ys.max() + pad)
+x0, x1 = max(0, xs.min() - pad), min(alpha.shape[1], xs.max() + pad)
+a = alpha[y0:y1, x0:x1]
+rgba = np.dstack([np.full_like(a, 245)] * 3 + [a])
+cv2.imwrite(out, rgba)
+prev = (a.astype(np.float32) / 255 * 245).astype(np.uint8)
+cv2.imwrite(out.replace('.png', '-prev.jpg'), prev)
