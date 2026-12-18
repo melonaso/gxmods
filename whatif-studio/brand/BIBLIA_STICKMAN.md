@@ -92,6 +92,9 @@ el acabado).
 - **Nombres de caras (corrección del dueño):** `cara-sorpresa` = la de frente con frente arrugada, ojos saltones,
   fosas nasales y boca abierta (referencia: meme de las manos en la cabeza); va con el cuerpo 03.
   `cara-sorpresa-otro-angulo` = la de ojos redondos y boca cuadrada, solo para otro ángulo.
+- **Busto de otro ángulo (15):** `personaje/15-busto-otro-angulo.png` (sin cara) y ya armado con su cara
+  `15-busto-otro-angulo-sorpresa.png` (`biblia/prueba-otro-angulo.jpg`: normal y exagerada). Se limpió con
+  `limpiar_dibujo.py ... 0 150 9 max`: con el dibujo tan de cerca, el modo normal dejaba el copete casi vacío.
 - **Caras exageradas (decisión del dueño):** las de asombro, miedo o enojo fuerte pueden salirse de la cabeza (hasta
   ~1.8× su ancho) para darle tono caricaturesco. Se ponen con un borde negro de ~15 px y el interior de ojos y boca en
   negro, para que queden «encima» del cuerpo sin encimarse con sus líneas (`biblia/prueba-cara-exagerada.jpg`).

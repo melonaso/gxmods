@@ -1,10 +1,12 @@
 """Limpia la foto de un dibujo a lápiz: tinta BLANCA sobre transparente (para fondo negro).
 
-Uso: python3 limpiar_dibujo.py foto.jpg salida.png [giro] [umbral] [hueco]
+Uso: python3 limpiar_dibujo.py foto.jpg salida.png [giro] [umbral] [hueco] [fondo]
   Completa contornos (sigue el trazo y cierra huecos de hasta [hueco] px, 9 por defecto) excepto en zonas densas
   como cabello y ojos, que se dejan tal cual.
   giro: grados en sentido antihorario (90 = la cabeza estaba a la derecha; -90 = estaba a la izquierda).
   umbral: qué tan oscura debe ser una línea para quedarse (0–255, menor = solo las más marcadas; por defecto 150).
+  fondo: «max» cuando el copete es muy grande en la foto (de cerca): el papel se calcula con el punto más claro de
+  alrededor y así el rayado oscuro no se confunde con sombra (con el método normal el copete sale casi vacío).
 Quita las líneas claras de boceto y las manchas sueltas; guarda también salida-prev.jpg sobre negro.
 """
 import sys
@@ -20,7 +22,10 @@ if rot % 360:
     k = (rot // 90) % 4  # np.rot90 gira en sentido antihorario
     g = np.ascontiguousarray(np.rot90(g, k))
 # 1) Aplanar la luz: dividir entre el fondo (el papel con sus sombras) estimado con un desenfoque grande.
-bg = cv2.GaussianBlur(g, (0, 0), 35)
+if len(sys.argv) > 6 and sys.argv[6] == 'max':
+    bg = cv2.GaussianBlur(cv2.dilate(g, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (61, 61))), (0, 0), 25)
+else:
+    bg = cv2.GaussianBlur(g, (0, 0), 35)
 n = np.clip(g / np.maximum(bg, 1) * 255, 0, 255)
 # 2) Oscuridad de cada punto (0 = papel, 255 = tinta).
 d = 255 - n

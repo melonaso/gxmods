@@ -11,7 +11,7 @@ const MARK = '"Marker", "DejaVu Sans", sans-serif', HAND = '"Kalam", "DejaVu San
 const FDIR = new URL('../../biblia/fuentes/', import.meta.url);
 const DIR = new URL('../../biblia/dibujos/personaje/', import.meta.url);
 const NAMES = ['01-neutral', '03-manos-en-la-cabeza', '04-asustado', '08-confundido-busto', '12-explicando',
-  '13-leyendo', 'cara-sorpresa', 'extra-signos-pregunta'];
+  '13-leyendo', 'cara-sorpresa', 'extra-signos-pregunta', '15-busto-otro-angulo-sorpresa'];
 const IMG = {};
 let FACE;   // cara de sorpresa con halo negro (para la versión exagerada)
 
@@ -365,7 +365,9 @@ const SCENES = {
     txt(ctx, 'seis codos', 540, 510, 72, t, 77, { prog: (local - 0.6) / 0.5 });
     if (local > c[2]) ln(ctx, [[350, 520], [730, 502]], t, 78, { col: RED, w: 9, prog: (local - c[2]) / 0.3 });
     txt(ctx, '*CUATRO*', 540, 615, 80, t, 79, { prog: (local - c[2] - 0.35) / 0.5 });
-    pic(ctx, '08-confundido-busto', 540, 1240, 470, t, 9, { pop: local - 0.15 });
+    // Confundido mientras lee; al aparecer «CUATRO», cambia al otro ángulo con cara de sorpresa.
+    if (local < c[2] + 0.35) pic(ctx, '08-confundido-busto', 540, 1240, 470, t, 9, { pop: local - 0.15 });
+    else pic(ctx, '15-busto-otro-angulo-sorpresa', 540, 1250, 500, t, 14, { pop: local - c[2] - 0.35 });
     pic(ctx, 'extra-signos-pregunta', 860, 900, 190, t, 10, { pop: local - c[1] });
   },
 
