@@ -87,6 +87,11 @@ el acabado).
 - **Juego limpio del personaje:** `biblia/dibujos/personaje/` (una pieza por archivo, sin rayas sueltas ni marcas fuera
   del personaje; `biblia/separar.py` separa una hoja en piezas y descarta lo que queda lejos del personaje). Hoja de
   muestra: `biblia/prueba-personaje.jpg`.
+- **El copete es un pompadour grande** (rayado denso a lápiz): se conserva completo y del mismo tamaño; la limpieza
+  usa un umbral local solo en esa zona para no perder ninguna vuelta.
+- **Nombres de caras (corrección del dueño):** `cara-sorpresa` = la de frente con frente arrugada, ojos saltones,
+  fosas nasales y boca abierta (referencia: meme de las manos en la cabeza); va con el cuerpo 03.
+  `cara-sorpresa-otro-angulo` = la de ojos redondos y boca cuadrada, solo para otro ángulo.
 - **Caras exageradas (decisión del dueño):** las de asombro, miedo o enojo fuerte pueden salirse de la cabeza (hasta
   ~1.8× su ancho) para darle tono caricaturesco. Se ponen con un borde negro de ~15 px y el interior de ojos y boca en
   negro, para que queden «encima» del cuerpo sin encimarse con sus líneas (`biblia/prueba-cara-exagerada.jpg`).

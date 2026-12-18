@@ -52,9 +52,27 @@ for _ in range(20):
 gap = int(sys.argv[5]) if len(sys.argv) > 5 else 9
 mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (gap, gap)))
 mask = np.where(protect, orig, mask).astype(bool)
+# 3c) Rayado denso (el copete/pompadour, sombreado): se conserva COMPLETO, también lo claro, tal como está en la hoja.
+#     Se reconoce porque en un cuadro de ~45 px hay mucho trazo (aunque sea claro) y además toca el dibujo.
+wk = (d > 30).astype(np.uint8)
+wd = cv2.blur(wk.astype(np.float32), (45, 45))
+scrib = (wd > 0.30).astype(np.uint8)
+n2, l2, s2, _ = cv2.connectedComponentsWithStats(scrib, 8)
+ok = np.zeros(n2, bool)
+for i in range(1, n2):
+    x2, y2, w2, h2, ar = s2[i]
+    touches_edge = x2 <= 2 or y2 <= 2 or x2 + w2 >= W - 2 or y2 + h2 >= H - 2
+    ok[i] = (not touches_edge) and ar < hard.size * 0.06 and mask[l2 == i].any()
+zone = cv2.dilate(ok[l2].astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (41, 41))).astype(bool)
+# dentro del copete, umbral local: toma cada vuelta de lápiz aunque sea tenue (más oscura que el papel de alrededor)
+loc = cv2.adaptiveThreshold(np.clip(n, 0, 255).astype(np.uint8), 1, cv2.ADAPTIVE_THRESH_MEAN_C, cv2.THRESH_BINARY_INV, 31, 7)
+loc = cv2.morphologyEx(loc, cv2.MORPH_OPEN, np.ones((2, 2), np.uint8))
+hair = zone & ((loc > 0) | (wk > 0))
+mask = mask | hair
 # 4) Borde suave alrededor del trazo; lo completado se pinta con fuerza para que no quede gris.
 grow = cv2.dilate(mask.astype(np.uint8), k3).astype(bool)
 alpha = np.where(grow, np.clip(np.maximum(d * 1.4, mask * 225.0), 0, 255), 0).astype(np.uint8)
+alpha = np.where(hair, np.clip(np.maximum(d * 2.5, 200), 0, 255), alpha).astype(np.uint8)
 alpha = cv2.GaussianBlur(alpha, (3, 3), 0)
 ys, xs = np.nonzero(alpha > 20)
 pad = 20
