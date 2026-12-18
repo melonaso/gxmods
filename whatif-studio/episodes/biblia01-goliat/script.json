@@ -1,0 +1,86 @@
+{
+  "type": "2d",
+  "channel": "biblia",
+  "fps": 60,
+  "narration": false,
+  "cps": 15,
+  "cueMin": 1.5,
+  "gap": 0.25,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "sfx": false,
+  "loop": 0.45,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.0,
+    "semitones": 0,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.25,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "title": "¿Cuánto medía Goliat? La Biblia da el número",
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": ["¿Goliat medía *casi tres metros*?"],
+      "say": "¿Goliat medía casi tres metros?",
+      "fx": [{ "type": "thud", "at": 0.35 }]
+    },
+    {
+      "id": "verso",
+      "caps": ["La Biblia dice:", "«*seis codos y un palmo*»", "1 Samuel 17:4"],
+      "say": "La Biblia dice: seis codos y un palmo. Primero de Samuel, diecisiete, cuatro."
+    },
+    {
+      "id": "codo",
+      "caps": ["Un codo: del codo a la punta de los dedos.", "Unos *45 centímetros*."],
+      "say": "Un codo es del codo a la punta de los dedos: unos cuarenta y cinco centímetros."
+    },
+    {
+      "id": "palmo",
+      "caps": ["Un palmo: la mano abierta.", "Unos *22*."],
+      "say": "Un palmo, la mano abierta: unos veintidós."
+    },
+    {
+      "id": "cuenta",
+      "caps": ["6 × 45 = *270*", "270 + 22 = *292 centímetros*"],
+      "say": "Seis por cuarenta y cinco: doscientos setenta. Más veintidós: doscientos noventa y dos centímetros."
+    },
+    {
+      "id": "escala",
+      "caps": ["Casi *tres metros*.", "Más alto que una portería de futbol."],
+      "say": "Casi tres metros. Más alto que una portería de futbol.",
+      "fx": [{ "type": "thud", "at": 0.5 }]
+    },
+    {
+      "id": "rollo",
+      "caps": ["Pero el manuscrito más antiguo…", "de los rollos del mar Muerto…", "dice «*cuatro* codos y un palmo»."],
+      "say": "Pero el manuscrito más antiguo, de los rollos del mar Muerto, dice: cuatro codos y un palmo."
+    },
+    {
+      "id": "dosmetros",
+      "caps": ["4 × 45 + 22 = *202*", "Unos *dos metros*."],
+      "say": "Cuatro por cuarenta y cinco, más veintidós: doscientos dos. Unos dos metros."
+    },
+    {
+      "id": "armadura",
+      "caps": ["Aun así, su armadura: *5,000 siclos* de bronce.", "Unos *57 kilos*.", "Como cargar a otra persona."],
+      "say": "Aun así, su armadura pesaba cinco mil siclos de bronce: unos cincuenta y siete kilos. Como cargar a otra persona encima."
+    },
+    {
+      "id": "david",
+      "caps": ["Y David lo enfrentó…", "con una *honda* y una piedra."],
+      "say": "Y David lo enfrentó con una honda y una piedra.",
+      "hold": 0.6,
+      "fx": [{ "type": "thud", "cue": 1, "at": 1.6 }]
+    },
+    {
+      "id": "cierre",
+      "caps": ["¿Tú qué crees?", "¿*Dos metros* o *tres*?", "Te leo en los comentarios."],
+      "say": "¿Tú qué crees: dos metros o tres? Te leo en los comentarios."
+    }
+  ]
+}

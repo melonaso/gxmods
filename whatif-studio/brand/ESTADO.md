@@ -33,7 +33,11 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 - **Nicho nuevo (18 dic):** el dueño eligió un canal aparte de **la Biblia explicada con su stickman dibujado a mano**
   (es cristiano y estudia la Biblia; descartó derecho, fitness, dinero, ajedrez y dibujo por no dominarlos). Propuesta
   completa en `brand/BIBLIA_STICKMAN.md`. Esperando: nombre del canal, hoja del personaje (24 poses + bocas +
-  accesorios) y prueba de comentarios. Con 3–4 dibujos se arma el Short de Goliat como prueba de estilo.
+  accesorios) y prueba de comentarios.
+  - **Short de Goliat armado** (`episodes/biblia01-goliat/`, ~54 s con tiempo de lectura): usa los PNG de
+    `biblia/dibujos/personaje/` + Goliat, David, honda, brazo, mano y rollo dibujados en código con trazo tembloroso.
+    Guion para grabar: `brand/guiones/biblia01-goliat.md`. Muestra: `biblia/prueba-goliat.jpg`. Falta: voz del dueño
+    (`voice.mp3` → `tools/voice.py`), música tranquila y render final.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
