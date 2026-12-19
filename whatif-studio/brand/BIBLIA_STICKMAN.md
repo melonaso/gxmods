@@ -217,3 +217,8 @@ el acabado).
   la orilla de la hoja y lo que se asoma de otros dibujos.
 - **Siguen faltando:** 21–22 caminando · 23–24 corriendo · cara de frente llorando · boca «o» · accesorios (túnica,
   barba, manto, bastón, corona, casco romano, pergamino, red, honda) · Jesús (manto + 4 poses).
+
+## Idioma (19 dic) — decisión del dueño: solo en español
+- Un solo canal, **Biblia a Lápiz, en español**. No se abre canal en inglés ni se sube pista de audio en inglés (el
+  dueño no grabará la voz en inglés). Si más adelante cambia de idea: versión KJV (dominio público), medidas en pies
+  (Goliat: 6 codos + 1 palmo = 9 ft 9 in), y en YouTube Studio → Idiomas → Agregar idioma → Audio (mismo largo).
