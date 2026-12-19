@@ -1,4 +1,6 @@
-# Biblia a Lápiz · Short 2 — «Las letritas de tu Biblia» (idea del dueño) — para grabar
+# Biblia a Lápiz · Short 2 — «Las letritas de tu Biblia» (idea del dueño) — aprobado el 19 dic, falta la voz
+
+Animación: `episodes/biblia02-referencias/` (ya armada sin voz; con el mp3 → `voice.mp3` y `bash tools/build.sh biblia02-referencias`).
 
 Tipo 3 (significados) con un dato de cantidad. ~40 s. Una pausa corta entre líneas, todo en un archivo.
 
@@ -28,7 +30,8 @@ Tipo 3 (significados) con un dato de cantidad. ~40 s. Una pausa corta entre lín
 
 ## Descripción (cuentas y fuentes)
 - La gráfica de arcos es idea de Chris Harrison y Christoph Römhild (2007): 63,779 referencias entre los 1,189
-  capítulos. Aquí está dibujada de nuevo a mano, con los mismos datos de capítulos.
+  capítulos. Aquí está dibujada de nuevo a mano: los 1,189 capítulos son los reales y los arcos son una ilustración
+  (salvo Éxodo 12 → Juan 19, en su lugar exacto).
 - Con las referencias del «Tesoro del conocimiento bíblico» (OpenBible.info) son unas 340,000.
 - La Biblia: 66 libros, 1,189 capítulos, unos 31,000 versículos, unos 40 autores, de ≈ 1450 a. C. a ≈ 95 d. C.
 - Citas: Éxodo 12:46; Juan 19:33 y 19:36; Lucas 24:27 (Reina-Valera 1909, dominio público). También: Salmo 34:20.

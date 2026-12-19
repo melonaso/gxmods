@@ -1,0 +1,209 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Para qué son las letritas de tu Biblia?",
+ "music": {
+  "bpm": 80,
+  "minor": false
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿Para qué son estas *letritas* en tu Biblia?"
+   ],
+   "say": [
+    "¿Para qué son esas letritas chiquitas en tu Biblia?"
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "salto",
+   "caps": [
+    "Son referencias:",
+    "te mandan a otro versículo que habla de lo mismo."
+   ],
+   "say": [
+    "Son referencias:",
+    "te mandan a otro versículo que habla de lo mismo."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "cue": 1,
+     "at": 0.1
+    },
+    {
+     "type": "papel",
+     "cue": 1,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "exodo",
+   "caps": [
+    "Éxodo 12, el cordero de la Pascua:",
+    "«ni quebraréis *hueso* suyo»."
+   ],
+   "say": [
+    "Mira. Éxodo doce, el cordero de la Pascua:",
+    "ni quebraréis hueso suyo."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.1
+    },
+    {
+     "type": "lapiz",
+     "cue": 1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "tiempo",
+   "caps": [
+    "Unos *1,500 años* después…",
+    "a ~Jesús~ no le quebraron las piernas en la cruz."
+   ],
+   "say": [
+    "Unos mil quinientos años después,",
+    "a Jesús no le quebraron las piernas en la cruz."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "juan",
+   "caps": [
+    "Y Juan escribe:",
+    "«para que se cumpliese *la Escritura*»."
+   ],
+   "say": [
+    "Y Juan escribe:",
+    "para que se cumpliese la Escritura."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.1
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "arcos",
+   "caps": [
+    "Y no es la única.",
+    "Si dibujas cada referencia con un arco…",
+    "salen más de *63,000*."
+   ],
+   "say": [
+    "Y no es la única.",
+    "Si dibujas cada referencia con un arco,",
+    "salen más de sesenta y tres mil."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "cue": 1,
+     "at": 0
+    },
+    {
+     "type": "boom",
+     "cue": 2,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "autores",
+   "caps": [
+    "Unos *40 autores*, en 1,500 años, en 3 idiomas…",
+    "que no se conocieron."
+   ],
+   "say": [
+    "Unos cuarenta autores, en mil quinientos años, en tres idiomas…",
+    "que no se conocieron."
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "jesus",
+   "caps": [
+    "Y ~Jesús~ dijo que todo eso hablaba de ~él~."
+   ],
+   "say": [
+    "Y Jesús dijo que todo eso hablaba de él."
+   ],
+   "fx": [
+    {
+     "type": "ding",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "Abre tu Biblia, sigue una letrita…",
+    "y dime a dónde te llevó."
+   ],
+   "say": [
+    "Abre tu Biblia, sigue una letrita,",
+    "y dime a dónde te llevó."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    }
+   ]
+  }
+ ]
+}
