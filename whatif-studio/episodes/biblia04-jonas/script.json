@@ -1,7 +1,7 @@
 {
  "type": "2d",
  "channel": "biblia",
- "fps": 60,
+ "fps": 30,
  "narration": false,
  "cps": 15,
  "cueMin": 1.6,

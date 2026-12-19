@@ -164,17 +164,19 @@ export function caption(ctx, s, local, t, { x = 540, y = 1450, size = 68, maxW =
   if (i < 0) return;
   const age = local - s.cueTimes[i][0], text = s.cues[i];
   ctx.save(); ctx.font = `700 ${size * 1.12}px ${HAND}`;
+  // líneas parejas: se reparte el ancho total entre las líneas necesarias (sin dejar una palabra sola abajo)
+  const total = ctx.measureText(text.replace(/[*~]/g, '')).width, lim = Math.min(maxW, total / Math.ceil(total / maxW) * 1.1);
   const words = text.split(' '), lines = []; let cur = '';
   for (const wd of words) {
     const tryL = cur ? cur + ' ' + wd : wd;
-    if (ctx.measureText(tryL.replace(/[*~]/g, '')).width > maxW && cur) { lines.push(cur); cur = wd; } else cur = tryL;
+    if (ctx.measureText(tryL.replace(/[*~]/g, '')).width > lim && cur) { lines.push(cur); cur = wd; } else cur = tryL;
   }
   lines.push(cur);
   for (let k = 0; k < lines.length - 1; k++) if ((lines[k].match(/~/g) || []).length % 2) { lines[k] += '~'; lines[k + 1] = '~' + lines[k + 1]; }
   ctx.restore();
   const k = 1 + 0.08 * Math.pow(clamp(1 - age / 0.14), 2);
   ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
-  lines.forEach((l, n) => txt(ctx, l, 0, (n - (lines.length - 1) / 2) * size * 1.24, size, t, 500 + n, { weight: 700, outline: 0.28 }));
+  lines.forEach((l, n) => txt(ctx, l, 0, (n - (lines.length - 1) / 2) * size * 1.24, size, t, 500 + n, { weight: 700, outline: 0.28, maxW: maxW + 60 }));
   ctx.restore();
 }
 
@@ -489,7 +491,7 @@ export function cara(ctx, x, y, r, t, seed, a = 1, tipo = {}) {
 }
 
 // Rollo de pergamino: hoja con renglones entre dos rodillos de madera. (x, y) = centro; w = ancho de la hoja.
-export function rollo(ctx, x, y, w, h, t, seed, prog = 1) {
+export function rollo(ctx, x, y, w, h, t, seed, prog = 1, { lineas = true } = {}) {
   if (prog <= 0) return;
   const sheet = [[x - w / 2, y - h / 2], [x + w / 2, y - h / 2 + 4], [x + w / 2, y + h / 2 + 2], [x - w / 2, y + h / 2]];
   const p0 = clamp(prog / 0.4);
@@ -507,7 +509,7 @@ export function rollo(ctx, x, y, w, h, t, seed, prog = 1) {
       }
     }
   }
-  const rows = Math.max(3, Math.round(h / 26)), pr = clamp((prog - 0.4) / 0.6) * rows;
+  const rows = lineas ? Math.max(3, Math.round(h / 26)) : 0, pr = clamp((prog - 0.4) / 0.6) * rows;
   for (let r = 0; r < rows; r++) {
     const f = clamp(pr - r); if (f <= 0) continue;
     const yy = y - h / 2 + (r + 0.9) * (h / (rows + 0.6));
@@ -921,7 +923,9 @@ export function planta(ctx, x, y, h, t, seed, { crecer = 1, seca = 0 } = {}) {
   for (let i = 1; i <= nl; i++) {
     const k = Math.min(14, Math.round(i * 14 / 12)), [px, py0] = stem[k], py = py0 + droop * k * k * 1.2, side = i % 2 ? 1 : -1;
     const L = h * (0.16 + hz(seed + i) * 0.06) * (1 - seca * 0.45), an = -Math.PI / 2 + side * 0.9 + seca * side * 1.6 + Math.sin(t * 1.5 + i) * 0.05;
-    const leaf = xf([[0, 0], [L * 0.35, -L * 0.42], [L * 0.8, -L * 0.38], [L, 0], [L * 0.8, L * 0.38], [L * 0.35, L * 0.42]], px, py, an);
+    // hoja ancha en forma de corazón (como de calabaza), con muchos puntos para que no salga en polígono
+    const leaf = xf(Array.from({ length: 24 }, (_, q) => { const a = (q / 24) * Math.PI * 2, r0 = 0.5 + 0.12 * Math.cos(3 * a) - 0.18 * Math.pow(Math.max(0, Math.cos(a + Math.PI)), 6);
+      return [L * (0.5 + Math.cos(a) * r0), L * Math.sin(a) * r0 * 0.95]; }), px, py, an);
     ctx.save(); ctx.globalAlpha *= 1 - seca * 0.35;
     fillPoly(ctx, leaf); ln(ctx, leaf, t, seed + 10 + i, { w: 3, close: true, j: 1.2 });
     ln(ctx, xf([[0, 0], [L * 0.9, 0]], px, py, an), t, seed + 30 + i, { w: 1.8, alpha: 0.7, j: 0.5 });
