@@ -12,13 +12,13 @@
  "loop": 0.45,
  "voice": {
   "file": "voice.mp3",
-  "tempo": 1.0,
+  "tempo": 1.15,
   "semitones": 0,
-  "pause": 0.12,
-  "comma": 0.05,
-  "gap": 0.25,
-  "lead": 0.06,
-  "min": 2.0
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
  },
  "scale": 1.3333334,
  "title": "¿Cuánto medía Goliat? La Biblia da el número",
@@ -28,7 +28,9 @@
    "caps": [
     "¿Goliat medía *casi tres metros*?"
    ],
-   "say": "¿Goliat medía casi tres metros?",
+   "say": [
+    "¿Goliat medía casi tres metros?"
+   ],
    "fx": [
     {
      "type": "thud",
@@ -43,7 +45,11 @@
     "«*seis codos y un palmo*»",
     "1 Samuel 17:4"
    ],
-   "say": "La Biblia dice: seis codos y un palmo. Primero de Samuel, diecisiete, cuatro.",
+   "say": [
+    "La Biblia dice:",
+    "seis codos y un palmo.",
+    "Primero de Samuel, diecisiete, cuatro."
+   ],
    "fx": [
     {
      "type": "lapiz",
@@ -62,7 +68,10 @@
     "Un codo: del codo a la punta de los dedos.",
     "Unos *45 centímetros*."
    ],
-   "say": "Un codo es del codo a la punta de los dedos: unos cuarenta y cinco centímetros.",
+   "say": [
+    "Un codo es del codo a la punta de los dedos:",
+    "unos cuarenta y cinco centímetros."
+   ],
    "fx": [
     {
      "type": "lapiz",
@@ -81,7 +90,10 @@
     "Un palmo: la mano abierta.",
     "Unos *22*."
    ],
-   "say": "Un palmo, la mano abierta: unos veintidós.",
+   "say": [
+    "Un palmo, la mano abierta:",
+    "unos veintidós."
+   ],
    "fx": [
     {
      "type": "lapiz",
@@ -100,7 +112,10 @@
     "6 × 45 = *270*",
     "270 + 22 = *292 centímetros*"
    ],
-   "say": "Seis por cuarenta y cinco: doscientos setenta. Más veintidós: doscientos noventa y dos centímetros.",
+   "say": [
+    "Seis por cuarenta y cinco: doscientos setenta.",
+    "Más veintidós: doscientos noventa y dos centímetros."
+   ],
    "fx": [
     {
      "type": "lapiz",
@@ -124,7 +139,10 @@
     "Casi *tres metros*.",
     "Más alto que una portería de futbol."
    ],
-   "say": "Casi tres metros. Más alto que una portería de futbol.",
+   "say": [
+    "Casi tres metros.",
+    "Más alto que una portería de futbol."
+   ],
    "fx": [
     {
      "type": "lapiz",
@@ -143,7 +161,11 @@
     "de los rollos del mar Muerto…",
     "dice «*cuatro* codos y un palmo»."
    ],
-   "say": "Pero el manuscrito más antiguo, de los rollos del mar Muerto, dice: cuatro codos y un palmo.",
+   "say": [
+    "Pero el manuscrito más antiguo,",
+    "de los rollos del mar Muerto,",
+    "dice: cuatro codos y un palmo."
+   ],
    "fx": [
     {
      "type": "lapiz",
@@ -167,7 +189,10 @@
     "4 × 45 + 22 = *202*",
     "Unos *dos metros*."
    ],
-   "say": "Cuatro por cuarenta y cinco, más veintidós: doscientos dos. Unos dos metros.",
+   "say": [
+    "Cuatro por cuarenta y cinco, más veintidós: doscientos dos.",
+    "Unos dos metros."
+   ],
    "fx": [
     {
      "type": "lapiz",
@@ -186,7 +211,11 @@
     "Unos *57 kilos*.",
     "Como cargar a otra persona."
    ],
-   "say": "Aun así, su armadura pesaba cinco mil siclos de bronce: unos cincuenta y siete kilos. Como cargar a otra persona encima.",
+   "say": [
+    "Aun así, su armadura pesaba cinco mil siclos de bronce:",
+    "unos cincuenta y siete kilos.",
+    "Como cargar a otra persona encima."
+   ],
    "fx": [
     {
      "type": "lapiz",
@@ -210,8 +239,11 @@
     "Y David lo enfrentó…",
     "con una *honda* y una piedra."
    ],
-   "say": "Y David lo enfrentó con una honda y una piedra.",
-   "hold": 1.0,
+   "say": [
+    "Y David lo enfrentó",
+    "con una honda y una piedra."
+   ],
+   "hold": 0.4,
    "fx": [
     {
      "type": "giro",
@@ -242,7 +274,11 @@
     "¿*Dos metros* o *tres*?",
     "Te leo en los comentarios."
    ],
-   "say": "¿Tú qué crees: dos metros o tres? Te leo en los comentarios.",
+   "say": [
+    "¿Tú qué crees:",
+    "dos metros o tres?",
+    "Te leo en los comentarios."
+   ],
    "fx": [
     {
      "type": "pop",
