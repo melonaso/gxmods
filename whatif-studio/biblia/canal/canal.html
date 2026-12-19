@@ -11,8 +11,13 @@ for (const [fam, file, w] of [['Marker', 'permanent-marker.woff2', '400'], ['Kal
 }
 const load = (n) => new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = `../dibujos/personaje/${n}.png`; });
 const img = await load('13-leyendo');
-// Foto de perfil: ?d=<dibujo> elige el dibujo; recorte cuadrado [x, y, lado] en fracciones del ancho del dibujo.
-const PERFIL = { '13-leyendo': [0, 0, 1], '16-festejando': [0, 0, 1], '10-senalando': [0, 0, 0.85] };
+// Foto de perfil: ?d=<dibujo> elige el dibujo; centro (cx, cy) y lado del cuadro visible, en píxeles del dibujo.
+// cruz: collar con cruz amarilla (pedido del dueño, 19 dic): puntos del cuello y del centro del pecho, en el dibujo.
+const PERFIL = {
+  '13-leyendo': { cx: 520, cy: 550, side: 1120, cruz: { l: [452, 468], r: [614, 466], c: [532, 585] } },
+  '16-festejando': { cx: 566, cy: 566, side: 1133 },
+  '10-senalando': { cx: 604, cy: 604, side: 1209 },
+};
 const D = P.get('d') || '13-leyendo';
 const INK = '#f4f1ea', BG = '#0b0b0b';
 let s = 7; const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
@@ -55,8 +60,20 @@ if (MODE === 'perfil') {
   c.width = c.height = 800;
   ctx.fillStyle = BG; ctx.fillRect(0, 0, 800, 800);
   // Recorte cuadrado de la parte de arriba del dibujo (YouTube lo muestra en círculo).
-  const im = await load(D), [fx, fy, fs] = PERFIL[D], sw = im.width * fs;
-  const k = 700 / sw; ctx.drawImage(im, im.width * fx, im.width * fy, sw, sw, 50, 90, 700, 700);
+  const im = await load(D), G = PERFIL[D], k = 760 / G.side, dx = 400 - G.cx * k, dy = 400 - G.cy * k;
+  ctx.drawImage(im, dx, dy, im.width * k, im.height * k);
+  if (G.cruz) {
+    const T = ([x, y]) => [dx + x * k, dy + y * k], [l, r, m] = [T(G.cruz.l), T(G.cruz.r), T(G.cruz.c)];
+    // cordón: curva del cuello al pecho (a lápiz, delgado)
+    const cord = []; for (let i = 0; i <= 16; i++) { const t = i / 16, u = 1 - t;
+      cord.push([u * u * l[0] + 2 * u * t * (m[0] - 6) + t * t * r[0], u * u * l[1] + 2 * u * t * (m[1] + (m[1] - l[1]) * 0.9) + t * t * r[1]]); }
+    line(cord, 3.2);
+    // cruz amarilla colgando del punto más bajo del cordón
+    const bx = cord[8][0], by = cord[8][1], h = 80 * k / 0.68, w = h * 0.62, Y = '#f5c518';
+    line([[bx, by], [bx, by + 6]], 3.2);
+    line(seg(bx, by + 4, bx, by + 4 + h, 6), 11, Y);
+    line(seg(bx - w / 2, by + 4 + h * 0.3, bx + w / 2, by + 4 + h * 0.3, 5), 11, Y);
+  }
 } else {
   c.width = 2560; c.height = 1440;
   ctx.fillStyle = BG; ctx.fillRect(0, 0, 2560, 1440);
