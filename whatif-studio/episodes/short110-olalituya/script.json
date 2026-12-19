@@ -1,0 +1,110 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 112.1,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": false,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si una ola fuera más alta que un rascacielos?",
+  "hookTitle": [
+    "¿Y SI UNA OLA FUERA MÁS",
+    "ALTA QUE UN RASCACIELOS?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Y si una ola fuera *más alta que un rascacielos*?…",
+        "La verías venir *más alta que la Torre Latinoamericana*."
+      ],
+      "say": [
+        "¿Y si una ola fuera más alta que un rascacielos?…",
+        "La verías venir más alta que la Torre Latinoamericana."
+      ]
+    },
+    {
+      "id": "arboles",
+      "caps": [
+        "Arrancaría *todos los árboles* de la montaña, hasta la punta."
+      ],
+      "say": [
+        "Arrancaría todos los árboles de la montaña, hasta la punta."
+      ]
+    },
+    {
+      "id": "montana",
+      "caps": [
+        "*No la causaría el viento*:",
+        "la causaría *una montaña cayendo al mar*."
+      ],
+      "say": [
+        "No la causaría el viento:",
+        "la causaría una montaña cayendo al mar."
+      ]
+    },
+    {
+      "id": "barco",
+      "caps": [
+        "Un barco que estuviera ahí *subiría como en un elevador*."
+      ],
+      "say": [
+        "Un barco que estuviera ahí subiría como en un elevador."
+      ]
+    },
+    {
+      "id": "yapaso",
+      "caps": [
+        "*Y ya pasó*: en mil novecientos cincuenta y ocho, en Alaska,",
+        "una ola subió *quinientos veinticuatro metros*."
+      ],
+      "say": [
+        "Y ya pasó: en mil novecientos cincuenta y ocho, en Alaska,",
+        "una ola subió quinientos veinticuatro metros."
+      ]
+    },
+    {
+      "id": "vivos",
+      "caps": [
+        "Un pescador y su hijo de siete años estaban en su barco…",
+        "y *sobrevivieron*."
+      ],
+      "say": [
+        "Un pescador y su hijo de siete años estaban en su barco…",
+        "y sobrevivieron."
+      ]
+    }
+  ]
+}

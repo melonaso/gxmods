@@ -1,0 +1,112 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 116.7,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": false,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si naciera una isla en medio del mar?",
+  "hookTitle": [
+    "¿Y SI NACIERA UNA ISLA",
+    "EN MEDIO DEL MAR?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Y si *naciera una isla* en medio del mar?…",
+        "Verías el agua *hervir* y una columna de humo salir de las olas."
+      ],
+      "say": [
+        "¿Y si naciera una isla en medio del mar?…",
+        "Verías el agua hervir y una columna de humo salir de las olas."
+      ]
+    },
+    {
+      "id": "sale",
+      "caps": [
+        "En unos días saldría *una montaña negra* del agua."
+      ],
+      "say": [
+        "En unos días saldría una montaña negra del agua."
+      ]
+    },
+    {
+      "id": "ceniza",
+      "caps": [
+        "Al principio sería pura *ceniza y roca caliente*:",
+        "*ni una planta*."
+      ],
+      "say": [
+        "Al principio sería pura ceniza y roca caliente:",
+        "ni una planta."
+      ]
+    },
+    {
+      "id": "llegan",
+      "caps": [
+        "Luego llegarían *semillas con el viento*, pájaros…",
+        "y hasta *insectos flotando*."
+      ],
+      "say": [
+        "Luego llegarían semillas con el viento, pájaros…",
+        "y hasta insectos flotando."
+      ]
+    },
+    {
+      "id": "yapaso",
+      "caps": [
+        "*Y ya pasó*: en mil novecientos sesenta y tres",
+        "nació una isla frente a Islandia, *Surtsey*."
+      ],
+      "say": [
+        "Y ya pasó: en mil novecientos sesenta y tres",
+        "nació una isla frente a Islandia, Surtsey."
+      ]
+    },
+    {
+      "id": "hoy",
+      "caps": [
+        "Hoy está *llena de plantas*…",
+        "y solo la pueden pisar *los científicos*."
+      ],
+      "say": [
+        "Hoy está llena de plantas…",
+        "y solo la pueden pisar los científicos."
+      ]
+    }
+  ]
+}

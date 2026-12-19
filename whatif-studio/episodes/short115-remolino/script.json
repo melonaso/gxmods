@@ -1,0 +1,110 @@
+{
+  "type": "2d",
+  "fps": 60,
+  "narration": false,
+  "captions": "pop",
+  "cps": 18,
+  "cueMin": 1.4,
+  "gap": 0.15,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "punch": 0.06,
+  "sfx": true,
+  "voice": {
+    "file": "voice.mp3",
+    "tempo": 1.15,
+    "semitones": 2,
+    "pause": 0.12,
+    "comma": 0.05,
+    "gap": 0.22,
+    "lead": 0.06,
+    "min": 2.0
+  },
+  "scale": 1.3333334,
+  "music": {
+    "bpm": 122.0,
+    "drums": true,
+    "minor": true,
+    "loop": true
+  },
+  "grade": {
+    "sat": 1.12,
+    "con": 1.06,
+    "bloom": 0.24
+  },
+  "whip": 60,
+  "cuePunch": 0.035,
+  "loop": 0.45,
+  "seamLoop": false,
+  "loopBars": 4,
+  "hookZoom": 0.12,
+  "title": "¿Y si hubiera un remolino gigante en el mar?",
+  "hookTitle": [
+    "¿Y SI HUBIERA UN REMOLINO",
+    "GIGANTE EN EL MAR?"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "caps": [
+        "¿Y si hubiera *un remolino gigante* en el mar?…",
+        "Verías el agua girar y hundirse *como en una coladera*."
+      ],
+      "say": [
+        "¿Y si hubiera un remolino gigante en el mar?…",
+        "Verías el agua girar y hundirse como en una coladera."
+      ]
+    },
+    {
+      "id": "corriente",
+      "caps": [
+        "La corriente iría a *cuarenta kilómetros por hora*, más rápido que un coche en la ciudad."
+      ],
+      "say": [
+        "La corriente iría a cuarenta kilómetros por hora, más rápido que un coche en la ciudad."
+      ]
+    },
+    {
+      "id": "ancho",
+      "caps": [
+        "Un remolino podría medir *diez metros de ancho*."
+      ],
+      "say": [
+        "Un remolino podría medir diez metros de ancho."
+      ]
+    },
+    {
+      "id": "marea",
+      "caps": [
+        "Dos veces al día, la marea *lo encendería*…",
+        "y *lo apagaría*."
+      ],
+      "say": [
+        "Dos veces al día, la marea lo encendería…",
+        "y lo apagaría."
+      ]
+    },
+    {
+      "id": "existe",
+      "caps": [
+        "*Y ya existe*: está en Noruega,",
+        "y lo llaman *el Maelstrom*."
+      ],
+      "say": [
+        "Y ya existe: está en Noruega,",
+        "y lo llaman el Maelstrom."
+      ]
+    },
+    {
+      "id": "verne",
+      "caps": [
+        "*Julio Verne* lo usó en su novela:",
+        "es el que casi se traga al *submarino Nautilus*."
+      ],
+      "say": [
+        "Julio Verne lo usó en su novela:",
+        "es el que casi se traga al submarino Nautilus."
+      ]
+    }
+  ]
+}
