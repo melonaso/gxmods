@@ -749,3 +749,192 @@ export function marco(ctx, x, y, w, h, t, seed, fn, { placa = '', prog = 1 } = {
     txt(ctx, placa, x + w / 2, py, 34, t, seed + 6, { weight: 700, maxW: pw - 20 });
   }
 }
+
+// ---------- mar, barco, pez, ciudad, sol, planta (Jonás y siguientes) ----------
+
+// Altura de la ola en x (para poner cosas a flote).
+export const olaY = (x, y, t, amp, len = 260, seed = 0) => y + Math.sin(x / len * Math.PI * 2 - t * 1.6 + seed) * amp + Math.sin(x / (len * 0.43) - t * 2.3 + seed * 2) * amp * 0.35;
+// Mar: superficie ondulada con crestas, relleno negro abajo, renglones de olas más chicas y rayado.
+export function olas(ctx, x0, x1, y, t, seed, { amp = 18, len = 260, rows = 4, bottom = 1200, prog = 1 } = {}) {
+  if (prog <= 0) return;
+  const top = [];
+  for (let x = x0; x <= x1; x += 18) top.push([x, olaY(x, y, t, amp, len, seed)]);
+  fillPoly(ctx, [...top, [x1, bottom], [x0, bottom]]);
+  ln(ctx, top, t, seed, { w: 5, prog, sk: 0.5 });
+  if (prog < 1) return;
+  for (let i = 0; i < top.length; i += 7) {   // crestas rizadas donde la ola está alta
+    const [cx0, cy0] = top[i]; if (cy0 > y - amp * 0.4) continue;
+    ln(ctx, ring(cx0 + 14, cy0 + 2, 14, 10, Math.PI, Math.PI * 2.2, 8), t, seed + i, { w: 3, j: 0.8 });
+  }
+  for (let r = 1; r <= rows; r++) {
+    const yy = y + r * (amp * 1.6 + 22), a = 0.75 - r * 0.12;
+    for (let x = x0 + ((r * 97) % 140); x < x1; x += 220 + hz(seed + r * 3 + x) * 120) {
+      const L = 70 + hz(seed + x) * 60, pts = [];
+      for (let k = 0; k <= 6; k++) pts.push([x + k * L / 6, olaY(x + k * L / 6, yy, t * 0.8, amp * 0.4, len * 0.6, seed + r)]);
+      ln(ctx, pts, t, seed + r * 50 + x, { w: 2.6, alpha: a, j: 1 });
+    }
+  }
+  hatch(ctx, [...top.map(([px, py]) => [px, py + amp * 2.2 + rows * 30]), [x1, bottom], [x0, bottom]], t, seed + 3, { gap: 12, a: 0.22, w: 1.5, ang: -0.2 });
+}
+
+// Barco antiguo: casco curvo con tablones, mástil, vela con franjas (inflada por el viento), cuerdas y banderín.
+// (x, y) = centro en la línea de flotación; s = escala (largo ≈ 520·s). tilt = inclinación (radianes).
+export function barco(ctx, x, y, s, t, seed, { tilt = 0, vela = 1, prog = 1, remos = true } = {}) {
+  if (prog <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(tilt); ctx.scale(s, s);
+  const hull = [[-270, -70], [-235, -60], [-160, -48], [0, -45], [160, -48], [230, -66], [285, -110], [255, -40], [200, 25], [80, 48], [-90, 48], [-200, 22], [-250, -20]];
+  const p0 = clamp(prog / 0.5);
+  if (p0 >= 1) fillPoly(ctx, hull);
+  ln(ctx, hull, 0 + t, seed, { w: 7, close: true, prog: p0, sk: 0.5 });
+  if (p0 >= 1) {
+    for (let i = 1; i <= 3; i++) ln(ctx, [[-245 + i * 10, -45 + i * 22], [-120, -32 + i * 22], [120, -32 + i * 22], [250 - i * 18, -52 + i * 20]], t, seed + i, { w: 2.4, alpha: 0.7 });
+    hatch(ctx, hull.slice(7).concat([[-250, -20]]), t, seed + 5, { gap: 8, a: 0.35, w: 1.6 });
+    for (let i = 0; i < 6; i++) ctx.fillStyle = INK, ctx.beginPath(), ctx.arc(-170 + i * 62, -18, 6, 0, Math.PI * 2), ctx.fill();   // agujeros de remos
+    if (remos) for (let i = 0; i < 6; i++) { const a = Math.sin(t * 3 + i * 0.4) * 0.25; ln(ctx, [[-170 + i * 62, -18], [-200 + i * 62 + Math.sin(a) * 40, 70 + Math.cos(a) * 10]], t, seed + 20 + i, { w: 4 }); }
+  }
+  const pm = clamp((prog - 0.4) / 0.6);
+  if (pm > 0) {
+    ln(ctx, [[0, -45], [0, -400]], t, seed + 6, { w: 9, prog: pm, sk: 0.4 });
+    ln(ctx, [[-150, -360], [150, -360]], t, seed + 7, { w: 6, prog: pm });   // verga
+    if (pm >= 1) {
+      const bulge = 40 * vela + Math.sin(t * 3 + seed) * 6 * vela;
+      const sail = [[-145, -355], [145, -355], [140 + bulge * 0.3, -230], [130, -110], [0, -110 + bulge * 0.4], [-130, -110], [-140 + bulge * 0.3, -230]];
+      fillPoly(ctx, sail); ln(ctx, sail, t, seed + 8, { w: 5, close: true, sk: 0.5 });
+      for (let i = -2; i <= 2; i++) ln(ctx, [[i * 55, -353], [i * 55 + bulge * 0.35, -230], [i * 52, -112 + bulge * 0.3 * (1 - Math.abs(i) / 3)]], t, seed + 10 + i, { w: 3, alpha: 0.75 });   // franjas
+      hatch(ctx, [[-145, -355], [-50, -355], [-45, -110], [-130, -110]], t, seed + 16, { gap: 9, a: 0.3, w: 1.5 });
+      for (const [a, b] of [[[0, -400], [280, -105]], [[0, -400], [-265, -68]], [[-150, -360], [-230, -60]], [[150, -360], [220, -62]]]) ln(ctx, [a, b], t, seed + a[0] + b[0], { w: 1.8, alpha: 0.7 });
+      const fw = Math.sin(t * 6 + seed) * 8;
+      ln(ctx, [[0, -400], [55, -410 + fw], [30, -390 + fw * 0.5], [0, -385]], t, seed + 17, { w: 3.5, close: true });
+    }
+  }
+  ctx.restore();
+}
+
+// Gran pez (no ballena): cuerpo con aleta de cola en horquilla, escamas en filas, aletas, agalla, ojo y boca que se
+// abre (boca 0–1). (x, y) = centro; L = largo; dir = 1 mira a la derecha. Devuelve la posición de la boca.
+export function pez(ctx, x, y, L, t, seed, { boca = 0.2, dir = 1, prog = 1, rot = 0 } = {}) {
+  if (prog <= 0) return [x + dir * L * 0.5, y];
+  const H = L * 0.36, sw = Math.sin(t * 3 + seed) * 0.08, m = boca * 0.5;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(dir, 1);
+  const tail = [[-L * 0.42, 0], [-L * 0.62, -H * 0.65 + sw * L * 0.4], [-L * 0.55, 0], [-L * 0.62, H * 0.65 + sw * L * 0.4]];
+  fillPoly(ctx, tail); ln(ctx, tail, t, seed, { w: 6, close: true, prog: clamp(prog * 2) });
+  const up = [], dn = [];
+  for (let i = 0; i <= 20; i++) {
+    const u = i / 20, xx = -L * 0.45 + u * L * 0.95, hh = H * Math.pow(Math.sin(Math.PI * (0.08 + 0.9 * u)), 0.8);
+    up.push([xx, -hh * (u > 0.88 ? 1 - (u - 0.88) * 2.5 * (1 + m * 6) : 1)]); dn.push([xx, hh * (u > 0.88 ? 1 - (u - 0.88) * 2.5 * (1 + m * 6) : 1) * 0.92]);
+  }
+  const mouthX = L * 0.5, mouth = [[mouthX, -H * 0.05 - m * H], [L * 0.38, 0], [mouthX, H * 0.05 + m * H]];
+  const body = [...up, mouth[0], mouth[1], mouth[2], ...dn.reverse()];
+  const p0 = clamp(prog / 0.6);
+  if (p0 >= 1) fillPoly(ctx, body);
+  ln(ctx, body, t, seed + 1, { w: 7, close: true, prog: p0, sk: 0.55 });
+  if (p0 >= 1) {
+    // escamas: filas de arquitos
+    ctx.save(); ctx.beginPath(); body.forEach(([px, py], i) => (i ? ctx.lineTo(px, py) : ctx.moveTo(px, py))); ctx.closePath(); ctx.clip();
+    ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.globalAlpha = 0.55; ctx.beginPath();
+    const sc = L * 0.045;
+    for (let r = -6; r <= 6; r++) for (let c = 0; c < 18; c++) {
+      const sx = -L * 0.35 + c * sc * 1.6 + (r % 2) * sc * 0.8, sy = r * sc * 0.95;
+      if (sx > L * 0.22) continue;
+      ctx.moveTo(sx + sc * 0.8, sy); ctx.arc(sx, sy, sc * 0.8, 0, Math.PI * 0.85);
+    }
+    ctx.stroke(); ctx.restore();
+    hatch(ctx, dn.map(([px, py]) => [px, py]).concat([[L * 0.38, 0], [-L * 0.45, 0]]), t, seed + 2, { gap: 9, a: 0.3, w: 1.6, ang: 0.3 });
+    // agalla, ojo, aletas
+    ln(ctx, ring(L * 0.2, 0, H * 0.25, H * 0.7, -Math.PI * 0.45, Math.PI * 0.45, 10), t, seed + 3, { w: 4 });
+    const eye = [L * 0.33, -H * 0.38];
+    fillPoly(ctx, ring(eye[0], eye[1], H * 0.14, H * 0.14, 0, Math.PI * 2, 14)); ln(ctx, ring(eye[0], eye[1], H * 0.14, H * 0.14, 0, Math.PI * 2, 14), t, seed + 4, { w: 4 });
+    ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(eye[0] + H * 0.03, eye[1], H * 0.075, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = BG; ctx.beginPath(); ctx.arc(eye[0] + H * 0.05, eye[1] - H * 0.03, H * 0.025, 0, Math.PI * 2); ctx.fill();
+    const dorsal = [[-L * 0.15, -H * 0.95], [-L * 0.02, -H * 1.45 + sw * 40], [L * 0.12, -H * 0.98]];
+    fillPoly(ctx, dorsal); ln(ctx, dorsal, t, seed + 5, { w: 5 });
+    for (let i = 1; i < 4; i++) ln(ctx, [[-L * 0.13 + i * L * 0.06, -H * 0.97], [-L * 0.06 + i * L * 0.03, -H * 1.3]], t, seed + 5 + i, { w: 2, alpha: 0.7 });
+    const pect = [[L * 0.12, H * 0.2], [-L * 0.02, H * 0.55 + sw * 60], [L * 0.05, H * 0.25]];
+    fillPoly(ctx, pect); ln(ctx, pect, t, seed + 9, { w: 4, close: true });
+    if (m > 0.05) {   // adentro de la boca: oscuro con dientitos
+      fillPoly(ctx, mouth, BG);
+      ctx.fillStyle = INK; for (let i = 0; i < 4; i++) { const tx = L * 0.42 + i * L * 0.02; ctx.beginPath(); ctx.moveTo(tx, -m * H * 0.9 * (tx - L * 0.38) / (L * 0.12)); ctx.lineTo(tx + L * 0.008, -m * H * 0.5 * (tx - L * 0.38) / (L * 0.12) + 10); ctx.lineTo(tx + L * 0.016, -m * H * 0.9 * (tx - L * 0.38) / (L * 0.12)); ctx.fill(); }
+    }
+  }
+  ctx.restore();
+  return [x + dir * (L * 0.44) * Math.cos(rot), y + L * 0.44 * Math.sin(rot) * dir];
+}
+
+// Sol: círculo con rayitos que giran y sombreado. Rojo no: es INK (o el color que se dé).
+export function sol(ctx, x, y, r, t, seed, { col = INK, prog = 1 } = {}) {
+  if (prog <= 0) return;
+  const c = ring(x, y, r, r, 0, Math.PI * 2, 24);
+  fillPoly(ctx, c); ln(ctx, c, t, seed, { w: Math.max(4, r * 0.07), col, prog: clamp(prog * 1.5), sk: 0.5 });
+  if (prog < 0.6) return;
+  hatch(ctx, ring(x + r * 0.2, y + r * 0.2, r * 0.75, r * 0.75, -0.3, Math.PI * 1.1, 12), t, seed + 1, { gap: Math.max(5, r * 0.12), a: 0.4, w: 1.6, col });
+  for (let i = 0; i < 12; i++) {
+    const a = i / 12 * Math.PI * 2 + t * 0.3, l0 = r * 1.25, l1 = r * (i % 2 ? 1.6 : 1.85);
+    ln(ctx, [[x + Math.cos(a) * l0, y + Math.sin(a) * l0], [x + Math.cos(a) * l1, y + Math.sin(a) * l1]], t, seed + 2 + i, { w: Math.max(3, r * 0.06), col });
+  }
+}
+
+// Ciudad antigua amurallada (Nínive): muralla con almenas, torres, puerta en arco, casas de techo plano y un zigurat
+// atrás. (x, y) = centro del pie de la muralla; w = ancho.
+export function ciudad(ctx, x, y, w, t, seed, prog = 1, { zigurat = true } = {}) {
+  if (prog <= 0) return;
+  const h = w * 0.16, x0 = x - w / 2, x1 = x + w / 2, R = (k) => hz(seed + k * 3.7);
+  revelar(ctx, x0 - 40, y - w * 0.6, w + 80, w * 0.6 + 20, prog, () => {
+    if (zigurat) {   // zigurat escalonado atrás
+      for (let i = 0; i < 4; i++) {
+        const zw = w * (0.32 - i * 0.065), zy = y - h - i * h * 0.55, z = [[x - zw / 2, zy], [x - zw / 2 + 10, zy - h * 0.55], [x + zw / 2 - 10, zy - h * 0.55], [x + zw / 2, zy]];
+        fillPoly(ctx, z); ln(ctx, z, t, seed + i, { w: 4, sk: 0.4 }); hatch(ctx, [[x + zw / 4, zy], [x + zw / 2, zy], [x + zw / 2 - 10, zy - h * 0.55], [x + zw / 4, zy - h * 0.55]], t, seed + 10 + i, { gap: 7, a: 0.4, w: 1.5 });
+      }
+      ln(ctx, [[x - 12, y - h - h * 0.4], [x - 12, y - h * 3.3]], t, seed + 20, { w: 2.5, alpha: 0.7 }); ln(ctx, [[x + 12, y - h - h * 0.4], [x + 12, y - h * 3.3]], t, seed + 21, { w: 2.5, alpha: 0.7 });
+    }
+    for (let i = 0; i < 9; i++) {   // casas detrás de la muralla
+      const hx = x0 + w * (0.06 + i * 0.105) + (R(i) - 0.5) * 20, hw = w * (0.07 + R(i + 9) * 0.03), hh = h * (0.5 + R(i + 20) * 0.7);
+      if (zigurat && Math.abs(hx - x) < w * 0.15) continue;
+      const hs = [[hx, y - h + 4], [hx, y - h - hh], [hx + hw, y - h - hh], [hx + hw, y - h + 4]];
+      fillPoly(ctx, hs); ln(ctx, hs, t, seed + 30 + i, { w: 3.5 });
+      ctx.fillStyle = INK; ctx.fillRect(hx + hw * 0.3, y - h - hh * 0.7, hw * 0.16, hh * 0.22); ctx.fillRect(hx + hw * 0.6, y - h - hh * 0.7, hw * 0.16, hh * 0.22);
+    }
+    const wall = [[x0, y], [x0, y - h]];
+    for (let k = 0, n = Math.round(w / 34); k < n; k++) { const a = x0 + k * w / n, b = a + w / n; wall.push([a, y - h], [a, y - h - 16], [(a + b) / 2, y - h - 16], [(a + b) / 2, y - h]); }
+    wall.push([x1, y - h], [x1, y]);
+    fillPoly(ctx, wall); ln(ctx, wall, t, seed + 40, { w: 4.5, sk: 0.5 });
+    for (let r = 1; r < 4; r++) ln(ctx, [[x0 + 6, y - r * h / 4], [x1 - 6, y - r * h / 4]], t, seed + 41 + r, { w: 1.6, alpha: 0.45 });   // hileras de ladrillo
+    for (const tx of [x0, x - w * 0.22, x + w * 0.22, x1]) {   // torres
+      const tw = w * 0.05, th = h * 1.6, tp = [[tx - tw, y], [tx - tw, y - th], [tx - tw - 6, y - th], [tx - tw - 6, y - th - 18], [tx + tw + 6, y - th - 18], [tx + tw + 6, y - th], [tx + tw, y - th], [tx + tw, y]];
+      fillPoly(ctx, tp); ln(ctx, tp, t, seed + tx, { w: 4.5, sk: 0.4 }); hatch(ctx, [[tx, y], [tx + tw, y], [tx + tw, y - th], [tx, y - th]], t, seed + tx + 1, { gap: 7, a: 0.4, w: 1.5 });
+      ctx.fillStyle = INK; ctx.fillRect(tx - 4, y - th * 0.75, 8, 18);
+    }
+    const gate = [[x - h * 0.4, y], ...ring(x, y - h * 0.55, h * 0.4, h * 0.4, Math.PI, Math.PI * 2, 10), [x + h * 0.4, y]];
+    fillPoly(ctx, gate, BG); ln(ctx, gate, t, seed + 50, { w: 4.5 }); hatch(ctx, gate, t, seed + 51, { gap: 6, a: 0.6, cross: true, w: 1.5 });
+    ln(ctx, [[x0 - 40, y + 2], [x1 + 40, y + 4]], t, seed + 52, { w: 3, alpha: 0.8 });
+  });
+}
+
+// Enredadera que crece y da sombra (la calabacera de Jonás): tallo que sube y se arquea, hojas grandes redondas.
+// crecer 0–1; seca 0–1 (las hojas se caen y se encogen). (x, y) = pie.
+export function planta(ctx, x, y, h, t, seed, { crecer = 1, seca = 0 } = {}) {
+  if (crecer <= 0) return;
+  const stem = [];
+  for (let i = 0; i <= 14; i++) { const u = i / 14; stem.push([x + Math.sin(u * Math.PI * 0.9) * h * 0.7 * u + Math.sin(u * 9 + seed) * 8, y - Math.sin(u * Math.PI * 0.62) * h]); }
+  const droop = seca * 0.5;
+  ln(ctx, stem.map(([px, py], i) => [px, py + droop * i * i * 1.2]), t, seed, { w: 7 - seca * 2, prog: crecer, sk: 0.4 });
+  const nl = Math.floor(12 * crecer);
+  for (let i = 1; i <= nl; i++) {
+    const k = Math.min(14, Math.round(i * 14 / 12)), [px, py0] = stem[k], py = py0 + droop * k * k * 1.2, side = i % 2 ? 1 : -1;
+    const L = h * (0.16 + hz(seed + i) * 0.06) * (1 - seca * 0.45), an = -Math.PI / 2 + side * 0.9 + seca * side * 1.6 + Math.sin(t * 1.5 + i) * 0.05;
+    const leaf = xf([[0, 0], [L * 0.35, -L * 0.42], [L * 0.8, -L * 0.38], [L, 0], [L * 0.8, L * 0.38], [L * 0.35, L * 0.42]], px, py, an);
+    ctx.save(); ctx.globalAlpha *= 1 - seca * 0.35;
+    fillPoly(ctx, leaf); ln(ctx, leaf, t, seed + 10 + i, { w: 3, close: true, j: 1.2 });
+    ln(ctx, xf([[0, 0], [L * 0.9, 0]], px, py, an), t, seed + 30 + i, { w: 1.8, alpha: 0.7, j: 0.5 });
+    if (seca > 0.3) hatch(ctx, leaf, t, seed + 50 + i, { gap: 5, a: 0.5 * seca, w: 1.3 });
+    ctx.restore();
+  }
+}
+
+// Gusano de segmentos que se retuerce.
+export function gusano(ctx, x, y, s, t, seed) {
+  for (let i = 7; i >= 0; i--) {
+    const sx = x - i * 16 * s, sy = y + Math.sin(t * 8 - i * 0.9) * 7 * s - Math.max(0, Math.sin(t * 4 - i * 0.6)) * 10 * s;
+    const c = ring(sx, sy, 11 * s, 10 * s, 0, Math.PI * 2, 10); fillPoly(ctx, c); ln(ctx, c, t, seed + i, { w: 3, j: 0.6 });
+    if (i === 0) { ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(sx + 4 * s, sy - 3 * s, 2.5 * s, 0, Math.PI * 2); ctx.fill(); }
+  }
+}
