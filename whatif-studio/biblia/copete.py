@@ -2,7 +2,7 @@
 Del resultado «max» solo se toma lo que está en la parte de arriba de cada figura (cabeza) y cerca del dibujo normal,
 así el rayado del pompadour se conserva sin traer manchas del resto de la hoja.
 
-Uso: python3 -I copete.py normal.png max.png salida.png [fraccion_arriba=0.33]
+Uso: python3 -I copete.py normal.png max.png salida.png [fraccion_arriba=0.33] [cerca=181]
 """
 import sys
 import cv2
@@ -11,6 +11,7 @@ import numpy as np
 a = cv2.imread(sys.argv[1], cv2.IMREAD_UNCHANGED)
 b = cv2.imread(sys.argv[2], cv2.IMREAD_UNCHANGED)
 frac = float(sys.argv[4]) if len(sys.argv) > 4 else 0.33
+near_px = int(sys.argv[5]) if len(sys.argv) > 5 else 181   # qué tan lejos del dibujo normal se toma el copete
 A, B = a[..., 3].copy(), b[..., 3].copy()
 # quitar orillas de la hoja (tiras largas y delgadas) en las dos limpiezas
 for M in (A, B):
@@ -28,7 +29,7 @@ for i in range(1, n):
     if h < A.shape[0] * 0.25:
         continue
     head[max(0, y - int(h * 0.25)):y + int(h * frac), max(0, x - 20):x + w + 20] = True   # también arriba: el copete puede ir suelto
-near = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (181, 181))).astype(bool)   # cubre todo el interior del copete
+near = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (near_px, near_px))).astype(bool)   # cubre todo el interior del copete
 take = (head & near).astype(np.float32)
 wgt = cv2.GaussianBlur(take, (0, 0), 14)          # borde suave: sin cortes rectos donde termina la zona del copete
 out = np.maximum(A.astype(np.float32), B.astype(np.float32) * wgt).astype(np.uint8)

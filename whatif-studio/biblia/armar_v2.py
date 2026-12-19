@@ -54,5 +54,20 @@ b12 = pieza('12-explicando-v2-02')
 crop_ink(paste(b12, cara_feliz, 607, 335, w=185, r=6), 20).save(P / '12-explicando.png')
 # 13: hueco ≈ x 430–650, y 210–440; se borra la boquita en «o» que traía (la cara feliz pone la suya).
 b13 = pieza('13-leyendo-v2-01', erase=[(1000, 1625, 1345, 1676)])   # orilla de la hoja abajo a la derecha
-crop_ink(paste(b13, cara_feliz, 540, 330, w=190, r=6, clear=(30, 45)), 20).save(P / '13-leyendo.png')
+# cara más grande y más abajo (dueño, 19 dic)
+crop_ink(paste(b13, cara_feliz, 540, 352, w=222, r=6, clear=(30, 45)), 20).save(P / '13-leyendo.png')
+# Llorando (19 dic, el dueño): en la hoja de los dos de perfil, el de la derecha (mano en la cara) es «llorando» y las
+# «rayas» de arriba son su cara: ojos con lágrimas, nariz y boca triste. La cara se limpió de un recorte de la foto
+# (fotos/cara-llorando-recorte.jpg, umbral 170). El de la izquierda (mirando abajo, ceño fruncido) queda como enojado.
+subprocess.run([sys.executable, '-I', str(Path(__file__).resolve().parent / 'limpiar_dibujo.py'), str(D / 'fotos' / 'cara-llorando-recorte.jpg'),
+                str(tmp / 'cara-llorando.png'), '0', '170', '5'], check=True, capture_output=True)
+a = np.array(Image.open(tmp / 'cara-llorando.png').convert('RGBA'))
+n, lab, st, _ = cv2.connectedComponentsWithStats((a[:, :, 3] > 40).astype(np.uint8), 8)
+for i in range(1, n):
+    if st[i, cv2.CC_STAT_AREA] < 600:
+        a[:, :, 3][lab == i] = 0
+crop_ink(Image.fromarray(a)).save(P / 'cara-llorando.png')
+subprocess.run([sys.executable, '-I', str(Path(__file__).resolve().parent / 'separar.py'), str(V2 / '07-enojado-05-triste-perfil.png'), str(tmp), '40'], check=True, capture_output=True)
+crop_ink(Image.open(tmp / '07-enojado-05-triste-perfil-02.png').convert('RGBA'), 20).save(P / '07-enojado-perfil.png')
+crop_ink(Image.open(tmp / '07-enojado-05-triste-perfil-03.png').convert('RGBA'), 20).save(P / '06-llorando-perfil.png')
 print('listo')

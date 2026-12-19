@@ -202,3 +202,7 @@ el acabado).
   03 manos en la cabeza (cara-sorpresa nueva, de la misma hoja), 08 confundido (cara de su hoja), 12 explicando y
   13 leyendo (cara feliz). Los anteriores quedan en `personaje/v1/`. 04 asustado y 15 busto siguen siendo los de la
   primera tanda. En el gancho, la cara exagerada va 1.5× y un poco abajo para no tapar el copete.
+- **Correcciones del dueño (19 dic):** en la hoja de los dos de perfil, el de la derecha (mano en la cara) es **llorando**
+  (`personaje/06-llorando-perfil.png`) y las «rayas» de arriba son su cara (`cara-llorando.png`: ojos con lágrimas,
+  nariz y boca triste); el de la izquierda queda como `07-enojado-perfil.png`. 13 leyendo: cara feliz más grande y más
+  abajo. 08 confundido: el copete se completó (`copete.py … 0.4 401`: zona del copete más amplia).
