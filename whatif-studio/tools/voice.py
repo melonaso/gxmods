@@ -126,6 +126,11 @@ def process(clip, tempo, semis, out):
         return w.getnframes() / w.getframerate()
 
 
+def read_wav(path):
+    with wave.open(str(path)) as w:
+        return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32767
+
+
 def write_wav(path, x):
     with wave.open(str(path), 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
@@ -197,6 +202,22 @@ def main():
             else:
                 t0 = est
             cue_starts.append(max(t0, cue_starts[-1] + 0.35))
+        # "holds": silencio extra después de una frase (para leer los subtítulos largos). Se mete en la pausa
+        # justo antes de la frase siguiente (o al final de la escena) y se recorren los inicios que siguen.
+        holds = sc.get('holds') or []
+        if any(holds):
+            y = read_wav(out_dir / name)
+            for i in range(len(cue_starts) - 1, -1, -1):
+                h = holds[i] if i < len(holds) else 0
+                if not h:
+                    continue
+                at = cue_starts[i + 1] - 0.04 if i + 1 < len(cue_starts) else dur
+                k0 = int(min(max(at, 0), len(y) / SR) * SR)
+                y = np.concatenate([y[:k0], np.zeros(int(h * SR), np.float32), y[k0:]])
+                for j in range(i + 1, len(cue_starts)):
+                    cue_starts[j] += h
+            write_wav(out_dir / name, y)
+            dur = len(y) / SR
         cues = [[round(a, 3), round(b, 3)] for a, b in zip(cue_starts, cue_starts[1:] + [dur])]
         timing.append({'id': sc['id'], 'file': f'voice/{name}', 'dur': round(dur, 3), 'cues': cues})
         print(f'{sc["id"]:>8}: {dur_in:5.2f} s → {dur:5.2f} s  subtítulos en {[c[0] for c in cues]}')

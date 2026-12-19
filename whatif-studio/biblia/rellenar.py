@@ -50,6 +50,7 @@ def paste(body, face, cx, cy, w, r=5, clear=None):
 # Poses que el dueño dibujó sin cara: (cara, centro x, centro y, ancho, elipse que se limpia). El cuerpo original se
 # guarda una vez en sin-cara/ y de ahí se parte siempre (se puede volver a correr sin encimar caras).
 CARAS = {
+    '03-manos-en-la-cabeza': ('cara-miedo', 526, 300, 180, None),     # hueco ≈ x 406–646, y 215–385
     '11-senalando-arriba': ('cara-feliz', 240, 238, 150, (70, 42)),    # hueco bajo el copete ≈ x 150–330, y 185–300
     '15-brazos-cruzados': ('cara-enojado', 392, 392, 190, None),       # hueco ≈ x 268–515, y 284–482 (para el enojo)
     '18-sentado': ('cara-triste', 277, 285, 122, None),                # hueco ≈ x 199–355, y 198–354

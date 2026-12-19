@@ -1,480 +1,1256 @@
 {
  "type": "2d",
  "channel": "biblia",
- "fps": 30,
+ "fps": 60,
  "narration": false,
- "cps": 15,
- "cueMin": 1.6,
- "gap": 0.25,
- "fadeIn": 0,
- "fadeOut": 1.0,
- "tail": 1.5,
+ "cps": 13,
+ "cueMin": 2.6,
+ "gap": 0.5,
+ "fadeIn": 0.8,
+ "fadeOut": 2.0,
+ "tail": 2.5,
  "sfx": "papel",
  "landscape": true,
  "captionY": 0.86,
+ "scale": 1.3333334,
  "voice": {
   "file": "voice.mp3",
-  "tempo": 1.15,
+  "tempo": 1.05,
   "semitones": 0,
-  "pause": 0.1,
-  "comma": 0.05,
-  "gap": 0.18,
-  "lead": 0.05,
-  "min": 1.6
+  "pause": 0.3,
+  "comma": 0.1,
+  "gap": 0.45,
+  "lead": 0.1,
+  "min": 2.4
  },
- "scale": 1.3333334,
  "title": "Jonás: el profeta que huyó de Dios (la historia completa)",
  "music": {
-  "bpm": 76,
+  "mood": "calma",
+  "bpm": 72,
   "minor": true
  },
  "scenes": [
   {
-   "id": "hook",
-   "chapter": "La historia",
+   "id": "inicio",
+   "chapter": "El profeta Jonás",
+   "mood": "calma",
    "caps": [
-    "Un hombre pasó *tres días* dentro de un pez…",
-    "…y eso no es lo más raro de su historia.",
-    "Lo más raro es *por qué huía*."
+    "Hace casi tres mil años, en la tierra de Israel, vivía un profeta llamado *Jonás*.",
+    "Un profeta era alguien que llevaba los mensajes de Dios a la gente.",
+    "Un día, Dios le habló a Jonás."
    ],
    "say": [
-    "Un hombre pasó *tres días* dentro de un pez…",
-    "…y eso no es lo más raro de su historia.",
-    "Lo más raro es *por qué huía*."
+    "Hace casi tres mil años, en la tierra de Israel, vivía un profeta llamado *Jonás*.",
+    "Un profeta era alguien que llevaba los mensajes de Dios a la gente.",
+    "Un día, Dios le habló a Jonás."
+   ],
+   "refs": [
+    "2 Reyes 14:25",
+    "2 Reyes 14:25",
+    "Jonás 1:1"
+   ],
+   "holds": [
+    0.6,
+    0,
+    0
    ],
    "fx": [
     {
-     "type": "splash",
-     "at": 0.3
+     "type": "pajaros",
+     "dur": "fin",
+     "gain": 0.8
     },
     {
-     "type": "boom",
-     "cue": 1,
-     "at": 0.2
-    },
-    {
-     "type": "whoosh",
+     "type": "brillo",
      "cue": 2,
-     "at": 0.1
+     "at": 0.2
     }
    ]
   },
   {
    "id": "orden",
    "chapter": "La orden",
+   "mood": "aviso",
    "caps": [
-    "Dios le dice a Jonás: ve a *Nínive*.",
-    "Nínive era la capital de Asiria, el enemigo más cruel de Israel.",
-    "Era como pedirle que fuera a predicarle a quien le hacía la guerra."
+    "«Levántate y ve a *Nínive*, esa gran ciudad, y anuncia contra ella que su maldad ha llegado hasta mí.»",
+    "Nínive era la capital de Asiria, el imperio más temido de ese tiempo.",
+    "Sus ejércitos eran famosos por su crueldad, y eran enemigos del pueblo de Jonás."
    ],
    "say": [
-    "Dios le dice a Jonás: ve a *Nínive*.",
-    "Nínive era la capital de Asiria, el enemigo más cruel de Israel.",
-    "Era como pedirle que fuera a predicarle a quien le hacía la guerra."
+    "«Levántate y ve a *Nínive*, esa gran ciudad, y anuncia contra ella que su maldad ha llegado hasta mí.»",
+    "Nínive era la capital de Asiria, el imperio más temido de ese tiempo.",
+    "Sus ejércitos eran famosos por su crueldad, y eran enemigos del pueblo de Jonás."
+   ],
+   "refs": [
+    "Jonás 1:2",
+    "Jonás 1:2",
+    "Nahúm 3:1"
+   ],
+   "holds": [
+    1.6,
+    0,
+    0.4
    ],
    "fx": [
     {
-     "type": "ding",
+     "type": "brillo",
      "at": 0.2
     },
     {
-     "type": "thud",
+     "type": "cuerno",
      "cue": 1,
      "at": 0.3
     },
     {
-     "type": "crack",
-     "cue": 2,
-     "at": 0.4
+     "type": "viento",
+     "cue": 1,
+     "dur": "fin",
+     "gain": 0.6
     }
    ]
   },
   {
    "id": "huida",
    "chapter": "La huida",
+   "mood": "inquieto",
    "caps": [
-    "Jonás baja al puerto de Jope… y compra boleto a *Tarsis*.",
-    "Nínive quedaba a unos 900 kilómetros al este.",
-    "Tarsis, a más de 3,500… *al oeste*.",
-    "No solo dijo que no: se fue al otro lado del mapa."
+    "Pero Jonás se levantó… para *huir* de la presencia de Dios.",
+    "Bajó al puerto de Jope y encontró un barco que iba a *Tarsis*.",
+    "Pagó su pasaje y subió al barco."
    ],
    "say": [
-    "Jonás baja al puerto de Jope… y compra boleto a Tarsis.",
-    "Nínive quedaba a unos novecientos kilómetros al este.",
-    "Tarsis, a más de tres mil quinientos… al oeste.",
-    "No solo dijo que no: se fue al otro lado del mapa."
+    "Pero Jonás se levantó… para *huir* de la presencia de Dios.",
+    "Bajó al puerto de Jope y encontró un barco que iba a *Tarsis*.",
+    "Pagó su pasaje y subió al barco."
+   ],
+   "refs": [
+    "Jonás 1:3",
+    "Jonás 1:3",
+    "Jonás 1:3"
    ],
    "fx": [
     {
-     "type": "papel",
-     "at": 0.2
+     "type": "pasos",
+     "dur": 3.5
     },
     {
-     "type": "zum",
+     "type": "olas",
      "cue": 1,
-     "at": 0.2
+     "dur": "fin",
+     "gain": 0.6
     },
     {
-     "type": "jet",
+     "type": "crujido",
      "cue": 2,
+     "dur": "fin",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "mapa",
+   "mood": "inquieto",
+   "caps": [
+    "Nínive quedaba al *este*, cruzando el desierto.",
+    "Tarsis quedaba al *oeste*, al otro lado del mar, lo más lejos que se podía ir.",
+    "Jonás se fue justo hacia el lado *contrario*."
+   ],
+   "say": [
+    "Nínive quedaba al *este*, cruzando el desierto.",
+    "Tarsis quedaba al *oeste*, al otro lado del mar, lo más lejos que se podía ir.",
+    "Jonás se fue justo hacia el lado *contrario*."
+   ],
+   "refs": [
+    "Jonás 1:2",
+    "Jonás 1:3",
+    "Jonás 1:3"
+   ],
+   "holds": [
+    0,
+    0.5,
+    0
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
      "at": 0.1
     },
     {
-     "type": "pop",
-     "cue": 3,
-     "at": 0.4
+     "type": "lapiz",
+     "cue": 1,
+     "at": 0.3
+    },
+    {
+     "type": "whoosh",
+     "cue": 2,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "zarpa",
+   "mood": "calma",
+   "caps": [
+    "El barco salió del puerto y se adentró en el mar.",
+    "Jonás bajó a lo más hondo del barco, se acostó… y se quedó dormido."
+   ],
+   "say": [
+    "El barco salió del puerto y se adentró en el mar.",
+    "Jonás bajó a lo más hondo del barco, se acostó… y se quedó dormido."
+   ],
+   "refs": [
+    "Jonás 1:3",
+    "Jonás 1:5"
+   ],
+   "holds": [
+    0,
+    0.4
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "dur": "fin",
+     "gain": 0.7
+    },
+    {
+     "type": "crujido",
+     "dur": "fin",
+     "gain": 0.5
+    },
+    {
+     "type": "remos",
+     "dur": "fin",
+     "gain": 0.5
     }
    ]
   },
   {
    "id": "tormenta",
    "chapter": "La tormenta",
+   "mood": "tormenta",
    "caps": [
-    "En el mar, Dios manda un viento tan fuerte que el barco *casi se parte*.",
-    "Los marineros tiran la carga y le rezan cada uno a su dios.",
-    "Y Jonás… estaba *dormido* en el fondo del barco."
+    "Entonces Dios mandó un viento muy fuerte sobre el mar.",
+    "Se levantó una tormenta tan grande que el barco estaba a punto de *romperse*.",
+    "Los marineros tuvieron mucho miedo, y cada uno clamaba a su propio dios.",
+    "Para que el barco pesara menos, echaron la carga al mar."
    ],
    "say": [
-    "En el mar, Dios manda un viento tan fuerte que el barco *casi se parte*.",
-    "Los marineros tiran la carga y le rezan cada uno a su dios.",
-    "Y Jonás… estaba *dormido* en el fondo del barco."
+    "Entonces Dios mandó un viento muy fuerte sobre el mar.",
+    "Se levantó una tormenta tan grande que el barco estaba a punto de *romperse*.",
+    "Los marineros tuvieron mucho miedo, y cada uno clamaba a su propio dios.",
+    "Para que el barco pesara menos, echaron la carga al mar."
+   ],
+   "refs": [
+    "Jonás 1:4",
+    "Jonás 1:4",
+    "Jonás 1:5",
+    "Jonás 1:5"
+   ],
+   "holds": [
+    0,
+    0.4,
+    0,
+    0
    ],
    "fx": [
     {
-     "type": "crack",
-     "at": 0.3
+     "type": "lluvia",
+     "dur": "fin",
+     "gain": 0.9
     },
     {
-     "type": "splash",
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.9
+    },
+    {
+     "type": "olas",
+     "dur": "fin",
+     "gain": 1.0
+    },
+    {
+     "type": "trueno",
+     "at": 0.6
+    },
+    {
+     "type": "trueno",
+     "cue": 1,
+     "at": 1.2
+    },
+    {
+     "type": "golpe_ola",
      "cue": 1,
      "at": 0.4
     },
     {
-     "type": "baja",
-     "cue": 2,
+     "type": "splash",
+     "cue": 3,
+     "at": 1.0
+    },
+    {
+     "type": "splash",
+     "cue": 3,
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "id": "dormido",
+   "mood": "tormenta",
+   "caps": [
+    "Mientras tanto, Jonás seguía profundamente dormido.",
+    "El capitán bajó y le dijo: «¿Qué te pasa, dormilón? ¡Levántate y clama a tu Dios!»",
+    "«Quizá él se acuerde de nosotros y no muramos.»"
+   ],
+   "say": [
+    "Mientras tanto, Jonás seguía profundamente dormido.",
+    "El capitán bajó y le dijo: «¿Qué te pasa, dormilón? ¡Levántate y clama a tu Dios!»",
+    "«Quizá él se acuerde de nosotros y no muramos.»"
+   ],
+   "refs": [
+    "Jonás 1:5",
+    "Jonás 1:6",
+    "Jonás 1:6"
+   ],
+   "holds": [
+    0,
+    1.0,
+    0.4
+   ],
+   "fx": [
+    {
+     "type": "lluvia",
+     "dur": "fin",
+     "gain": 0.5
+    },
+    {
+     "type": "crujido",
+     "dur": "fin",
+     "gain": 0.8
+    },
+    {
+     "type": "olas",
+     "dur": "fin",
+     "gain": 0.6
+    },
+    {
+     "type": "trueno",
+     "cue": 1,
      "at": 0.3
     }
    ]
   },
   {
    "id": "suertes",
-   "chapter": "La tormenta",
+   "mood": "tormenta",
    "caps": [
-    "Echan suertes para saber de quién es la culpa… y sale *Jonás*.",
-    "Él mismo les dice: «Tómenme y échenme al mar».",
-    "Lo tiran… y el mar *se calma* al instante."
+    "Los marineros se dijeron unos a otros: «Echemos suertes, para saber por culpa de quién nos pasa esto.»",
+    "Echaron las suertes… y la suerte cayó sobre *Jonás*."
    ],
    "say": [
-    "Echan suertes para saber de quién es la culpa… y sale *Jonás*.",
-    "Él mismo les dice: «Tómenme y échenme al mar».",
-    "Lo tiran… y el mar *se calma* al instante."
+    "Los marineros se dijeron unos a otros: «Echemos suertes, para saber por culpa de quién nos pasa esto.»",
+    "Echaron las suertes… y la suerte cayó sobre *Jonás*."
+   ],
+   "refs": [
+    "Jonás 1:7",
+    "Jonás 1:7"
+   ],
+   "holds": [
+    1.0,
+    0.4
    ],
    "fx": [
     {
-     "type": "click",
-     "at": 0.4
+     "type": "lluvia",
+     "dur": "fin",
+     "gain": 0.6
     },
     {
-     "type": "click",
-     "at": 0.7
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.6
     },
     {
-     "type": "ding",
-     "cue": 0,
+     "type": "dados",
+     "at": 1.2
+    },
+    {
+     "type": "dados",
+     "cue": 1,
+     "at": 0.6
+    },
+    {
+     "type": "thud",
+     "cue": 1,
      "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "preguntas",
+   "mood": "tormenta",
+   "caps": [
+    "Le preguntaron: «¿Quién eres? ¿De dónde vienes? ¿Qué has hecho?»",
+    "Jonás les dijo: «Soy hebreo, y temo al Señor, el Dios del cielo, que hizo el mar y la tierra.»",
+    "Y les contó que estaba huyendo de Dios. Los marineros tuvieron todavía más miedo."
+   ],
+   "say": [
+    "Le preguntaron: «¿Quién eres? ¿De dónde vienes? ¿Qué has hecho?»",
+    "Jonás les dijo: «Soy hebreo, y temo al Señor, el Dios del cielo, que hizo el mar y la tierra.»",
+    "Y les contó que estaba huyendo de Dios. Los marineros tuvieron todavía más miedo."
+   ],
+   "refs": [
+    "Jonás 1:8",
+    "Jonás 1:9",
+    "Jonás 1:10"
+   ],
+   "holds": [
+    0.5,
+    1.0,
+    0.4
+   ],
+   "fx": [
+    {
+     "type": "lluvia",
+     "dur": "fin",
+     "gain": 0.6
+    },
+    {
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.6
+    },
+    {
+     "type": "trueno",
+     "cue": 2,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "id": "echenme",
+   "mood": "tormenta",
+   "caps": [
+    "El mar se ponía cada vez más bravo. «¿Qué haremos contigo para que se calme?»",
+    "Jonás respondió: «Tómenme y échenme al mar, y el mar se calmará. Yo sé que esta tormenta es por mi culpa.»",
+    "Pero los marineros no querían hacerlo. Remaron con todas sus fuerzas para volver a tierra… y no pudieron."
+   ],
+   "say": [
+    "El mar se ponía cada vez más bravo. «¿Qué haremos contigo para que se calme?»",
+    "Jonás respondió: «Tómenme y échenme al mar, y el mar se calmará. Yo sé que esta tormenta es por mi culpa.»",
+    "Pero los marineros no querían hacerlo. Remaron con todas sus fuerzas para volver a tierra… y no pudieron."
+   ],
+   "refs": [
+    "Jonás 1:11",
+    "Jonás 1:12",
+    "Jonás 1:13"
+   ],
+   "holds": [
+    0.4,
+    1.5,
+    0.8
+   ],
+   "fx": [
+    {
+     "type": "lluvia",
+     "dur": "fin",
+     "gain": 0.8
+    },
+    {
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.8
+    },
+    {
+     "type": "olas",
+     "dur": "fin",
+     "gain": 0.9
+    },
+    {
+     "type": "golpe_ola",
+     "at": 0.5
+    },
+    {
+     "type": "remos",
+     "cue": 2,
+     "dur": "fin",
+     "gain": 0.9
+    },
+    {
+     "type": "trueno",
+     "cue": 2,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "id": "almar",
+   "mood": "tormenta",
+   "caps": [
+    "Entonces clamaron al Señor: «No nos culpes por la vida de este hombre.»",
+    "Tomaron a Jonás… y lo echaron al mar."
+   ],
+   "say": [
+    "Entonces clamaron al Señor: «No nos culpes por la vida de este hombre.»",
+    "Tomaron a Jonás… y lo echaron al mar."
+   ],
+   "refs": [
+    "Jonás 1:14",
+    "Jonás 1:15"
+   ],
+   "holds": [
+    0.4,
+    0
+   ],
+   "fx": [
+    {
+     "type": "lluvia",
+     "dur": "fin",
+     "gain": 0.8
+    },
+    {
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.8
+    },
+    {
+     "type": "whoosh",
+     "cue": 1,
+     "at": 1.0
     },
     {
      "type": "splash",
-     "cue": 2,
-     "at": 0.3
+     "cue": 1,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "calma",
+   "mood": "calma",
+   "caps": [
+    "Y en ese mismo momento, el mar dejó de rugir.",
+    "Los marineros, asombrados, ofrecieron un sacrificio al Señor y le hicieron promesas."
+   ],
+   "say": [
+    "Y en ese mismo momento, el mar dejó de rugir.",
+    "Los marineros, asombrados, ofrecieron un sacrificio al Señor y le hicieron promesas."
+   ],
+   "refs": [
+    "Jonás 1:15",
+    "Jonás 1:16"
+   ],
+   "holds": [
+    0,
+    0.4
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "dur": "fin",
+     "gain": 0.4
+    },
+    {
+     "type": "pajaros",
+     "cue": 1,
+     "dur": "fin",
+     "gain": 0.6
+    },
+    {
+     "type": "fuego",
+     "cue": 1,
+     "dur": "fin",
+     "gain": 0.5
     }
    ]
   },
   {
    "id": "pez",
    "chapter": "El gran pez",
+   "mood": "abismo",
    "caps": [
-    "Dios había preparado un *gran pez* que se tragó a Jonás.",
-    "La Biblia no dice «ballena»: dice «gran pez».",
-    "Ahí adentro pasó *tres días y tres noches*."
+    "Pero Dios tenía preparado un gran pez… que se tragó a Jonás.",
+    "La Biblia no dice que fuera una ballena: dice «un gran pez».",
+    "Y Jonás estuvo dentro del pez *tres días y tres noches*."
    ],
    "say": [
-    "Dios había preparado un *gran pez* que se tragó a Jonás.",
-    "La Biblia no dice «ballena»: dice «gran pez».",
-    "Ahí adentro pasó *tres días y tres noches*."
+    "Pero Dios tenía preparado un gran pez… que se tragó a Jonás.",
+    "La Biblia no dice que fuera una ballena: dice «un gran pez».",
+    "Y Jonás estuvo dentro del pez *tres días y tres noches*."
+   ],
+   "refs": [
+    "Jonás 1:17",
+    "Jonás 1:17",
+    "Jonás 1:17"
+   ],
+   "holds": [
+    0.4,
+    0,
+    0.4
    ],
    "fx": [
     {
-     "type": "splash",
-     "at": 0.2
+     "type": "burbujas",
+     "dur": "fin",
+     "gain": 0.8
     },
     {
-     "type": "pop",
-     "cue": 1,
-     "at": 0.5
+     "type": "trago",
+     "at": 1.6
     },
     {
-     "type": "zum",
+     "type": "latido",
      "cue": 2,
-     "at": 0.2
+     "dur": "fin",
+     "gain": 0.6
     }
    ]
   },
   {
    "id": "oracion",
-   "chapter": "El gran pez",
+   "mood": "abismo",
    "caps": [
-    "Y desde el vientre del pez, Jonás *oró*.",
-    "«Las aguas me rodearon… pero tú sacaste mi vida de la sepultura».",
-    "Dios le habló al pez… y el pez lo vomitó en tierra."
+    "Allí dentro, en la oscuridad, Jonás oró a su Dios.",
+    "«Desde lo profundo clamé a ti, y tú escuchaste mi voz.»",
+    "«Las aguas me rodearon hasta el alma… las algas se enredaron en mi cabeza.»"
    ],
    "say": [
-    "Y desde el vientre del pez, Jonás *oró*.",
-    "«Las aguas me rodearon… pero tú sacaste mi vida de la sepultura».",
-    "Dios le habló al pez… y el pez lo vomitó en tierra."
+    "Allí dentro, en la oscuridad, Jonás oró a su Dios.",
+    "«Desde lo profundo clamé a ti, y tú escuchaste mi voz.»",
+    "«Las aguas me rodearon hasta el alma… las algas se enredaron en mi cabeza.»"
+   ],
+   "refs": [
+    "Jonás 2:1",
+    "Jonás 2:2",
+    "Jonás 2:5"
+   ],
+   "holds": [
+    0,
+    0.6,
+    0.8
    ],
    "fx": [
     {
-     "type": "baja",
+     "type": "latido",
+     "dur": "fin",
+     "gain": 0.6
+    },
+    {
+     "type": "burbujas",
+     "dur": "fin",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "salvacion",
+   "mood": "oracion",
+   "caps": [
+    "«Pero tú, Señor, sacaste mi vida de la sepultura.»",
+    "«¡La salvación viene del Señor!»",
+    "Entonces Dios habló al pez… y el pez vomitó a Jonás en tierra seca."
+   ],
+   "say": [
+    "«Pero tú, Señor, sacaste mi vida de la sepultura.»",
+    "«¡La salvación viene del Señor!»",
+    "Entonces Dios habló al pez… y el pez vomitó a Jonás en tierra seca."
+   ],
+   "refs": [
+    "Jonás 2:6",
+    "Jonás 2:9",
+    "Jonás 2:10"
+   ],
+   "holds": [
+    0.4,
+    0.4,
+    0.4
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "cue": 1,
      "at": 0.2
     },
     {
-     "type": "ding",
-     "cue": 1,
-     "at": 1.0
+     "type": "olas",
+     "cue": 2,
+     "dur": "fin",
+     "gain": 0.5
     },
     {
      "type": "splash",
-     "cue": 2,
-     "at": 1.2
-    }
-   ]
-  },
-  {
-   "id": "ninive",
-   "chapter": "Nínive",
-   "caps": [
-    "Segunda vez: «Ve a Nínive».",
-    "Una ciudad tan grande que se necesitaban *tres días* para recorrerla.",
-    "Jonás camina un día y grita un mensaje de cinco palabras:",
-    "«De aquí a *cuarenta días*, Nínive será destruida»."
-   ],
-   "say": [
-    "Segunda vez: «Ve a Nínive».",
-    "Una ciudad tan grande que se necesitaban *tres días* para recorrerla.",
-    "Jonás camina un día y grita un mensaje de cinco palabras:",
-    "«De aquí a *cuarenta días*, Nínive será destruida»."
-   ],
-   "fx": [
-    {
-     "type": "ding",
-     "at": 0.2
-    },
-    {
-     "type": "whoosh",
-     "cue": 1,
-     "at": 0.1
-    },
-    {
-     "type": "lapiz",
-     "cue": 2,
-     "at": 0.3
-    },
-    {
-     "type": "boom",
-     "cue": 3,
-     "at": 0.6
-    }
-   ]
-  },
-  {
-   "id": "arrepentimiento",
-   "chapter": "Nínive",
-   "caps": [
-    "¿Y qué pasó? Todos le creyeron a Dios.",
-    "El rey se quitó su manto, se vistió de tela áspera y se sentó en ceniza.",
-    "Hasta los animales ayunaron.",
-    "Y Dios *no destruyó* la ciudad."
-   ],
-   "say": [
-    "¿Y qué pasó? Todos le creyeron a Dios.",
-    "El rey se quitó su manto, se vistió de tela áspera y se sentó en ceniza.",
-    "Hasta los animales ayunaron.",
-    "Y Dios *no destruyó* la ciudad."
-   ],
-   "fx": [
-    {
-     "type": "pop",
-     "at": 0.4
-    },
-    {
-     "type": "thud",
-     "cue": 1,
-     "at": 0.5
-    },
-    {
-     "type": "pop",
-     "cue": 2,
-     "at": 0.4
-    },
-    {
-     "type": "ding",
-     "cue": 3,
-     "at": 0.4
-    }
-   ]
-  },
-  {
-   "id": "enojo",
-   "chapter": "El enojo",
-   "caps": [
-    "Cualquier profeta estaría feliz. Jonás *se enojó*.",
-    "«Por eso huí: sabía que eres un Dios clemente y piadoso».",
-    "Ahí está el motivo: no huía por miedo. Huía porque sabía que Dios iba a *perdonarlos*."
-   ],
-   "say": [
-    "Cualquier profeta estaría feliz. Jonás *se enojó*.",
-    "«Por eso huí: sabía que eres un Dios clemente y piadoso».",
-    "Ahí está el motivo: no huía por miedo. Huía porque sabía que Dios iba a *perdonarlos*."
-   ],
-   "fx": [
-    {
-     "type": "thud",
-     "at": 0.4
-    },
-    {
-     "type": "crack",
-     "cue": 1,
-     "at": 0.8
-    },
-    {
-     "type": "boom",
      "cue": 2,
      "at": 1.8
     }
    ]
   },
   {
-   "id": "planta",
-   "chapter": "La planta",
+   "id": "segunda",
+   "chapter": "Nínive",
+   "mood": "calma",
    "caps": [
-    "Jonás se sienta afuera a ver qué le pasa a la ciudad.",
-    "Dios hace crecer una planta que le da sombra… y Jonás se alegra mucho.",
-    "Al otro día, un gusano la seca. Sol, viento caliente… y Jonás quiere morirse."
+    "Dios le habló a Jonás *por segunda vez*: «Levántate y ve a Nínive, y proclama el mensaje que yo te diré.»",
+    "Esta vez, Jonás se levantó… y fue."
    ],
    "say": [
-    "Jonás se sienta afuera a ver qué le pasa a la ciudad.",
-    "Dios hace crecer una planta que le da sombra… y Jonás se alegra mucho.",
-    "Al otro día, un gusano la seca. Sol, viento caliente… y Jonás quiere morirse."
+    "Dios le habló a Jonás *por segunda vez*: «Levántate y ve a Nínive, y proclama el mensaje que yo te diré.»",
+    "Esta vez, Jonás se levantó… y fue."
+   ],
+   "refs": [
+    "Jonás 3:1-2",
+    "Jonás 3:3"
+   ],
+   "holds": [
+    1.4,
+    0
    ],
    "fx": [
     {
-     "type": "baja",
-     "at": 0.3
+     "type": "brillo",
+     "at": 0.2
     },
     {
-     "type": "pop",
+     "type": "pajaros",
+     "dur": "fin",
+     "gain": 0.6
+    },
+    {
+     "type": "pasos",
      "cue": 1,
-     "at": 0.5
+     "dur": "fin",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "ciudad",
+   "mood": "ciudad",
+   "caps": [
+    "Nínive era una ciudad enorme: para recorrerla había que caminar *tres días*.",
+    "Sus calles estaban llenas de familias, niños jugando, mercados y animales.",
+    "Miles de personas vivían ahí, sin saber lo que estaba por pasar."
+   ],
+   "say": [
+    "Nínive era una ciudad enorme: para recorrerla había que caminar *tres días*.",
+    "Sus calles estaban llenas de familias, niños jugando, mercados y animales.",
+    "Miles de personas vivían ahí, sin saber lo que estaba por pasar."
+   ],
+   "refs": [
+    "Jonás 3:3",
+    "Jonás 4:11",
+    "Jonás 4:11"
+   ],
+   "holds": [
+    0.4,
+    0.6,
+    0.4
+   ],
+   "fx": [
+    {
+     "type": "ciudad",
+     "dur": "fin",
+     "gain": 1.0
     },
     {
-     "type": "crack",
+     "type": "pasos",
+     "dur": "fin",
+     "gain": 0.5
+    },
+    {
+     "type": "balido",
+     "cue": 1,
+     "at": 1.0
+    },
+    {
+     "type": "mugido",
+     "cue": 1,
+     "at": 2.6
+    },
+    {
+     "type": "pajaros",
      "cue": 2,
+     "dur": "fin",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "mensaje",
+   "mood": "aviso",
+   "caps": [
+    "Jonás entró en la ciudad y caminó un día entero, gritando:",
+    "«¡Dentro de *cuarenta días*, Nínive será destruida!»"
+   ],
+   "say": [
+    "Jonás entró en la ciudad y caminó un día entero, gritando:",
+    "«¡Dentro de *cuarenta días*, Nínive será destruida!»"
+   ],
+   "refs": [
+    "Jonás 3:4",
+    "Jonás 3:4"
+   ],
+   "holds": [
+    0,
+    1.0
+   ],
+   "fx": [
+    {
+     "type": "ciudad",
+     "dur": "fin",
+     "gain": 0.5
+    },
+    {
+     "type": "cuerno",
+     "cue": 1,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "creyeron",
+   "chapter": "El arrepentimiento",
+   "mood": "arrepentimiento",
+   "caps": [
+    "Y la gente de Nínive… le creyó a Dios.",
+    "Proclamaron un ayuno y se vistieron de tela áspera, desde el más grande hasta el más pequeño."
+   ],
+   "say": [
+    "Y la gente de Nínive… le creyó a Dios.",
+    "Proclamaron un ayuno y se vistieron de tela áspera, desde el más grande hasta el más pequeño."
+   ],
+   "refs": [
+    "Jonás 3:5",
+    "Jonás 3:5"
+   ],
+   "holds": [
+    0.4,
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "rey",
+   "mood": "arrepentimiento",
+   "caps": [
+    "La noticia llegó hasta el rey de Nínive.",
+    "Se levantó de su trono, se quitó su manto, se vistió de tela áspera y se sentó en ceniza."
+   ],
+   "say": [
+    "La noticia llegó hasta el rey de Nínive.",
+    "Se levantó de su trono, se quitó su manto, se vistió de tela áspera y se sentó en ceniza."
+   ],
+   "refs": [
+    "Jonás 3:6",
+    "Jonás 3:6"
+   ],
+   "holds": [
+    0,
+    0.8
+   ],
+   "fx": [
+    {
+     "type": "cuerno",
+     "at": 0.2
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": "decreto",
+   "mood": "arrepentimiento",
+   "caps": [
+    "Y mandó anunciar por toda la ciudad:",
+    "«Que nadie coma ni beba nada: ni las personas, ni las vacas, ni las ovejas.»",
+    "«Que todos clamen a Dios con fuerza, y que cada uno deje su mal camino.»",
+    "«¿Quién sabe? Tal vez Dios se compadezca, y no muramos.»"
+   ],
+   "say": [
+    "Y mandó anunciar por toda la ciudad:",
+    "«Que nadie coma ni beba nada: ni las personas, ni las vacas, ni las ovejas.»",
+    "«Que todos clamen a Dios con fuerza, y que cada uno deje su mal camino.»",
+    "«¿Quién sabe? Tal vez Dios se compadezca, y no muramos.»"
+   ],
+   "refs": [
+    "Jonás 3:7",
+    "Jonás 3:7",
+    "Jonás 3:8",
+    "Jonás 3:9"
+   ],
+   "holds": [
+    0,
+    0.8,
+    0.6,
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "cuerno",
+     "at": 0.1
+    },
+    {
+     "type": "balido",
+     "cue": 1,
+     "at": 1.6
+    },
+    {
+     "type": "mugido",
+     "cue": 1,
+     "at": 2.8
+    },
+    {
+     "type": "viento",
+     "cue": 2,
+     "dur": "fin",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "perdon",
+   "mood": "tierno",
+   "caps": [
+    "Dios vio lo que hicieron, y cómo dejaron su mal camino.",
+    "Y tuvo compasión de ellos… y no destruyó la ciudad."
+   ],
+   "say": [
+    "Dios vio lo que hicieron, y cómo dejaron su mal camino.",
+    "Y tuvo compasión de ellos… y no destruyó la ciudad."
+   ],
+   "refs": [
+    "Jonás 3:10",
+    "Jonás 3:10"
+   ],
+   "holds": [
+    0,
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.4
+    },
+    {
+     "type": "pajaros",
+     "cue": 1,
+     "dur": "fin",
+     "gain": 0.7
+    },
+    {
+     "type": "ciudad",
+     "cue": 1,
+     "dur": "fin",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "enojo",
+   "chapter": "El enojo de Jonás",
+   "mood": "enojo",
+   "caps": [
+    "Pero Jonás… se enojó muchísimo.",
+    "Le dijo a Dios: «¿No era esto lo que yo decía cuando estaba en mi tierra? ¡Por eso huí a Tarsis!»",
+    "«Porque yo sabía que tú eres un Dios clemente y compasivo, lento para enojarte y lleno de amor.»"
+   ],
+   "say": [
+    "Pero Jonás… se enojó muchísimo.",
+    "Le dijo a Dios: «¿No era esto lo que yo decía cuando estaba en mi tierra? ¡Por eso huí a Tarsis!»",
+    "«Porque yo sabía que tú eres un Dios clemente y compasivo, lento para enojarte y lleno de amor.»"
+   ],
+   "refs": [
+    "Jonás 4:1",
+    "Jonás 4:2",
+    "Jonás 4:2"
+   ],
+   "holds": [
+    0,
+    1.0,
+    1.2
+   ],
+   "fx": [
+    {
+     "type": "thud",
+     "at": 1.0
+    },
+    {
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "motivo",
+   "mood": "enojo",
+   "caps": [
+    "Jonás no había huido por miedo.",
+    "Huyó porque sabía que Dios iba a *perdonar* a sus enemigos… y no quería eso.",
+    "Dios le preguntó con calma: «¿Haces bien en enojarte tanto?»"
+   ],
+   "say": [
+    "Jonás no había huido por miedo.",
+    "Huyó porque sabía que Dios iba a *perdonar* a sus enemigos… y no quería eso.",
+    "Dios le preguntó con calma: «¿Haces bien en enojarte tanto?»"
+   ],
+   "refs": [
+    "Jonás 4:2",
+    "Jonás 4:2",
+    "Jonás 4:4"
+   ],
+   "holds": [
+    0,
+    0.6,
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "cue": 2,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "enramada",
+   "chapter": "La planta",
+   "mood": "tierno",
+   "caps": [
+    "Jonás salió de la ciudad y se sentó en un cerro, al este.",
+    "Se hizo una enramada para tener sombra y se quedó mirando, a ver qué pasaba con la ciudad."
+   ],
+   "say": [
+    "Jonás salió de la ciudad y se sentó en un cerro, al este.",
+    "Se hizo una enramada para tener sombra y se quedó mirando, a ver qué pasaba con la ciudad."
+   ],
+   "refs": [
+    "Jonás 4:5",
+    "Jonás 4:5"
+   ],
+   "holds": [
+    0,
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.4
+    },
+    {
+     "type": "crujido",
+     "cue": 1,
+     "at": 0.5,
+     "dur": 2.5,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "planta",
+   "mood": "tierno",
+   "caps": [
+    "Entonces Dios hizo crecer una planta junto a Jonás, para darle sombra en la cabeza.",
+    "Jonás se puso muy contento por esa planta."
+   ],
+   "say": [
+    "Entonces Dios hizo crecer una planta junto a Jonás, para darle sombra en la cabeza.",
+    "Jonás se puso muy contento por esa planta."
+   ],
+   "refs": [
+    "Jonás 4:6",
+    "Jonás 4:6"
+   ],
+   "holds": [
+    0.4,
+    0
+   ],
+   "fx": [
+    {
+     "type": "brillo",
      "at": 0.6
+    },
+    {
+     "type": "pajaros",
+     "dur": "fin",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "gusano",
+   "mood": "triste",
+   "caps": [
+    "Pero al día siguiente, al amanecer, Dios mandó un gusano que picó la planta… y la planta se secó.",
+    "Salió el sol, y Dios mandó un viento caliente del este.",
+    "El sol le pegaba a Jonás en la cabeza; se sentía desmayar, y deseaba morirse."
+   ],
+   "say": [
+    "Pero al día siguiente, al amanecer, Dios mandó un gusano que picó la planta… y la planta se secó.",
+    "Salió el sol, y Dios mandó un viento caliente del este.",
+    "El sol le pegaba a Jonás en la cabeza; se sentía desmayar, y deseaba morirse."
+   ],
+   "refs": [
+    "Jonás 4:7",
+    "Jonás 4:8",
+    "Jonás 4:8"
+   ],
+   "holds": [
+    0.6,
+    0,
+    0.4
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "cue": 1,
+     "dur": "fin",
+     "gain": 0.9
     }
    ]
   },
   {
    "id": "pregunta",
-   "chapter": "La pregunta",
+   "chapter": "La pregunta de Dios",
+   "mood": "tierno",
    "caps": [
-    "Entonces Dios le dice:",
-    "«Tú tuviste lástima de una planta que no sembraste…",
-    "¿y yo no voy a tener lástima de Nínive, con más de *120,000 personas*… y muchos animales?»",
-    "Y así termina el libro: con una pregunta *sin respuesta*."
+    "Dios le dijo: «¿Tanto te enojas por la planta?»",
+    "«Tú tuviste lástima de una planta que no sembraste ni hiciste crecer: en una noche nació, y en una noche se secó.»",
+    "«¿Y yo no voy a tener compasión de Nínive, donde viven más de *ciento veinte mil personas*, y muchos animales?»",
+    "Y así termina el libro de Jonás: con una pregunta."
    ],
    "say": [
-    "Entonces Dios le dice:",
-    "Tú tuviste lástima de una planta que no sembraste…",
-    "¿y yo no voy a tener lástima de Nínive, con más de ciento veinte mil personas… y muchos animales?",
-    "Y así termina el libro: con una pregunta sin respuesta."
+    "Dios le dijo: «¿Tanto te enojas por la planta?»",
+    "«Tú tuviste lástima de una planta que no sembraste ni hiciste crecer: en una noche nació, y en una noche se secó.»",
+    "«¿Y yo no voy a tener compasión de Nínive, donde viven más de *ciento veinte mil personas*, y muchos animales?»",
+    "Y así termina el libro de Jonás: con una pregunta."
+   ],
+   "refs": [
+    "Jonás 4:9",
+    "Jonás 4:10",
+    "Jonás 4:11",
+    "Jonás 4:11"
+   ],
+   "holds": [
+    0.4,
+    1.4,
+    1.6,
+    0.8
    ],
    "fx": [
     {
-     "type": "ding",
-     "at": 0.2
+     "type": "viento",
+     "dur": 4,
+     "gain": 0.4
     },
     {
-     "type": "pop",
+     "type": "pajaros",
      "cue": 2,
-     "at": 1.2
+     "dur": "fin",
+     "gain": 0.6
     },
     {
-     "type": "baja",
-     "cue": 3,
-     "at": 0.6
+     "type": "balido",
+     "cue": 2,
+     "at": 3.5
     }
    ]
   },
   {
-   "id": "jesus",
+   "id": "senal",
    "chapter": "La señal de Jonás",
+   "mood": "final",
    "caps": [
-    "Siglos después, ~Jesús~ dijo:",
-    "«Como estuvo Jonás en el vientre del pez tres días y tres noches…",
-    "…así estará el Hijo del Hombre en el corazón de la tierra».",
-    "Jonás salió del pez. ~Jesús~ salió de la tumba."
+    "Muchos años después, ~Jesús~ habló de Jonás.",
+    "«Así como Jonás estuvo tres días y tres noches dentro del gran pez, así estará el Hijo del Hombre tres días y tres noches en el corazón de la tierra.»",
+    "Jonás salió del pez. Y ~Jesús~ salió de la tumba.",
+    "Por eso ~Jesús~ dijo: «Aquí hay alguien más grande que Jonás.»"
    ],
    "say": [
-    "Siglos después, Jesús dijo:",
-    "Como estuvo Jonás en el vientre del pez tres días y tres noches…",
-    "así estará el Hijo del Hombre en el corazón de la tierra.",
-    "Jonás salió del pez. Jesús salió de la tumba."
+    "Muchos años después, ~Jesús~ habló de Jonás.",
+    "«Así como Jonás estuvo tres días y tres noches dentro del gran pez, así estará el Hijo del Hombre tres días y tres noches en el corazón de la tierra.»",
+    "Jonás salió del pez. Y ~Jesús~ salió de la tumba.",
+    "Por eso ~Jesús~ dijo: «Aquí hay alguien más grande que Jonás.»"
+   ],
+   "refs": [
+    "Mateo 12:39",
+    "Mateo 12:40",
+    "Mateo 28:6",
+    "Mateo 12:41"
+   ],
+   "holds": [
+    0,
+    2.0,
+    0.6,
+    0.6
    ],
    "fx": [
     {
-     "type": "ding",
-     "at": 0.2
+     "type": "brillo",
+     "at": 0.4
     },
     {
-     "type": "zum",
+     "type": "burbujas",
+     "cue": 1,
+     "dur": 4,
+     "gain": 0.4
+    },
+    {
+     "type": "thud",
      "cue": 2,
-     "at": 0.3
+     "at": 1.6
     },
     {
-     "type": "boom",
-     "cue": 3,
-     "at": 1.4
+     "type": "brillo",
+     "cue": 2,
+     "at": 2.0
     }
    ]
   },
   {
    "id": "cierre",
    "chapter": "Para ti",
+   "mood": "final",
    "caps": [
-    "Y la pregunta que Dios le hizo a Jonás sigue abierta.",
-    "¿Hay alguien a quien tú no quisieras ver perdonado?",
-    "Léelo completo: son solo *cuatro capítulos*. Jonás."
+    "El amor de Dios es más grande que nuestro enojo.",
+    "Y hoy, la pregunta sigue abierta: ¿hay alguien a quien te cueste ver perdonado?",
+    "La historia completa está en el libro de Jonás: solo son *cuatro capítulos*. Léela."
    ],
    "say": [
-    "Y la pregunta que Dios le hizo a Jonás sigue abierta.",
-    "¿Hay alguien a quien tú no quisieras ver perdonado?",
-    "Léelo completo: son solo *cuatro capítulos*. Jonás."
+    "El amor de Dios es más grande que nuestro enojo.",
+    "Y hoy, la pregunta sigue abierta: ¿hay alguien a quien te cueste ver perdonado?",
+    "La historia completa está en el libro de Jonás: solo son *cuatro capítulos*. Léela."
+   ],
+   "refs": [
+    "Jonás 4:2",
+    "Jonás 4:11",
+    "Jonás 1–4"
+   ],
+   "holds": [
+    0,
+    0.8,
+    1.0
    ],
    "fx": [
     {
-     "type": "papel",
-     "at": 0.2
+     "type": "pajaros",
+     "dur": "fin",
+     "gain": 0.5
     },
     {
-     "type": "baja",
-     "cue": 1,
-     "at": 0.5
-    },
-    {
-     "type": "ding",
+     "type": "brillo",
      "cue": 2,
-     "at": 1.0
+     "at": 0.3
     }
    ]
   }

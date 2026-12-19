@@ -124,7 +124,9 @@ export function revelar(ctx, x0, y0, w, h, prog, fn) {
 }
 
 // Dibujo del dueño: alto h, con el pie (abajo al centro) en (cx, footY). pop = segundos desde que aparece.
-export function pic(ctx, name, cx, footY, h, t, seed, { pop = 9, rot = 0, alpha = 1, img, flip = false } = {}) {
+// tapa = [cx, cy, rx, ry] en píxeles de la imagen: elipse de fondo detrás de la cabeza para que lo que queda atrás
+// (hojas, líneas) no se asome por los huecos del pelo.
+export function pic(ctx, name, cx, footY, h, t, seed, { pop = 9, rot = 0, alpha = 1, img, flip = false, tapa } = {}) {
   const im = img || IMG[name]; if (!im) return;
   const w = h * im.width / im.height, b = boil(t), k = pop < 9 ? back(pop / 0.3) : 1;
   if (k <= 0.001) return;
@@ -132,6 +134,7 @@ export function pic(ctx, name, cx, footY, h, t, seed, { pop = 9, rot = 0, alpha 
   ctx.translate(cx + (hz(seed + b * 3.3) - 0.5) * 4, footY + (hz(seed + b * 5.1) - 0.5) * 3);
   ctx.rotate(rot + (hz(seed + b * 7.7) - 0.5) * 0.012 + 0.03 * Math.sin(t * 1.5 + seed));
   ctx.scale(k * (flip ? -1 : 1), k * (1 + 0.022 * Math.sin(t * 2.8 + seed * 1.7)));
+  if (tapa) { const sc = h / im.height; ctx.fillStyle = BG; ctx.beginPath(); ctx.ellipse(-w / 2 + tapa[0] * sc, -h + tapa[1] * sc, tapa[2] * sc, tapa[3] * sc, 0, 0, Math.PI * 2); ctx.fill(); }
   ctx.drawImage(im, -w / 2, -h, w, h);
   ctx.restore();
 }

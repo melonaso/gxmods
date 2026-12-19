@@ -25,7 +25,8 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
     if (timing) {
       audio = timing[i].dur; cueTimes = timing[i].cues; minDur = s.min ?? script.voice.min ?? 0;
     } else {
-      const reading = cues.map((c) => readTime(c.replace(/\*/g, ''), script.cps ?? 14, script.cueMin ?? 2.2));
+      // "holds": segundos extra por frase (las que traen mucho texto), en el mismo orden que "caps".
+      const reading = cues.map((c, k) => readTime(c.replace(/[*~]/g, ''), script.cps ?? 14, script.cueMin ?? 2.2) + (s.holds?.[k] ?? 0));
       audio = reading.reduce((a, b) => a + b, 0);
       const total = audio || 1;
       let c0 = 0;
