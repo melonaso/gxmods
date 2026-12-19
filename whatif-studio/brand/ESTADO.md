@@ -38,6 +38,10 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     `biblia/dibujos/personaje/` + Goliat, David, honda, brazo, mano y rollo dibujados en código con trazo tembloroso.
     Guion para grabar: `brand/guiones/biblia01-goliat.md`. Muestra: `biblia/prueba-goliat.jpg`. Falta: voz del dueño
     (`voice.mp3` → `tools/voice.py`), música tranquila y render final.
+  - **Historia larga de Jonás v2 (19 dic)** (`episodes/biblia04-jonas/`, ~8.5 min sin voz, 30 escenas): rehecha con las
+    correcciones del dueño (sin gancho, versículo en la esquina, pausas de lectura, música por escena, siluetas
+    rellenas, ciudad feliz). Reglas en `brand/BIBLIA_STICKMAN.md` («Historias largas»). Falta: revisión del dueño y su
+    voz (guion en `brand/guiones/biblia04-jonas.md`). Se suben cada 3 días.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
