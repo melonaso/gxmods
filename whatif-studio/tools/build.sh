@@ -60,7 +60,12 @@ fi
 
 echo "== 3/4 Música"
 DUR=$(python3 -c "import json;print(json.load(open('$B/starts.json'))['duration'])")
-python3 tools/music.py "$DUR" "$B/music.wav" --bpm "$BPM" $MUSIC_FLAGS
+# Si alguna escena pide "mood" (historias largas de la Biblia), la música cambia por escena (tools/score.py).
+if [[ "$(python3 -c "import json;print(any('mood' in s for s in json.load(open('episodes/$EP/script.json'))['scenes']))")" == "True" ]]; then
+  python3 tools/score.py "$B/starts.json" "$B/music.wav" "episodes/$EP/script.json"
+else
+  python3 tools/music.py "$DUR" "$B/music.wav" --bpm "$BPM" $MUSIC_FLAGS
+fi
 # Efectos de sonido (whoosh en los cortes, golpes...) si el episodio los pide.
 python3 tools/sfx.py "$B/starts.json" "$B/sfx.wav"
 

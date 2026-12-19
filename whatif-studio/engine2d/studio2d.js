@@ -50,10 +50,20 @@ export async function createStudio2D({ episode, W = 1080, H = 1920 }) {
 
   // Efectos de sonido: "whoosh" en cada corte de escena (script.sfx; si es texto, ese tipo, p. ej. "papel") y golpes que pide
   // cada escena en "fx": [{ type, cue, at }] (cue = índice de la frase; at = segundos extra).
+  // Sonidos de ambiente (olas, lluvia, ciudad…): "dur" en segundos, o "fin" = hasta que acaba la escena (con
+  // "scenes": n, hasta que acaban n escenas seguidas). "gain" sube o baja ese efecto (1 = normal).
   const sfx = [], cut = typeof script.sfx === 'string' ? script.sfx : 'whoosh';
   for (const s of scenes) {
     if (script.sfx && s.index > 0) sfx.push({ t: s.start, type: cut });
-    for (const f of s.fx || []) sfx.push({ t: s.start + (f.cue != null ? s.cueTimes[f.cue][0] : 0) + (f.at ?? 0), type: f.type });
+    for (const f of s.fx || []) {
+      const t = s.start + (f.cue != null ? s.cueTimes[f.cue][0] : 0) + (f.at ?? 0), ev = { t, type: f.type };
+      if (f.dur === 'fin') {
+        const last = scenes[Math.min(scenes.length - 1, s.index + (f.scenes ?? 1) - 1)];
+        ev.dur = last.start + last.dur - t;
+      } else if (f.dur != null) ev.dur = f.dur;
+      if (f.gain != null) ev.gain = f.gain;
+      sfx.push(ev);
+    }
   }
   // "seamLoop": la última escena ya termina en la imagen del gancho; la unión va sin whoosh ni destello.
   if (loopL && !script.seamLoop) sfx.push({ t: acc, type: cut });
