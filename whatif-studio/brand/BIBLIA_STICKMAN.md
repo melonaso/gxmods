@@ -204,5 +204,16 @@ el acabado).
   primera tanda. En el gancho, la cara exagerada va 1.5× y un poco abajo para no tapar el copete.
 - **Correcciones del dueño (19 dic):** en la hoja de los dos de perfil, el de la derecha (mano en la cara) es **llorando**
   (`personaje/06-llorando-perfil.png`) y las «rayas» de arriba son su cara (`cara-llorando.png`: ojos con lágrimas,
-  nariz y boca triste); el de la izquierda queda como `07-enojado-perfil.png`. 13 leyendo: cara feliz más grande y más
+  nariz y boca triste); el de la izquierda es **preocupado** (`07-preocupado-perfil.png`). 13 leyendo: cara feliz más grande y más
   abajo. 08 confundido: el copete se completó (`copete.py … 0.4 401`: zona del copete más amplia).
+
+## Tercera tanda (19 dic) — `fotos/` → `png/v3/` → `biblia/armar_v3.py` → `personaje/`
+- Recibidas y limpias (muestra `biblia/prueba-v3.jpg`): 10 señalando a un lado (busto con cara) · 11 señalando arriba
+  (cuerpo entero, dedo índice) · 14 orando de rodillas · 15 brazos cruzados · 16 festejando (con cara) · 17 cansado
+  («huff», de perfil) · 18 sentado · 20 de espaldas · 21 busto de frente · caras de frente nuevas: `cara-enojado.png`
+  (la de la primera tanda quedó en `personaje/v1/`) y `cara-triste.png` · bocas para hablar: `boca-cerrada.png`,
+  `boca-abierta.png`.
+- `armar_v3.py` elige cada pieza por los trazos cuyo centro cae en un rectángulo de la hoja y antes borra el mantel,
+  la orilla de la hoja y lo que se asoma de otros dibujos.
+- **Siguen faltando:** 21–22 caminando · 23–24 corriendo · cara de frente llorando · boca «o» · accesorios (túnica,
+  barba, manto, bastón, corona, casco romano, pergamino, red, honda) · Jesús (manto + 4 poses).

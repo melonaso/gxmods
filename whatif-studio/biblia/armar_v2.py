@@ -68,6 +68,6 @@ for i in range(1, n):
         a[:, :, 3][lab == i] = 0
 crop_ink(Image.fromarray(a)).save(P / 'cara-llorando.png')
 subprocess.run([sys.executable, '-I', str(Path(__file__).resolve().parent / 'separar.py'), str(V2 / '07-enojado-05-triste-perfil.png'), str(tmp), '40'], check=True, capture_output=True)
-crop_ink(Image.open(tmp / '07-enojado-05-triste-perfil-02.png').convert('RGBA'), 20).save(P / '07-enojado-perfil.png')
+crop_ink(Image.open(tmp / '07-enojado-05-triste-perfil-02.png').convert('RGBA'), 20).save(P / '07-preocupado-perfil.png')
 crop_ink(Image.open(tmp / '07-enojado-05-triste-perfil-03.png').convert('RGBA'), 20).save(P / '06-llorando-perfil.png')
 print('listo')
