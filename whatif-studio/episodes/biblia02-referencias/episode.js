@@ -5,14 +5,11 @@
 // ilustración dibujada a mano, salvo el arco rojo Éxodo 12 → Juan 19, que va en su lugar exacto.
 // Mismo estilo que Goliat: fondo negro, línea blanca hecha a mano con «hervor», rojo solo para Jesús y para marcar.
 import * as hq from '../../engine2d/hq.js';
+import { BG, INK, RED, IMG, cargar, clamp, easeOut, easeIn, back, hz, boil, ln, ring, strokes, pic, txt, caption,
+  hoja, biblia, cordero, lupa, cruz, cara, rollo, flecha, hatch, fillPoly } from '../../biblia/lapiz.js';
 
-const BG = '#0b0b0d', INK = '#f3f0e8', RED = '#e3393c';
-const MARK = '"Marker", "DejaVu Sans", sans-serif', HAND = '"Kalam", "DejaVu Sans", sans-serif';
-const FDIR = new URL('../../biblia/fuentes/', import.meta.url);
-const DIR = new URL('../../biblia/dibujos/personaje/', import.meta.url);
 const NAMES = ['12-explicando', '13-leyendo', '15-busto-otro-angulo-sorpresa', '08-confundido-busto', '16-festejando',
   'extra-signos-pregunta'];
-const IMG = {};
 
 // Capítulos de cada libro (66 libros: 929 del Antiguo Testamento + 260 del Nuevo = 1,189).
 const CH = [50, 40, 27, 36, 34, 24, 21, 4, 31, 24, 22, 25, 29, 36, 10, 13, 10, 42, 150, 31, 12, 8, 66, 52, 5, 48, 12,
@@ -65,163 +62,19 @@ function buildArcs() {
 }
 
 export async function setup() {
-  for (const [fam, file, weight] of [['Marker', 'permanent-marker.woff2', '400'], ['Kalam', 'kalam-700.woff2', '700']]) {
-    const f = new FontFace(fam, `url(${new URL(file, FDIR).href})`, { weight });
-    await f.load(); document.fonts.add(f);
-  }
-  await Promise.all(NAMES.map((n) => new Promise((ok, ko) => {
-    const im = new Image();
-    im.onload = () => { IMG[n] = im; ok(); };
-    im.onerror = () => ko(new Error('Falta el dibujo ' + n));
-    im.src = new URL(n + '.png', DIR).href;
-  })));
+  await cargar(NAMES);
   buildArcs();
 }
 
-// ---------- utilidades ----------
-const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
-const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
-const easeIn = (x) => Math.pow(clamp(x), 2);
-const back = (x) => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
-const hz = (a) => { const s = Math.sin(a * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
-const boil = (t) => Math.floor(t * 8);
-
-// Trazo tembloroso: parte cada tramo en pedazos de ~28 px y mueve cada punto un poco a los lados (cambia en cada
-// «boil»). prog (0–1) dibuja solo la primera parte del trazo: el efecto de «se está dibujando».
-function ln(ctx, pts, t, seed, { w = 7, col = INK, prog = 1, close = false, j = 2.4, dash = null, fill = null } = {}) {
-  if (prog <= 0) return;
-  const P = close ? [...pts, pts[0]] : pts, b = boil(t), out = [];
-  for (let i = 0; i < P.length - 1; i++) {
-    const [x0, y0] = P[i], [x1, y1] = P[i + 1], L = Math.hypot(x1 - x0, y1 - y0), n = Math.max(1, Math.round(L / 28));
-    const nx = -(y1 - y0) / (L || 1), ny = (x1 - x0) / (L || 1);
-    for (let k = 0; k < n; k++) {
-      const u = k / n, o = (hz(seed * 7.3 + i * 3.1 + k * 0.71 + b * 17.9) - 0.5) * 2 * j;
-      out.push([x0 + (x1 - x0) * u + nx * o, y0 + (y1 - y0) * u + ny * o]);
-    }
-  }
-  const [xl, yl] = P[P.length - 1], ol = (hz(seed * 7.3 + 99 + b * 17.9) - 0.5) * 2 * j;
-  out.push([xl + ol, yl - ol]);
-  let tot = 0; const cum = [0];
-  for (let i = 1; i < out.length; i++) { tot += Math.hypot(out[i][0] - out[i - 1][0], out[i][1] - out[i - 1][1]); cum.push(tot); }
-  const lim = tot * clamp(prog);
-  ctx.save(); ctx.strokeStyle = col; ctx.lineWidth = w; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-  if (fill) { ctx.fillStyle = fill; ctx.beginPath(); out.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.fill(); }
-  if (dash) ctx.setLineDash(dash);
-  ctx.beginPath(); ctx.moveTo(out[0][0], out[0][1]);
-  for (let i = 1; i < out.length; i++) {
-    if (cum[i] <= lim) { ctx.lineTo(out[i][0], out[i][1]); continue; }
-    const f = (lim - cum[i - 1]) / (cum[i] - cum[i - 1] || 1);
-    ctx.lineTo(out[i - 1][0] + (out[i][0] - out[i - 1][0]) * f, out[i - 1][1] + (out[i][1] - out[i - 1][1]) * f); break;
-  }
-  ctx.stroke(); ctx.restore();
-}
-const ring = (cx, cy, rx, ry = rx, a0 = 0, a1 = Math.PI * 2, n = 26) =>
-  Array.from({ length: n + 1 }, (_, i) => { const a = a0 + (a1 - a0) * (i / n); return [cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]; });
-
-// Grupo de trazos que se dibujan uno tras otro con un solo prog (0–1).
-function strokes(ctx, list, t, seed, prog = 1, base = {}) {
-  const N = list.length;
-  list.forEach((s, k) => {
-    const [pts, o = {}] = Array.isArray(s[0]) && Array.isArray(s[0][0]) ? s : [s];
-    ln(ctx, pts, t, seed + k * 13, { ...base, ...o, prog: clamp(prog * N - k) });
-  });
-}
-
-// Dibujo del dueño: alto h, con el pie (abajo al centro) en (cx, footY). pop = segundos desde que aparece.
-function pic(ctx, name, cx, footY, h, t, seed, { pop = 9, rot = 0, alpha = 1, img } = {}) {
-  const im = img || IMG[name]; if (!im) return;
-  const w = h * im.width / im.height, b = boil(t), k = pop < 9 ? back(pop / 0.3) : 1;
-  if (k <= 0.001) return;
-  ctx.save(); ctx.globalAlpha = alpha * clamp(pop / 0.08);
-  ctx.translate(cx + (hz(seed + b * 3.3) - 0.5) * 4, footY + (hz(seed + b * 5.1) - 0.5) * 3);
-  // respiración (sube y baja un poco) y vaivén lento: nunca se quedan quietos
-  ctx.rotate(rot + (hz(seed + b * 7.7) - 0.5) * 0.012 + 0.03 * Math.sin(t * 1.5 + seed)); ctx.scale(k, k * (1 + 0.022 * Math.sin(t * 2.8 + seed * 1.7)));
-  ctx.drawImage(im, -w / 2, -h, w, h);
-  ctx.restore();
-}
-
-// Texto «a mano»: fuente gruesa, ligeramente torcida y con hervor. Todo el texto va en blanco; *asteriscos* = énfasis
-// (sigue blanco) y ~tildes~ = rojo, reservado para cuando se habla de Jesús (como las Biblias de letra roja).
-// prog revela de izquierda a derecha (como si se escribiera).
-function txt(ctx, str, x, y, size, t, seed, { col = INK, prog = 1, maxW = 960, align = 'center', weight = 900, outline = 0 } = {}) {
-  if (prog <= 0) return;
-  const segs = str.split(/(~[^~]*~)/).filter(Boolean)
-    .map((p) => (p[0] === '~' ? { s: p.slice(1, -1), red: true } : { s: p.replace(/\*/g, ''), red: false })).filter((g) => g.s);
-  ctx.save(); ctx.font = weight >= 900 ? `400 ${size}px ${MARK}` : `700 ${size * 1.12}px ${HAND}`;
-  let W0 = segs.reduce((a, g) => a + ctx.measureText(g.s).width, 0);
-  const k = W0 > maxW ? maxW / W0 : 1, b = boil(t);
-  const stamp = 1 + 0.22 * Math.pow(1 - clamp(prog / 0.6), 2);   // entra grande y se asienta (golpe de sello)
-  ctx.translate(x, y); ctx.rotate((hz(seed + b * 2.7) - 0.5) * 0.02); ctx.scale(k * stamp, k * stamp);
-  const x0 = align === 'center' ? -W0 / 2 : align === 'right' ? -W0 : 0;
-  ctx.beginPath(); ctx.rect(x0 - 20, -size, (W0 + 40) * clamp(prog), size * 2); ctx.clip();
-  ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
-  let cx = x0;
-  if (outline) {
-    ctx.strokeStyle = BG; ctx.lineWidth = size * outline; ctx.lineJoin = 'round';
-    let ox = x0; for (const g of segs) { ctx.strokeText(g.s, ox, size * 0.04); ox += ctx.measureText(g.s).width; }
-  }
-  for (const g of segs) { ctx.fillStyle = g.red ? RED : col; ctx.fillText(g.s, cx, size * 0.04); cx += ctx.measureText(g.s).width; }
-  ctx.restore();
-}
-
-// Subtítulo propio (blanco), debajo de los dibujos (y ≈ 1450) y arriba de la zona que tapa YouTube.
-function caption(ctx, s, local, t) {
-  if (local < 0) return;
-  let i = -1;
-  for (let k = 0; k < s.cues.length; k++) if (local >= s.cueTimes[k][0]) i = k;
-  if (i < 0) return;
-  const age = local - s.cueTimes[i][0], text = s.cues[i];
-  ctx.save(); ctx.font = `700 ${68 * 1.12}px ${HAND}`;
-  // Corte en líneas de ≤ 940 px (midiendo sin asteriscos).
-  const words = text.split(' '), lines = []; let cur = '';
-  for (const wd of words) {
-    const tryL = cur ? cur + ' ' + wd : wd;
-    if (ctx.measureText(tryL.replace(/\*/g, '')).width > 940 && cur) { lines.push(cur); cur = wd; } else cur = tryL;
-  }
-  lines.push(cur);
-  // Si una palabra en rojo quedó partida entre dos líneas, se cierra y se vuelve a abrir el asterisco.
-  for (let k = 0; k < lines.length - 1; k++) if ((lines[k].match(/\*/g) || []).length % 2) { lines[k] += '*'; lines[k + 1] = '*' + lines[k + 1]; }
-  ctx.restore();
-  const k = 1 + 0.08 * Math.pow(clamp(1 - age / 0.14), 2);
-  ctx.save(); ctx.translate(540, 1450); ctx.scale(k, k);
-  lines.forEach((l, n) => txt(ctx, l, 0, (n - (lines.length - 1) / 2) * 84, 68, t, 500 + n, { weight: 700, outline: 0.28 }));
-  ctx.restore();
-}
-
-
 // ---------- piezas ----------
-// Hoja de Biblia: rectángulo con dos columnas de renglones (garabatos) y número de versículo. Devuelve dónde quedó la
-// letrita de referencia (mark: renglón con la letrita roja).
-function page(ctx, x, y, w, h, t, seed, prog = 1, { mark = 5, rows = 11, title = '' } = {}) {
-  strokes(ctx, [[[x, y], [x + w, y], [x + w, y + h], [x, y + h], [x, y]]], t, seed, clamp(prog * 2), { w: 6 });
-  ln(ctx, [[x + w / 2, y + 30], [x + w / 2, y + h - 30]], t, seed + 1, { w: 3, prog: clamp(prog * 2 - 0.5) });
-  if (title) txt(ctx, title, x + w / 2, y + 34, 30, t, seed + 2, { weight: 700, prog: clamp(prog * 2 - 0.6) });
-  const top = y + (title ? 80 : 50), dy = (h - (title ? 110 : 80)) / rows;
-  let m = null;
-  for (let col = 0; col < 2; col++) for (let r = 0; r < rows; r++) {
-    const x0 = x + 24 + col * (w / 2), x1 = x0 + w / 2 - 48 - (r % 4 === 3 ? w * 0.12 : 0), yy = top + r * dy;
-    const pts = Array.from({ length: 9 }, (_, i) => [x0 + (x1 - x0) * i / 8, yy + Math.sin(i * 2.1 + r + col) * 2.5]);
-    ln(ctx, pts, t, seed + 10 + r + col * 20, { w: 3.2, j: 1.4, prog: clamp(prog * 2 - 1 - (r + col * rows) * 0.02) });
-    if (col === 0 && r === mark) m = [x1 + 14, yy - 10];
-  }
-  return m;
-}
 // Letrita roja (superíndice «a») con un círculo que late.
 function letrita(ctx, p, t, seed, a = 1, size = 34) {
   if (!p || a <= 0) return;
   ctx.save(); ctx.globalAlpha = a;
   txt(ctx, '~a~', p[0], p[1], size, t, seed, { weight: 700 });
   const k = 1 + 0.12 * Math.sin(t * 7);
-  ln(ctx, ring(p[0], p[1] + 2, size * 0.75 * k, size * 0.75 * k, 0, Math.PI * 2, 14), t, seed + 1, { col: RED, w: 4 });
+  ln(ctx, ring(p[0], p[1] + 2, size * 0.75 * k, size * 0.75 * k, 0, Math.PI * 2, 14), t, seed + 1, { col: RED, w: Math.max(3, size * 0.11), sk: 0.4 });
   ctx.restore();
-}
-// Lupa a mano: aro, vidrio oscuro con el contenido ampliado (fn dibuja en coordenadas sin ampliar), mango.
-function lupa(ctx, x, y, r, z, t, seed, fn) {
-  ctx.save(); ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.clip();
-  ctx.fillStyle = BG; ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
-  ctx.translate(x, y); ctx.scale(z, z); ctx.translate(-x, -y); fn(); ctx.restore();
-  ln(ctx, ring(x, y, r, r, 0, Math.PI * 2, 28), t, seed, { w: 10 });
-  ln(ctx, [[x + r * 0.72, y + r * 0.72], [x + r * 1.45, y + r * 1.45]], t, seed + 1, { w: 22 });
 }
 // Arco a mano entre dos puntos de la base (semicírculo hacia arriba).
 function arc(ctx, xa, xb, y, t, seed, prog, o = {}) {
@@ -254,27 +107,11 @@ function chart(ctx, t, n, { red = 0, bars = 1, labels = 1 } = {}) {
     ctx.restore();
   }
 }
-// Cordero a mano: cuerpo de nubecitas, cabeza, patas.
-function lamb(ctx, x, y, s, t, seed, prog) {
-  const bumps = [];
-  for (let i = 0; i < 9; i++) { const a = Math.PI * 0.95 + (i / 8) * Math.PI * 1.1; bumps.push(ring(x + Math.cos(a) * 120 * s, y + Math.sin(a) * 70 * s, 34 * s, 30 * s, 0, Math.PI * 2, 10)); }
-  const list = [
-    ...bumps,
-    ring(x, y + 30 * s, 125 * s, 50 * s, 0, Math.PI, 16),
-    ring(x + 150 * s, y - 40 * s, 42 * s, 50 * s, 0, Math.PI * 2, 14),                 // cabeza
-    [[x + 120 * s, y - 80 * s], [x + 100 * s, y - 50 * s], [x + 128 * s, y - 52 * s]],   // oreja
-    [[x - 70 * s, y + 70 * s], [x - 70 * s, y + 160 * s]], [[x - 30 * s, y + 75 * s], [x - 30 * s, y + 160 * s]],
-    [[x + 40 * s, y + 75 * s], [x + 40 * s, y + 160 * s]], [[x + 80 * s, y + 70 * s], [x + 80 * s, y + 160 * s]],
-  ];
-  strokes(ctx, list, t, seed, prog, { w: 6 });
-  if (prog > 0.9) { ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(x + 165 * s, y - 50 * s, 6 * s, 0, Math.PI * 2); ctx.fill(); }
-}
-
 // ---------- escenas ----------
 const SCENES = {
   hook(ctx, { t, local }) {
     const L = Math.max(0, local);
-    const pg = () => page(ctx, 170, 360, 740, 760, t, 1, 1, { mark: 4, title: 'ÉXODO 12' });
+    const pg = () => hoja(ctx, 170, 360, 740, 760, t, 1, 1, { libro: 'ÉXODO', cap: 12, pag: 68, mark: 6, rows: 15, notas: ['Jn 19:36', 'Nm 9:12', 'Sal 34:20', '1 Co 5:7'] }).mark;
     const m = pg();
     letrita(ctx, m, t, 5, 1);
     // la lupa llega desde abajo a la derecha y se queda sobre la letrita (ya se mueve en el cuadro 1)
@@ -287,18 +124,14 @@ const SCENES = {
 
   salto(ctx, { t, local, s }) {
     const c = s.cueTimes.map((x) => x[0]);
-    const m1 = page(ctx, 60, 330, 440, 600, t, 20, local / 0.6, { mark: 3, rows: 8, title: 'Éxodo' });
+    const m1 = hoja(ctx, 60, 330, 440, 600, t, 20, local / 0.6, { libro: 'Éxodo', cap: 12, pag: 68, mark: 4, rows: 11, notas: ['Jn 19:36', 'Sal 34:20'] }).mark;
     const pr = (local - c[1]) / 0.6;
-    page(ctx, 580, 430, 440, 600, t, 40, pr, { mark: 5, rows: 8, title: 'Juan' });
+    hoja(ctx, 580, 430, 440, 600, t, 40, pr, { libro: 'Juan', cap: 19, pag: 1032, mark: 6, rows: 11, notas: ['Éx 12:46', 'Sal 34:20'] });
     letrita(ctx, m1, t, 25, clamp(local / 0.3), 30);
     if (pr > 0) {
       const to = [700, 690];
-      const pts = Array.from({ length: 21 }, (_, i) => { const u = i / 20; return [m1[0] + (to[0] - m1[0]) * u, m1[1] + (to[1] - m1[1]) * u - Math.sin(u * Math.PI) * 260]; });
-      ln(ctx, pts, t, 60, { col: RED, w: 7, prog: pr * 1.2 });
-      if (pr > 0.8) {
-        ln(ctx, [[to[0] - 30, to[1] - 34], to, [to[0] - 40, to[1] + 10]], t, 61, { col: RED, w: 7 });
-        ln(ctx, [[650, to[1] + 22], [960, to[1] + 22]], t, 62, { col: RED, w: 5, prog: (pr - 0.8) / 0.4 });
-      }
+      flecha(ctx, m1, to, 260, t, 60, pr);
+      if (pr > 0.8) ln(ctx, [[650, to[1] + 22], [960, to[1] + 22]], t, 62, { col: RED, w: 5, prog: (pr - 0.8) / 0.4, sk: 0.4 });
     }
     txt(ctx, 'REFERENCIA', 540, 220, 92, t, 63, { prog: local / 0.5 });
     pic(ctx, '12-explicando', 840, 1300, 300, t, 5, { pop: local - 0.2 });
@@ -307,7 +140,7 @@ const SCENES = {
   exodo(ctx, { t, local, s }) {
     const c = s.cueTimes.map((x) => x[0]);
     txt(ctx, 'ÉXODO 12:46', 540, 230, 104, t, 70, { prog: local / 0.5 });
-    lamb(ctx, 470, 640, 1.25, t, 71, (local - 0.15) / 1.0);
+    cordero(ctx, 450, 610, 1.3, t, 71, (local - 0.15) / 0.9);
     txt(ctx, '«ni quebraréis', 540, 950, 76, t, 72, { prog: (local - c[1]) / 0.5, weight: 700 });
     txt(ctx, '*hueso* suyo»', 540, 1050, 76, t, 73, { prog: (local - c[1] - 0.4) / 0.5, weight: 700 });
     if (local > c[1] + 0.9) ln(ctx, [[380, 1095], [600, 1088]], t, 74, { col: RED, w: 7, prog: (local - c[1] - 0.9) / 0.3 });
@@ -315,18 +148,22 @@ const SCENES = {
 
   tiempo(ctx, { t, local, s }) {
     const c = s.cueTimes.map((x) => x[0]), pr = (local - 0.05) / 0.9;
-    ln(ctx, [[90, 700], [990, 700]], t, 80, { w: 7, prog: pr });
+    ln(ctx, [[90, 700], [990, 700]], t, 80, { w: 7, prog: pr, sk: 0.5 });
     ln(ctx, [[110, 670], [110, 730]], t, 81, { w: 7, prog: pr * 4 });
+    for (let i = 1; i < 15; i++) {   // un palito por siglo
+      const xx = 110 + i * 860 / 15; if (pr * 15 < i) break;
+      ln(ctx, [[xx, 700 - (i % 5 ? 12 : 22)], [xx, 700 + (i % 5 ? 12 : 22)]], t, 300 + i, { w: i % 5 ? 3 : 5 });
+    }
     txt(ctx, '≈ 1450 a. C.', 200, 790, 50, t, 82, { prog: local / 0.4, weight: 700 });
     txt(ctx, 'Éxodo', 200, 610, 56, t, 83, { prog: local / 0.4 });
     const head = 110 + 860 * easeOut(pr);
-    lamb(ctx, 110, 470, 0.45, t, 84, 1);
+    cordero(ctx, 150, 500, 0.42, t, 84, 1);
     if (pr > 0.1) arc(ctx, 110, head, 650, t, 85, 1, { w: 5, dash: [16, 14] });
     txt(ctx, '*1,500 AÑOS*', 540, 380, 104, t, 86, { prog: (local - 0.5) / 0.6 });
     const pc = (local - c[1]) / 0.6;
     if (pc > 0) {
       ln(ctx, [[970, 670], [970, 730]], t, 87, { w: 7 });
-      strokes(ctx, [[[900, 420], [900, 640]], [[850, 480], [950, 480]]], t, 88, pc, { col: RED, w: 14 });
+      cruz(ctx, 890, 655, 250, t, 88, pc);
       txt(ctx, '~30 d. C.~', 880, 790, 50, t, 89, { prog: pc, weight: 700 });
     }
     pic(ctx, '08-confundido-busto', 540, 1300, 380, t, 9, { pop: local - c[1] - 0.2 });
@@ -355,20 +192,17 @@ const SCENES = {
 
   autores(ctx, { t, local, s }) {
     const c = s.cueTimes.map((x) => x[0]);
-    // libro abierto al centro
-    strokes(ctx, [
-      [[340, 760], [540, 800], [740, 760], [740, 600], [540, 640], [340, 600], [340, 760]],
-      [[540, 640], [540, 800]],
-    ], t, 110, local / 0.5, { w: 7 });
-    // 40 caritas alrededor (cada una con su ojo y boca), van apareciendo
+    // Biblia abierta al centro
+    biblia(ctx, 540, 790, 430, t, 110, local / 0.6, { rows: 6 });
+    // 40 caritas alrededor, cada una distinta (barbas, mantos; David y Salomón con corona), van apareciendo
     for (let i = 0; i < 40; i++) {
       const a = (i / 40) * Math.PI * 2 - Math.PI / 2, R = 330 + (i % 2) * 40, x = 540 + Math.cos(a) * R * 1.25, y = 700 + Math.sin(a) * R;
       const p = clamp((local - 0.2 - i * 0.03) / 0.2); if (p <= 0) continue;
-      ln(ctx, ring(x, y, 24 * back(p), 24 * back(p), 0, Math.PI * 2, 10), t, 120 + i, { w: 4 });
-      if (p > 0.6) { ctx.fillStyle = INK; ctx.fillRect(x - 9, y - 6, 4, 5); ctx.fillRect(x + 5, y - 6, 4, 5); ln(ctx, [[x - 7, y + 9], [x + 7, y + 9]], t, 170 + i, { w: 3 }); }
+      const bob = Math.sin(t * 2.2 + i * 0.9) * 3;
+      cara(ctx, x, y - 8 + bob, 31 * back(p), t, 120 + i * 3, clamp(p * 2), { corona: i === 9 || i === 10 });
     }
     txt(ctx, '*40 AUTORES*', 540, 150, 104, t, 111, { prog: local / 0.4 });
-    txt(ctx, '1,500 años', 540, 680, 56, t, 112, { prog: (local - 0.9) / 0.4, weight: 700 });
+    txt(ctx, '1,500 años', 540, 600, 56, t, 112, { prog: (local - 0.9) / 0.4, weight: 700 });
     txt(ctx, 'hebreo · arameo · griego', 540, 1160, 56, t, 113, { prog: (local - 1.4) / 0.5, weight: 700 });
     if (local > c[1]) pic(ctx, 'extra-signos-pregunta', 540, 1290, 120, t, 13, { pop: local - c[1] });
   },
