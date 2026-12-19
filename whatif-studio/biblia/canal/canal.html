@@ -9,7 +9,11 @@ const F = '../fuentes/';
 for (const [fam, file, w] of [['Marker', 'permanent-marker.woff2', '400'], ['Kalam', 'kalam-700.woff2', '700']]) {
   const f = new FontFace(fam, `url(${F + file})`, { weight: w }); await f.load(); document.fonts.add(f);
 }
-const img = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = '../dibujos/personaje/13-leyendo.png'; });
+const load = (n) => new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = `../dibujos/personaje/${n}.png`; });
+const img = await load('13-leyendo');
+// Foto de perfil: ?d=<dibujo> elige el dibujo; recorte cuadrado [x, y, lado] en fracciones del ancho del dibujo.
+const PERFIL = { '13-leyendo': [0, 0, 1], '16-festejando': [0, 0, 1], '10-senalando': [0, 0, 0.85] };
+const D = P.get('d') || '13-leyendo';
 const INK = '#f4f1ea', BG = '#0b0b0b';
 let s = 7; const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
 const c = document.getElementById('c'), ctx = c.getContext('2d');
@@ -50,9 +54,9 @@ function squiggle(x, y, L, w = 6) {
 if (MODE === 'perfil') {
   c.width = c.height = 800;
   ctx.fillStyle = BG; ctx.fillRect(0, 0, 800, 800);
-  // Recorte: cabeza + Biblia abierta (YouTube lo muestra en círculo).
-  const sx = 0, sy = 0, sw = img.width, sh = img.width * 1.0;
-  const k = 700 / sw; ctx.drawImage(img, sx, sy, sw, sh, 400 - sw * k / 2, 90, sw * k, sh * k);
+  // Recorte cuadrado de la parte de arriba del dibujo (YouTube lo muestra en círculo).
+  const im = await load(D), [fx, fy, fs] = PERFIL[D], sw = im.width * fs;
+  const k = 700 / sw; ctx.drawImage(im, im.width * fx, im.width * fy, sw, sw, 50, 90, 700, 700);
 } else {
   c.width = 2560; c.height = 1440;
   ctx.fillStyle = BG; ctx.fillRect(0, 0, 2560, 1440);
