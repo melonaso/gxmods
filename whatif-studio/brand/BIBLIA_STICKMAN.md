@@ -228,3 +228,14 @@ el acabado).
   como **lista, una frase por subtítulo** (como texto suelto, los subtítulos 2 y 3 se adelantaban).
 - Paquete de publicación (títulos A/B, descripción con cuentas y crédito del rollo, comentario fijado, etiquetas):
   `brand/biblia/01-goliat.md`.
+
+## Tipos de video (definidos por el dueño, 19 dic)
+1. **Cantidades comparadas con hoy** (como Goliat): medidas, pesos, edades, distancias bíblicas → algo de hoy.
+2. **Historias de la Biblia resumidas** (Shorts o videos largos).
+3. **Significados y mitos**: versículos mal entendidos, cosas que la gente cree que dice la Biblia y no dice.
+4. **De vez en cuando: predicación o lección adventista.** Público adventista; solo con la Biblia y los libros de los
+   colportores como guía de estudio (el dueño tiene los libros y mandará los temas). Meta del dueño: algún día ayudar a
+   su iglesia con el canal y compartir el evangelio. En los otros tres tipos, contenido bíblico sin entrar en
+   diferencias entre iglesias.
+- Idea del dueño en guion: las referencias al pie o al margen de la hoja y la red de conexiones entre versículos
+  (`brand/guiones/biblia02-referencias.md`).
