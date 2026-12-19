@@ -239,3 +239,19 @@ el acabado).
    diferencias entre iglesias.
 - Idea del dueño en guion: las referencias al pie o al margen de la hoja y la red de conexiones entre versículos
   (`brand/guiones/biblia02-referencias.md`).
+
+## Dibujos por código más trabajados + pruebas de los otros tipos (19 dic)
+- El dueño: «mejora la calidad de los dibujos que no haga yo, más trabajados». Todo lo que no dibuja el dueño sale de
+  **`biblia/lapiz.js`** (módulo común): doble trazo de lápiz (`sk`), rayado de sombra (`hatch`), relleno negro que tapa
+  lo de atrás, y piezas con detalle: hoja de Biblia (encabezado, capitular, versículos, notas al pie con la «a» roja),
+  Biblia abierta con listón, lupa con mango de madera, cordero, cruz con vetas, caras de personajes bíblicos (barba,
+  manto, corona), rollo, frutas, árbol, serpiente, marco de cuadro, mar, barco, gran pez, ciudad amurallada, sol,
+  planta y gusano. Los episodios nuevos importan de ahí (`import … from '../../biblia/lapiz.js'`).
+- Short 2 (referencias) re-renderizado con las piezas nuevas.
+- **Prueba tipo 3 (mitos):** Short 3 «¿Eva se comió una manzana?» (`episodes/biblia03-manzana/`, guion en
+  `brand/guiones/biblia03-manzana.md`).
+- **Prueba tipo 2 (historia larga):** piloto horizontal «Jonás» (`episodes/biblia04-jonas/`, ~3 min, 14 escenas con
+  capítulos, guion en `brand/guiones/biblia04-jonas.md`).
+- **Tipo 4 (lección adventista):** se espera la lista de temas de los libros del dueño.
+- Imágenes de archivo: Wikimedia limitó las descargas el 19 dic (error 429); el cuadro de Durero va dibujado a mano
+  hasta que llegue la imagen (`biblia/stock/durero.png` se usa sola si existe).
