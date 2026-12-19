@@ -1,0 +1,154 @@
+"""Siluetas con relleno: los dibujos del dueño son solo líneas blancas (por dentro transparentes), así que en el video
+se ve el fondo a través del personaje (el mar le cruzaba la cara en el piloto de Jonás). Este script rellena por dentro
+cada dibujo con el negro del fondo y deja las líneas tal cual.
+
+Uso: python3 biblia/rellenar.py   → escribe dibujos/personaje/relleno/<nombre>.png
+Cómo:
+1. Máscara de tinta (alfa > 40) y un «cierre» morfológico (engordar y adelgazar) para tapar huecos chicos del trazo.
+2. Tapas abajo: las piernas llegan al borde inferior abiertas; se une cada par de líneas (orilla externa e interna de
+   cada pierna) con una raya invisible para que la pierna quede cerrada.
+3. Relleno por inundación desde el borde: lo que no alcanza el agua es «adentro» → se pinta de negro opaco.
+También pone la cara que le faltaba al 11 (señalando arriba): la cara feliz, con halo negro.
+"""
+from pathlib import Path
+import numpy as np
+import cv2
+from PIL import Image
+
+D = Path(__file__).resolve().parent / 'dibujos' / 'personaje'
+OUT = D / 'relleno'
+OUT.mkdir(exist_ok=True)
+BG = (11, 11, 13)
+
+POSES = ['01-neutral', '03-manos-en-la-cabeza', '04-asustado', '06-llorando-perfil', '07-preocupado-perfil',
+         '08-confundido-busto', '10-senalando', '11-senalando-arriba', '12-explicando', '13-leyendo', '14-orando',
+         '15-brazos-cruzados', '15-busto-otro-angulo', '15-busto-otro-angulo-sorpresa', '16-festejando', '17-cansado',
+         '18-sentado', '20-de-espaldas', '21-busto-frente']
+
+
+def paste(body, face, cx, cy, w, r=5, clear=None):
+    """Igual que en armar_caras.py: cara escalada a ancho w, centrada en (cx, cy), con halo negro de r px."""
+    h = round(w * face.height / face.width)
+    f = face.resize((w, h), Image.LANCZOS)
+    out = np.array(body)
+    x0, y0 = cx - w // 2, cy - h // 2
+    fa = (np.array(f)[:, :, 3] > 60).astype(np.uint8)
+    hm = cv2.dilate(fa, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))) > 0
+    m = np.zeros(out.shape[:2], bool)
+    ys, xs = np.nonzero(hm)
+    ok = (ys + y0 >= 0) & (ys + y0 < out.shape[0]) & (xs + x0 >= 0) & (xs + x0 < out.shape[1])
+    m[ys[ok] + y0, xs[ok] + x0] = True
+    if clear:
+        yy, xx = np.ogrid[:out.shape[0], :out.shape[1]]
+        m |= ((xx - cx) / clear[0]) ** 2 + ((yy - cy) / clear[1]) ** 2 <= 1
+    out[:, :, 3] = np.where(m, 0, out[:, :, 3])
+    res = Image.fromarray(out)
+    res.alpha_composite(f, (x0, y0))
+    return res
+
+
+def cara_11():
+    """El 11 venía sin cara (hueco bajo el copete ≈ x 150–330, y 185–300): se le pega la cara feliz."""
+    body = Image.open(D / '11-senalando-arriba.png').convert('RGBA')
+    sin = D / 'sin-cara' / '11-senalando-arriba.png'
+    if not sin.exists():
+        body.save(sin)
+    body = Image.open(sin).convert('RGBA')
+    cara = Image.open(D / 'cara-feliz.png').convert('RGBA')
+    paste(body, cara, 240, 238, w=150, r=5, clear=(70, 42)).save(D / '11-senalando-arriba.png')
+
+
+# Tapas abajo por dibujo: pares de líneas (índices, de izquierda a derecha) que tocan la franja inferior; -1 = la última.
+# Cada par se une bajando cada línea hasta el borde y cruzando por abajo (raya invisible, solo para el relleno).
+# Revisado a ojo (contacto en el scratchpad): piernas con línea compartida al centro → (0, -1); piernas abiertas → dos pares.
+CAPS = {
+    '06-llorando-perfil': (0.1, [(0, 1)]),
+    '07-preocupado-perfil': (0.1, [(0, -1)]),
+    '08-confundido-busto': 'busto',
+    '10-senalando': (0.1, [(0, -1)]),
+    '11-senalando-arriba': (0.1, [(0, -1)]),
+    '12-explicando': (0.1, [(0, 1)]),
+    '13-leyendo': (0.1, [(0, 1)]),
+    '15-brazos-cruzados': (0.1, [(0, -1)]),
+    '15-busto-otro-angulo': (0.1, [(0, -1)]),
+    '15-busto-otro-angulo-sorpresa': (0.1, [(0, -1)]),
+    '16-festejando': (0.1, [(0, 1), (2, 3)]),
+    '20-de-espaldas': (0.1, [(0, -1)]),
+    '21-busto-frente': 'busto',
+}
+
+
+def busto(ink):
+    """Bustos (el torso sale por abajo y por los lados de la hoja): todo lo que queda debajo de la línea más alta de
+    cada columna es cuerpo. Solo cuentan los trazos grandes (los «??» sueltos no)."""
+    n, lab, st, _ = cv2.connectedComponentsWithStats(ink, 8)
+    big = st[1:, cv2.CC_STAT_AREA].max()
+    body = np.isin(lab, [i for i in range(1, n) if st[i, cv2.CC_STAT_AREA] >= big * 0.05])
+    has = body.any(axis=0)
+    top = np.where(has, body.argmax(axis=0), ink.shape[0])
+    yy = np.arange(ink.shape[0])[:, None]
+    return (yy >= top[None, :]).astype(np.uint8)
+
+
+def tapas(ink, name):
+    caps = np.zeros_like(ink)
+    if name not in CAPS:
+        return caps
+    if CAPS[name] == 'busto':
+        return busto(ink)
+    frac, pairs = CAPS[name]
+    h, w = ink.shape
+    cols = ink[int(h * (1 - frac)):].any(axis=0)
+    runs, x = [], 0
+    while x < w:
+        if cols[x]:
+            x0 = x
+            while x < w and cols[x]:
+                x += 1
+            runs.append((x0, x - 1))
+        x += 1
+    pts = []
+    for x0, x1 in runs:
+        sub = ink[:, x0:x1 + 1]
+        ys = np.nonzero(sub.any(axis=1))[0]
+        y = int(ys.max())
+        xs = np.nonzero(sub[y])[0]
+        pts.append((x0 + int(xs.mean()), y))
+    th = max(6, w // 120)
+    for i, j in pairs:
+        (xa, ya), (xb, yb) = pts[i], pts[j]
+        cv2.polylines(caps, [np.array([(xa, ya), (xa, h - 1), (xb, h - 1), (xb, yb)], np.int32)], False, 1, th)
+    return caps
+
+
+def rellenar(name):
+    im = Image.open(D / f'{name}.png').convert('RGBA')
+    a = np.array(im)
+    ink = (a[:, :, 3] > 40).astype(np.uint8)
+    h, w = ink.shape
+    r = max(7, round(max(h, w) / 75))                  # ≈ 15–28 px en estos dibujos
+    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))
+    closed = cv2.morphologyEx(np.pad(ink, r * 2), cv2.MORPH_CLOSE, k)[r * 2:-r * 2, r * 2:-r * 2]
+    closed |= tapas(ink, name)
+    ff = np.pad(closed, 1) * 255
+    mask = np.zeros((ff.shape[0] + 2, ff.shape[1] + 2), np.uint8)
+    cv2.floodFill(ff, mask, (0, 0), 128)
+    inside = (ff[1:-1, 1:-1] == 0) | (closed > 0)
+    # el relleno se encoge 2 px para que no asome fuera de la línea
+    inside = cv2.erode(inside.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+    out = a.copy()
+    fillm = inside & (a[:, :, 3] < 250)
+    # línea encima del negro: se mezcla el blanco de la línea (según su alfa) sobre el negro
+    al = a[:, :, 3:4].astype(np.float32) / 255
+    mixed = (a[:, :, :3].astype(np.float32) * al + np.array(BG, np.float32) * (1 - al)).astype(np.uint8)
+    out[:, :, :3] = np.where(fillm[:, :, None], mixed, a[:, :, :3])
+    out[:, :, 3] = np.where(fillm, 255, a[:, :, 3])
+    Image.fromarray(out).save(OUT / f'{name}.png')
+    return inside.mean()
+
+
+if __name__ == '__main__':
+    cara_11()
+    for n in POSES:
+        if (D / f'{n}.png').exists():
+            print(f'{n}: {rellenar(n) * 100:.0f} % relleno')

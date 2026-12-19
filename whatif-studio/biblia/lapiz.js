@@ -10,18 +10,20 @@ export const IMG = {};
 
 // Carga las dos fuentes y los dibujos del dueño (nombres de biblia/dibujos/personaje/, sin .png).
 // extra: { clave: URL } para otras imágenes (stock ya pasado a dibujo).
-export async function cargar(names = [], extra = {}) {
+// relleno: true → usa las siluetas con relleno negro (dibujos/personaje/relleno/, de biblia/rellenar.py) para que no
+// se vea a través del personaje lo que haya detrás (mar, ciudad…). Si un dibujo no tiene versión rellena, usa la normal.
+export async function cargar(names = [], extra = {}, { relleno = false } = {}) {
   for (const [fam, file, weight] of [['Marker', 'permanent-marker.woff2', '400'], ['Kalam', 'kalam-700.woff2', '700']]) {
     const f = new FontFace(fam, `url(${new URL(file, FDIR).href})`, { weight });
     await f.load(); document.fonts.add(f);
   }
-  const all = [...names.map((n) => [n, new URL(n + '.png', PDIR).href]), ...Object.entries(extra).map(([k, u]) => [k, String(u)])];
-  await Promise.all(all.map(([n, src]) => new Promise((ok, ko) => {
-    const im = new Image();
-    im.onload = () => { IMG[n] = im; ok(); };
-    im.onerror = () => ko(new Error('Falta el dibujo ' + n));
-    im.src = src;
-  })));
+  const load = (src) => new Promise((ok, ko) => { const im = new Image(); im.onload = () => ok(im); im.onerror = ko; im.src = src; });
+  const all = [...names.map((n) => [n, new URL(n + '.png', PDIR).href, relleno && new URL('relleno/' + n + '.png', PDIR).href]),
+    ...Object.entries(extra).map(([k, u]) => [k, String(u)])];
+  await Promise.all(all.map(async ([n, src, alt]) => {
+    if (alt) { try { IMG[n] = await load(alt); return; } catch { /* sin versión rellena */ } }
+    try { IMG[n] = await load(src); } catch { throw new Error('Falta el dibujo ' + n); }
+  }));
 }
 
 // ---------- utilidades ----------
