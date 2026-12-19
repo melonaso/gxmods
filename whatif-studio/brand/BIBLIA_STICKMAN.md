@@ -222,3 +222,9 @@ el acabado).
 - Un solo canal, **Biblia a Lápiz, en español**. No se abre canal en inglés ni se sube pista de audio en inglés (el
   dueño no grabará la voz en inglés). Si más adelante cambia de idea: versión KJV (dominio público), medidas en pies
   (Goliat: 6 codos + 1 palmo = 9 ft 9 in), y en YouTube Studio → Idiomas → Agregar idioma → Audio (mismo largo).
+
+## Short 1 Goliat — aprobado (19 dic)
+- Voz del dueño (Lovevoice) con `tempo 1.15`, pausas de 0.08 s y 0.12 s entre escenas: 42 s. Cada escena lleva `say`
+  como **lista, una frase por subtítulo** (como texto suelto, los subtítulos 2 y 3 se adelantaban).
+- Paquete de publicación (títulos A/B, descripción con cuentas y crédito del rollo, comentario fijado, etiquetas):
+  `brand/biblia/01-goliat.md`.
