@@ -255,3 +255,28 @@ el acabado).
 - **Tipo 4 (lección adventista):** se espera la lista de temas de los libros del dueño.
 - Imágenes de archivo: Wikimedia limitó las descargas el 19 dic (error 429); el cuadro de Durero va dibujado a mano
   hasta que llegue la imagen (`biblia/stock/durero.png` se usa sola si existe).
+
+## Historias largas: reglas del dueño (19 dic, revisión del piloto de Jonás)
+- **Se suben cada 3 días**, con más detalle y mejor calidad que los Shorts.
+- **Sin gancho**: quien ve historias bíblicas animadas se queda. Se relata con calma, **como para niños o gente mayor**
+  (frases sencillas, se explica qué es un profeta, qué es echar suertes, etc.).
+- **Versículo en la esquina** superior derecha en cada frase (`"refs"` por frase en `script.json`; cambia con un
+  pequeño salto solo cuando cambia el pasaje). El nombre del capítulo sale arriba a la izquierda, con fondo oscuro.
+- **Más tiempo para leer** donde hay mucho texto: `"holds"` (segundos extra por frase). Sin voz se suman al tiempo de
+  lectura; con voz, `tools/voice.py` mete ese silencio después de la frase.
+- **Música que cambia según la escena**: `"mood"` por escena → `tools/score.py` (12 ánimos: calma, aviso, inquieto,
+  tormenta, abismo, oración, ciudad, arrepentimiento, tierno, enojo, triste, final). **Efectos de sonido** de ambiente
+  por escena (`"fx"`: olas, lluvia, trueno, viento, pájaros, gente, burbujas…, con `dur` y `gain`).
+- **El personaje no debe atravesar los dibujos**: se usan las siluetas rellenas (`biblia/rellenar.py` →
+  `biblia/dibujos/personaje/relleno/`, `cargar(NAMES, {}, { relleno: true })`). Si algo queda detrás de la cabeza (hojas,
+  líneas), `pic(..., { tapa: [cx, cy, rx, ry] })` pone una elipse oscura detrás del pelo.
+- **Toda pose lleva cara.** Las que el dueño dibujó sin cara reciben una en `rellenar.py` (`CARAS`): 03 (miedo),
+  11, 15-brazos-cruzados, 18 y 21. La 15-busto-otro-angulo no tiene cara: usar la versión «-sorpresa».
+- **Personaje grande** (h ≈ 860–1020 de 1080) y bien colocado; una composición distinta por frase, con fundido corto
+  entre frases (0.45 s) y entre escenas (0.6 s).
+- **Nada encima del subtítulo**: lo importante va arriba de y ≈ 860; una franja oscura degradada desde y 790 deja leer
+  el texto. Sin números ni etiquetas que se encimen (el mapa ya no lleva kilómetros).
+- Para multitudes no se usan puntos ni conteos: **escenas de ciudad viva** (familias caminando, niños jugando con un
+  perro, mercado, camello, burro, ovejas con su pastor, gallinas: `calle()` en el episodio de Jonás, piezas en
+  `biblia/gente.js`).
+- Guion de voz de Jonás v2 en `brand/guiones/biblia04-jonas.md` (83 frases, ~8.5 min sin voz).
