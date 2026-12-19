@@ -8,7 +8,7 @@ Cómo:
 2. Tapas abajo: las piernas llegan al borde inferior abiertas; se une cada par de líneas (orilla externa e interna de
    cada pierna) con una raya invisible para que la pierna quede cerrada.
 3. Relleno por inundación desde el borde: lo que no alcanza el agua es «adentro» → se pinta de negro opaco.
-También pone la cara que le faltaba al 11 (señalando arriba): la cara feliz, con halo negro.
+También pone la cara a las poses que venían sin cara (11, 15, 18 y 21; ver CARAS), con halo negro.
 """
 from pathlib import Path
 import numpy as np
@@ -47,15 +47,24 @@ def paste(body, face, cx, cy, w, r=5, clear=None):
     return res
 
 
-def cara_11():
-    """El 11 venía sin cara (hueco bajo el copete ≈ x 150–330, y 185–300): se le pega la cara feliz."""
-    body = Image.open(D / '11-senalando-arriba.png').convert('RGBA')
-    sin = D / 'sin-cara' / '11-senalando-arriba.png'
-    if not sin.exists():
-        body.save(sin)
-    body = Image.open(sin).convert('RGBA')
-    cara = Image.open(D / 'cara-feliz.png').convert('RGBA')
-    paste(body, cara, 240, 238, w=150, r=5, clear=(70, 42)).save(D / '11-senalando-arriba.png')
+# Poses que el dueño dibujó sin cara: (cara, centro x, centro y, ancho, elipse que se limpia). El cuerpo original se
+# guarda una vez en sin-cara/ y de ahí se parte siempre (se puede volver a correr sin encimar caras).
+CARAS = {
+    '11-senalando-arriba': ('cara-feliz', 240, 238, 150, (70, 42)),    # hueco bajo el copete ≈ x 150–330, y 185–300
+    '15-brazos-cruzados': ('cara-enojado', 392, 392, 190, None),       # hueco ≈ x 268–515, y 284–482 (para el enojo)
+    '18-sentado': ('cara-triste', 277, 285, 122, None),                # hueco ≈ x 199–355, y 198–354
+    '21-busto-frente': ('cara-feliz', 280, 318, 160, None),            # hueco ≈ x 181–379, y 209–423
+}
+
+
+def poner_caras():
+    for name, (face, cx, cy, w, clear) in CARAS.items():
+        sin = D / 'sin-cara' / f'{name}.png'
+        if not sin.exists():
+            Image.open(D / f'{name}.png').save(sin)
+        body = Image.open(sin).convert('RGBA')
+        cara = Image.open(D / f'{face}.png').convert('RGBA')
+        paste(body, cara, cx, cy, w=w, r=5, clear=clear).save(D / f'{name}.png')
 
 
 # Tapas abajo por dibujo: pares de líneas (índices, de izquierda a derecha) que tocan la franja inferior; -1 = la última.
@@ -148,7 +157,7 @@ def rellenar(name):
 
 
 if __name__ == '__main__':
-    cara_11()
+    poner_caras()
     for n in POSES:
         if (D / f'{n}.png').exists():
             print(f'{n}: {rellenar(n) * 100:.0f} % relleno')
