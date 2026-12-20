@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Historia larga — «Jonás: el profeta que huyó de Dios (la historia completa)» (tipo 2) — falta la voz
+# Biblia a Lápiz · Historia larga — «Jonás: el profeta que huyó de Dios (la historia completa)» (tipo 2) — v3 aprobada, falta la voz
 
 Animación: `episodes/biblia04-jonas/` (horizontal 1920×1080 lógicos, lienzo 2560×1440, 60 cuadros por segundo).
 Versión 2 (19 dic 2026), con las correcciones del dueño al piloto: **sin gancho**, relatado con calma para niños y
@@ -6,9 +6,12 @@ gente mayor, **versículo en la esquina** de cada frase, más tiempo para leer d
 según la escena y efectos de sonido. Versión 3 (20 dic): contornos de color por personaje y ritmo más ágil.
 Sin voz dura ~7 min 10 s (30 escenas, 83 frases).
 
-**Para grabar:** leer con calma, como quien cuenta un cuento; dejar un respiro entre frases. Se puede grabar en
-varios mp3 (uno por capítulo) diciendo cuál es cuál. Con el mp3 → `episodes/biblia04-jonas/voice.mp3` y
-`bash tools/build.sh biblia04-jonas` (la voz marca el ritmo; los «holds» meten silencio extra donde hay mucho texto).
+**Para grabar (Lovevoice):** texto limpio para pegar, sin asteriscos ni versículos:
+`brand/guiones/biblia04-jonas-voz.txt` (todo junto, 5,562 caracteres) o `brand/guiones/biblia04-jonas-voz-partes.txt`
+(4 partes de 866–1,736 caracteres, por si la app limita: parte1.mp3 … parte4.mp3, sin pegar las líneas «=====»).
+Misma voz que en Goliat, velocidad y tono normales (aquí se acelera ×1.05). Tono tranquilo, de cuento.
+Con los mp3 → se unen en orden en `episodes/biblia04-jonas/voice.mp3` y `bash tools/build.sh biblia04-jonas` (la voz
+marca el ritmo; los «holds» meten silencio extra donde hay mucho texto).
 
 Los asteriscos marcan la palabra con énfasis. Los números ya van escritos con palabras.
 

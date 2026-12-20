@@ -43,7 +43,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     rellenas, ciudad feliz). Reglas en `brand/BIBLIA_STICKMAN.md` («Historias largas»). Falta: revisión del dueño y su
     voz (guion en `brand/guiones/biblia04-jonas.md`). Se suben cada 3 días.
     **v3 (20 dic):** contornos de color por personaje (Jonás celeste, gente por tipo, asirios bronce) y ritmo más ágil
-    (8:31 → 7:10 sin voz). Falta: revisión del dueño y su voz.
+    (8:31 → 7:10 sin voz). **Aprobada por el dueño (20 dic).** Guion de voz enviado
+    (`brand/guiones/biblia04-jonas-voz.txt` y `-voz-partes.txt`); falta el mp3.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
