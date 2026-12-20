@@ -279,4 +279,17 @@ el acabado).
 - Para multitudes no se usan puntos ni conteos: **escenas de ciudad viva** (familias caminando, niños jugando con un
   perro, mercado, camello, burro, ovejas con su pastor, gallinas: `calle()` en el episodio de Jonás, piezas en
   `biblia/gente.js`).
-- Guion de voz de Jonás v2 en `brand/guiones/biblia04-jonas.md` (83 frases, ~8.5 min sin voz).
+- **Contornos de color (20 dic, el dueño: «faltan colores que podríamos darle al contorno de los personajes»)**:
+  el fondo sigue negro y los decorados en blanco; los personajes llevan contorno de color.
+  - Jonás (siluetas del dueño): celeste `#8cc8ff`, con `pic(..., { tinte })` (la silueta se tiñe una vez y se guarda
+    en caché: `tenida()` en `biblia/lapiz.js`). En el episodio, `J()` ya lo pone por defecto.
+  - Gente (`persona()` de `biblia/gente.js`): color según el tipo (`COLORES`): hombres ámbar, verde lima, lila, naranja
+    o turquesa; mujeres rosa, lila, turquesa o amarillo; niños y niñas en tonos claros; ancianos crema; marineros verde
+    agua; capitán naranja; rey violeta; `luto: true` en tela áspera (beige). `col` fuerza un color.
+  - Soldados asirios y guardias: bronce `#e0a45c`. Dios no se dibuja (luz blanca); Jesús en rojo; oro para corona,
+    trono, monedas y lámpara; animales y decorados en blanco.
+  - Cualquier dibujo nuevo dentro de un personaje usa `TINTA.c` (o `tinta(col)` … `tinta(prev)`) en vez de `INK`.
+- **Ritmo (20 dic, el dueño: «una que otra vez se siente demasiado lento»)**: sin voz, `cps` 15, `cueMin` 2.2,
+  `gap` 0.3 y `holds` cortos (≤ 0.8 s); con voz, `voice.gap` 0.35. Jonás pasó de 8:31 a 7:10 sin voz
+  (frases de 2.4–11.4 s, 5 s de promedio).
+- Guion de voz de Jonás en `brand/guiones/biblia04-jonas.md` (83 frases, ~7 min sin voz).

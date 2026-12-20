@@ -3,7 +3,8 @@
 Animación: `episodes/biblia04-jonas/` (horizontal 1920×1080 lógicos, lienzo 2560×1440, 60 cuadros por segundo).
 Versión 2 (19 dic 2026), con las correcciones del dueño al piloto: **sin gancho**, relatado con calma para niños y
 gente mayor, **versículo en la esquina** de cada frase, más tiempo para leer donde hay mucho texto, música que cambia
-según la escena y efectos de sonido. Sin voz dura ~8 min 31 s (30 escenas, 83 frases).
+según la escena y efectos de sonido. Versión 3 (20 dic): contornos de color por personaje y ritmo más ágil.
+Sin voz dura ~7 min 10 s (30 escenas, 83 frases).
 
 **Para grabar:** leer con calma, como quien cuenta un cuento; dejar un respiro entre frases. Se puede grabar en
 varios mp3 (uno por capítulo) diciendo cuál es cuál. Con el mp3 → `episodes/biblia04-jonas/voice.mp3` y

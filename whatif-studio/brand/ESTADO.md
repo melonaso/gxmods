@@ -42,6 +42,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     correcciones del dueño (sin gancho, versículo en la esquina, pausas de lectura, música por escena, siluetas
     rellenas, ciudad feliz). Reglas en `brand/BIBLIA_STICKMAN.md` («Historias largas»). Falta: revisión del dueño y su
     voz (guion en `brand/guiones/biblia04-jonas.md`). Se suben cada 3 días.
+    **v3 (20 dic):** contornos de color por personaje (Jonás celeste, gente por tipo, asirios bronce) y ritmo más ágil
+    (8:31 → 7:10 sin voz). Falta: revisión del dueño y su voz.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
