@@ -1,7 +1,25 @@
 // Biblia a Lápiz — gente, animales y lugares para las historias largas (ciudades vivas, caminos, barcos).
 // Mismo estilo que lapiz.js: línea blanca temblorosa, relleno negro (tapa lo de atrás) y sombreado a lápiz.
 // Todo en coordenadas lógicas; (x, footY) = pie del objeto al centro.
-import { BG, INK, GOLD, RED, clamp, hz, lerp, ln, ring, xf, fillPoly, hatch, cordero } from './lapiz.js';
+import { BG, INK, GOLD, RED, clamp, hz, lerp, ln, ring, xf, fillPoly, hatch, cordero, TINTA, tinta } from './lapiz.js';
+
+// Colores de contorno por tipo de persona (tonos de gis sobre negro; nunca rojo: el rojo es solo para Jesús).
+// o.col fija uno; si no, se elige de la lista del tipo con la semilla (cada persona sale siempre del mismo color).
+export const COLORES = {
+  hombre: ['#f2c46d', '#b5e06b', '#c9a7ff', '#ffb36b', '#7fe0d0'],
+  mujer: ['#ff9ec7', '#c9a7ff', '#7fe0d0', '#ffd27f'],
+  nino: ['#ffe066', '#8ee08e', '#ffb36b', '#7fe0d0'],
+  nina: ['#ff9ec7', '#ffe066', '#c9a7ff', '#7fe0d0'],
+  anciano: ['#e8d5a8', '#d9c9ff'],
+  marinero: ['#6fe0b0', '#57d3c1'],
+  capitan: ['#ffb36b'],
+  rey: ['#c9a0ff'],
+  luto: ['#c9b28f'],   // tela áspera (de luto)
+};
+export function colorDe(tipo, seed, luto) {
+  const l = COLORES[luto ? 'luto' : tipo] || COLORES.hombre;
+  return l[Math.floor(hz(seed * 2.71 + 0.37) * l.length) % l.length];
+}
 
 const TAU = Math.PI * 2;
 
@@ -23,6 +41,7 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
   const shY = footY - h + r * 2.25, waist = lerp(shY, hemY, 0.38), shw = h * (nino ? 0.2 : 0.23) * (tipo === 'rey' ? 1.12 : 1), hw = h * (mujer || tipo === 'rey' ? 0.34 : 0.28);
   const a = o.alpha ?? 1;
   if (a <= 0) return {};
+  const prevInk = tinta(o.col || colorDe(tipo, seed, o.luto));
   ctx.save(); ctx.globalAlpha *= a * clamp((o.prog ?? 1) / 0.25);
   ctx.translate(0, -bob);
   // piernas (debajo de la túnica): dos líneas por pierna, sandalias
@@ -33,7 +52,7 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
     ln(ctx, [[hip[0] - off, hip[1]], [fx - off, fy]], t, seed + 10 + side, { w: lw });
     ln(ctx, [[hip[0] + off, hip[1]], [fx + off, fy]], t, seed + 12 + side, { w: lw });
     const foot = [[fx - off * 1.4, fy], [fx + dir * h * 0.06, fy + 1], [fx + dir * h * 0.06, fy - h * 0.014], [fx - off * 1.4, fy - h * 0.02]];
-    fillPoly(ctx, foot, INK, 0.9);
+    fillPoly(ctx, foot, TINTA.c, 0.9);
   };
   leg(-1, sw * 0.32); leg(1, -sw * 0.32);
   // brazos (el de atrás primero)
@@ -59,9 +78,9 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
     const el = [s0[0] + Math.sin(a1) * armLen * dir, s0[1] + Math.cos(a1) * armLen];
     const hd = [el[0] + Math.sin(a2) * armLen * dir, el[1] + Math.cos(a2) * armLen];
     const sleeve = [s0, [lerp(s0[0], el[0], 0.55), lerp(s0[1], el[1], 0.55)]];
-    ln(ctx, [s0, el, hd], t, seed + 20 + side, { w: lw * 2.6, col: INK });
+    ln(ctx, [s0, el, hd], t, seed + 20 + side, { w: lw * 2.6, col: TINTA.c });
     ln(ctx, [s0, el, hd], t, seed + 22 + side, { w: lw * 1.2, col: BG, j: 0.6 });
-    ln(ctx, sleeve, t, seed + 24 + side, { w: lw * 3.4, col: INK, j: 0.8 });
+    ln(ctx, sleeve, t, seed + 24 + side, { w: lw * 3.4, col: TINTA.c, j: 0.8 });
     ln(ctx, sleeve, t, seed + 26 + side, { w: lw * 1.8, col: BG, j: 0.5 });
     fillPoly(ctx, ring(hd[0], hd[1], h * 0.017, h * 0.017, 0, TAU, 8)); ln(ctx, ring(hd[0], hd[1], h * 0.017, h * 0.017, 0, TAU, 8), t, seed + 28 + side, { w: lw * 0.9, j: 0.5 });
     return hd;
@@ -78,7 +97,7 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
   if (o.luto) hatch(ctx, tun, t, seed + 32, { gap: Math.max(4, h * 0.018), a: 0.55, cross: true, w: Math.max(1.1, lw * 0.5) });
   for (let i = -1; i <= 1; i += 2) ln(ctx, [[x + i * shw * 0.2, waist + h * 0.03], [x + i * hw * 0.22, hemY - h * 0.01]], t, seed + 33 + i, { w: lw * 0.6, alpha: 0.6 });   // pliegues
   // faja o cinturón
-  ln(ctx, [[x - shw / 2 - h * 0.01, waist], [x + shw / 2 + h * 0.01, waist + h * 0.004]], t, seed + 36, { w: lw * (tipo === 'rey' ? 2.2 : 1.5), col: tipo === 'rey' ? GOLD : INK });
+  ln(ctx, [[x - shw / 2 - h * 0.01, waist], [x + shw / 2 + h * 0.01, waist + h * 0.004]], t, seed + 36, { w: lw * (tipo === 'rey' ? 2.2 : 1.5), col: tipo === 'rey' ? GOLD : TINTA.c });
   if (tipo === 'rey') {   // manto real con borde
     ln(ctx, [[x - shw / 2, shY + h * 0.02], [x - hw / 2 - h * 0.03, hemY + h * 0.02]], t, seed + 37, { w: lw * 1.3, col: GOLD });
     ln(ctx, [[x + shw / 2, shY + h * 0.02], [x + hw / 2 + h * 0.03, hemY + h * 0.02]], t, seed + 38, { w: lw * 1.3, col: GOLD });
@@ -169,6 +188,7 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
     for (let i = 0; i < 3; i++) { const fr = ring(c0[0] - s * 0.5 + i * s * 0.5, c0[1] + s * 0.05, s * 0.28, s * 0.26, 0, TAU, 8); fillPoly(ctx, fr); ln(ctx, fr, t, seed + 77 + i, { w: lw * 0.7 }); }
   }
   ctx.restore();
+  tinta(prevInk);
   return ret;
 }
 

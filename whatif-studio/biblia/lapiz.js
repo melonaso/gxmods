@@ -26,6 +26,26 @@ export async function cargar(names = [], extra = {}, { relleno = false } = {}) {
   }));
 }
 
+// ---------- color de los contornos ----------
+// TINTA.c = color con que ln() y hatch() dibujan cuando no se les da col. persona() la cambia por el color de cada
+// personaje y la regresa al terminar; tinta(c) devuelve la anterior para restaurarla.
+export const TINTA = { c: '#f3f0e8' };
+export function tinta(c) { const prev = TINTA.c; TINTA.c = c || INK; return prev; }
+// Silueta del dueño con las líneas blancas teñidas de un color (el relleno oscuro se queda oscuro). Se calcula una vez.
+const TEN = new WeakMap();
+export function tenida(im, col) {
+  if (!im || !col) return im;
+  let m = TEN.get(im); if (!m) TEN.set(im, (m = new Map()));
+  if (m.has(col)) return m.get(col);
+  const c = document.createElement('canvas'); c.width = im.width; c.height = im.height;
+  const g = c.getContext('2d');
+  g.drawImage(im, 0, 0);
+  g.globalCompositeOperation = 'multiply'; g.fillStyle = col; g.fillRect(0, 0, c.width, c.height);
+  g.globalCompositeOperation = 'destination-in'; g.drawImage(im, 0, 0);
+  m.set(col, c);
+  return c;
+}
+
 // ---------- utilidades ----------
 export const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 export const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
@@ -39,7 +59,7 @@ export const lerp = (a, b, u) => a + (b - a) * u;
 // Trazo tembloroso: parte cada tramo en pedazos de ~28 px y mueve cada punto un poco a los lados (cambia en cada
 // «boil»). prog (0–1) dibuja solo la primera parte del trazo. sk (0–1): segunda pasada más fina y algo corrida,
 // como cuando se repasa a lápiz (le da el aspecto «trabajado»).
-export function ln(ctx, pts, t, seed, { w = 7, col = INK, prog = 1, close = false, j = 2.4, dash = null, fill = null, sk = 0, alpha = 1 } = {}) {
+export function ln(ctx, pts, t, seed, { w = 7, col = TINTA.c, prog = 1, close = false, j = 2.4, dash = null, fill = null, sk = 0, alpha = 1 } = {}) {
   if (prog <= 0 || pts.length < 2) return;
   const P = close ? [...pts, pts[0]] : pts, b = boil(t);
   const path = (sd, jj) => {
@@ -97,7 +117,7 @@ export function fillPoly(ctx, pts, col = BG, a = 1) {
 
 // Sombreado a lápiz: rayas paralelas recortadas al polígono, con largo y posición que tiemblan un poco.
 // gap = separación, ang = inclinación (radianes), cross = segunda capa cruzada.
-export function hatch(ctx, poly, t, seed, { gap = 13, ang = -0.85, w = 2.2, col = INK, a = 0.5, cross = false } = {}) {
+export function hatch(ctx, poly, t, seed, { gap = 13, ang = -0.85, w = 2.2, col = TINTA.c, a = 0.5, cross = false } = {}) {
   const xs = poly.map((p) => p[0]), ys = poly.map((p) => p[1]);
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
   const cxp = (x0 + x1) / 2, cyp = (y0 + y1) / 2, R = Math.hypot(x1 - x0, y1 - y0) / 2 + 4, b = boil(t);
@@ -126,8 +146,8 @@ export function revelar(ctx, x0, y0, w, h, prog, fn) {
 // Dibujo del dueño: alto h, con el pie (abajo al centro) en (cx, footY). pop = segundos desde que aparece.
 // tapa = [cx, cy, rx, ry] en píxeles de la imagen: elipse de fondo detrás de la cabeza para que lo que queda atrás
 // (hojas, líneas) no se asome por los huecos del pelo.
-export function pic(ctx, name, cx, footY, h, t, seed, { pop = 9, rot = 0, alpha = 1, img, flip = false, tapa } = {}) {
-  const im = img || IMG[name]; if (!im) return;
+export function pic(ctx, name, cx, footY, h, t, seed, { pop = 9, rot = 0, alpha = 1, img, flip = false, tapa, tinte } = {}) {
+  const im = tenida(img || IMG[name], tinte); if (!im) return;
   const w = h * im.width / im.height, b = boil(t), k = pop < 9 ? back(pop / 0.3) : 1;
   if (k <= 0.001) return;
   ctx.save(); ctx.globalAlpha = alpha * clamp(pop / 0.08);

@@ -5,7 +5,7 @@
 // grande (planos medios, los pies salen del cuadro). Dios no se dibuja: su voz son rayos de luz desde arriba.
 // Rojo solo para Jesús y para marcar. Entre frases, fundido cruzado corto (sin latigazos: ritmo de cuento).
 import * as hq from '../../engine2d/hq.js';
-import { BG, INK, RED, GOLD, IMG, cargar, clamp, easeOut, easeIn, easeIO, back, hz, lerp, ln, ring, pic, txt, caption, hatch,
+import { BG, INK, RED, GOLD, IMG, cargar, tinta, tenida, clamp, easeOut, easeIn, easeIO, back, hz, lerp, ln, ring, pic, txt, caption, hatch,
   fillPoly, cruz, flecha, olas, olaY, barco, pez, sol, ciudad, planta, gusano, rollo, biblia, HAND } from '../../biblia/lapiz.js';
 import { persona, manos, burro, camello, buey, oveja, perro, pajaros, gallina, casa, palmera, cerros, nubeSuave, enramada, altar, trono,
   puesto, suelo, cantaro } from '../../biblia/gente.js';
@@ -20,7 +20,9 @@ const cueIdx = (s, local) => { let i = 0; for (let k = 0; k < s.cueTimes.length;
 const since = (s, local, k) => local - (s.cueTimes[k] ? s.cueTimes[k][0] : 1e9);
 const cueLen = (s, k) => s.cueTimes[k][1] - s.cueTimes[k][0];
 // Jonás (dibujo del dueño): respira un poco.
-const J = (ctx, name, x, foot, h, t, seed, pop = 9, o = {}) => pic(ctx, name, x, foot + Math.sin(t * 1.3 + seed) * 3, h, t, seed, { pop, ...o });
+// Contorno de Jonás (las siluetas del dueño, teñidas): celeste, como el mar de la historia. Asirios: bronce.
+const JONAS = '#8cc8ff', BRONCE = '#e0a45c';
+const J = (ctx, name, x, foot, h, t, seed, pop = 9, o = {}) => pic(ctx, name, x, foot + Math.sin(t * 1.3 + seed) * 3, h, t, seed, { pop, tinte: name.startsWith('extra') ? null : JONAS, ...o });
 
 // ---------------------------------------------------------------- fondos y piezas
 
@@ -145,11 +147,11 @@ function dormido(ctx, x, y, s, t, seed) {
     const fx = im.width / 1186, fy = im.height / 2075, X0 = 670, Y0 = 10, CW = 370, CH = 410;
     const hh = 330 * s, hw = hh * CW / CH, px = (u) => -hw / 2 + (u - X0) / CW * hw, py = (v) => -hh / 2 + (v - Y0) / CH * hh;
     ctx.save(); ctx.translate(x - 400 * s, y - 112 * s); ctx.rotate(-Math.PI / 2 + 0.1);
-    ctx.drawImage(im, X0 * fx, Y0 * fy, CW * fx, CH * fy, -hw / 2, -hh / 2, hw, hh);
+    ctx.drawImage(tenida(im, JONAS), X0 * fx, Y0 * fy, CW * fx, CH * fy, -hw / 2, -hh / 2, hw, hh);
     for (const ex of [795, 915]) {
       ctx.fillStyle = BG; ctx.beginPath(); ctx.ellipse(px(ex), py(272), 50 / CW * hw, 34 / CH * hh, 0, 0, TAU); ctx.fill();
-      ln(ctx, [[px(ex - 36), py(266)], [px(ex - 12), py(282)], [px(ex + 12), py(283)], [px(ex + 36), py(268)]], t, seed + 20 + ex, { w: 4.5 * s });
-      for (let j = -1; j <= 1; j++) ln(ctx, [[px(ex + j * 18), py(282)], [px(ex + j * 22), py(296)]], t, seed + 40 + ex + j, { w: 2.5 * s });   // pestañas
+      ln(ctx, [[px(ex - 36), py(266)], [px(ex - 12), py(282)], [px(ex + 12), py(283)], [px(ex + 36), py(268)]], t, seed + 20 + ex, { w: 4.5 * s, col: JONAS });
+      for (let j = -1; j <= 1; j++) ln(ctx, [[px(ex + j * 18), py(282)], [px(ex + j * 22), py(296)]], t, seed + 40 + ex + j, { w: 2.5 * s, col: JONAS });   // pestañas
     }
     ctx.restore();
   }
@@ -219,8 +221,9 @@ function pensamiento(ctx, x, y, rx, ry, de, t, seed, a, fn) {
 }
 // Soldado asirio: persona + casco en punta, lanza y escudo redondo.
 function soldado(ctx, x, foot, h, t, seed, o = {}) {
-  const r = persona(ctx, x, foot, h, t, seed, { tipo: 'hombre', barba: true, cara: 'serio', brazos: 'carga', ...o });
+  const r = persona(ctx, x, foot, h, t, seed, { tipo: 'hombre', barba: true, cara: 'serio', brazos: 'carga', col: BRONCE, ...o });
   if (!r.cabeza) return r;
+  const prevInk = tinta(BRONCE);
   const [hx, hy] = r.cabeza, rr = h * 0.09, dir = o.dir ?? 1;
   ctx.save(); ctx.globalAlpha *= clamp((o.prog ?? 1) / 0.25);
   const helm = [[hx - rr, hy + rr * 0.7], [hx - rr * 0.8, hy + rr * 0.1], [hx, hy - rr * 0.75], [hx + rr * 0.8, hy + rr * 0.1], [hx + rr, hy + rr * 0.7]];
@@ -232,6 +235,7 @@ function soldado(ctx, x, foot, h, t, seed, o = {}) {
   fillPoly(ctx, sh); ln(ctx, sh, t, seed + 94, { w: Math.max(3, h * 0.01) });
   ln(ctx, ring(x - dir * h * 0.08, foot - h * 0.5, h * 0.06, h * 0.07, 0, TAU, 10), t, seed + 95, { w: 2.5, alpha: 0.7 });
   ctx.restore();
+  tinta(prevInk);
   return r;
 }
 // Pez «con rayos X»: se ve a Jonás sentado dentro de la panza.
@@ -411,13 +415,14 @@ const SCENES = {
       for (let i = 0; i < 10; i++) {   // lanzas y cascos de los guardias sobre la muralla
         const x = 300 + i * 146, y = 554, p = clamp((k - 1.2 - i * 0.05) / 0.3);
         if (p <= 0) continue;
-        const hy = y - 18 * easeOut(p);   // el guardia se asoma por encima de las almenas
+        const hy = y - 18 * easeOut(p), prevInk = tinta(BRONCE);   // el guardia se asoma por encima de las almenas
         const head = ring(x, hy, 16, 17, 0, TAU, 14);
         fillPoly(ctx, head); ln(ctx, head, t, 28 + i, { w: 3 });
         const helm = [[x - 19, hy - 6], [x, hy - 40], [x + 19, hy - 6]];
         fillPoly(ctx, helm); ln(ctx, [...helm, helm[0]], t, 64 + i, { w: 3 }); hatch(ctx, helm, t, 76 + i, { gap: 6, a: 0.5, w: 1.3 });
         ln(ctx, [[x + 28, y + 6], [x + 34, y - 120]], t, 40 + i, { w: 3.5, prog: p });
         ln(ctx, [[x + 24, y - 100], [x + 34, y - 128], [x + 44, y - 100]], t, 52 + i, { w: 3, prog: p * 2 - 1 });
+        tinta(prevInk);
       }
     } else {
       ctx.save(); ctx.globalAlpha = 0.35; ciudad(ctx, 760, 700, 1300, t, 60, 1); ctx.restore();
