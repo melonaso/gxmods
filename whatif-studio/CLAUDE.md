@@ -153,7 +153,8 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
     «El agua»/«El mar» por día.
   - **Voz desde el Short 80:** la velocidad y el tono se ponen en Lovevoice (Velocidad +15 %, Tono ≈ +12 %, al
     oído); en `script.json` va `"tempo": 1.0, "semitones": 0` y `tools/voice.py` ya no pasa la voz por rubberband
-    (sonaba menos natural). Lovevoice (lovevoice.ai) no tiene API ni MCP pública; LuvVoice (luvvoice.com, otro
+    (sonaba menos natural). Lovevoice (lovevoice.ai) no tiene API ni MCP pública y **genera como máximo 1,000 caracteres por voz** (guiones
+    largos: mandarlos en partes de ≤ ~900 caracteres, cortadas entre frases, una por mp3); LuvVoice (luvvoice.com, otro
     servicio) sí, con plan Plus o superior y token.
     **Ojo:** los mp3 de los Shorts 81–92 llegaron **sin** la velocidad ni el tono de la app (mismo ritmo que los
     anteriores), así que esos `script.json` llevan `"tempo": 1.15, "semitones": 2`. Antes de construir, comparar la

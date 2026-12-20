@@ -8,7 +8,8 @@ Sin voz dura ~7 min 10 s (30 escenas, 83 frases).
 
 **Para grabar (Lovevoice):** texto limpio para pegar, sin asteriscos ni versículos:
 `brand/guiones/biblia04-jonas-voz.txt` (todo junto, 5,562 caracteres) o `brand/guiones/biblia04-jonas-voz-partes.txt`
-(4 partes de 866–1,736 caracteres, por si la app limita: parte1.mp3 … parte4.mp3, sin pegar las líneas «=====»).
+(7 partes de menos de 1,000 caracteres, el límite de Lovevoice: parte1.mp3 … parte7.mp3, sin pegar las líneas «=====»;
+los mp3 recibidos se guardan en `episodes/biblia04-jonas/voz/`).
 Misma voz que en Goliat, velocidad y tono normales (aquí se acelera ×1.05). Tono tranquilo, de cuento.
 Con los mp3 → se unen en orden en `episodes/biblia04-jonas/voice.mp3` y `bash tools/build.sh biblia04-jonas` (la voz
 marca el ritmo; los «holds» meten silencio extra donde hay mucho texto).
