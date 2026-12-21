@@ -292,4 +292,9 @@ el acabado).
 - **Ritmo (20 dic, el dueño: «una que otra vez se siente demasiado lento»)**: sin voz, `cps` 15, `cueMin` 2.2,
   `gap` 0.3 y `holds` cortos (≤ 0.8 s); con voz, `voice.gap` 0.35. Jonás pasó de 8:31 a 7:10 sin voz
   (frases de 2.4–11.4 s, 5 s de promedio).
+- **Voces de personajes (21 dic, el dueño: «dale diferentes tonos de voz a los personajes»)**: la voz de Lovevoice es
+  el narrador; lo que va entre «comillas» se dice con la voz del personaje (`"voces"` por escena en `script.json`):
+  Dios −4 semitonos, voz grande y eco amplio; rey −3 y eco de salón; capitán −2, áspero; marineros en coro de tres;
+  Jonás +2 (dentro del pez, además apagado y con eco); Jesús −1, cálido, misma garganta y eco suave.
+  Lovevoice genera hasta 1,000 caracteres por voz: el guion va en partes de ≤ ~900, una por mp3.
 - Guion de voz de Jonás en `brand/guiones/biblia04-jonas.md` (83 frases, ~7 min sin voz).
