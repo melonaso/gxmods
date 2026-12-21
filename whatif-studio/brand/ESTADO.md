@@ -46,7 +46,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     (8:31 → 7:10 sin voz). **Aprobada por el dueño (20 dic).** Guion de voz enviado
     (`brand/guiones/biblia04-jonas-voz.txt` y `-voz-partes.txt`, 7 partes ≤ 1,000 caracteres). Recibidas las partes 1, 3, 4, 5, 6 y 7
     (`episodes/biblia04-jonas/voz/`, identificadas por sus pausas); **falta la parte 2** (primera mitad de la tormenta).
-    Voces de personajes listas (`"voces"` en `script.json`); muestra en `out/qa/jonas-voces-muestra.mp3`.
+    Voces de personajes **aprobadas por el dueño (21 dic)** (`"voces"` en `script.json`; muestra en
+    `out/qa/jonas-voces-muestra.mp3`). Con la parte 2: unir las 7 en `voice.mp3` (concat sin recodificar) y `build.sh`.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
