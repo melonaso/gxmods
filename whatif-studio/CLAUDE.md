@@ -359,5 +359,7 @@ del gancho hay que ver el video; el gancho es también el remate.
   giro de cabeza (`turn`), `sweat`, `wind`, `handL/handR`. Poses en `episodes/hoja-personaje` (`bash tools/qa/pv.sh hoja-personaje 1 x.jpg`).
   Los personajes secundarios siguen con `hq.toon`, con el hueco del pelo ya corregido. Trampa: `ink()` traza el último camino
   dibujado; si antes se rellenó otra figura (sombra, dientes), hay que volver a trazar el contorno.
-- **Guiones 116–123 (22 dic, esperan voz):** `brand/guiones/guiones-116-123.md`, primera tanda «cine». El comentario fijado lleva
+- **Guiones 116–123 (22 dic, esperan voz):** `brand/guiones/guiones-116-123.md`, primera tanda «cine». **El gancho es también el bucle:** la última
+  frase queda abierta y la pregunta del inicio (completa por sí sola) la termina; `seamLoop: true` y la última escena vuelve a la imagen
+  del gancho. El comentario fijado lleva
   un dato + una pregunta de sí o no (el dueño no lo publicaba: recordárselo al entregar cada video).
