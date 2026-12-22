@@ -122,7 +122,8 @@ Y Venecia se hunde un poquito cada año… así que todavía hay que preguntarse
 ```
 **Escena estrella:** el protagonista buceando frente a una estatua gigante, con rayos de luz que bajan de la superficie.
 **Números:** Thonis-Heracleion, a ~6.5 km de la costa y ~10 m de hondo; la localizó el equipo de Franck Goddio. Más de 60 barcos, ~700 anclas y
-**Venecia:** baja ~1–2 mm por año (estudio de Scripps con satélites, 2000–2010). Estatuas de 16 pies (16 × 0.305 ≈ 4.9 m). Causas probables: suelo de arcilla inestable, sismos y subida del mar; la fecha final cambia según la fuente.
+estatuas de 16 pies (16 × 0.305 ≈ 4.9 m). Causas probables: suelo de arcilla inestable, sismos y subida del mar; la fecha final cambia según la fuente.
+**Venecia:** baja ~1–2 mm por año (estudio de Scripps con satélites, 2000–2010).
 **Comentario fijado:** Está a solo 10 metros de profundidad. ¿Bajarías a verla, sí o no?
 
 ## 123. ¿Y si un lago explotara? 💥
