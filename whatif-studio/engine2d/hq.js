@@ -139,7 +139,7 @@ export function toon(ctx, x, y, h, o = {}) {
   const {
     skin = '#f1c27d', hair = '#3b2a20', hairStyle = 'short', shirt = '#3b82f6', pants = '#1e293b', shoes = '#111827',
     armL = [0.18, 0.15], armR = [0.18, 0.15], legs = 0.06, lean = 0, tilt = 0, eyes = 'open', mouth = 'smile',
-    look = [0, 0], brows = 0, blush = 0, t = 0, seed = 0, breathe = true, iris = '#6b4226', hold = null, scale = 1, kid = false,
+    look = [0, 0], brows = 0, blush = 0, t = 0, seed = 0, breathe = true, iris = '#6b4226', hold = null, scale = 1, kid = false, run = null, worry = 0,
   } = o;
   const L = Math.max(3, h * 0.011);
   const bounce = mouth === 'laugh' ? -Math.abs(Math.sin(t * 16)) * h * 0.012 : 0;
@@ -152,8 +152,10 @@ export function toon(ctx, x, y, h, o = {}) {
   // Piernas
   for (const s of [-1, 1]) {
     const hx = s * 0.05 * h, fx = s * (0.06 + legs) * h;
-    tube(ctx, [[hx, hipY + 0.02 * h], [(hx + fx) / 2, hipY * 0.5], [fx, -0.035 * h]], P.lw * h, pants, L);
-    ctx.save(); ctx.translate(fx + s * 0.02 * h, -0.025 * h);
+    // «run» (fase en radianes): carrera vista de frente; cada pierna sube la rodilla por turnos (el pie se acorta hacia atrás).
+    const up = run == null ? 0 : Math.max(0, Math.sin(run + (s > 0 ? Math.PI : 0))), fy = -up * 0.2 * h;
+    tube(ctx, [[hx, hipY + 0.02 * h], [(hx + fx) / 2 + s * up * 0.03 * h, hipY * 0.5 - up * 0.05 * h], [fx - s * up * 0.03 * h, -0.035 * h + fy]], P.lw * h, pants, L);
+    ctx.save(); ctx.translate(fx + s * 0.02 * h - s * up * 0.03 * h, -0.025 * h + fy);
     ctx.beginPath(); ctx.ellipse(0, 0, 0.055 * h, 0.03 * h, 0, 0, TAU); ctx.fillStyle = shoes; ctx.fill(); ctx.lineWidth = L; ctx.strokeStyle = INK; ctx.stroke();
     ctx.fillStyle = 'rgba(255,255,255,0.25)'; ctx.beginPath(); ctx.ellipse(-0.015 * h, -0.012 * h, 0.025 * h, 0.008 * h, 0, 0, TAU); ctx.fill();
     ctx.restore();
@@ -232,7 +234,7 @@ export function toon(ctx, x, y, h, o = {}) {
   }
   // Cejas
   ctx.lineWidth = L * 1.4; ctx.strokeStyle = shade(hair, -0.2); ctx.lineCap = 'round';
-  for (const s of [-1, 1]) { const ex = s * r * 0.36, ey = r * 0.08 - r * 0.36 - brows * r * 0.08; ctx.beginPath(); ctx.moveTo(ex - s * r * 0.16, ey + (eyes === 'bored' ? r * 0.06 : 0)); ctx.quadraticCurveTo(ex, ey - r * 0.06, ex + s * r * 0.17, ey + (brows < 0 ? r * 0.06 : 0)); ctx.stroke(); }
+  for (const s of [-1, 1]) { const ex = s * r * 0.36, ey = r * 0.08 - r * 0.36 - brows * r * 0.08; ctx.beginPath(); ctx.moveTo(ex - s * r * 0.16, ey + (eyes === 'bored' ? r * 0.06 : 0) - worry * r * 0.1); ctx.quadraticCurveTo(ex, ey - r * 0.06, ex + s * r * 0.17, ey + (brows < 0 ? r * 0.06 : 0) + worry * r * 0.13); ctx.stroke(); }
   // Mejillas
   if (blush > 0) for (const s of [-1, 1]) { ctx.fillStyle = `rgba(244,114,182,${0.45 * blush})`; ctx.beginPath(); ctx.ellipse(s * r * 0.58, r * 0.42, r * 0.17, r * 0.1, 0, 0, TAU); ctx.fill(); }
   // Nariz
@@ -246,6 +248,11 @@ export function toon(ctx, x, y, h, o = {}) {
     ctx.fillStyle = '#7f1d1d'; ctx.fill();
     ctx.save(); ctx.clip(); ctx.fillStyle = '#ffffff'; ctx.fillRect(-r * 0.3, my - r * 0.1, r * 0.6, r * 0.09); ctx.fillStyle = '#f87171'; ctx.beginPath(); ctx.ellipse(0, my + open, r * 0.18, r * 0.1, 0, 0, TAU); ctx.fill(); ctx.restore();
     ctx.stroke();
+  } else if (mouth === 'scream') {
+    // Grito de susto: boca alta y abierta, dientes arriba y lengua abajo.
+    const ry = r * (0.27 + 0.03 * Math.sin(t * 23)), cy = my + r * 0.02;
+    ctx.beginPath(); ctx.ellipse(0, cy, r * 0.21, ry, 0, 0, TAU); ctx.fillStyle = '#5b1212'; ctx.fill();
+    ctx.save(); ctx.clip(); ctx.fillStyle = '#ffffff'; ctx.fillRect(-r * 0.3, cy - ry, r * 0.6, r * 0.1); ctx.fillStyle = '#f87171'; ctx.beginPath(); ctx.ellipse(0, cy + ry, r * 0.17, r * 0.14, 0, 0, TAU); ctx.fill(); ctx.restore(); ctx.stroke();
   } else if (mouth === 'o') { ctx.beginPath(); ctx.ellipse(0, my + r * 0.03, r * 0.08, r * 0.1, 0, 0, TAU); ctx.fillStyle = '#7f1d1d'; ctx.fill(); ctx.stroke(); }
   else if (mouth === 'flat') { ctx.beginPath(); ctx.moveTo(-r * 0.16, my + r * 0.02); ctx.quadraticCurveTo(0, my - r * 0.01, r * 0.16, my + r * 0.04); ctx.stroke(); }
   else { ctx.beginPath(); ctx.moveTo(-r * 0.22, my - r * 0.02); ctx.quadraticCurveTo(0, my + r * 0.16, r * 0.22, my - r * 0.02); ctx.stroke(); }
