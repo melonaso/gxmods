@@ -30,6 +30,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 - Nichos 2027: resumen del video de referencia y propuesta en `brand/NICHOS_2027.md`.
 
 ## Pendiente
+- **Shorts 116–123 (22 dic):** guiones enviados (`brand/guiones/guiones-116-123.md`), esperan las voces. Nivel «cine» + protagonista v2
+  (aprobados). El 120 (mar se va de la playa) se publica el 26 dic; su gancho y escena estrella ya están en `episodes/muestra-marsefue`.
 - **Nicho nuevo (18 dic):** el dueño eligió un canal aparte de **la Biblia explicada con su stickman dibujado a mano**
   (es cristiano y estudia la Biblia; descartó derecho, fitness, dinero, ajedrez y dibujo por no dominarlos). Propuesta
   completa en `brand/BIBLIA_STICKMAN.md`. Esperando: nombre del canal, hoja del personaje (24 poses + bocas +
