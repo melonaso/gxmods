@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Historia larga 1 — Jonás (borrador; falta que el dueño apruebe el video con voz)
+# Biblia a Lápiz · Historia larga 1 — Jonás (aprobado por el dueño el 22 dic 2026)
 
 Archivo para subir: `out/subir/Jonás - el profeta que huyó de Dios (la historia completa).mp4`
 (2560×1440, 60 fps, 5:54, −16 LUFS). Si no está en la máquina: `bash tools/build.sh biblia04-jonas` (necesita

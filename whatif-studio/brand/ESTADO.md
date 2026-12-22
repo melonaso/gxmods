@@ -49,7 +49,7 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     Voces de personajes **aprobadas por el dueño (21 dic)** (`"voces"` en `script.json`; muestra en
     `out/qa/jonas-voces-muestra.mp3`). **Video final con voz (22 dic):** 5:54, 2560×1440, 60 fps, −16 LUFS
     (`out/biblia04-jonas.mp4`; revisión `out/qa/biblia04-jonas-voz-720.mp4`). Paquete de publicación (títulos, 3
-    miniaturas, descripción con capítulos) en `brand/biblia/04-jonas.md`. **Falta: aprobación del dueño.**
+    miniaturas, descripción con capítulos) en `brand/biblia/04-jonas.md`. **Aprobado por el dueño (22 dic): listo para subir.**
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
