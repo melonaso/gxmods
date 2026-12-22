@@ -3,6 +3,9 @@
 Archivo para subir: `out/subir/Jonás - el profeta que huyó de Dios (la historia completa).mp4`
 (2560×1440, 60 fps, 5:54, −16 LUFS). Si no está en la máquina: `bash tools/build.sh biblia04-jonas` (necesita
 `episodes/biblia04-jonas/voice.mp3`, ya guardado) y copiar `out/biblia04-jonas.mp4`.
+Para mandarlo por el chat (límite de 500 MiB) se recodifica sin bajar de 1440p ni de 60 fps (YouTube lo vuelve a
+codificar de todos modos): `ffmpeg -i out/biblia04-jonas.mp4 -c:v libx264 -preset medium -crf 19 -maxrate 10M -bufsize 20M
+-pix_fmt yuv420p -g 120 -movflags +faststart -c:a copy out/enviar/<título>.mp4` (≈ 10 Mbps como máximo → menos de 450 MB).
 
 ## Título (prueba A/B: Studio → Probar y comparar, si aparece)
 1. Jonás: el profeta que huyó de Dios (la historia completa)
