@@ -23,7 +23,7 @@ if (o.refl) lit(ctx, p.x - h * 0.6, p.y, h * 1.2, h * 0.95, (g) => {
   lit(ctx, p.x - h * 0.6, p.y - h * 1.25, h * 1.2, h * 1.35, (g) => heroe(g, p.x, p.y, h, { t, ...pose, shadow: false }), { rim: 3, rimA: 0.6, shade: 0.4, ...o });
 }
 
-function beach(ctx, C, T, local) {
+export function beach(ctx, C, T, local) {
   const { W, H } = C;
   const run = ease((T - 2.7) / 0.35), sh = run * 5;
   const cam = { x: lerp(-0.5, 0.25, ease(T / 4.5)), y: 2.15, z: lerp(-0.5, 0.9, T / 4.5), f: 1080, hor: 800 + 14 * Math.sin(T * 0.9) + sh * Math.sin(T * 41), roll: 0.004 * Math.sin(T * 1.1) };
@@ -62,7 +62,7 @@ function beach(ctx, C, T, local) {
 }
 
 const SIDE = [[-7.4, 12, 'h'], [6.9, 20, 'h2'], [-4.6, 7, 'p'], [4.5, 13, 'p'], [-5.4, 22, 'p'], [5.6, 30, 'p'], [-8.4, 33, 'h2'], [8.2, 42, 'h'], [-6.4, 46, 'p'], [6.0, 55, 'p'], [-9.6, 58, 'h'], [3.1, 26, 'u'], [-2.9, 38, 'b'], [4.4, 3.2, 'p'], [-3.9, -2.5, 'p'], [6.7, 4, 'h'], [-7.2, -6, 'h2'], [4.7, -8, 'p'], [-4.8, -14, 'p'], [6.9, -15, 'h2'], [-3.0, 17, 'u2']];
-function chase(ctx, C, t) {
+export function chase(ctx, C, t) {
   const { W, H } = C;
   const D = t < 2.7 ? lerp(105, 30, Math.pow(t / 2.7, 0.8)) : lerp(30, 14.5, Math.pow(clamp((t - 2.7) / 1.4), 1.1)), near = clamp((60 - D) / 50);
   const shake = 3 + 15 * near * near, cz = -7.2 * t, up = ease((t - 1.6) / 2.2);

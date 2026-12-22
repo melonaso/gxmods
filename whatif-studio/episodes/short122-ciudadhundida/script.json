@@ -1,0 +1,214 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 115.191,
+  "drums": true,
+  "minor": true,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si una ciudad entera se hundiera en el mar?",
+ "hookTitle": [
+  "¿Y SI UNA CIUDAD ENTERA",
+  "SE HUNDIERA EN EL MAR?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si una ciudad entera se hundiera en el mar?…",
+    "Nadarías entre templos y estatuas de casi cinco metros."
+   ],
+   "caps": [
+    "¿Y si *una ciudad entera* se hundiera en el mar?…",
+    "Nadarías entre templos y *estatuas de casi cinco metros*."
+   ],
+   "fx": [
+    {
+     "type": "splash",
+     "at": 0,
+     "gain": 0.7
+    },
+    {
+     "type": "burbujas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.9
+    }
+   ]
+  },
+  {
+   "id": "suelo",
+   "say": [
+    "El suelo se pondría blando como lodo…",
+    "y ya no aguantaría los edificios."
+   ],
+   "caps": [
+    "El suelo se pondría *blando como lodo*…",
+    "y ya no aguantaría los edificios."
+   ],
+   "fx": [
+    {
+     "type": "crujido",
+     "at": 0,
+     "dur": "fin",
+     "gain": 1.0
+    },
+    {
+     "type": "boom",
+     "at": 0.1,
+     "gain": 1.0,
+     "cue": 1
+    },
+    {
+     "type": "burbujas",
+     "at": 0.4,
+     "dur": 1.5,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "cuento",
+   "say": [
+    "Con los siglos, la gente creería",
+    "que esa ciudad era un cuento."
+   ],
+   "caps": [
+    "Con los siglos, la gente creería",
+    "que esa ciudad era *un cuento*."
+   ],
+   "fx": [
+    {
+     "type": "fuego",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.7
+    },
+    {
+     "type": "brillo",
+     "at": 0.3,
+     "gain": 0.6,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "egipto",
+   "say": [
+    "Y ya pasó: en Egipto, la ciudad de Heraclion",
+    "estuvo más de mil años perdida bajo el agua."
+   ],
+   "caps": [
+    "Y ya pasó: en *Egipto*, la ciudad de Heraclion",
+    "estuvo *más de mil años* perdida bajo el agua."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0,
+     "gain": 0.6
+    },
+    {
+     "type": "pop",
+     "at": 0.6,
+     "gain": 0.7
+    },
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "tesoro",
+   "say": [
+    "La encontraron en el año dos mil…",
+    "con más de sesenta barcos y monedas de oro."
+   ],
+   "caps": [
+    "La encontraron en el año dos mil…",
+    "con *más de sesenta barcos* y *monedas de oro*."
+   ],
+   "fx": [
+    {
+     "type": "burbujas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.8
+    },
+    {
+     "type": "brillo",
+     "at": 1.2,
+     "gain": 0.9,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "venecia",
+   "say": [
+    "Y Venecia se hunde un poquito cada año…",
+    "así que todavía hay que preguntarse…"
+   ],
+   "caps": [
+    "Y *Venecia* se hunde un poquito cada año…",
+    "así que *todavía hay que preguntarse*…"
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.7
+    },
+    {
+     "type": "remos",
+     "at": 0.2,
+     "dur": 1.6,
+     "gain": 0.7
+    },
+    {
+     "type": "golpe_ola",
+     "at": 0.9,
+     "gain": 0.9,
+     "cue": 1
+    }
+   ]
+  }
+ ]
+}

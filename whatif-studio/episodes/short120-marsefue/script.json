@@ -1,0 +1,244 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 116.401,
+  "drums": true,
+  "minor": true,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si el mar se fuera de la playa?",
+ "hookTitle": [
+  "¿Y SI EL MAR",
+  "SE FUERA DE LA PLAYA?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si el mar se fuera de la playa?…",
+    "Verías barcos acostados en la arena y peces brincando."
+   ],
+   "caps": [
+    "¿Y si *el mar se fuera de la playa*?…",
+    "Verías *barcos acostados* en la arena y *peces brincando*."
+   ],
+   "fx": [
+    {
+     "type": "golpe_ola",
+     "at": 0,
+     "gain": 0.7
+    },
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": 3.0,
+     "gain": 0.8
+    },
+    {
+     "type": "viento",
+     "at": 0.3,
+     "dur": "fin",
+     "gain": 0.5
+    },
+    {
+     "type": "crujido",
+     "at": 0.6,
+     "dur": 2.5,
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "minutos",
+   "say": [
+    "No te acerques a verlos:",
+    "tendrías solo unos minutos para correr."
+   ],
+   "caps": [
+    "No te acerques a verlos:",
+    "tendrías *solo unos minutos* para correr."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0.05,
+     "gain": 0.9,
+     "cue": 1
+    },
+    {
+     "type": "trueno",
+     "at": 0.2,
+     "gain": 0.35,
+     "cue": 1
+    },
+    {
+     "type": "viento",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "regresa",
+   "say": [
+    "Porque el mar va a regresar…",
+    "convertido en una pared de agua."
+   ],
+   "caps": [
+    "Porque el mar *va a regresar*…",
+    "convertido en *una pared de agua*."
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.9
+    },
+    {
+     "type": "pasos",
+     "at": 0,
+     "dur": "fin",
+     "gain": 1.0
+    },
+    {
+     "type": "trueno",
+     "at": 0.1,
+     "gain": 0.4
+    },
+    {
+     "type": "golpe_ola",
+     "at": 1.0,
+     "gain": 1.8,
+     "cue": 1
+    },
+    {
+     "type": "boom",
+     "at": 1.2,
+     "gain": 1.1,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "sube",
+   "say": [
+    "No corras por la orilla:",
+    "sube a lo más alto que encuentres."
+   ],
+   "caps": [
+    "No corras por la orilla:",
+    "sube *a lo más alto* que encuentres."
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.9
+    },
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "nina",
+   "say": [
+    "Y ya pasó: en dos mil cuatro, en Tailandia,",
+    "una niña de diez años vio el mar raro y avisó que corrieran."
+   ],
+   "caps": [
+    "Y ya pasó: en dos mil cuatro, *en Tailandia*,",
+    "*una niña de diez años* vio el mar raro y *avisó que corrieran*."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0,
+     "gain": 0.6
+    },
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.6
+    },
+    {
+     "type": "pasos",
+     "at": 2.2,
+     "dur": 1.6,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "escuela",
+   "say": [
+    "En su playa no murió nadie…",
+    "porque en la escuela ya le habían enseñado la respuesta a esta pregunta…"
+   ],
+   "caps": [
+    "En su playa *no murió nadie*…",
+    "porque en la escuela ya le habían enseñado *la respuesta a esta pregunta*…"
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.1,
+     "gain": 0.7
+    },
+    {
+     "type": "lapiz",
+     "at": 0.3,
+     "gain": 0.9,
+     "cue": 1
+    },
+    {
+     "type": "lapiz",
+     "at": 1.3,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  }
+ ]
+}
