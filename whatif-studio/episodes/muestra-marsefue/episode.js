@@ -3,7 +3,7 @@ import * as hq from '../../engine2d/hq.js';
 import * as kit from '../../engine2d/kit.js';
 import { boat } from '../../engine2d/boats.js';
 import { crab, bird } from '../../engine2d/sea3.js';
-import { HERO } from '../../engine2d/props.js';
+import { hero as heroe } from '../../engine2d/hero.js';
 import { seaWorld, proj, lit, puff, palm, hutBeach, umbrella, pez, starfish, wallBend, TAU, INK, clamp, ease, lerp } from '../../engine2d/cine.js';
 
 const hazeAt = (d) => clamp((1 - Math.exp(-Math.max(0, d - 8) * 0.012)) * 0.85);
@@ -17,10 +17,10 @@ function hero(ctx, cam, X, Z, t, pose, o = {}) {
   const p = proj(cam, X, 0, Z), h = 1.75 * p.k; shadow(ctx, p.x - h * 0.05, p.y, h * 0.34, 0.4);
   // Reflejo en la arena mojada.
 if (o.refl) lit(ctx, p.x - h * 0.6, p.y, h * 1.2, h * 0.95, (g) => {
-    g.save(); g.translate(0, p.y * 2 - 6); g.scale(1, -1); hq.toon(g, p.x + 3 * Math.sin(t * 5), p.y, h, { ...HERO, t, ...pose }); g.restore();
+    g.save(); g.translate(0, p.y * 2 - 6); g.scale(1, -1); heroe(g, p.x + 3 * Math.sin(t * 5), p.y, h, { t, ...pose, shadow: false }); g.restore();
     g.globalCompositeOperation = 'destination-in'; g.fillStyle = hq.vgrad(g, 0, p.y, p.y + h * 0.8, [[0, `rgba(0,0,0,${o.refl})`], [1, 'rgba(0,0,0,0)']]); g.fillRect(p.x - h, p.y - 20, h * 2, h * 2); g.globalCompositeOperation = 'source-over';
   }, { rim: 0, shade: 0.5 });
-  lit(ctx, p.x - h * 0.55, p.y - h * 1.12, h * 1.1, h * 1.2, (g) => hq.toon(g, p.x, p.y - (pose.bob ?? 0) * h, h, { ...HERO, t, ...pose }), { rim: 3, rimA: 0.6, shade: 0.4, ...o });
+  lit(ctx, p.x - h * 0.6, p.y - h * 1.25, h * 1.2, h * 1.35, (g) => heroe(g, p.x, p.y, h, { t, ...pose, shadow: false }), { rim: 3, rimA: 0.6, shade: 0.4, ...o });
 }
 
 function beach(ctx, C, T, local) {
@@ -57,8 +57,8 @@ function beach(ctx, C, T, local) {
   // Protagonista: mira hacia atrás, se da cuenta y levanta los brazos.
   const look = ease((T - 0.55) / 0.3), q = T * 19;
   hero(ctx, cam, -0.62 + 0.25 * ease((T - 2.8) / 1.9), 4.55 - 0.55 * ease((T - 2.8) / 1.9), T, run > 0.02
-    ? { run: q, armL: [lerp(0.4, 2.5, run) + 0.22 * Math.sin(q), 0.35], armR: [lerp(0.4, 2.5, run) - 0.22 * Math.sin(q), 0.35], eyes: 'wide', mouth: 'scream', brows: 1.6, worry: 1, bob: 0.03 * Math.abs(Math.sin(q)), lean: 0.05 * Math.sin(q) }
-    : { armL: [0.25 + 0.05 * Math.sin(T * 3), 0.2], armR: [lerp(0.3, 2.15, look), lerp(0.2, 0.95, look)], eyes: look > 0.3 ? 'wide' : 'open', mouth: 'o', brows: 1, look: [lerp(0, 0.9, look), -0.3], tilt: 0.1 * look, lean: 0.02 * Math.sin(T * 2), legs: 0.05, worry: look }, { refl: 0.3 * clamp(1.4 - T * 0.45) + 0.1 });
+    ? { run: q, armL: [lerp(0.3, 2.35, run) + 0.25 * Math.sin(q), 0.35], armR: [lerp(1.0, 2.35, run) - 0.25 * Math.sin(q), 0.35], handL: 'spread', handR: 'spread', eyes: 'wide', mouth: 'scream', brows: 1.4, worry: 1, sweat: run, turn: 0.75 * (1 - run), look: [0.3 * Math.sin(T * 5), -0.1], tilt: 0.05 * Math.sin(q), wind: -0.3 }
+    : { armL: [0.22 + 0.04 * Math.sin(T * 3), 0.15 + 0.1 * look], armR: [lerp(0.22, 0.42, look), lerp(0.15, 2.35, look)], handR: 'open', eyes: look > 0.3 ? 'wide' : 'open', mouth: 'o', brows: lerp(0.2, 1.2, look), worry: 0.6 * look, turn: 0.85 * look, look: [lerp(0, 0.8, look), -0.2], tilt: 0.05 * look, lean: 0.015 * Math.sin(T * 2), wind: 0.25 }, { refl: 0.3 * clamp(1.4 - T * 0.45) + 0.1 });
 }
 
 const SIDE = [[-7.4, 12, 'h'], [6.9, 20, 'h2'], [-4.6, 7, 'p'], [4.5, 13, 'p'], [-5.4, 22, 'p'], [5.6, 30, 'p'], [-8.4, 33, 'h2'], [8.2, 42, 'h'], [-6.4, 46, 'p'], [6.0, 55, 'p'], [-9.6, 58, 'h'], [3.1, 26, 'u'], [-2.9, 38, 'b'], [4.4, 3.2, 'p'], [-3.9, -2.5, 'p'], [6.7, 4, 'h'], [-7.2, -6, 'h2'], [4.7, -8, 'p'], [-4.8, -14, 'p'], [6.9, -15, 'h2'], [-3.0, 17, 'u2']];
@@ -99,7 +99,7 @@ function chase(ctx, C, t) {
   // Protagonista corriendo hacia la cámara.
   const q = t * 17, Zh = cam.z + 4.1 - 0.9 * near, s1 = Math.sin(q);
   for (let i = 0; i < 12; i++) { const v = (t * 3.2 + i / 12) % 1, p = proj(cam, -0.1 + (i % 2 ? 0.16 : -0.16) + ((i * 0.37) % 1 - 0.5) * 0.8 * v, 0.5 * v * (1 - v) * 2.2, Zh + 0.1 + v * 1.3); ctx.fillStyle = `rgba(235,246,246,${0.8 * (1 - v)})`; ctx.beginPath(); ctx.arc(p.x, p.y, p.k * 0.028 * (1 - v * 0.5), 0, TAU); ctx.fill(); }
-  hero(ctx, cam, -0.1 + 0.05 * Math.sin(q / 2), Zh, t, { run: q, armL: [0.75 + 0.55 * s1, 1.5], armR: [0.75 - 0.55 * s1, 1.5], eyes: 'wide', mouth: 'scream', brows: 1.6, worry: 1, look: [0.5 * Math.sin(t * 2.4), -0.2], bob: 0.035 * Math.abs(Math.cos(q)), lean: 0.045 * s1, tilt: -0.05 * s1 }, { shade: 0.42, refl: 0.28 });
+  hero(ctx, cam, -0.1 + 0.05 * Math.sin(q / 2), Zh, t, { run: q, armL: [0.62 + 0.3 * s1, 1.75 + 0.3 * s1], armR: [0.62 - 0.3 * s1, 1.75 - 0.3 * s1], handL: 'fist', handR: 'fist', eyes: 'wide', mouth: 'scream', brows: 1.4, worry: 1, sweat: 1, wind: -0.5 - 0.5 * near, turn: 0.55 * Math.sin(t * 2.4), look: [0.8 * Math.sin(t * 2.4), -0.1], lean: 0.035 * s1, tilt: -0.05 * s1 }, { shade: 0.42, refl: 0.28 });
   // Rocío que vuela hacia la cámara.
   for (let i = 0; i < 60; i++) { const RR = kit.rng(i + 700), a = RR() * TAU, v = (t * (0.7 + RR()) + RR()) % 1, r = 90 + v * v * 1300, x = 540 + Math.cos(a) * r, y = cam.hor - 260 + Math.sin(a) * r * 1.2, l = 10 + v * 60; ctx.strokeStyle = `rgba(240,250,252,${near * 0.75 * v})`; ctx.lineWidth = 1.5 + v * 5; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l * 1.2); ctx.stroke(); }
   // Golpe final: la espuma se come la cámara.

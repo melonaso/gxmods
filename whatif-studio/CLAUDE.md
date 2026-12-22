@@ -348,9 +348,14 @@ del gancho hay que ver el video; el gancho es también el remate.
 - Mandar archivos por el chat: límite de **400 MiB**. Los largos en 1440p60 pesan más (Jonás: 712 MiB): recodificarlos con
   `-crf 20 -maxrate 8M -bufsize 16M` (≈ 1 MiB por segundo como máximo; ver `brand/biblia/04-jonas.md`).
 - Commits con los trailers indicados por la sesión; no crear PR sin que lo pidan.
-- **Nivel «cine» (22 dic 2026, muestra pendiente de aprobación):** `engine2d/cine.js` calcula mar, playa, cielo y pared de agua píxel
+- **Nivel «cine» (22 dic 2026, al dueño le gustó la muestra):** `engine2d/cine.js` calcula mar, playa, cielo y pared de agua píxel
   por píxel (WebGL) con cámara en perspectiva (metros), y `lit()` pone luz y bruma a los dibujos 2D. Muestra:
   `episodes/muestra-marsefue` («¿Y si el mar se fuera de la playa?», gancho + escena estrella). Uso previsto: gancho y una escena
   estrella por Short; en las demás, cámara siempre en movimiento, un solo texto (arriba, `"captionY": 0.15`) y dibujo principal
   grande. `hq.toon` ahora acepta `run` (fase de carrera de frente), `mouth: 'scream'` y `worry` (cejas de susto).
   El GL se dibuja a 1080×1920 y se amplía; 9 s tardan ~3.5 min con 4 tramos.
+- **Protagonista v2 (22 dic 2026, pendiente de aprobación):** `hero()` en `engine2d/hero.js` reemplaza a `hq.toon` + `HERO` para el
+  protagonista (el dueño pidió rehacerlo: el pelo dejaba un hueco calvo). Mismos colores, «?» en la camisa, tenis rojos, manos con dedos,
+  giro de cabeza (`turn`), `sweat`, `wind`, `handL/handR`. Poses en `episodes/hoja-personaje` (`bash tools/qa/pv.sh hoja-personaje 1 x.jpg`).
+  Los personajes secundarios siguen con `hq.toon`, con el hueco del pelo ya corregido. Trampa: `ink()` traza el último camino
+  dibujado; si antes se rellenó otra figura (sombra, dientes), hay que volver a trazar el contorno.

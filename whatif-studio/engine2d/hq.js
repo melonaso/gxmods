@@ -210,7 +210,7 @@ export function toon(ctx, x, y, h, o = {}) {
     ctx.beginPath(); ctx.moveTo(-r * 0.12, -r * 1.0); ctx.bezierCurveTo(-r * 0.2, -r * 1.45, r * 0.4, -r * 1.45, r * 0.25, -r * 1.15); ctx.bezierCurveTo(r * 0.15, -r * 1.0, r * 0.0, -r * 1.12, r * 0.08, -r * 1.22);
     ctx.lineWidth = L * 1.6; ctx.strokeStyle = hair; ctx.stroke(); ctx.lineWidth = L; ctx.strokeStyle = INK;
   } else if (hairStyle !== 'none') {
-    ctx.beginPath(); ctx.moveTo(-r * 1.02, r * 0.05); ctx.bezierCurveTo(-r * 1.1, -r * 1.1, r * 1.1, -r * 1.25, r * 1.03, r * 0.0);
+    ctx.beginPath(); ctx.moveTo(-r * 1.02, r * 0.05); ctx.bezierCurveTo(-r * 1.3, -r * 1.5, r * 1.3, -r * 1.58, r * 1.03, r * 0.0); // sobresale del cráneo (antes quedaba un hueco de piel arriba)
     ctx.quadraticCurveTo(r * 0.75, -r * 0.45, r * 0.25, -r * 0.42); ctx.quadraticCurveTo(-r * 0.1, -r * 0.2, -r * 0.4, -r * 0.45); ctx.quadraticCurveTo(-r * 0.8, -r * 0.35, -r * 1.02, r * 0.05);
     ctx.closePath(); ctx.fill(); ctx.stroke();
     ctx.fillStyle = 'rgba(255,255,255,0.18)'; ctx.beginPath(); ctx.ellipse(-r * 0.35, -r * 0.78, r * 0.35, r * 0.1, -0.2, 0, TAU); ctx.fill();
