@@ -44,10 +44,12 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     voz (guion en `brand/guiones/biblia04-jonas.md`). Se suben cada 3 días.
     **v3 (20 dic):** contornos de color por personaje (Jonás celeste, gente por tipo, asirios bronce) y ritmo más ágil
     (8:31 → 7:10 sin voz). **Aprobada por el dueño (20 dic).** Guion de voz enviado
-    (`brand/guiones/biblia04-jonas-voz.txt` y `-voz-partes.txt`, 7 partes ≤ 1,000 caracteres). Recibidas las partes 1, 3, 4, 5, 6 y 7
-    (`episodes/biblia04-jonas/voz/`, identificadas por sus pausas); **falta la parte 2** (primera mitad de la tormenta).
+    (`brand/guiones/biblia04-jonas-voz.txt` y `-voz-partes.txt`, 7 partes ≤ 1,000 caracteres). Recibidas las 7 partes
+    (`episodes/biblia04-jonas/voz/`, identificadas por sus pausas) y unidas en `voice.mp3` (411.5 s → 341.5 s sin silencios).
     Voces de personajes **aprobadas por el dueño (21 dic)** (`"voces"` en `script.json`; muestra en
-    `out/qa/jonas-voces-muestra.mp3`). Con la parte 2: unir las 7 en `voice.mp3` (concat sin recodificar) y `build.sh`.
+    `out/qa/jonas-voces-muestra.mp3`). **Video final con voz (22 dic):** 5:54, 2560×1440, 60 fps, −16 LUFS
+    (`out/biblia04-jonas.mp4`; revisión `out/qa/biblia04-jonas-voz-720.mp4`). Paquete de publicación (títulos, 3
+    miniaturas, descripción con capítulos) en `brand/biblia/04-jonas.md`. **Falta: aprobación del dueño.**
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.

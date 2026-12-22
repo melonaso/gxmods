@@ -1,7 +1,7 @@
 # Biblia a Lápiz · Historia larga 1 — Jonás (borrador; falta que el dueño apruebe el video con voz)
 
 Archivo para subir: `out/subir/Jonás - el profeta que huyó de Dios (la historia completa).mp4`
-(2560×1440, 60 fps, DURACION, −16 LUFS). Si no está en la máquina: `bash tools/build.sh biblia04-jonas` (necesita
+(2560×1440, 60 fps, 5:54, −16 LUFS). Si no está en la máquina: `bash tools/build.sh biblia04-jonas` (necesita
 `episodes/biblia04-jonas/voice.mp3`, ya guardado) y copiar `out/biblia04-jonas.mp4`.
 
 ## Título (prueba A/B: Studio → Probar y comparar, si aparece)
@@ -20,7 +20,18 @@ Se rehacen con `node biblia/canal/exportar-miniaturas.cjs` (página `biblia/cana
 La historia completa de Jonás, dibujada a mano: la huida, la tormenta, el gran pez, Nínive… y la pregunta final de Dios.
 
 Capítulos:
-CAPITULOS
+0:00 El profeta Jonás
+0:11 La orden
+0:26 La huida
+0:53 La tormenta
+2:19 El gran pez
+2:52 Nínive
+3:22 El arrepentimiento
+4:02 El enojo de Jonás
+4:27 La planta
+4:58 La pregunta de Dios
+5:18 La señal de Jonás
+5:38 Para ti
 
 Datos:
 • Nínive era la capital de Asiria. Sus ruinas están frente a Mosul, en Irak.

@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Historia larga — «Jonás: el profeta que huyó de Dios (la historia completa)» (tipo 2) — v3 aprobada, falta la voz
+# Biblia a Lápiz · Historia larga — «Jonás: el profeta que huyó de Dios (la historia completa)» (tipo 2) — v3 aprobada; video con voz listo (22 dic, 5:54)
 
 Animación: `episodes/biblia04-jonas/` (horizontal 1920×1080 lógicos, lienzo 2560×1440, 60 cuadros por segundo).
 Versión 2 (19 dic 2026), con las correcciones del dueño al piloto: **sin gancho**, relatado con calma para niños y
