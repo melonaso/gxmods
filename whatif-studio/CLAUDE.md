@@ -345,6 +345,6 @@ del gancho hay que ver el video; el gancho es también el remate.
 - `bash tools/build.sh <ep>`: voz (si hay `voice.mp3`) → video → música → efectos → mezcla
   (−14 LUFS en Shorts, −16 en largos).
 - Renders largos: `tools/render_parts.sh` por tramos y en segundo plano con `setsid nohup`.
-- Mandar archivos por el chat: límite de **500 MiB**. Los largos en 1440p60 pesan más (Jonás: 712 MiB): recodificarlos con
-  `-crf 19 -maxrate 10M -bufsize 20M` (ver `brand/biblia/04-jonas.md`).
+- Mandar archivos por el chat: límite de **400 MiB**. Los largos en 1440p60 pesan más (Jonás: 712 MiB): recodificarlos con
+  `-crf 20 -maxrate 8M -bufsize 16M` (≈ 1 MiB por segundo como máximo; ver `brand/biblia/04-jonas.md`).
 - Commits con los trailers indicados por la sesión; no crear PR sin que lo pidan.
