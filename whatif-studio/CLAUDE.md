@@ -360,13 +360,16 @@ del gancho hay que ver el video; el gancho es también el remate.
   Los secundarios usan el mismo dibujo con `GENTE` (ver tanda 116–123); `hq.toon` queda para episodios viejos. Trampa: `ink()` traza el último camino
   dibujado; si antes se rellenó otra figura (sombra, dientes), hay que volver a trazar el contorno.
 - **Tanda «cine» 116–123 (22 dic 2026):** `engine2d/cine2.js` amplía `cine.js`: `mundo()` (mar o suelo con cielo; `plume` = fuego, chorro o tromba;
-  `aur` = auroras), `fondo()` (bajo el mar), `sol()`, `niebla()`, `mapa()` (países reales de `atlas.js`: golfo, africa, siam), `prota()`,
+  `aur` = auroras), `fondo()` (bajo el mar), `sol()`, `niebla()`, `mapa()` (países reales de `atlas.js`: golfo, africa, siam, caribe), `prota()`,
   `put()`, `ola()` (altura del mar para flotar cosas). Objetos en `engine2d/objetos.js`. **Secundarios con el dibujo nuevo:**
   `prota(…, { ...GENTE.ana, … })` (ana, leo, mia, abuelo, doctora, beto, profe): ya no usar `hq.toon` junto al protagonista.
   Trampa: `kit.house(x, y)` se apoya en la base (y = piso) y va centrada en x.
 - **Receta gancho = bucle:** `gancho(ctx, T)` debe servir con T negativo; la última escena termina en `gancho(ctx, local − dur − 0.12)` y devuelve
   `hookTitle`; en `script.json`: `seamLoop: true, loop: 0.12, hookZoom: 0, loopBars: 4`.
-- **Guiones 116–123 (22 dic; solo falta la voz del 121):** `brand/guiones/guiones-116-123.md`, primera tanda «cine». **El gancho es también el bucle:** la última
+- **Trampa del tiempo negativo (23 dic):** en JS, `x % 1` con x negativo da negativo. Todo lo que se dibuja en el gancho debe usar `((x % 1) + 1) % 1`;
+  revisar los ojos del protagonista en el último segundo. Si el fallo está solo en el final, `bash tools/qa/cola.sh <ep…>` rehace el último tramo
+  (~4 min) y conserva el audio.
+- **Guiones 116–123 (22 dic):** `brand/guiones/guiones-116-123.md`, primera tanda «cine». **El gancho es también el bucle:** la última
   frase queda abierta y la pregunta del inicio (completa por sí sola) la termina; `seamLoop: true` y la última escena vuelve a la imagen
   del gancho. El comentario fijado lleva
   un dato + una pregunta de sí o no (el dueño no lo publicaba: recordárselo al entregar cada video).

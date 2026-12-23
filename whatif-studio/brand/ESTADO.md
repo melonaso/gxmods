@@ -30,9 +30,9 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 - Nichos 2027: resumen del video de referencia y propuesta en `brand/NICHOS_2027.md`.
 
 ## Pendiente
-- **Shorts 116–123 (22 dic):** construidos, revisados y **entregados** 116, 117, 118, 119, 120, 122 y 123 (textos en `copy.json`). **Falta la voz del 121**
-  (tormenta sin fin: lago Catatumbo, rayos, casas sobre postes, protagonista en canoa). Calendario, dos por día a las 12:00: 24 dic 116 + 117 ·
-  25 dic 118 + 119 · 26 dic 120 + 121 (si no llega la voz, 122) · 27 dic 122 + 123. Recordar publicar el comentario fijado.
+- **Shorts 116–123 (23 dic):** los ocho con voz y animados (textos en `copy.json`); el 121 (tormenta sin fin) llegó el 23 dic. Los siete entregados el
+  22 dic tenían un parpadeo sin parar en el último segundo (`blinkAt` con tiempo negativo): corregido y vueltos a mandar. Calendario, dos por
+  día a las 12:00: 24 dic 116 + 117 · 25 dic 118 + 119 · 26 dic 120 + 121 · 27 dic 122 + 123. Recordar publicar el comentario fijado.
 - **Nicho nuevo (18 dic):** el dueño eligió un canal aparte de **la Biblia explicada con su stickman dibujado a mano**
   (es cristiano y estudia la Biblia; descartó derecho, fitness, dinero, ajedrez y dibujo por no dominarlos). Propuesta
   completa en `brand/BIBLIA_STICKMAN.md`. Esperando: nombre del canal, hoja del personaje (24 poses + bocas +

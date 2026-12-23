@@ -6330,7 +6330,50 @@ qué pasaría si el mar se fuera de la playa, tsunami, tilly smith, tsunami 2004
 
 ---
 
-## Short 119 — `out/short122-ciudadhundida.mp4` (vertical)
+## Short 119 — `out/short121-tormenta.mp4` (vertical)
+
+**Título** (49/100):
+```
+¿Y si una tormenta no se acabara nunca? ⚡ #Shorts
+```
+
+**Descripción** (1011/5000):
+```
+Verías rayos toda la noche, casi todas las noches. Y ya existe: el relámpago del Catatumbo, en Venezuela.
+
+Lo que pasa de verdad:
+⚡ En el lago de Maracaibo, junto al río Catatumbo, hay tormenta unas 297 noches al año según la NASA: 297 ÷ 365 ≈ 0.81, es decir, 8 de cada 10 noches. (Otras fuentes cuentan entre 140 y 160.)
+🏆 Es el lugar con más rayos del mundo: ≈ 233 por cada kilómetro cuadrado al año.
+🌡️ Se repite porque el lago guarda calor de día; de noche baja el aire frío de las montañas, choca con el aire caliente y húmedo, y crece la nube. Al día siguiente vuelve a empezar.
+🚢 Le dicen «el faro de Maracaibo»: las nubes son tan altas que sus destellos se ven a cientos de kilómetros.
+🛶 Ahí mismo hay pueblos de palafitos (casas de madera sobre postes, encima del agua).
+
+¿Podrías dormir ahí? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Tormenta #Venezuela #Curiosidades
+```
+
+**Etiquetas** (189/500):
+```
+qué pasaría si una tormenta no se acabara nunca, relámpago del catatumbo, lago de maracaibo, venezuela, tormenta eterna, lugar con más rayos del mundo, rayos, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: es el lugar con más rayos del mundo ⚡ ¿Podrías dormir ahí, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-una-tormenta-no-se-acabara-nunca.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si hubiera auroras boreales en México? 🌌» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 120 — `out/short122-ciudadhundida.mp4` (vertical)
 
 **Título** (57/100):
 ```
@@ -6373,7 +6416,7 @@ qué pasaría si una ciudad se hundiera en el mar, heraclion, thonis heracleion,
 
 ---
 
-## Short 120 — `out/short123-lagoexplota.mp4` (vertical)
+## Short 121 — `out/short123-lagoexplota.mp4` (vertical)
 
 **Título** (34/100):
 ```

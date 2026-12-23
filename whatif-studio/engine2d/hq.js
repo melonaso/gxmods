@@ -133,7 +133,7 @@ function tube(ctx, pts, w, color, ol) {
   ctx.beginPath(); pts.forEach(([x, y], i) => (i ? ctx.lineTo(x + w * 0.2, y) : ctx.moveTo(x + w * 0.2, y))); ctx.stroke(); ctx.restore();
 }
 
-export const blinkAt = (t, seed = 0) => { const p = (t + seed * 1.37) % 3.4; return p < 0.14 ? Math.sin((p / 0.14) * Math.PI) : 0; };
+export const blinkAt = (t, seed = 0) => { const p = (((t + seed * 1.37) % 3.4) + 3.4) % 3.4; return p < 0.14 ? Math.sin((p / 0.14) * Math.PI) : 0; };
 
 export function toon(ctx, x, y, h, o = {}) {
   const {
