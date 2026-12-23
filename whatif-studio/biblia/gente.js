@@ -29,6 +29,7 @@ const TAU = Math.PI * 2;
 // o.dir: 1 mira/camina a la derecha, −1 a la izquierda. o.cara: 'feliz' | 'serio' | 'triste' | 'miedo' | 'grito'
 // o.brazos: 'normal' | 'arriba' | 'remar' | 'jalar' | 'carga' | 'mano' (dar la mano hacia dir) | 'orar' | 'senalar' | 'cabeza'
 // o.baston, o.cantaro (en la cabeza), o.canasta (en el brazo), o.luto (túnica de tela áspera), o.prog, o.fase
+// o.gorro (gorro frigio de los magos, como en los mosaicos antiguos), o.barbaL (largo de la barba: 1 normal, 2 muy larga)
 // Devuelve { manoI, manoD, cabeza } para unir manos (padres e hijos) o poner cosas.
 export function persona(ctx, x, footY, h, t, seed, o = {}) {
   const tipo = o.tipo ?? 'hombre', dir = o.dir ?? 1, R = (k) => hz(seed * 1.37 + k * 5.11);
@@ -116,14 +117,19 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
   fillPoly(ctx, head); ln(ctx, head, t, seed + 43, { w: lw * 1.1, sk: 0.35 });
   const face = o.cara ?? 'feliz';
   if (barba) {
-    const L = r * (tipo === 'anciano' ? 1.55 : 1.15 + R(3) * 0.3);
+    const L = r * (tipo === 'anciano' ? 1.55 : 1.15 + R(3) * 0.3) * (o.barbaL ?? 1);
     const bp = [[hx - r * 0.88, hy + r * 0.05], [hx - r * 0.5, hy + r * 0.32], [hx, hy + r * 0.3], [hx + r * 0.5, hy + r * 0.32], [hx + r * 0.88, hy + r * 0.05],
       [hx + r * 0.7, hy + r * 0.78], [hx + r * 0.25, hy + L * 0.95], [hx, hy + L], [hx - r * 0.25, hy + L * 0.95], [hx - r * 0.7, hy + r * 0.78]];
     fillPoly(ctx, bp); ln(ctx, bp, t, seed + 44, { w: lw * 0.9, close: true, j: 0.8 });
     hatch(ctx, bp, t, seed + 45, { gap: Math.max(3, r * 0.2), ang: 1.4, a: tipo === 'anciano' ? 0.3 : 0.55, w: Math.max(1, lw * 0.45) });
   }
   // pelo o tocado
-  if (tipo === 'marinero') {
+  if (o.gorro) {   // gorro frigio: copa blanda con la punta doblada hacia adelante
+    const g = [[-1.02, -0.25], [-0.98, -0.9], [-0.55, -1.4], [0.1, -1.62], [0.7, -1.5], [0.98, -1.12], [0.7, -1.02], [0.86, -0.78], [1.02, -0.25]].map(([u, v]) => [hx + u * dir * r, hy + v * r]);
+    fillPoly(ctx, g); ln(ctx, g, t, seed + 46, { w: lw * 1.1, close: true, sk: 0.35 });
+    hatch(ctx, g, t, seed + 47, { gap: Math.max(3, r * 0.17), a: 0.45, w: Math.max(1, lw * 0.5) });
+    ln(ctx, [[hx - r * 1.02, hy - r * 0.3], [hx, hy - r * 0.44], [hx + r * 1.02, hy - r * 0.3]], t, seed + 48, { w: lw * 2 });
+  } else if (tipo === 'marinero') {
     ln(ctx, [[hx - r * 0.98, hy - r * 0.38], [hx, hy - r * 0.52], [hx + r * 0.98, hy - r * 0.38]], t, seed + 46, { w: lw * 2.2 });   // banda
     ln(ctx, [[hx - dir * r * 0.9, hy - r * 0.4], [hx - dir * r * 1.4, hy - r * 0.1 + Math.sin(t * 5) * r * 0.1]], t, seed + 47, { w: lw * 1.4 });
     hatch(ctx, ring(hx, hy, r, r, Math.PI * 1.05, Math.PI * 1.95, 10), t, seed + 48, { gap: Math.max(3, r * 0.2), a: 0.6, w: Math.max(1, lw * 0.5) });
@@ -141,7 +147,7 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
   } else {   // anciano: calvo con pelo a los lados
     for (const sg of [-1, 1]) ln(ctx, [[hx + sg * r * 0.95, hy - r * 0.2], [hx + sg * r * 1.05, hy + r * 0.2]], t, seed + 56 + sg, { w: lw * 1.6, alpha: 0.7 });
   }
-  if (tipo === 'rey' || o.corona) {
+  if ((tipo === 'rey' && o.corona !== false) || o.corona) {   // o.corona: false quita la del rey
     const cy0 = hy - r * 0.92, cw = r * 0.78;
     const cr = [[hx - cw, cy0], [hx - cw, cy0 - r * 0.5], [hx - cw * 0.5, cy0 - r * 0.22], [hx, cy0 - r * 0.62], [hx + cw * 0.5, cy0 - r * 0.22], [hx + cw, cy0 - r * 0.5], [hx + cw, cy0]];
     fillPoly(ctx, cr, GOLD, 0.92); ln(ctx, cr, t, seed + 58, { w: lw, close: true, col: GOLD });
@@ -220,7 +226,7 @@ function pata(ctx, top, knee, foot, wd, t, seed, a = 1, lw = 4) {
   ctx.restore();
 }
 // Patas que caminan: xs = posiciones de cadera; las de atrás (índices impares) más tenues.
-function andar(ctx, xs, top, len, t, seed, ph, paso, wd, lw, kneeDir = 1) {
+export function andar(ctx, xs, top, len, t, seed, ph, paso, wd, lw, kneeDir = 1) {
   xs.forEach((lx, i) => {
     const a = paso ? Math.sin(ph + (i < 2 ? 0 : Math.PI) + (i % 2 ? Math.PI : 0)) * 0.28 : 0;
     const foot = [lx + Math.sin(a) * len, top + Math.cos(a) * len];
@@ -229,7 +235,7 @@ function andar(ctx, xs, top, len, t, seed, ph, paso, wd, lw, kneeDir = 1) {
   });
 }
 // Polígono «gordo» a partir de una línea central (cuello, cola): ancho w0 al inicio y w1 al final.
-function tubo(pts, w0, w1) {
+export function tubo(pts, w0, w1) {
   const L = [], R = [];
   pts.forEach((p, i) => {
     const q = pts[Math.min(pts.length - 1, i + 1)], o = pts[Math.max(0, i - 1)], dx = q[0] - o[0], dy = q[1] - o[1], n = Math.hypot(dx, dy) || 1, w = lerp(w0, w1, i / (pts.length - 1)) / 2;

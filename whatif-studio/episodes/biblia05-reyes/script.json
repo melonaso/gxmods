@@ -1,0 +1,259 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Eran tres reyes magos?",
+ "music": {
+  "bpm": 84,
+  "minor": false
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿Eran *tres* reyes magos?"
+   ],
+   "say": [
+    "¿Eran *tres* reyes magos?"
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "texto",
+   "caps": [
+    "Mateo 2:1 dice:",
+    "«unos magos vinieron del oriente»."
+   ],
+   "say": [
+    "Mateo dos, uno, dice:",
+    "unos magos vinieron del oriente."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "lapiz",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "cuantos",
+   "caps": [
+    "No dice cuántos eran.",
+    "Ni dice que fueran *reyes*."
+   ],
+   "say": [
+    "No dice cuántos eran.",
+    "Ni dice que fueran *reyes*."
+   ],
+   "fx": [
+    {
+     "type": "thud",
+     "at": 0.1
+    },
+    {
+     "type": "crack",
+     "cue": 1,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "regalos",
+   "caps": [
+    "El tres salió de los regalos:",
+    "oro, incienso y mirra."
+   ],
+   "say": [
+    "El tres salió de los regalos:",
+    "oro, incienso y mirra."
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.2
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.7
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "magos",
+   "caps": [
+    "Y los magos no eran brujos:",
+    "eran sabios que estudiaban las *estrellas*."
+   ],
+   "say": [
+    "Y los magos no eran brujos:",
+    "eran sabios que estudiaban las *estrellas*."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.05
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "salmo",
+   "caps": [
+    "Lo de «reyes» vino después, por un salmo:",
+    "«los reyes… ofrecerán dones»."
+   ],
+   "say": [
+    "Lo de reyes vino después, por un salmo:",
+    "los reyes ofrecerán dones."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "lapiz",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "nombres",
+   "caps": [
+    "Y Melchor, Gaspar y Baltasar…",
+    "son nombres que aparecieron siglos después."
+   ],
+   "say": [
+    "Y Melchor, Gaspar y Baltasar…",
+    "son nombres que aparecieron siglos después."
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.9
+    },
+    {
+     "type": "pop",
+     "at": 1.4
+    },
+    {
+     "type": "click",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "caps": [
+    "Tampoco llegaron al pesebre:",
+    "Mateo dice que entraron en una *casa*."
+   ],
+   "say": [
+    "Tampoco llegaron al pesebre:",
+    "Mateo dice que entraron en una *casa*."
+   ],
+   "fx": [
+    {
+     "type": "crack",
+     "at": 0.9
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "edad",
+   "caps": [
+    "Herodes buscó niños de hasta *dos años*:",
+    "~Jesús~ probablemente ya no era un recién nacido."
+   ],
+   "say": [
+    "Herodes buscó niños de hasta dos años:",
+    "Jesús probablemente ya no era un recién nacido."
+   ],
+   "fx": [
+    {
+     "type": "thud",
+     "at": 0.3
+    },
+    {
+     "type": "baja",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "Lo que sí dice: viajaron desde muy lejos…",
+    "solo para adorar a ~Jesús~."
+   ],
+   "say": [
+    "Lo que sí dice: viajaron desde muy lejos…",
+    "solo para adorar a Jesús."
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0.1,
+     "dur": 2.5
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  }
+ ]
+}

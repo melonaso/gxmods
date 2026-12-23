@@ -1,0 +1,202 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Los animales entraron de dos en dos?",
+ "music": {
+  "bpm": 92,
+  "minor": false
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿Los animales entraron de *dos en dos*?"
+   ],
+   "say": [
+    "¿Los animales entraron de *dos en dos*?"
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0,
+     "dur": 2.5
+    },
+    {
+     "type": "mugido",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "caps": [
+    "Génesis 6:19 dice: dos de cada especie,",
+    "macho y hembra."
+   ],
+   "say": [
+    "Génesis seis, diecinueve, dice: dos de cada especie,",
+    "macho y hembra."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "siete",
+   "caps": [
+    "Pero un capítulo después, Dios da más detalles:",
+    "de los animales limpios, de *siete en siete*."
+   ],
+   "say": [
+    "Pero un capítulo después, Dios da más detalles:",
+    "de los animales limpios, de *siete en siete*."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.3
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "limpios",
+   "caps": [
+    "Los limpios eran los que se podían ofrecer a Dios:",
+    "ovejas, vacas, cabras."
+   ],
+   "say": [
+    "Los limpios eran los que se podían ofrecer a Dios:",
+    "ovejas, vacas, cabras."
+   ],
+   "fx": [
+    {
+     "type": "balido",
+     "cue": 1,
+     "at": 0.3
+    },
+    {
+     "type": "mugido",
+     "cue": 1,
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "id": "aves",
+   "caps": [
+    "Y de las aves, también de siete en siete."
+   ],
+   "say": [
+    "Y de las aves, también de siete en siete."
+   ],
+   "fx": [
+    {
+     "type": "pajaros",
+     "at": 0,
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "id": "porque",
+   "caps": [
+    "¿Para qué tantos?",
+    "Al salir del arca, Noé ofreció un sacrificio."
+   ],
+   "say": [
+    "¿Para qué tantos?",
+    "Al salir del arca, Noé ofreció un sacrificio."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.05
+    },
+    {
+     "type": "fuego",
+     "cue": 1,
+     "at": 0,
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "id": "pareja",
+   "caps": [
+    "Con una sola pareja,",
+    "esa especie se habría acabado ahí mismo."
+   ],
+   "say": [
+    "Con una sola pareja,",
+    "esa especie se habría acabado ahí mismo."
+   ],
+   "fx": [
+    {
+     "type": "balido",
+     "at": 0.4
+    },
+    {
+     "type": "baja",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "Así que la próxima vez que veas el arca con parejitas…",
+    "*cuenta las ovejas*."
+   ],
+   "say": [
+    "Así que la próxima vez que veas el arca con parejitas…",
+    "*cuenta las ovejas*."
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0,
+     "dur": 2
+    },
+    {
+     "type": "balido",
+     "cue": 1,
+     "at": 0.4
+    }
+   ]
+  }
+ ]
+}

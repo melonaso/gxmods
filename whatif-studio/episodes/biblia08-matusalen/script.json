@@ -1,0 +1,242 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Matusalén murió en el diluvio?",
+ "music": {
+  "bpm": 76,
+  "minor": true
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿Matusalén murió en el *diluvio*?"
+   ],
+   "say": [
+    "¿Matusalén murió en el *diluvio*?"
+   ],
+   "fx": [
+    {
+     "type": "lluvia",
+     "at": 0,
+     "dur": 3
+    },
+    {
+     "type": "trueno",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "id": "edad",
+   "caps": [
+    "Es el que más vivió en toda la Biblia:",
+    "*969 años*."
+   ],
+   "say": [
+    "Es el que más vivió en toda la Biblia:",
+    "novecientos sesenta y nueve años."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "hoy",
+   "caps": [
+    "Como si alguien nacido en el año 1057…",
+    "siguiera vivo hoy."
+   ],
+   "say": [
+    "Como si alguien nacido en el año mil cincuenta y siete…",
+    "siguiera vivo hoy."
+   ],
+   "fx": [
+    {
+     "type": "zum",
+     "at": 0.3
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "lamec",
+   "caps": [
+    "Hagamos cuentas. A los *187 años*,",
+    "Matusalén tuvo a su hijo Lamec."
+   ],
+   "say": [
+    "Hagamos cuentas. A los ciento ochenta y siete años,",
+    "Matusalén tuvo a su hijo Lamec."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.2
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "noe",
+   "caps": [
+    "Lamec, a los *182*, tuvo a Noé."
+   ],
+   "say": [
+    "Lamec, a los ciento ochenta y dos, tuvo a Noé."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "diluvio",
+   "caps": [
+    "Y el diluvio llegó cuando Noé tenía *600*."
+   ],
+   "say": [
+    "Y el diluvio llegó cuando Noé tenía seiscientos."
+   ],
+   "fx": [
+    {
+     "type": "lluvia",
+     "at": 0,
+     "dur": 2.5
+    },
+    {
+     "type": "trueno",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "suma",
+   "caps": [
+    "187 más 182 más 600…",
+    "¡*969*!"
+   ],
+   "say": [
+    "Ciento ochenta y siete, más ciento ochenta y dos, más seiscientos…",
+    "¡novecientos sesenta y nueve!"
+   ],
+   "fx": [
+    {
+     "type": "click",
+     "at": 0.3
+    },
+    {
+     "type": "click",
+     "at": 1.0
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "mismo",
+   "caps": [
+    "Matusalén murió *el mismo año* del diluvio."
+   ],
+   "say": [
+    "Matusalén murió *el mismo año* del diluvio."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "tradicion",
+   "caps": [
+    "Una antigua tradición judía dice que murió una semana antes…",
+    "y que por eso el diluvio esperó *siete días*."
+   ],
+   "say": [
+    "Una antigua tradición judía dice que murió una semana antes…",
+    "y que por eso el diluvio esperó *siete días*."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "latido",
+     "cue": 1,
+     "at": 0,
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "Y su papá, Enoc, nunca murió: «Dios se lo llevó».",
+    "El que más vivió… era hijo del que no murió."
+   ],
+   "say": [
+    "Y su papá, Enoc, nunca murió: Dios se lo llevó.",
+    "El que más vivió… era hijo del que no murió."
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.4
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  }
+ ]
+}

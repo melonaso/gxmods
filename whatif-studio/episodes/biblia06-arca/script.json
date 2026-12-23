@@ -1,0 +1,252 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Qué tan grande era el arca de Noé?",
+ "music": {
+  "bpm": 80,
+  "minor": false
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿Qué tan grande era el *arca* de Noé?"
+   ],
+   "say": [
+    "¿Qué tan grande era el *arca* de Noé?"
+   ],
+   "fx": [
+    {
+     "type": "lluvia",
+     "at": 0,
+     "dur": 3
+    },
+    {
+     "type": "trueno",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "texto",
+   "caps": [
+    "Génesis 6:15: trescientos codos de largo,",
+    "cincuenta de ancho y treinta de alto."
+   ],
+   "say": [
+    "Génesis seis, quince: trescientos codos de largo,",
+    "cincuenta de ancho y treinta de alto."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "lapiz",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "codo",
+   "caps": [
+    "Un codo va del codo a la punta de los dedos:",
+    "unos *45 centímetros*."
+   ],
+   "say": [
+    "Un codo va del codo a la punta de los dedos:",
+    "unos cuarenta y cinco centímetros."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.1
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "largo",
+   "caps": [
+    "Trescientos codos son *135 metros*:",
+    "más larga que una cancha de futbol."
+   ],
+   "say": [
+    "Trescientos codos son ciento treinta y cinco metros:",
+    "más larga que una cancha de futbol."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.05
+    },
+    {
+     "type": "zum",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "alto",
+   "caps": [
+    "Treinta codos son trece metros y medio:",
+    "alta como un edificio de *cuatro pisos*."
+   ],
+   "say": [
+    "Treinta codos son trece metros y medio:",
+    "alta como un edificio de *cuatro pisos*."
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.2
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "pisos",
+   "caps": [
+    "Por dentro tenía *tres pisos*,",
+    "una ventana arriba y una puerta al lado."
+   ],
+   "say": [
+    "Por dentro tenía *tres pisos*,",
+    "una ventana arriba y una puerta al lado."
+   ],
+   "fx": [
+    {
+     "type": "crujido",
+     "at": 0,
+     "dur": 2.5
+    },
+    {
+     "type": "click",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "caja",
+   "caps": [
+    "Y no tenía forma de barco:",
+    "la palabra hebrea quiere decir *caja*."
+   ],
+   "say": [
+    "Y no tenía forma de barco:",
+    "la palabra hebrea quiere decir *caja*."
+   ],
+   "fx": [
+    {
+     "type": "baja",
+     "at": 0.3
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "moises",
+   "caps": [
+    "Esa palabra sale en una sola historia más:",
+    "la canastita de Moisés bebé."
+   ],
+   "say": [
+    "Esa palabra sale en una sola historia más:",
+    "la canastita de Moisés bebé."
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": 3
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "brea",
+   "caps": [
+    "A las dos las cubrieron de *brea*",
+    "para que no les entrara el agua."
+   ],
+   "say": [
+    "A las dos las cubrieron de *brea*",
+    "para que no les entrara el agua."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.2
+    },
+    {
+     "type": "splash",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "Una caja gigante salvó a una familia…",
+    "y una cajita salvó a un bebé."
+   ],
+   "say": [
+    "Una caja gigante salvó a una familia…",
+    "y una cajita salvó a un bebé."
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": 2
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  }
+ ]
+}
