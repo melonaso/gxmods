@@ -1,0 +1,214 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 123.52,
+  "drums": true,
+  "minor": true,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si cayeran miles de patitos de hule al mar?",
+ "hookTitle": [
+  "¿Y SI CAYERAN MILES DE",
+  "PATITOS DE HULE AL MAR?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si cayeran miles de patitos de hule al mar?…",
+    "Verías una mancha amarilla flotando entre las olas."
+   ],
+   "caps": [
+    "¿Y si cayeran *miles de patitos de hule* al mar?…",
+    "Verías *una mancha amarilla* flotando entre las olas."
+   ],
+   "fx": [
+    {
+     "type": "splash",
+     "at": 0,
+     "gain": 0.8
+    },
+    {
+     "type": "splash",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.9
+    }
+   ]
+  },
+  {
+   "id": "reparte",
+   "say": [
+    "El mar los repartiría: unos a Alaska,",
+    "otros a Hawái."
+   ],
+   "caps": [
+    "El mar los repartiría: unos a *Alaska*,",
+    "otros a *Hawái*."
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.1,
+     "gain": 0.7
+    },
+    {
+     "type": "pop",
+     "at": 0.05,
+     "gain": 0.7,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "hielo",
+   "say": [
+    "Y otros se quedarían años atrapados en el hielo del norte."
+   ],
+   "caps": [
+    "Y otros se quedarían *años atrapados en el hielo* del norte."
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.8
+    },
+    {
+     "type": "crack",
+     "at": 0.3,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "barco",
+   "say": [
+    "Y ya pasó: en mil novecientos noventa y dos,",
+    "una tormenta tiró de un barco casi veintinueve mil juguetes."
+   ],
+   "caps": [
+    "Y ya pasó: en mil novecientos noventa y dos,",
+    "una tormenta tiró de un barco *casi veintinueve mil juguetes*."
+   ],
+   "fx": [
+    {
+     "type": "trueno",
+     "at": 0,
+     "gain": 0.9
+    },
+    {
+     "type": "lluvia",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.8
+    },
+    {
+     "type": "crujido",
+     "at": 0.6,
+     "dur": 1.6,
+     "gain": 0.8
+    },
+    {
+     "type": "golpe_ola",
+     "at": 1.0,
+     "gain": 1.0,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "say": [
+    "Los científicos los siguieron",
+    "para entender cómo se mueve el mar."
+   ],
+   "caps": [
+    "Los científicos *los siguieron*",
+    "para entender *cómo se mueve el mar*."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.2,
+     "gain": 0.8
+    },
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "playa",
+   "say": [
+    "Así que si un día encuentras uno en la playa…",
+    "ya sabes qué preguntar…"
+   ],
+   "caps": [
+    "Así que si un día *encuentras uno en la playa*…",
+    "ya sabes *qué preguntar*…"
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.8
+    },
+    {
+     "type": "pajaros",
+     "at": 0,
+     "dur": 1.6,
+     "gain": 0.5
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 115.43,
+  "drums": true,
+  "minor": true,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si una tormenta no se acabara nunca?",
+ "hookTitle": [
+  "¿Y SI UNA TORMENTA",
+  "NO SE ACABARA NUNCA?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si una tormenta no se acabara nunca?…",
+    "Verías rayos toda la noche, uno tras otro."
+   ],
+   "caps": [
+    "¿Y si *una tormenta no se acabara nunca*?…",
+    "Verías *rayos toda la noche*, uno tras otro."
+   ],
+   "fx": [
+    {
+     "type": "trueno",
+     "at": 0,
+     "gain": 1.2
+    },
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.5
+    },
+    {
+     "type": "trueno",
+     "at": 0.3,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "lampara",
+   "say": [
+    "Casi podrías caminar sin lámpara."
+   ],
+   "caps": [
+    "Casi podrías *caminar sin lámpara*."
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0.1,
+     "dur": 1.6,
+     "gain": 0.9
+    },
+    {
+     "type": "click",
+     "at": 0.35,
+     "gain": 0.9
+    },
+    {
+     "type": "trueno",
+     "at": 0.7,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "choque",
+   "say": [
+    "Cada noche, el aire caliente de un lago",
+    "chocaría con el aire frío de las montañas…",
+    "y volvería a empezar."
+   ],
+   "caps": [
+    "Cada noche, *el aire caliente* de un lago",
+    "chocaría con *el aire frío* de las montañas…",
+    "y *volvería a empezar*."
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.9
+    },
+    {
+     "type": "boom",
+     "at": 3.2,
+     "gain": 0.9
+    },
+    {
+     "type": "trueno",
+     "at": 3.3,
+     "gain": 0.8
+    },
+    {
+     "type": "giro",
+     "at": 0,
+     "gain": 0.8,
+     "cue": 2
+    }
+   ]
+  },
+  {
+   "id": "faro",
+   "say": [
+    "Los marineros la usarían como faro:",
+    "se vería a cuatrocientos kilómetros."
+   ],
+   "caps": [
+    "Los marineros la usarían *como faro*:",
+    "se vería *a cuatrocientos kilómetros*."
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.9
+    },
+    {
+     "type": "crujido",
+     "at": 0.2,
+     "gain": 0.5
+    },
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "ding",
+     "at": 0.9,
+     "gain": 0.5,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "venezuela",
+   "say": [
+    "Y ya existe: está en Venezuela,",
+    "en el lago de Maracaibo,",
+    "casi trescientas noches al año."
+   ],
+   "caps": [
+    "Y ya existe: está *en Venezuela*,",
+    "en *el lago de Maracaibo*,",
+    "*casi trescientas noches* al año."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.7
+    },
+    {
+     "type": "ding",
+     "at": 1.9,
+     "gain": 0.5
+    },
+    {
+     "type": "brillo",
+     "at": 0.1,
+     "gain": 0.7,
+     "cue": 2
+    },
+    {
+     "type": "trueno",
+     "at": 0.2,
+     "gain": 0.5,
+     "cue": 2
+    }
+   ]
+  },
+  {
+   "id": "ventana",
+   "say": [
+    "Ahí duermen con relámpagos en la ventana…",
+    "y nadie tiene que imaginarse…"
+   ],
+   "caps": [
+    "Ahí duermen *con relámpagos en la ventana*…",
+    "y nadie tiene que *imaginarse*…"
+   ],
+   "fx": [
+    {
+     "type": "trueno",
+     "at": 0.2,
+     "gain": 0.5
+    },
+    {
+     "type": "crujido",
+     "at": 0.6,
+     "gain": 0.4
+    },
+    {
+     "type": "zum",
+     "at": 0.3,
+     "gain": 0.7,
+     "cue": 1
+    }
+   ]
+  }
+ ]
+}

@@ -6116,3 +6116,343 @@ qué pasaría si hubiera un remolino gigante, maelstrom, saltstraumen, remolino 
 - Archivo: `out/subir/y-si-hubiera-un-remolino-gigante-en-el-mar.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
 - Video relacionado (debajo del Short): «¿Y si el mar se abriera en dos? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 114 — `out/short116-marfuego.mp4` (vertical)
+
+**Título** (46/100):
+```
+¿Y si el mar se prendiera en llamas? 🔥 #Shorts
+```
+
+**Descripción** (855/5000):
+```
+Verías un ojo de fuego en medio del agua. Y ya pasó: en 2021, en el Golfo de México, ardió unas 5 horas.
+
+Lo que pasa de verdad:
+🔥 El 2 de julio de 2021, a las 5:15 a. m., se rompió un ducto submarino de Pemex en la Sonda de Campeche, a ≈ 150 m de la plataforma Ku-C. El gas subió burbujeando y se prendió en la superficie.
+💧 El agua no se quema: ardía el gas que salía del fondo. Por eso echarle agua encima no bastaba: mientras saliera gas, había fuego.
+🔧 Se apagó al cerrar las válvulas del fondo y meter nitrógeno (un gas que no arde) en el ducto.
+⛈️ Pemex lo atribuyó a la fuga y a los rayos de una tormenta eléctrica.
+
+¿Viste el video cuando pasó? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Mexico #Curiosidades
+```
+
+**Etiquetas** (171/500):
+```
+qué pasaría si el mar se prendiera en llamas, ojo de fuego, golfo de méxico, incendio en el mar 2021, ku maloob zaap, campeche, fuga de gas, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: pasó en México en 2021 y duró unas 5 horas 🔥 ¿Viste el video cuando ocurrió, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-se-prendiera-en-llamas.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si se secara el Golfo de México? 🧂» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 115 — `out/short117-auroras.mp4` (vertical)
+
+**Título** (51/100):
+```
+¿Y si hubiera auroras boreales en México? 🌌 #Shorts
+```
+
+**Descripción** (1021/5000):
+```
+Verías el cielo rosa y morado encima de los cactus. Y ya pasó: el 10 de mayo de 2024.
+
+Lo que pasa de verdad:
+☀️ Una aurora sale cuando el Sol lanza una nube de partículas y estas chocan con el aire de muy arriba. El aire brilla, parecido a un letrero de neón.
+🚀 Esa nube suele tardar de 1 a 3 días en llegar. El Sol está a 150 millones de km: 150,000,000 ÷ 48 h ≈ 3.1 millones de km por hora.
+📱 El sensor de la cámara junta luz varios segundos; el ojo no. Por eso en el celular se ven más fuertes que a simple vista.
+🌵 La tormenta de mayo de 2024 duró más de 39 h (UNAM) y se reportaron auroras en varios estados, de Chihuahua a Jalisco.
+📞 En 1859 hubo una aún mayor (el evento Carrington): dos telegrafistas de EE. UU. conversaron sin baterías, solo con la corriente que la aurora metía en los cables.
+
+¿Tú las viste? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mexico #Sol #Curiosidades
+```
+
+**Etiquetas** (189/500):
+```
+qué pasaría si hubiera auroras boreales en méxico, auroras boreales méxico, aurora boreal mayo 2024, tormenta solar, cielo rosa, chihuahua, evento carrington, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en mayo de 2024 se vieron en varios estados de México 🌌 ¿Tú las viste, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-hubiera-auroras-boreales-en-mexico.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas» · «¿Qué pasaría si…? Espacio y planeta Tierra»
+- Video relacionado (debajo del Short): «¿Y si tuviéramos dos soles? ☀️☀️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 116 — `out/short118-patitos.mp4` (vertical)
+
+**Título** (56/100):
+```
+¿Y si cayeran miles de patitos de hule al mar? 🦆 #Shorts
+```
+
+**Descripción** (852/5000):
+```
+Verías una mancha amarilla flotando entre las olas. Y ya pasó: en 1992 cayeron casi 29,000 juguetes de un barco.
+
+Lo que pasa de verdad:
+🚢 El 10 de enero de 1992 una tormenta en el Pacífico norte tiró contenedores con 28,800 juguetes de baño.
+🦆 Venían en cuatro figuras iguales: patitos amarillos, castores rojos, tortugas azules y ranas verdes. 28,800 ÷ 4 = 7,200 patitos.
+🌊 Los primeros llegaron a Alaska unos 10 meses después, tras ≈ 3,200 km: 3,200 ÷ 300 días ≈ 11 km por día.
+🔬 Los oceanógrafos Curtis Ebbesmeyer y James Ingraham juntaron los reportes de la gente que los encontraba para mejorar sus mapas de corrientes.
+
+¿Te quedarías con uno? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Patitos #Curiosidades
+```
+
+**Etiquetas** (176/500):
+```
+qué pasaría si cayeran patitos de hule al mar, patitos de hule 1992, friendly floatees, juguetes en el mar, corrientes del océano, alaska, hawái, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: también había ranas, tortugas y castores 🦆 ¿Te quedarías con uno si lo encontraras en la playa, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-cayeran-miles-de-patitos-de-hule-al-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si hubiera un remolino gigante en el mar? 🌀» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 117 — `out/short119-peces.mp4` (vertical)
+
+**Título** (32/100):
+```
+¿Y si llovieran peces? 🐟 #Shorts
+```
+
+**Descripción** (796/5000):
+```
+Saldrías con una cubeta, no con un paraguas. Y ya pasa: en Yoro, Honduras, casi cada año.
+
+Lo que pasa de verdad:
+🐟 En Yoro, al empezar las lluvias (mayo a julio), después de una tormenta fuerte la gente encuentra peces vivos en la calle y los junta.
+🌪️ Explicación 1: una tromba marina (un tornado sobre el agua) los levanta y los suelta lejos. Problema: Yoro está lejos del mar.
+💧 Explicación 2: viven en ríos subterráneos y la lluvia los empuja hacia afuera.
+🎉 Todavía se discute cuál es la correcta. El pueblo celebra su Festival de la Lluvia de Peces desde 1998.
+
+¿Tú te los comerías? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Honduras #Lluvia #Curiosidades
+```
+
+**Etiquetas** (171/500):
+```
+qué pasaría si llovieran peces, lluvia de peces, yoro honduras, lluvia de peces honduras, tromba marina, ríos subterráneos, fenómenos raros, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: en Yoro los cocinan y se los comen 🐟 ¿Tú te los comerías, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-llovieran-peces.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si cayera granizo del tamaño de un balón? 🧊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 118 — `out/short120-marsefue.mp4` (vertical)
+
+**Título** (44/100):
+```
+¿Y si el mar se fuera de la playa? 🌊 #Shorts
+```
+
+**Descripción** (1014/5000):
+```
+Verías barcos acostados en la arena… y tendrías solo unos minutos para correr. Una niña de 10 años lo sabía.
+
+Lo que pasa de verdad:
+🌊 Cuando el mar se retira de golpe puede ser un tsunami: el agua se va antes de que llegue la ola. Regresa en minutos.
+👧 El 26 de diciembre de 2004, en la playa Mai Khao (Phuket, Tailandia), Tilly Smith, de 10 años, reconoció la señal: lo había visto en clase de geografía unas semanas antes. Se le atribuye haber ayudado a salvar a unas 100 personas.
+⛰️ Qué hacer: alejarse de la orilla y subir a un lugar alto o a un piso alto de un edificio firme, y no regresar hasta que las autoridades lo digan (llegan varias olas).
+⚠️ El mar no siempre se retira antes de un tsunami. Si estás en la costa y tiembla fuerte o por mucho tiempo, sube sin esperar.
+
+¿Sabías reconocer la señal? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Tsunami #Curiosidades
+```
+
+**Etiquetas** (170/500):
+```
+qué pasaría si el mar se fuera de la playa, tsunami, tilly smith, tsunami 2004, tailandia, señales de un tsunami, niña que salvó una playa, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: se llama Tilly Smith y tenía 10 años 🌊 ¿Tú habrías reconocido la señal, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-se-fuera-de-la-playa.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si una ola fuera más alta que un rascacielos? 🌊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 119 — `out/short121-tormenta.mp4` (vertical)
+
+**Título** (49/100):
+```
+¿Y si una tormenta no se acabara nunca? ⚡ #Shorts
+```
+
+**Descripción** (1011/5000):
+```
+Verías rayos toda la noche, casi todas las noches. Y ya existe: el relámpago del Catatumbo, en Venezuela.
+
+Lo que pasa de verdad:
+⚡ En el lago de Maracaibo, junto al río Catatumbo, hay tormenta unas 297 noches al año según la NASA: 297 ÷ 365 ≈ 0.81, es decir, 8 de cada 10 noches. (Otras fuentes cuentan entre 140 y 160.)
+🏆 Es el lugar con más rayos del mundo: ≈ 233 por cada kilómetro cuadrado al año.
+🌡️ Se repite porque el lago guarda calor de día; de noche baja el aire frío de las montañas, choca con el aire caliente y húmedo, y crece la nube. Al día siguiente vuelve a empezar.
+🚢 Le dicen «el faro de Maracaibo»: las nubes son tan altas que sus destellos se ven a cientos de kilómetros.
+🛶 Ahí mismo hay pueblos de palafitos (casas de madera sobre postes, encima del agua).
+
+¿Podrías dormir ahí? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Tormenta #Venezuela #Curiosidades
+```
+
+**Etiquetas** (189/500):
+```
+qué pasaría si una tormenta no se acabara nunca, relámpago del catatumbo, lago de maracaibo, venezuela, tormenta eterna, lugar con más rayos del mundo, rayos, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: es el lugar con más rayos del mundo ⚡ ¿Podrías dormir ahí, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-una-tormenta-no-se-acabara-nunca.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si hubiera auroras boreales en México? 🌌» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 120 — `out/short122-ciudadhundida.mp4` (vertical)
+
+**Título** (57/100):
+```
+¿Y si una ciudad entera se hundiera en el mar? 🏛️ #Shorts
+```
+
+**Descripción** (882/5000):
+```
+Nadarías entre templos y estatuas de casi 5 metros. Y ya pasó: Heraclion estuvo más de mil años perdida.
+
+Lo que pasa de verdad:
+🏛️ Thonis-Heraclion era un puerto de Egipto. Hoy está a ≈ 6.5 km de la costa y ≈ 10 m de profundidad. La localizó en 2000 el equipo de Franck Goddio.
+🗿 Sus estatuas miden 16 pies: 16 × 0.305 ≈ 4.9 m, casi tres personas una encima de otra.
+🟤 Causa probable: suelo de arcilla con agua que, con sismos e inundaciones, se comportó como lodo, más la subida del mar.
+⚓ Se han encontrado más de 60 barcos antiguos, unas 700 anclas y monedas de oro.
+🛶 Venecia baja ≈ 1–2 mm por año: en 100 años son 10–20 cm, sin contar lo que sube el mar.
+
+¿Bajarías a verla? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Egipto #Curiosidades
+```
+
+**Etiquetas** (185/500):
+```
+qué pasaría si una ciudad se hundiera en el mar, heraclion, thonis heracleion, ciudad hundida egipto, ciudad bajo el mar, venecia se hunde, franck goddio, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: está a solo 10 metros de profundidad 🏛️ ¿Bajarías a verla, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-una-ciudad-entera-se-hundiera-en-el-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si la Ciudad de México volviera a ser un lago? 🛶» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 121 — `out/short123-lagoexplota.mp4` (vertical)
+
+**Título** (34/100):
+```
+¿Y si un lago explotara? 💥 #Shorts
+```
+
+**Descripción** (1075/5000):
+```
+Verías un chorro de agua más alto que un edificio de 30 pisos. Y ya pasó: en 1986, en Camerún.
+
+Lo que pasa de verdad:
+💥 El 21 de agosto de 1986 el lago Nyos soltó de golpe el gas que tenía disuelto en el fondo. El chorro llegó a ≈ 100 m: 100 ÷ 3 m por piso ≈ 33 pisos.
+🥤 Era dióxido de carbono, el mismo gas de los refrescos. Abajo, el peso del agua lo mantiene disuelto; si sube, se vuelve burbujas y arrastra más agua, como una botella agitada.
+🌫️ Ese gas pesa ≈ 1.5 veces lo que el aire: bajó por los valles hasta ≈ 23 km y desplazó el aire que se respira. Murieron 1,746 personas.
+🔧 Desde 2001 hay tubos que sacan el gas poco a poco.
+🌍 El lago Kivu (Congo y Ruanda) es miles de veces más grande y más de 2 millones de personas viven cerca. Los científicos no se ponen de acuerdo sobre el riesgo: un estudio de 2020 encontró su gas estable.
+
+¿Habías oído de este lago? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Lago #Africa #Curiosidades
+```
+
+**Etiquetas** (156/500):
+```
+qué pasaría si un lago explotara, lago nyos, camerún 1986, lago kivu, erupción límnica, lago que explota, dióxido de carbono, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el lago Nyos sigue ahí, con tubos que le sacan el gas 🌍 ¿Vivirías cerca, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-un-lago-explotara.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si hubiera un lago en el fondo del mar? 🏞️» (súbelo antes si aún no está publicado)

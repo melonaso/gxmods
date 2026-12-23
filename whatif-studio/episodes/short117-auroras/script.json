@@ -1,0 +1,198 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 115.835,
+  "drums": true,
+  "minor": true,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si hubiera auroras boreales en México?",
+ "hookTitle": [
+  "¿Y SI HUBIERA AURORAS",
+  "BOREALES EN MÉXICO?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si hubiera auroras boreales en México?…",
+    "Verías el cielo rosa y morado encima de los cactus."
+   ],
+   "caps": [
+    "¿Y si hubiera *auroras boreales en México*?…",
+    "Verías *el cielo rosa y morado* encima de los cactus."
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0,
+     "gain": 0.8
+    },
+    {
+     "type": "viento",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "sol",
+   "say": [
+    "Para eso, el Sol tendría que lanzarnos",
+    "una tormenta enorme."
+   ],
+   "caps": [
+    "Para eso, el Sol tendría que lanzarnos",
+    "*una tormenta enorme*."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0.7,
+     "gain": 1.0
+    },
+    {
+     "type": "fuego",
+     "at": 0,
+     "dur": "fin",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "llega",
+   "say": [
+    "Tardaría uno o dos días en llegar…",
+    "y el aire brillaría como un letrero de neón."
+   ],
+   "caps": [
+    "Tardaría *uno o dos días* en llegar…",
+    "y el aire brillaría *como un letrero de neón*."
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "at": 0,
+     "dur": 1.8,
+     "gain": 0.6
+    },
+    {
+     "type": "zum",
+     "at": 0.05,
+     "gain": 0.7,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "celular",
+   "say": [
+    "La cámara de tu celular las vería mejor que tus ojos."
+   ],
+   "caps": [
+    "*La cámara de tu celular* las vería mejor que tus ojos."
+   ],
+   "fx": [
+    {
+     "type": "click",
+     "at": 0.6,
+     "gain": 1.0
+    },
+    {
+     "type": "brillo",
+     "at": 0.7,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "mayo",
+   "say": [
+    "Y ya pasó: el diez de mayo de dos mil veinticuatro",
+    "se vieron desde Chihuahua hasta Jalisco."
+   ],
+   "caps": [
+    "Y ya pasó: el diez de mayo de dos mil veinticuatro",
+    "se vieron *desde Chihuahua hasta Jalisco*."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0,
+     "gain": 0.6
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "pop",
+     "at": 0.9,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "ventana",
+   "say": [
+    "Y el Sol puede volver a hacerlo…",
+    "así que esta noche, antes de dormir, asómate y piensa…"
+   ],
+   "caps": [
+    "Y el Sol *puede volver a hacerlo*…",
+    "así que esta noche, antes de dormir, *asómate y piensa*…"
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.2,
+     "gain": 0.7,
+     "cue": 1
+    },
+    {
+     "type": "brillo",
+     "at": 1.6,
+     "gain": 0.6,
+     "cue": 1
+    }
+   ]
+  }
+ ]
+}
