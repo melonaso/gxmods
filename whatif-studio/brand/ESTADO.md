@@ -56,6 +56,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
   - **4 Shorts de datos curiosos (23 dic)**, sin voz, esperan el mp3 de cada uno: reyes magos (`biblia05-reyes`, subir antes
     del 6 ene) y la Serie El diluvio: arca (`biblia06-arca`), animales de dos en dos (`biblia07-animales`), Matusalén
     (`biblia08-matusalen`). Guiones de voz en `brand/guiones/biblia05…08-*.md`; detalle en `brand/BIBLIA_STICKMAN.md`.
+    Renders sin voz en `out/biblia05…08-*.mp4` (copias de revisión `out/qa/*-sinvoz-720.mp4`, enviadas el 23 dic).
+    Lista de dibujos que faltan (el dueño los va a dibujar): `brand/biblia/dibujos-pendientes.md`.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
