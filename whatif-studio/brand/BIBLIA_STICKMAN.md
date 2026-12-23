@@ -298,3 +298,24 @@ el acabado).
   Jonás +2 (dentro del pez, además apagado y con eco); Jesús −1, cálido, misma garganta y eco suave.
   Lovevoice genera hasta 1,000 caracteres por voz: el guion va en partes de ≤ ~900, una por mp3.
 - Guion de voz de Jonás en `brand/guiones/biblia04-jonas.md` (83 frases, ~7 min sin voz).
+
+## Tanda de datos curiosos (23 dic 2026) — 4 Shorts, esperan voz
+El dueño pidió «unos 4 shorts de datos curiosos de la biblia». Armados sin voz (verticales, 60 fps, mismo ajuste que
+Goliat y la manzana); guiones de voz en `brand/guiones/biblia05-reyes.md` … `biblia08-matusalen.md` (cada uno < 1,000
+caracteres: una sola voz de Lovevoice).
+- **Short 4 «¿Eran tres reyes magos?»** (tipo 3, `episodes/biblia05-reyes/`): Mateo no dice cuántos ni que fueran reyes;
+  el 3 sale de los regalos, «reyes» del Salmo 72:10, los nombres del siglo VI (mosaico de Rávena); entraron en una casa;
+  Herodes, niños de hasta 2 años. **Subirlo antes del 6 de enero.**
+- **Serie El diluvio** (marca «SERIE EL DILUVIO · n» bajo la pregunta): 1 «¿Qué tan grande era el arca de Noé?» (tipo 1,
+  `biblia06-arca`: 135 m > cancha de 105 m, 13.5 m = 4 pisos, «tebá» = caja, la canastita de Moisés); 2 «¿Los animales
+  entraron de dos en dos?» (tipo 3, `biblia07-animales`: de los limpios y de las aves, de siete en siete); 3 «¿Matusalén
+  murió en el diluvio?» (tipo 1, `biblia08-matusalen`: 187 + 182 + 600 = 969). En el 3, «nacido en 1057» = 2026 − 969:
+  si sale en 2027, cambiar a 1058.
+- Piezas nuevas en `biblia/piezas.js` (arca de perfil, por dentro y desde arriba; arca de cuento; cancha; edificio;
+  canastita; estrella; corona; sombrero de brujo; cofre, incienso y mirra; pesebre; mosaico; lluvia; nube de tormenta;
+  cabra, elefante, jirafa y paloma). `persona()` acepta `gorro` (gorro frigio de los magos), `barbaL` (barba más larga) y
+  `corona: false`. Armazón común de los Shorts (cámara, cortes, subtítulo, título, medidas, citas) en `biblia/short.js`:
+  cada episodio solo escribe sus escenas (`export const draw = hacerDraw(SCENES, FOCUS)`).
+- Vista previa vertical: `node tools/render.mjs --ep <ep> --page engine2d --w 1080 --h 1920 --preview t1,t2` (sin `--w/--h`
+  sale horizontal). Con subtítulos de 3 renglones, los dibujos deben quedar arriba de y ≈ 1300.
+

@@ -53,6 +53,9 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     `out/qa/jonas-voces-muestra.mp3`). **Video final con voz (22 dic):** 5:54, 2560×1440, 60 fps, −16 LUFS
     (`out/biblia04-jonas.mp4`; revisión `out/qa/biblia04-jonas-voz-720.mp4`). Paquete de publicación (títulos, 3
     miniaturas, descripción con capítulos) en `brand/biblia/04-jonas.md`. **Aprobado por el dueño (22 dic): listo para subir.**
+  - **4 Shorts de datos curiosos (23 dic)**, sin voz, esperan el mp3 de cada uno: reyes magos (`biblia05-reyes`, subir antes
+    del 6 ene) y la Serie El diluvio: arca (`biblia06-arca`), animales de dos en dos (`biblia07-animales`), Matusalén
+    (`biblia08-matusalen`). Guiones de voz en `brand/guiones/biblia05…08-*.md`; detalle en `brand/BIBLIA_STICKMAN.md`.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
