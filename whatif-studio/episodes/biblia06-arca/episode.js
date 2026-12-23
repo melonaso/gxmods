@@ -54,9 +54,9 @@ const SCENES = {
     }
     cita(ctx, 'GÉNESIS 6:15', t, local);
     // el arca en 3/4 con sus tres medidas en codos
-    const pa = desde(local, 0.6, 0.8), ax = 540, ay = 1170, AL = 760;
+    const pa = desde(local, 0.6, 0.8), ax = 540, ay = 1090, AL = 760;
     arca(ctx, ax, ay, AL, t, 14, { prog: pa, prof: 1.8 });
-    medida(ctx, [ax - AL / 2, ay + 40], [ax + AL / 2, ay + 40], '300', t, 15, desde(local, 1.0, 0.6), { off: 0, ly: ay + 95, size: 70 });
+    medida(ctx, [ax - AL / 2, ay + 40], [ax + AL / 2, ay + 40], '300', t, 15, desde(local, 1.0, 0.6), { off: 0, ly: ay + 88, size: 70 });
     medida(ctx, [ax + AL / 2 + AL * 0.081 + 28, ay - 10], [ax + AL / 2 + AL * 0.081 + 28, ay - 10 - AL * 0.1], '30', t, 16, desde(local, c[1] + 0.9, 0.5), { lx: ax + AL / 2 + 30, ly: ay - AL * 0.1 - 150, size: 70 });
     medida(ctx, [ax - AL / 2 - 10, ay - AL * 0.1 - 10], [ax - AL / 2 + AL * 0.081 - 10, ay - AL * 0.1 - AL * 0.099 - 10], '50', t, 17, desde(local, c[1] + 0.2, 0.5), { lx: ax - AL / 2 - 30, ly: ay - AL * 0.2 - 70, size: 70 });
   },

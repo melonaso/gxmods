@@ -50,8 +50,8 @@ export function hacerDraw(SCENES, FOCUS = {}) {
 
 // Pregunta del gancho arriba, en dos renglones «sellados» (el segundo, más grande), y la marca de serie debajo.
 export function titulo(ctx, l1, l2, t, local, { serie = '', y = 165 } = {}) {
-  txt(ctx, l1, 540, y, 86, t, 6, { outline: 0.25, maxW: 900, prog: local < 0 ? 1 : clamp(local / 0.25 + 0.6) });
-  txt(ctx, l2, 540, y + 110, 100, t, 7, { outline: 0.25, maxW: 960, prog: local < 0 ? 1 : clamp(local / 0.25 + 0.4) });
+  txt(ctx, l1, 540, y, 86, t, 6, { outline: 0.25, maxW: 900 });   // completo desde el cuadro 1
+  txt(ctx, l2, 540, y + 110, 100, t, 7, { outline: 0.25, maxW: 960 });
   if (serie) txt(ctx, serie, 540, y + 205, 44, t, 8, { outline: 0.25, weight: 700, maxW: 700 });
 }
 
