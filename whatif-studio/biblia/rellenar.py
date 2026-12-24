@@ -23,7 +23,11 @@ BG = (11, 11, 13)
 POSES = ['01-neutral', '03-manos-en-la-cabeza', '04-asustado', '06-llorando-perfil', '07-preocupado-perfil',
          '08-confundido-busto', '10-senalando', '11-senalando-arriba', '12-explicando', '13-leyendo', '14-orando',
          '15-brazos-cruzados', '15-busto-otro-angulo', '15-busto-otro-angulo-sorpresa', '16-festejando', '17-cansado',
-         '18-sentado', '20-de-espaldas', '21-busto-frente']
+         '18-sentado', '20-de-espaldas', '21-busto-frente',
+         # cuarta tanda (24 dic)
+         '02-de-pie', '03-de-pie-sorpresa', '05-de-pie-triste', '06-de-pie-llorando', '09-pensando', '23-corriendo-a',
+         '24-corriendo-b', '25-contando-dedos', 'jesus-ensenando-sentado', 'jesus-brazos-abiertos', 'jesus-partiendo-pan',
+         'jesus-mano']
 
 
 def paste(body, face, cx, cy, w, r=5, clear=None):
@@ -55,6 +59,11 @@ CARAS = {
     '15-brazos-cruzados': ('cara-enojado', 392, 392, 190, None),       # hueco ≈ x 268–515, y 284–482 (para el enojo)
     '18-sentado': ('cara-triste', 277, 285, 122, None),                # hueco ≈ x 199–355, y 198–354
     '21-busto-frente': ('cara-feliz', 280, 318, 160, None),            # hueco ≈ x 181–379, y 209–423
+    # 02 de pie (cuarta tanda): la cara dibujada se borra en armar_v4.py (venía sombreada); hueco ≈ x 215–405, y 200–336
+    '02-de-pie': ('cara-feliz', 310, 270, 170, None),
+    '03-de-pie-sorpresa': ('cara-o', 310, 270, 130, None),
+    '05-de-pie-triste': ('cara-triste-2', 310, 268, 165, None),
+    '06-de-pie-llorando': ('cara-llorando-2', 310, 270, 145, None),
 }
 
 
@@ -85,7 +94,18 @@ CAPS = {
     '16-festejando': (0.1, [(0, 1), (2, 3)]),
     '20-de-espaldas': (0.1, [(0, -1)]),
     '21-busto-frente': 'busto',
+    '09-pensando': 'casco',
+    '25-contando-dedos': 'casco',
+    'jesus-partiendo-pan': 'casco',
 }
+# Rayas invisibles que cierran huecos grandes del trazo (solo para el relleno), en px de la pieza (cuarta tanda).
+PARCHES = {
+    'jesus-brazos-abiertos': [((705, 430), (723, 612)), ((848, 1190), (812, 1222))],   # axila derecha → túnica; pie
+    'jesus-mano': [((45, 458), (28, 537)), ((258, 497), (262, 538))],                   # boca de la manga
+}
+# Huecos más grandes en el trazo (líneas suaves a lápiz): radio del cierre en px para esas poses.
+RADIO = {'jesus-brazos-abiertos': 70, 'jesus-ensenando-sentado': 45, 'jesus-mano': 40, '24-corriendo-b': 45,
+         '09-pensando': 50, '25-contando-dedos': 55, 'jesus-partiendo-pan': 45, '23-corriendo-a': 30}
 
 
 def busto(ink):
@@ -106,6 +126,8 @@ def tapas(ink, name):
         return caps
     if CAPS[name] == 'busto':
         return busto(ink)
+    if CAPS[name] == 'casco':   # la envolvente se aplica en rellenar()
+        return caps
     frac, pairs = CAPS[name]
     h, w = ink.shape
     cols = ink[int(h * (1 - frac)):].any(axis=0)
@@ -136,10 +158,15 @@ def rellenar(name):
     a = np.array(im)
     ink = (a[:, :, 3] > 40).astype(np.uint8)
     h, w = ink.shape
-    r = max(7, round(max(h, w) / 75))                  # ≈ 15–28 px en estos dibujos
+    r = RADIO.get(name, max(7, round(max(h, w) / 75)))   # ≈ 15–28 px en estos dibujos
     k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))
     closed = cv2.morphologyEx(np.pad(ink, r * 2), cv2.MORPH_CLOSE, k)[r * 2:-r * 2, r * 2:-r * 2]
     closed |= tapas(ink, name)
+    for p0, p1 in PARCHES.get(name, []):
+        cv2.line(closed, p0, p1, 1, 12)
+    if CAPS.get(name) == 'casco':   # bustos de boceto (trazo con muchos huecos): todo lo que cubre la envolvente
+        hull = cv2.convexHull(np.argwhere(ink > 0)[:, ::-1].astype(np.int32))   # convexa de la tinta
+        cv2.fillPoly(closed, [hull], 1)
     ff = np.pad(closed, 1) * 255
     mask = np.zeros((ff.shape[0] + 2, ff.shape[1] + 2), np.uint8)
     cv2.floodFill(ff, mask, (0, 0), 128)

@@ -319,3 +319,24 @@ caracteres: una sola voz de Lovevoice).
 - Vista previa vertical: `node tools/render.mjs --ep <ep> --page engine2d --w 1080 --h 1920 --preview t1,t2` (sin `--w/--h`
   sale horizontal). Con subtítulos de 3 renglones, los dibujos deben quedar arriba de y ≈ 1300.
 
+
+## Cuarta tanda (24 dic) — `fotos/` → `png/v4/` → `biblia/armar_v4.py` → `biblia/rellenar.py`
+- Recibidas (muestra `biblia/prueba-v4.jpg`): **02 de pie** de frente con tres caras sueltas (llorando, triste, boca «o»),
+  **23–24 corriendo** (bocetos con líneas de construcción y de movimiento), **09 pensando** (busto, mano en la barbilla),
+  **25 contando con los dedos** (busto), y **Jesús**: enseñando sentado, brazos abiertos, partiendo el pan y la mano
+  extendida (manga y mano, para sanar o levantar a alguien). Jesús viene sin rasgos en la cara (pelo y barba): se deja así.
+- Limpieza: umbral 150 en las hojas del de pie y de corriendo; **180** en las de Jesús y pensando/contando (líneas suaves:
+  con 150 la túnica de los brazos abiertos salía cortada). En la hoja de Jesús solo la limpieza normal: con el método
+  «max» el pelo y la barba salían como manchas blancas sólidas.
+- **02 de pie:** la cara venía sombreada a lápiz y en blanco sobre negro salía manchada; `armar_v4.py` borra el interior
+  de la cara (elipse 95×68 en x 310, y 268, sin tocar la mandíbula) y `rellenar.py` (`CARAS`) le pone una de las caras:
+  `02-de-pie` (cara-feliz), `03-de-pie-sorpresa` (cara-o), `05-de-pie-triste` (cara-triste-2), `06-de-pie-llorando`
+  (cara-llorando-2 = ojos con lágrimas + boca «o», hecha en `armar_v4.py`). Sueltas: `boca-o`, `cara-o`, `cara-triste-2`,
+  `cara-llorando-ojos`.
+- Relleno de bocetos con huecos grandes en el trazo: `RADIO` (cierre más grande por pose), `PARCHES` (rayas invisibles
+  que cierran un hueco: axila de los brazos abiertos, boca de la manga) y `'casco'` en `CAPS` (bustos de boceto: se
+  rellena la envolvente convexa de la tinta). El 24 corriendo queda con huecos en las piernas (boceto muy suelto).
+- **Jesús en pantalla:** los PNG son blancos como todos; el rojo se pone al dibujar (`pic(..., { tinte })` de `lapiz.js`),
+  igual que el color de contorno de cada personaje.
+- Siguen faltando: 21–22 caminando · antebrazo extendido (codo) · 19 de perfil parado · accesorios (túnica, barba, manto,
+  bastón, corona, casco romano, pergamino, red, honda). Lista para el dueño: `brand/biblia/dibujos-pendientes.md`.
