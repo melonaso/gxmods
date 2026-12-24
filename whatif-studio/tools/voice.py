@@ -184,7 +184,7 @@ def sentences(text):
     return [s for s in re.split(r'(?:(?<=[.!?])|(?<=[.!?][»”"]))\s+(?=[¿¡«"A-ZÁÉÍÓÚÑ])', text.strip()) if s]
 
 
-def match_sentences(scenes, groups):
+def match_sentences(scenes, groups, lineas=False):
     """Cuántos grupos de audio (separados por silencios largos) le tocan a cada escena.
 
     Las oraciones (. ? !) siempre llevan pausa larga. Los puntos suspensivos («…») y los dos puntos
@@ -194,10 +194,18 @@ def match_sentences(scenes, groups):
     """
     units = []  # (escena, letras, ¿la pausa siguiente es opcional?, comas)
     for k, sc in enumerate(scenes):
-        for sent in sentences(' '.join(sc['say'])):
-            parts = re.split(r'(?<=[…:;])\s+', sent)
-            for j, part in enumerate(parts):
-                units.append((k, _letras(part), j < len(parts) - 1, part.count(',')))
+        # "lineas": true en "voice" → el fin de cada línea de "say" también puede llevar pausa larga (la voz lee línea
+        # por línea, aunque la oración siga en la siguiente: «trescientos codos de largo,» ↵ «cincuenta de ancho…»).
+        textos = sc['say'] if lineas else [' '.join(sc['say'])]
+        for linea in textos:
+            sents = sentences(linea)
+            for si, sent in enumerate(sents):
+                parts = re.split(r'(?<=[…:;])\s+', sent)
+                for j, part in enumerate(parts):
+                    opt = j < len(parts) - 1
+                    if lineas and si == len(sents) - 1 and j == len(parts) - 1 and not re.search(r'[.!?][»”"]?$', part.strip()):
+                        opt = True
+                    units.append((k, _letras(part), opt, part.count(',')))
     strong = sum(1 for u in units if not u[2])
     n_opt = sum(1 for u in units if u[2])
     G, m = len(groups), len(units)
@@ -232,7 +240,7 @@ def match_sentences(scenes, groups):
         per_scene[units[e][0]] += 1
         e = back[k][e][1]
     if G > strong:
-        print(f'  ({G - strong} pausa(s) larga(s) en «…» o «:»: se reparten por escena {per_scene})')
+        print(f'  ({G - strong} pausa(s) larga(s) en «…», «:» o fin de línea: se reparten por escena {per_scene})')
     return per_scene
 
 
@@ -286,7 +294,7 @@ def main():
     groups = [[segs[0]]]
     for a, b in zip(segs, segs[1:]):
         (groups.append([b]) if b[0] - a[1] >= SENT_GAP else groups[-1].append(b))
-    per_scene = match_sentences(script['scenes'], groups)
+    per_scene = match_sentences(script['scenes'], groups, cfg.get('lineas', False))
 
     out_dir = root / 'build' / 'voice'
     out_dir.mkdir(parents=True, exist_ok=True)

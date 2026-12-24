@@ -53,10 +53,15 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     `out/qa/jonas-voces-muestra.mp3`). **Video final con voz (22 dic):** 5:54, 2560×1440, 60 fps, −16 LUFS
     (`out/biblia04-jonas.mp4`; revisión `out/qa/biblia04-jonas-voz-720.mp4`). Paquete de publicación (títulos, 3
     miniaturas, descripción con capítulos) en `brand/biblia/04-jonas.md`. **Aprobado por el dueño (22 dic): listo para subir.**
-  - **4 Shorts de datos curiosos (23 dic)**, sin voz, esperan el mp3 de cada uno: reyes magos (`biblia05-reyes`, subir antes
-    del 6 ene) y la Serie El diluvio: arca (`biblia06-arca`), animales de dos en dos (`biblia07-animales`), Matusalén
-    (`biblia08-matusalen`). Guiones de voz en `brand/guiones/biblia05…08-*.md`; detalle en `brand/BIBLIA_STICKMAN.md`.
-    Renders sin voz en `out/biblia05…08-*.mp4` (copias de revisión `out/qa/*-sinvoz-720.mp4`, enviadas el 23 dic).
+  - **4 Shorts de datos curiosos (23 dic), ya con voz (24 dic)**: reyes magos (`biblia05-reyes`, 34.0 s, subir antes
+    del 6 ene) y la Serie El diluvio: arca (`biblia06-arca`, 37.0 s), animales de dos en dos (`biblia07-animales`, 28.4 s),
+    Matusalén (`biblia08-matusalen`, 36.3 s). Guiones de voz en `brand/guiones/biblia05…08-*.md`; detalle en
+    `brand/BIBLIA_STICKMAN.md`. Las 4 voces de Lovevoice llegaron sin nombre: se identificaron por duración y pausas
+    (reyes 54.3 s, arca 57.2 s, animales 44.3 s, Matusalén 55.7 s; mismo ritmo que Goliat → `tempo` 1.15).
+    La voz del arca y la de los animales hace pausa larga al final de cada línea de `say` aunque la oración siga:
+    esos dos llevan `"lineas": true` en `"voice"` (nuevo en `tools/voice.py`: el fin de línea cuenta como pausa opcional).
+    Renders con voz en `out/biblia05…08-*.mp4` (−14 LUFS; copias de revisión `out/qa/*-voz-720.mp4`, enviadas el 24 dic).
+    El presentador «pensando» va en el arca y en los animales; «contando con los dedos», en Matusalén.
     Lista de dibujos que faltan (el dueño los va a dibujar): `brand/biblia/dibujos-pendientes.md`.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
