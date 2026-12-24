@@ -62,6 +62,9 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     esos dos llevan `"lineas": true` en `"voice"` (nuevo en `tools/voice.py`: el fin de línea cuenta como pausa opcional).
     Renders con voz en `out/biblia05…08-*.mp4` (−14 LUFS; copias de revisión `out/qa/*-voz-720.mp4`, enviadas el 24 dic).
     El presentador «pensando» va en el arca y en los animales; «contando con los dedos», en Matusalén.
+    **Aprobados por el dueño (24 dic).** Paquetes de publicación (títulos A/B, descripción, comentario fijado, etiquetas,
+    ajustes): `brand/biblia/05-reyes.md` … `08-matusalen.md`; archivos en `out/subir/`. Fechas propuestas, 12:00:
+    reyes 26 dic · arca 27 · animales 28 · Matusalén 29 (tiene que salir en 2026 por el «1057»).
     Lista de dibujos que faltan (el dueño los va a dibujar): `brand/biblia/dibujos-pendientes.md`.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.

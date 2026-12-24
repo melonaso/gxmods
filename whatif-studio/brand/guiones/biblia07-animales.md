@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 6 — «¿Los animales entraron de dos en dos?» (tipo 3: mitos · Serie El diluvio 2/3) — falta la voz
+# Biblia a Lápiz · Short 6 — «¿Los animales entraron de dos en dos?» (tipo 3: mitos · Serie El diluvio 2/3) — con voz, aprobado (24 dic)
 
 Animación: `episodes/biblia07-animales/` (armada sin voz; con el mp3 → `voice.mp3` y `bash tools/build.sh biblia07-animales`).
 Citas: Génesis 6:19; 7:2-3; 8:20. **520 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000). Una pausa corta entre líneas, todo en un archivo.

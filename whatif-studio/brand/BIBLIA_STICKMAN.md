@@ -299,8 +299,9 @@ el acabado).
   Lovevoice genera hasta 1,000 caracteres por voz: el guion va en partes de ≤ ~900, una por mp3.
 - Guion de voz de Jonás en `brand/guiones/biblia04-jonas.md` (83 frases, ~7 min sin voz).
 
-## Tanda de datos curiosos (23 dic 2026) — 4 Shorts, esperan voz
-El dueño pidió «unos 4 shorts de datos curiosos de la biblia». Armados sin voz (verticales, 60 fps, mismo ajuste que
+## Tanda de datos curiosos (23 dic 2026) — 4 Shorts, con voz y aprobados (24 dic)
+El dueño pidió «unos 4 shorts de datos curiosos de la biblia». **Aprobados con voz el 24 dic**; paquetes de publicación en
+`brand/biblia/05-reyes.md` … `08-matusalen.md` (nuevas listas: «Serie El diluvio» y «Lo que la Biblia (no) dice»). Armados sin voz (verticales, 60 fps, mismo ajuste que
 Goliat y la manzana); guiones de voz en `brand/guiones/biblia05-reyes.md` … `biblia08-matusalen.md` (cada uno < 1,000
 caracteres: una sola voz de Lovevoice).
 - **Short 4 «¿Eran tres reyes magos?»** (tipo 3, `episodes/biblia05-reyes/`): Mateo no dice cuántos ni que fueran reyes;

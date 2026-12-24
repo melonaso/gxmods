@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 5 — «¿Qué tan grande era el arca de Noé?» (tipo 1: cantidades · Serie El diluvio 1/3) — falta la voz
+# Biblia a Lápiz · Short 5 — «¿Qué tan grande era el arca de Noé?» (tipo 1: cantidades · Serie El diluvio 1/3) — con voz, aprobado (24 dic)
 
 Animación: `episodes/biblia06-arca/` (armada sin voz; con el mp3 → `voice.mp3` y `bash tools/build.sh biblia06-arca`).
 Citas: Génesis 6:14-16; Éxodo 2:3. **720 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000). Una pausa corta entre líneas, todo en un archivo.

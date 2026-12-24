@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 4 — «¿Eran tres reyes magos?» (tipo 3: mitos) — falta la voz
+# Biblia a Lápiz · Short 4 — «¿Eran tres reyes magos?» (tipo 3: mitos) — con voz, aprobado (24 dic)
 
 Animación: `episodes/biblia05-reyes/` (armada sin voz; con el mp3 → `voice.mp3` y `bash tools/build.sh biblia05-reyes`).
 Citas: Mateo 2:1-16; Salmo 72:10. **619 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000). Una pausa corta entre líneas, todo en un archivo.

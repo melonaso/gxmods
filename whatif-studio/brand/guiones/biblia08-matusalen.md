@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 7 — «¿Matusalén murió en el diluvio?» (tipo 1: cantidades · Serie El diluvio 3/3) — falta la voz
+# Biblia a Lápiz · Short 7 — «¿Matusalén murió en el diluvio?» (tipo 1: cantidades · Serie El diluvio 3/3) — con voz, aprobado (24 dic)
 
 Animación: `episodes/biblia08-matusalen/` (armada sin voz; con el mp3 → `voice.mp3` y `bash tools/build.sh biblia08-matusalen`).
 Citas: Génesis 5:24-29; 7:6, 7:10. **702 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000). Una pausa corta entre líneas, todo en un archivo.
