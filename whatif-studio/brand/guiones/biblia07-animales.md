@@ -20,7 +20,7 @@ Citas: Génesis 6:19; 7:2-3; 8:20. **520 caracteres** (cabe en una sola voz de L
 14. *cuenta las ovejas*.
 
 ## Pantalla
-Parejas de elefantes, jirafas y ovejas caminando hacia la rampa del arca · Génesis 6:19 con lupa, «×2», MACHO y HEMBRA · la hoja pasa al capítulo 7: «7» y siete ovejas contadas · altar «LIMPIOS = para ofrecer a Dios» con oveja, vaca y cabra · siete palomas en «V» · «¿PARA QUÉ TANTOS?» → Noé en el altar con el arca en el monte y el arcoíris · una pareja: una oveja se va en humo, «1», «SIN CRÍAS» · arca de cuento con parejitas y a contar ovejas del 1 al 7.
+Parejas de elefantes, jirafas y ovejas caminando hacia la rampa del arca · Génesis 6:19 con lupa, «×2», MACHO y HEMBRA · la hoja pasa al capítulo 7: «7» y siete ovejas contadas · altar «LIMPIOS = para ofrecer a Dios» con oveja, vaca y cabra · siete palomas en «V» · «¿PARA QUÉ TANTOS?» con el presentador pensando (mano en la barbilla) → Noé en el altar con el arca en el monte y el arcoíris · una pareja: una oveja se va en humo, «1», «SIN CRÍAS» · arca de cuento con parejitas y a contar ovejas del 1 al 7.
 
 ## Notas
 - Génesis 7:2 en la Reina-Valera antigua dice «de siete en siete»; en la RVR1960, «siete parejas». Las dos lecturas existen: ponerlo en la descripción.

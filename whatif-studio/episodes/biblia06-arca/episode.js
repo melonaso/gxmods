@@ -8,7 +8,7 @@ import { persona, oveja, buey, perro, gallina, suelo } from '../../biblia/gente.
 import { arca, arcaCuento, arcaPlanta, cancha, edificio, canasta, lluvia, nubeTormenta, cabra, elefante, jirafa, paloma } from '../../biblia/piezas.js';
 import { hacerDraw, titulo, medida, cita, desde } from '../../biblia/short.js';
 
-const NAMES = ['12-explicando', '13-leyendo', '15-busto-otro-angulo-sorpresa', '03-manos-en-la-cabeza', '11-senalando-arriba'];
+const NAMES = ['12-explicando', '13-leyendo', '15-busto-otro-angulo-sorpresa', '03-manos-en-la-cabeza', '11-senalando-arriba', '09-pensando'];
 export async function setup() { await cargar(NAMES); }
 
 const TAU = Math.PI * 2;
@@ -139,6 +139,9 @@ const SCENES = {
     const px = desde(local, 0.9, 0.4);
     if (px > 0) { ln(ctx, [[200, 380], [880, 840]], t, 91, { col: RED, w: 14, prog: px, sk: 0.4 }); ln(ctx, [[880, 380], [200, 840]], t, 92, { col: RED, w: 14, prog: desde(local, 1.15, 0.4), sk: 0.4 }); }
     ctx.restore();
+    // el presentador, pensando («¿barco?»), abajo del arca tachada; se va cuando entra la palabra hebrea
+    const pv = easeIn(desde(local, c[1] - 0.15, 0.35));
+    if (pv < 1) pic(ctx, '09-pensando', 540, 1320 + 60 * pv, 470, t, 96, { pop: local - 0.35, alpha: 1 - pv });
     const p2 = desde(local, c[1], 0.5);
     if (p2 > 0) {
       txt(ctx, '«TEBÁ»', 540, 820, 130, t, 93, { prog: p2, outline: 0.22 });

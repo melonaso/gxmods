@@ -22,7 +22,7 @@ Citas: Génesis 5:24-29; 7:6, 7:10. **702 caracteres** (cabe en una sola voz de 
 16. El que más vivió… era hijo del que no murió.
 
 ## Pantalla
-Matusalén con barba larguísima bajo la lluvia, el agua subiendo y el arca al fondo · Génesis 5 con lupa y el contador que sube hasta 969 · línea del tiempo: castillo «NACE 1057» → «2026 HOY» con Matusalén y un celular · «HAGAMOS CUENTAS»: Matusalén con Lamec bebé (187), Lamec con Noé bebé (182), Noé en el diluvio (600), con la cuenta que se arma abajo · «= 969» en rojo · lápida «MATUSALÉN 969» junto al diluvio: «EL MISMO AÑO» · rollo «TRADICIÓN JUDÍA», siete casillas tachadas, el arca cierra la puerta y empieza a llover · Enoc sube a la luz (Génesis 5:24) y abajo su hijo Matusalén.
+Matusalén con barba larguísima bajo la lluvia, el agua subiendo y el arca al fondo · Génesis 5 con lupa y el contador que sube hasta 969 · línea del tiempo: castillo «NACE 1057» → «2026 HOY» con Matusalén y un celular · «HAGAMOS CUENTAS» con el presentador contando con los dedos: Matusalén con Lamec bebé (187), Lamec con Noé bebé (182), Noé en el diluvio (600), con la cuenta que se arma abajo · «= 969» en rojo · lápida «MATUSALÉN 969» junto al diluvio: «EL MISMO AÑO» · rollo «TRADICIÓN JUDÍA», siete casillas tachadas, el arca cierra la puerta y empieza a llover · Enoc sube a la luz (Génesis 5:24) y abajo su hijo Matusalén.
 
 ## Notas
 - Cuenta: 187 + 182 = 369; 369 + 600 = 969. Matusalén vivió 969 años: murió el año del diluvio.

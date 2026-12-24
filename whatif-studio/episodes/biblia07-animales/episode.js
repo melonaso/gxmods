@@ -7,7 +7,7 @@ import { persona, oveja, buey, perro, gallina, altar, cerros, suelo, nubeSuave }
 import { arca, arcaCuento, lluvia, cabra, elefante, jirafa, paloma } from '../../biblia/piezas.js';
 import { hacerDraw, titulo, cita, desde } from '../../biblia/short.js';
 
-const NAMES = ['08-confundido-busto', '10-senalando', '12-explicando', '15-busto-otro-angulo-sorpresa'];
+const NAMES = ['08-confundido-busto', '10-senalando', '12-explicando', '15-busto-otro-angulo-sorpresa', '09-pensando'];
 export async function setup() { await cargar(NAMES); }
 
 // Arca reflejada (puerta a la izquierda) con la rampa bajada hasta el suelo G.
@@ -110,7 +110,7 @@ const SCENES = {
       ctx.save(); ctx.globalAlpha *= 1 - out;
       txt(ctx, '¿PARA QUÉ', 540, 420, 110, t, 100, { prog: local / 0.3, outline: 0.22 });
       txt(ctx, '*TANTOS?*', 540, 550, 130, t, 101, { prog: desde(local, 0.2, 0.3), outline: 0.22 });
-      pic(ctx, '08-confundido-busto', 540, 1340, 640, t, 102, { pop: local - 0.1 });
+      pic(ctx, '09-pensando', 540, 1340, 640, t, 102, { pop: local - 0.1 });   // mano en la barbilla: «¿para qué tantos?»
       ctx.restore();
     }
     if (p2 > 0) {

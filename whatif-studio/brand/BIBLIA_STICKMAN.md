@@ -338,5 +338,8 @@ caracteres: una sola voz de Lovevoice).
   rellena la envolvente convexa de la tinta). El 24 corriendo queda con huecos en las piernas (boceto muy suelto).
 - **Jesús en pantalla:** los PNG son blancos como todos; el rojo se pone al dibujar (`pic(..., { tinte })` de `lapiz.js`),
   igual que el color de contorno de cada personaje.
+- **Ya en los Shorts del diluvio (24 dic, pedido del dueño):** `09-pensando` en el arca («no tenía forma de barco», abajo del
+  arca tachada) y en los animales («¿para qué tantos?», en lugar del confundido); `25-contando-dedos` en Matusalén
+  («hagamos cuentas», a la derecha; sale cuando nace Lamec).
 - Siguen faltando: 21–22 caminando · antebrazo extendido (codo) · 19 de perfil parado · accesorios (túnica, barba, manto,
   bastón, corona, casco romano, pergamino, red, honda). Lista para el dueño: `brand/biblia/dibujos-pendientes.md`.

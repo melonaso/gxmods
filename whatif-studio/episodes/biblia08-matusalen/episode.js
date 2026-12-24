@@ -8,7 +8,7 @@ import { persona, suelo, nubeSuave } from '../../biblia/gente.js';
 import { arca, lluvia, nubeTormenta } from '../../biblia/piezas.js';
 import { hacerDraw, titulo, cita, desde } from '../../biblia/short.js';
 
-const NAMES = ['12-explicando', '15-busto-otro-angulo-sorpresa', '13-leyendo'];
+const NAMES = ['12-explicando', '15-busto-otro-angulo-sorpresa', '13-leyendo', '25-contando-dedos'];
 export async function setup() { await cargar(NAMES); }
 
 const TAU = Math.PI * 2;
@@ -98,6 +98,9 @@ const SCENES = {
   lamec(ctx, { t, local, c }) {
     txt(ctx, 'HAGAMOS CUENTAS', 540, 250, 80, t, 50, { prog: local / 0.35, outline: 0.22 });
     persona(ctx, 380, 730, 400, t, 51, { tipo: 'anciano', barbaL: 1.3, cara: 'feliz', brazos: 'carga', dir: 1 });
+    // el presentador contando con los dedos («hagamos cuentas»); sale por la derecha cuando nace Lamec
+    const sal = easeIn(desde(local, c[1] - 0.35, 0.4));
+    if (sal < 1) pic(ctx, '25-contando-dedos', 865 + 320 * sal, 735, 420, t, 56, { pop: local - 0.15, alpha: 1 - sal });
     const p2 = desde(local, c[1] - 0.1, 0.4);
     if (p2 > 0) { persona(ctx, 640, 730, 200 * back(p2), t, 53, { tipo: 'nino', cara: 'feliz', dir: -1, brazos: 'arriba' }); txt(ctx, 'LAMEC', 650, 785, 50, t, 54, { prog: p2, weight: 700, outline: 0.2 }); }
     ln(ctx, [[160, 735], [920, 737]], t, 55, { w: 3, alpha: 0.6 });

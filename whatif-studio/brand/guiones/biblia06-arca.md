@@ -25,7 +25,7 @@ Citas: Génesis 6:14-16; Éxodo 2:3. **720 caracteres** (cabe en una sola voz de
 19. y una cajita salvó a un bebé.
 
 ## Pantalla
-Arca enorme en la tormenta con Noé chiquito arriba · hoja de Génesis 6 con lupa y el arca con sus medidas en codos · antebrazo «1 CODO = 45 CM» · arca vista desde arriba encima de una cancha de futbol (135 m contra 105 m) · arca de perfil junto a un edificio de 4 pisos y una persona · corte por dentro con tres pisos de animales; ventana y puerta marcadas en rojo · arca «de cuento» tachada → «TEBÁ = CAJA» · la canastita de Moisés (Éxodo 2:3) · brea en el arca y en la canastita · arcoíris sobre el arca y la canastita.
+Arca enorme en la tormenta con Noé chiquito arriba · hoja de Génesis 6 con lupa y el arca con sus medidas en codos · antebrazo «1 CODO = 45 CM» · arca vista desde arriba encima de una cancha de futbol (135 m contra 105 m) · arca de perfil junto a un edificio de 4 pisos y una persona · corte por dentro con tres pisos de animales; ventana y puerta marcadas en rojo · arca «de cuento» tachada con el presentador pensando abajo → «TEBÁ = CAJA» · la canastita de Moisés (Éxodo 2:3) · brea en el arca y en la canastita · arcoíris sobre el arca y la canastita.
 
 ## Notas
 - Cuentas: 1 codo ≈ 45 cm → 300 × 0.45 = 135 m; 50 × 0.45 = 22.5 m; 30 × 0.45 = 13.5 m (≈ 4 pisos de 3.4 m).
