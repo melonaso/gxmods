@@ -181,7 +181,8 @@ def aplicar_voces(clip, spans, roles, cfg):
 def sentences(text):
     # «…» no corta oración aunque siga «¡» o mayúscula: a veces se lee de corrido (pausa opcional, ver abajo).
     # También corta tras una cita que termina oración («…señor.» «¡Ven!»): antes se tomaban como una sola.
-    return [s for s in re.split(r'(?:(?<=[.!?])|(?<=[.!?][»”"]))\s+(?=[¿¡«"A-ZÁÉÍÓÚÑ])', text.strip()) if s]
+    # Y tras las marcas de énfasis (*Fruto.* No dice cuál.): el punto queda antes del asterisco o la tilde.
+    return [s for s in re.split(r'(?:(?<=[.!?])|(?<=[.!?][»”"*~]))\s+(?=[¿¡«"*~A-ZÁÉÍÓÚÑ])', text.strip()) if s]
 
 
 def match_sentences(scenes, groups, lineas=False):

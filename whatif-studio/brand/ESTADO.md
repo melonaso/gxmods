@@ -65,6 +65,11 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     **Aprobados por el dueño (24 dic).** Paquetes de publicación (títulos A/B, descripción, comentario fijado, etiquetas,
     ajustes): `brand/biblia/05-reyes.md` … `08-matusalen.md`; archivos en `out/subir/`. Fechas propuestas, 12:00:
     reyes 26 dic · arca 27 · animales 28 · Matusalén 29 (tiene que salir en 2026 por el «1057»).
+  - **Shorts 2 (referencias, 31.7 s) y 3 (manzana, 37.0 s) con voz (25 dic).** El dueño mandó 3 mp3: dos eran la misma
+    voz de la manzana (60.6 s, 21 pausas; se usó una) y la otra, la de referencias (50.4 s, 17 pausas). Los dos llevan
+    `"lineas": true`. `tools/voice.py` ahora corta oración también tras el énfasis («*Fruto.* No dice cuál.»): antes la
+    tomaba como una sola y todo el reparto de la manzana se recorría una frase. Copias `out/qa/biblia02/03-*-voz-720.mp4`
+    enviadas; falta que el dueño los apruebe y armar sus paquetes de publicación (como `brand/biblia/05-reyes.md`).
     Lista de dibujos que faltan (el dueño los va a dibujar): `brand/biblia/dibujos-pendientes.md`.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.

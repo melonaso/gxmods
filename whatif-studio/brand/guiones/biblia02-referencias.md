@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 2 — «Las letritas de tu Biblia» (idea del dueño) — aprobado el 19 dic, falta la voz
+# Biblia a Lápiz · Short 2 — «Las letritas de tu Biblia» (idea del dueño) — aprobado el 19 dic, con voz (25 dic)
 
 Animación: `episodes/biblia02-referencias/` (ya armada sin voz; con el mp3 → `voice.mp3` y `bash tools/build.sh biblia02-referencias`).
 
