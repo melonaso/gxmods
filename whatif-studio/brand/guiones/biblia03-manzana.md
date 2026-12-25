@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 3 — «¿Eva se comió una manzana?» (tipo 3: mitos) — prueba, con voz (25 dic)
+# Biblia a Lápiz · Short 3 — «¿Eva se comió una manzana?» (tipo 3: mitos) — aprobado con voz (25 dic)
 
 Animación: `episodes/biblia03-manzana/` (armada sin voz; con el mp3 → `voice.mp3` y `bash tools/build.sh biblia03-manzana`).
 ~40 s con voz. Una pausa corta entre líneas, todo en un archivo. «Malum» se dice dos veces: la segunda, alargando la

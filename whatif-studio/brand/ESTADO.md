@@ -69,7 +69,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     voz de la manzana (60.6 s, 21 pausas; se usó una) y la otra, la de referencias (50.4 s, 17 pausas). Los dos llevan
     `"lineas": true`. `tools/voice.py` ahora corta oración también tras el énfasis («*Fruto.* No dice cuál.»): antes la
     tomaba como una sola y todo el reparto de la manzana se recorría una frase. Copias `out/qa/biblia02/03-*-voz-720.mp4`
-    enviadas; falta que el dueño los apruebe y armar sus paquetes de publicación (como `brand/biblia/05-reyes.md`).
+    enviadas. **Aprobados (25 dic).** Paquetes de publicación: `brand/biblia/02-referencias.md` y `03-manzana.md`;
+    archivos en `out/subir/`. Fechas propuestas, 12:00: referencias 30 dic · manzana 31 dic.
     Lista de dibujos que faltan (el dueño los va a dibujar): `brand/biblia/dibujos-pendientes.md`.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
