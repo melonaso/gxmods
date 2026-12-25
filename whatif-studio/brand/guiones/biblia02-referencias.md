@@ -5,15 +5,24 @@ Animación: `episodes/biblia02-referencias/` (ya armada sin voz; con el mp3 → 
 Tipo 3 (significados) con un dato de cantidad. ~40 s. Una pausa corta entre líneas, todo en un archivo.
 
 ## Voz (lo que se graba)
+Una línea por subtítulo (17), con una pausa corta entre líneas, todo en un archivo. 599 caracteres: una sola voz de Lovevoice.
 1. ¿Para qué son esas letritas chiquitas en tu Biblia?
-2. Son referencias: te mandan a otro versículo que habla de lo mismo.
-3. Mira. Éxodo doce, el cordero de la Pascua: «ni quebraréis hueso suyo».
-4. Unos mil quinientos años después, a Jesús no le quebraron las piernas en la cruz.
-5. Y Juan escribe: «para que se cumpliese la Escritura».
-6. Y no es la única. Si dibujas cada referencia con un arco, salen más de sesenta y tres mil.
-7. Unos cuarenta autores, en mil quinientos años, en tres idiomas… que no se conocieron.
-8. Y Jesús dijo que todo eso hablaba de él.
-9. Abre tu Biblia, sigue una letrita, y dime a dónde te llevó.
+2. Son referencias:
+3. te mandan a otro versículo que habla de lo mismo.
+4. Mira. Éxodo doce, el cordero de la Pascua:
+5. ni quebraréis hueso suyo.
+6. Unos mil quinientos años después,
+7. a Jesús no le quebraron las piernas en la cruz.
+8. Y Juan escribe:
+9. para que se cumpliese la Escritura.
+10. Y no es la única.
+11. Si dibujas cada referencia con un arco,
+12. salen más de sesenta y tres mil.
+13. Unos cuarenta autores, en mil quinientos años, en tres idiomas…
+14. que no se conocieron.
+15. Y Jesús dijo que todo eso hablaba de él.
+16. Abre tu Biblia, sigue una letrita,
+17. y dime a dónde te llevó.
 
 ## Pantalla (idea de cada escena)
 1. Gancho: página de Biblia dibujada a lápiz, zoom a una letrita junto a un versículo; el personaje con lupa (cara de
