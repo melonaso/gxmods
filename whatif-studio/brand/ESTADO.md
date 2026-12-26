@@ -1,4 +1,4 @@
-# Estado del proyecto (para empezar un chat nuevo) — 18 dic 2026
+# Estado del proyecto (para empezar un chat nuevo) — 26 dic 2026
 
 Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este archivo resume dónde quedó el trabajo.
 
@@ -14,7 +14,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 2. `episodes/<ep>/voice.mp3` + `script.json` (copiar uno reciente, p. ej. `short103-supernova`: `tempo 1.15`,
    `semitones 2`, `loop 0.45`, `hookZoom 0.12`, `whip`, `grade`) + `episode.js` (una función por escena).
 3. `python3 tools/voice.py <ep>` → `python3 tools/qa/st.py <ep>` (inicio y frases de cada escena).
-4. Vista previa: `bash tools/qa/pv.sh <ep> 0.3,2.8,... out/qa/pv.jpg` (cuadros sueltos a 1080×1920).
+4. Vista previa: `bash tools/qa/pv.sh <ep> 0.3,2.8,... out/qa/pv.jpg` (cuadros sueltos a 1080×1920);
+   más rápido con muchos cuadros: `bash tools/qa/pv2.sh <ep> out/qa/x.jpg 0.05,3 5,7 9,11` (cada grupo se dibuja a la vez).
 5. Construir: `setsid nohup bash tools/qa/qy.sh <ep> > /dev/null 2>&1 &` (cola con candado; avisa en `out/qa/qy.txt`,
    registro en `out/qa/build-<ep>.log`). Tarda ~5–10 min por Short.
 6. Revisar: `bash tools/qa/seam.sh <ep>` (duración, unión final–inicio, volumen ≈ −17 dB medio) y
@@ -33,8 +34,10 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 - **Shorts 116–123 (23 dic):** los ocho con voz y animados (textos en `copy.json`); el 121 (tormenta sin fin) llegó el 23 dic. Los siete entregados el
   22 dic tenían un parpadeo sin parar en el último segundo (`blinkAt` con tiempo negativo): corregido y vueltos a mandar. Calendario, dos por
   día a las 12:00: 24 dic 116 + 117 · 25 dic 118 + 119 · 26 dic 120 + 121 · 27 dic 122 + 123. Recordar publicar el comentario fijado.
-- **Shorts 124–137 (26 dic): guiones escritos, esperan voz** (`brand/guiones/guiones-124-137.md`). Del 28 dic al 3 ene, dos por día a las 12:00
-  (mar + otro tema). El 131 (Año Nuevo dos veces) tiene que salir el 31 dic. Faltan voz, animación, textos en `copy.json`.
+- **Shorts 124–137 (26 dic): con voz, animados y con textos** (guiones y cifras en `brand/guiones/guiones-124-137.md`; textos juntos en
+  `brand/textos-124-137.md`, hechos con `tools/qa/textos.py`). Calendario, dos por día a las 12:00: 28 dic 124 + 125 · 29 dic 126 + 127 ·
+  30 dic 128 + 129 · 31 dic 130 + 131 (el 131, Año Nuevo dos veces, tiene que salir ese día) · 1 ene 132 + 133 · 2 ene 134 + 135 ·
+  3 ene 136 + 137. Recordar publicar el comentario fijado.
 - **Nicho nuevo (18 dic):** el dueño eligió un canal aparte de **la Biblia explicada con su stickman dibujado a mano**
   (es cristiano y estudia la Biblia; descartó derecho, fitness, dinero, ajedrez y dibujo por no dominarlos). Propuesta
   completa en `brand/BIBLIA_STICKMAN.md`. Esperando: nombre del canal, hoja del personaje (24 poses + bocas +
