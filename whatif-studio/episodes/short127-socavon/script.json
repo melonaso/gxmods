@@ -1,0 +1,279 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 113.44,
+  "drums": true,
+  "minor": true,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si la tierra se abriera junto a tu casa?",
+ "hookTitle": [
+  "¿Y SI LA TIERRA SE ABRIERA",
+  "JUNTO A TU CASA?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si la tierra se abriera junto a tu casa?…",
+    "Oirías un trueno…",
+    "pero saldría del suelo."
+   ],
+   "caps": [
+    "¿Y si *la tierra se abriera junto a tu casa*?…",
+    "Oirías *un trueno*…",
+    "pero saldría *del suelo*."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0.0,
+     "gain": 1.1
+    },
+    {
+     "type": "crack",
+     "at": 0.1,
+     "gain": 0.9
+    },
+    {
+     "type": "trueno",
+     "at": 0.1,
+     "gain": 1.0,
+     "cue": 1
+    },
+    {
+     "type": "crack",
+     "at": 0.1,
+     "gain": 0.9,
+     "cue": 2
+    }
+   ]
+  },
+  {
+   "id": "crece",
+   "say": [
+    "Al otro día, el hoyo ya sería",
+    "más grande que tu casa."
+   ],
+   "caps": [
+    "Al otro día, el hoyo ya sería",
+    "*más grande que tu casa*."
+   ],
+   "fx": [
+    {
+     "type": "pajaros",
+     "at": 0.0,
+     "gain": 0.6,
+     "dur": "fin"
+    },
+    {
+     "type": "crack",
+     "at": 0.2,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "thud",
+     "at": 0.6,
+     "gain": 0.9,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "cancha",
+   "say": [
+    "Y seguiría creciendo…",
+    "hasta ser más ancho que una cancha de fútbol."
+   ],
+   "caps": [
+    "Y seguiría creciendo…",
+    "hasta ser *más ancho que una cancha de fútbol*."
+   ],
+   "fx": [
+    {
+     "type": "crack",
+     "at": 0.1,
+     "gain": 0.9
+    },
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.7,
+     "cue": 1
+    },
+    {
+     "type": "boom",
+     "at": 0.3,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "ding",
+     "at": 1.8,
+     "gain": 0.5,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "edificio",
+   "say": [
+    "En el fondo cabría un edificio de quince pisos."
+   ],
+   "caps": [
+    "En el fondo cabría *un edificio de quince pisos*."
+   ],
+   "fx": [
+    {
+     "type": "baja",
+     "at": 0.3,
+     "gain": 1.0
+    },
+    {
+     "type": "thud",
+     "at": 1.2,
+     "gain": 1.0
+    },
+    {
+     "type": "ding",
+     "at": 1.7,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "puebla",
+   "say": [
+    "Y ya pasó: en Puebla, en dos mil veintiuno,",
+    "el hoyo se tragó una casa."
+   ],
+   "caps": [
+    "Y ya pasó: en Puebla, *en dos mil veintiuno*,",
+    "el hoyo *se tragó una casa*."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.7
+    },
+    {
+     "type": "ding",
+     "at": 1.0,
+     "gain": 0.5
+    },
+    {
+     "type": "crack",
+     "at": 0.1,
+     "gain": 1.0,
+     "cue": 1
+    },
+    {
+     "type": "boom",
+     "at": 0.7,
+     "gain": 1.0,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "perros",
+   "say": [
+    "Dos perritos cayeron…",
+    "y los bomberos los sacaron vivos."
+   ],
+   "caps": [
+    "Dos perritos cayeron…",
+    "y los bomberos *los sacaron vivos*."
+   ],
+   "fx": [
+    {
+     "type": "crack",
+     "at": 0.1,
+     "gain": 0.5
+    },
+    {
+     "type": "giro",
+     "at": 0.1,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "brillo",
+     "at": 0.7,
+     "gain": 0.7,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "vuelta",
+   "say": [
+    "Nadie se pone de acuerdo en por qué pasó…",
+    "así que los vecinos todavía se preguntan…"
+   ],
+   "caps": [
+    "Nadie se pone de acuerdo en *por qué pasó*…",
+    "así que los vecinos *todavía se preguntan*…"
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.6
+    },
+    {
+     "type": "pop",
+     "at": 0.8,
+     "gain": 0.6
+    },
+    {
+     "type": "zum",
+     "at": 0.1,
+     "gain": 0.6,
+     "cue": 1
+    },
+    {
+     "type": "crack",
+     "at": 1.4,
+     "gain": 0.7,
+     "cue": 1
+    }
+   ]
+  }
+ ]
+}

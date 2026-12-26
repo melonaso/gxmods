@@ -1,0 +1,301 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 107.12,
+  "drums": true,
+  "minor": false,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si celebraras el Año Nuevo dos veces?",
+ "hookTitle": [
+  "¿Y SI CELEBRARAS EL",
+  "AÑO NUEVO DOS VECES?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si celebraras el Año Nuevo dos veces?…",
+    "Verías los fuegos artificiales hoy…",
+    "y otra vez mañana."
+   ],
+   "caps": [
+    "¿Y si *celebraras el Año Nuevo dos veces*?…",
+    "Verías los fuegos artificiales *hoy*…",
+    "y *otra vez mañana*."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0.0,
+     "gain": 0.7
+    },
+    {
+     "type": "brillo",
+     "at": 0.1,
+     "gain": 0.9
+    },
+    {
+     "type": "boom",
+     "at": 0.3,
+     "gain": 0.6,
+     "cue": 1
+    },
+    {
+     "type": "brillo",
+     "at": 0.4,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "boom",
+     "at": 0.2,
+     "gain": 0.7,
+     "cue": 2
+    },
+    {
+     "type": "brillo",
+     "at": 0.3,
+     "gain": 0.9,
+     "cue": 2
+    }
+   ]
+  },
+  {
+   "id": "islas",
+   "say": [
+    "Solo necesitas dos islas que están casi pegadas."
+   ],
+   "caps": [
+    "Solo necesitas *dos islas* que están casi pegadas."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.7
+    },
+    {
+     "type": "olas",
+     "at": 0.0,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "viento",
+     "at": 0.0,
+     "gain": 0.5,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "fecha",
+   "say": [
+    "En una ya es primero de enero…",
+    "y en la otra todavía es treinta y uno."
+   ],
+   "caps": [
+    "En una *ya es primero de enero*…",
+    "y en la otra *todavía es treinta y uno*."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.4,
+     "gain": 1.0
+    },
+    {
+     "type": "ding",
+     "at": 0.7,
+     "gain": 0.5
+    },
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "papel",
+     "at": 0.5,
+     "gain": 1.0,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "km",
+   "say": [
+    "Entre las dos hay menos de cuatro kilómetros…",
+    "y veintiuna horas de diferencia."
+   ],
+   "caps": [
+    "Entre las dos hay *menos de cuatro kilómetros*…",
+    "y *veintiuna horas* de diferencia."
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0.0,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "zum",
+     "at": 0.3,
+     "gain": 0.7
+    },
+    {
+     "type": "giro",
+     "at": 0.0,
+     "gain": 0.9,
+     "cue": 1
+    },
+    {
+     "type": "ding",
+     "at": 1.2,
+     "gain": 0.5,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "paises",
+   "say": [
+    "Y ya existen: una es de Rusia",
+    "y la otra de Estados Unidos."
+   ],
+   "caps": [
+    "Y ya existen: una es *de Rusia*",
+    "y la otra *de Estados Unidos*."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.7
+    },
+    {
+     "type": "pop",
+     "at": 1.1,
+     "gain": 0.8
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "ventana",
+   "say": [
+    "Desde una ventana puedes ver el día de mañana."
+   ],
+   "caps": [
+    "Desde una ventana puedes *ver el día de mañana*."
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "at": 0.0,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "crujido",
+     "at": 0.2,
+     "gain": 0.5
+    },
+    {
+     "type": "brillo",
+     "at": 1.2,
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "vuelta",
+   "say": [
+    "Eso sí: está prohibido cruzar…",
+    "así que esta noche, cuando den las doce, imagina…"
+   ],
+   "caps": [
+    "Eso sí: está *prohibido cruzar*…",
+    "así que esta noche, *cuando den las doce*, imagina…"
+   ],
+   "fx": [
+    {
+     "type": "thud",
+     "at": 0.8,
+     "gain": 0.9
+    },
+    {
+     "type": "click",
+     "at": 0.2,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "click",
+     "at": 0.7,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "click",
+     "at": 1.2,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "boom",
+     "at": 1.9,
+     "gain": 0.7,
+     "cue": 1
+    },
+    {
+     "type": "brillo",
+     "at": 2.0,
+     "gain": 0.9,
+     "cue": 1
+    }
+   ]
+  }
+ ]
+}
