@@ -1106,3 +1106,6 @@ export function draw(ctx, C, { t, scene: s, local }) {
   hq.finish(ctx, Wc, H, { paper: 0.035, vig: 0.22 });
   return { subtitle: null };
 }
+
+// Piezas que usan también las miniaturas (biblia/canal/miniatura-navidad.html).
+export { bebe, pesebreNino, brillo, regalo, angel, estrellas, guirnalda, calendario, rayos, belen, luna, NAMES };

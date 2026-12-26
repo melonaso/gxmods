@@ -344,3 +344,16 @@ caracteres: una sola voz de Lovevoice).
   («hagamos cuentas», a la derecha; sale cuando nace Lamec).
 - Siguen faltando: 21–22 caminando · antebrazo extendido (codo) · 19 de perfil parado · accesorios (túnica, barba, manto,
   bastón, corona, casco romano, pergamino, red, honda). Lista para el dueño: `brand/biblia/dibujos-pendientes.md`.
+
+## Historia larga 2 — «El significado de la Navidad» (26 dic 2026, espera voz)
+- `episodes/biblia09-navidad/`: 25 escenas, 68 frases, 8 capítulos (¿Qué es la Navidad? · Una promesa antigua · El anuncio ·
+  El viaje a Belén · En un pesebre · Los pastores · Los sabios de oriente · ¿Y el 25 de diciembre? · Dios con nosotros ·
+  El regalo). Guion: `brand/guiones/biblia09-navidad.md`; ficha: `brand/biblia/09-navidad.md`.
+- Piezas nuevas en el `episode.js` (exportadas para las miniaturas): `angel()` (persona blanca con alas de plumas y luz),
+  `bebe()` / `pesebreNino()` (el niño en pañales, contorno y luz rojos), `fogata()`, `lampara()`, `guirnalda()` (foquitos),
+  `regalo()`, `calendario()`, `columna()`, `soldado()` romano (casco con cresta, escudo largo), `belen()` (cerro con casitas),
+  `mapaIsrael()` (Nazaret → Belén por el valle del Jordán, ≈ 150 km), `durmiendo()` (José soñando), `globo()`.
+- Fiel al texto: sin estrella sobre el pesebre (la estrella es de los magos, que llegan a una casa); magos con gorro y
+  sin corona; María camina (el burro va de carga); la fecha como dato histórico (Roma, año 336), sin opinar.
+- Voces: `angel` (+1 semitono, eco suave) y `angeles` (coro de 4 voces con eco), en `"voice": {"personajes": …}`.
+

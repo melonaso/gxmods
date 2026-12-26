@@ -77,6 +77,12 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     **Jonás (largo) también el 26 dic a las 12:00** (Shorts y largos se prueban por separado; el Short de las letritas lo
     enlaza). **Goliat no estaba publicado:** sale el viernes 1 ene 2027; los videos relacionados de reyes y arca pasan a Jonás.
     Lista de dibujos que faltan (el dueño los va a dibujar): `brand/biblia/dibujos-pendientes.md`.
+  - **26 dic: segunda historia larga, «El significado de la Navidad»** (`episodes/biblia09-navidad/`, pedido del dueño):
+    25 escenas, 68 frases, 8 capítulos, ~5:22 sin voz, mismo formato que Jonás (sin gancho, versículo por frase). El dueño
+    hace de narrador (verde); María celeste, José naranja, ángeles blancos con alas y luz, Jesús en rojo. Guion y voz en
+    6 partes de < 900 caracteres: `brand/guiones/biblia09-navidad*.{md,txt}`; ficha `brand/biblia/09-navidad.md`;
+    miniaturas `biblia/canal/miniatura-navidad-*.jpg`. **Espera la voz** (parte1…parte6.mp3 → `voz/` → `voice.mp3`).
+    Fecha propuesta: mar 29 dic 12:00 (largos cada 3 días); si no sale antes del 3 ene, guardarlo para dic 2027.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.
