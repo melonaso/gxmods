@@ -1,0 +1,837 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 2.2,
+ "gap": 0.3,
+ "fadeIn": 0.8,
+ "fadeOut": 2.0,
+ "tail": 2.5,
+ "sfx": "papel",
+ "landscape": true,
+ "captionY": 0.86,
+ "scale": 1.3333334,
+ "voice": {
+  "file": "voice.mp3",
+  "lineas": true,
+  "tempo": 1.05,
+  "semitones": 0,
+  "pause": 0.3,
+  "comma": 0.1,
+  "gap": 0.35,
+  "lead": 0.1,
+  "min": 2.4,
+  "personajes": {
+   "angel": {
+    "st": 1,
+    "formant": "preserved",
+    "filtro": "highpass=f=110",
+    "eco": [
+     [
+      45,
+      0.16
+     ],
+     [
+      100,
+      0.1
+     ],
+     [
+      170,
+      0.06
+     ]
+    ],
+    "cola": 0.35
+   },
+   "angeles": {
+    "coro": [
+     [
+      1,
+      0,
+      1.0
+     ],
+     [
+      4,
+      23,
+      0.55
+     ],
+     [
+      -3,
+      41,
+      0.5
+     ],
+     [
+      6,
+      57,
+      0.35
+     ]
+    ],
+    "eco": [
+     [
+      60,
+      0.22
+     ],
+     [
+      140,
+      0.14
+     ],
+     [
+      240,
+      0.08
+     ]
+    ],
+    "cola": 0.6
+   }
+  }
+ },
+ "title": "El significado de la Navidad (lo que dice la Biblia)",
+ "music": {
+  "mood": "tierno",
+  "bpm": 72,
+  "minor": false
+ },
+ "scenes": [
+  {
+   "id": "inicio",
+   "chapter": "¿Qué es la Navidad?",
+   "mood": "tierno",
+   "caps": [
+    "Cada diciembre, en casi todo el mundo, las calles se llenan de luces y las casas de familia.",
+    "La palabra *Navidad* viene de «natividad», que quiere decir *nacimiento*.",
+    "Es la fiesta del nacimiento de ~Jesús~. Pero esta historia empieza mucho antes."
+   ],
+   "say": [
+    "Cada diciembre, en casi todo el mundo, las calles se llenan de luces y las casas de familia.",
+    "La palabra Navidad viene de «natividad», que quiere decir nacimiento.",
+    "Es la fiesta del nacimiento de Jesús. Pero esta historia empieza mucho antes."
+   ],
+   "refs": [
+    null,
+    null,
+    null
+   ],
+   "holds": [
+    0,
+    0,
+    0.3
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.3
+    },
+    {
+     "type": "brillo",
+     "cue": 2,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "promesa",
+   "chapter": "Una promesa antigua",
+   "mood": "calma",
+   "caps": [
+    "Al principio, cuando Adán y Eva desobedecieron, Dios hizo una promesa:",
+    "un descendiente de la mujer aplastaría la cabeza de la serpiente.",
+    "Alguien vendría a arreglar lo que se había roto."
+   ],
+   "say": [
+    "Al principio, cuando Adán y Eva desobedecieron, Dios hizo una promesa:",
+    "un descendiente de la mujer aplastaría la cabeza de la serpiente.",
+    "Alguien vendría a arreglar lo que se había roto."
+   ],
+   "refs": [
+    "Génesis 3:15",
+    "Génesis 3:15",
+    "Génesis 3:15"
+   ],
+   "holds": [
+    0,
+    0,
+    0.3
+   ]
+  },
+  {
+   "id": "profetas",
+   "mood": "calma",
+   "caps": [
+    "Durante siglos, Dios mandó *profetas*: mensajeros que daban pistas de quién sería.",
+    "Isaías dijo: «La virgen dará a luz un hijo, y lo llamará *Emanuel*.»",
+    "Miqueas dijo hasta el lugar: *Belén*, un pueblo pequeño de Judá."
+   ],
+   "say": [
+    "Durante siglos, Dios mandó profetas: mensajeros que daban pistas de quién sería.",
+    "Isaías dijo: «La virgen dará a luz un hijo, y lo llamará Emanuel.»",
+    "Miqueas dijo hasta el lugar: Belén, un pueblo pequeño de Judá."
+   ],
+   "refs": [
+    "Hebreos 1:1",
+    "Isaías 7:14",
+    "Miqueas 5:2"
+   ],
+   "holds": [
+    0,
+    0.2,
+    0
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "espera",
+   "mood": "calma",
+   "caps": [
+    "Después del último profeta pasaron unos *400 años* sin profetas.",
+    "El pueblo esperaba… y esperaba al Mesías prometido."
+   ],
+   "say": [
+    "Después del último profeta pasaron unos cuatrocientos años sin profetas.",
+    "El pueblo esperaba… y esperaba al Mesías prometido."
+   ],
+   "refs": [
+    "Malaquías 4:5",
+    "Lucas 2:25"
+   ],
+   "holds": [
+    0,
+    0.3
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "nazaret",
+   "chapter": "El anuncio",
+   "mood": "tierno",
+   "caps": [
+    "En un pueblito de Galilea llamado Nazaret vivía una joven: *María*.",
+    "Estaba comprometida para casarse con *José*, un carpintero."
+   ],
+   "say": [
+    "En un pueblito de Galilea llamado Nazaret vivía una joven: María.",
+    "Estaba comprometida para casarse con José, un carpintero."
+   ],
+   "refs": [
+    "Lucas 1:26-27",
+    "Mateo 13:55"
+   ],
+   "fx": [
+    {
+     "type": "pajaros",
+     "dur": "fin",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "gabriel",
+   "mood": "oracion",
+   "caps": [
+    "Un día, el ángel Gabriel llegó a donde ella estaba.",
+    "«No temas, María. Darás a luz un hijo, y le pondrás por nombre ~Jesús~.»",
+    "«Será grande, y lo llamarán Hijo del Altísimo.»"
+   ],
+   "say": [
+    "Un día, el ángel Gabriel llegó a donde ella estaba.",
+    "«No temas, María. Darás a luz un hijo, y le pondrás por nombre Jesús.»",
+    "«Será grande, y lo llamarán Hijo del Altísimo.»"
+   ],
+   "refs": [
+    "Lucas 1:28",
+    "Lucas 1:30-31",
+    "Lucas 1:32"
+   ],
+   "holds": [
+    0,
+    0,
+    0.2
+   ],
+   "voces": [
+    null,
+    "angel",
+    "angel"
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.2
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "maria",
+   "mood": "tierno",
+   "caps": [
+    "María preguntó cómo podía ser eso, si todavía no estaba casada.",
+    "El ángel le dijo: «Para Dios no hay nada imposible.»",
+    "Y María respondió: «Aquí está la sierva del Señor. Que se haga como tú dices.»"
+   ],
+   "say": [
+    "María preguntó cómo podía ser eso, si todavía no estaba casada.",
+    "El ángel le dijo: «Para Dios no hay nada imposible.»",
+    "Y María respondió: «Aquí está la sierva del Señor. Que se haga como tú dices.»"
+   ],
+   "refs": [
+    "Lucas 1:34",
+    "Lucas 1:37",
+    "Lucas 1:38"
+   ],
+   "holds": [
+    0,
+    0,
+    0.3
+   ],
+   "voces": [
+    null,
+    "angel",
+    null
+   ]
+  },
+  {
+   "id": "jose",
+   "mood": "calma",
+   "caps": [
+    "José no entendía nada… hasta que un ángel le habló en sueños:",
+    "«No temas recibir a María. Le pondrás por nombre Jesús, porque él salvará a su pueblo de sus pecados.»",
+    "El nombre *Jesús* quiere decir: *Dios salva*."
+   ],
+   "say": [
+    "José no entendía nada… hasta que un ángel le habló en sueños:",
+    "«No temas recibir a María. Le pondrás por nombre Jesús, porque él salvará a su pueblo de sus pecados.»",
+    "El nombre Jesús quiere decir: Dios salva."
+   ],
+   "refs": [
+    "Mateo 1:20",
+    "Mateo 1:20-21",
+    "Mateo 1:21"
+   ],
+   "holds": [
+    0,
+    0.3,
+    0
+   ],
+   "voces": [
+    null,
+    "angel",
+    null
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "censo",
+   "chapter": "El viaje a Belén",
+   "mood": "aviso",
+   "caps": [
+    "En ese tiempo, el emperador de Roma, *César Augusto*, ordenó un censo:",
+    "todos tenían que ir a registrarse a la ciudad de su familia."
+   ],
+   "say": [
+    "En ese tiempo, el emperador de Roma, César Augusto, ordenó un censo:",
+    "todos tenían que ir a registrarse a la ciudad de su familia."
+   ],
+   "refs": [
+    "Lucas 2:1",
+    "Lucas 2:3"
+   ],
+   "fx": [
+    {
+     "type": "cuerno",
+     "at": 0.3
+    },
+    {
+     "type": "papel",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "camino",
+   "mood": "calma",
+   "caps": [
+    "José era descendiente del rey *David*, y David era de Belén.",
+    "Así que José y María salieron de Nazaret: unos *150 kilómetros*, varios días de camino.",
+    "Y la profecía de Miqueas se cumplió, sin que ellos lo planearan."
+   ],
+   "say": [
+    "José era descendiente del rey David, y David era de Belén.",
+    "Así que José y María salieron de Nazaret: unos ciento cincuenta kilómetros, varios días de camino.",
+    "Y la profecía de Miqueas se cumplió, sin que ellos lo planearan."
+   ],
+   "refs": [
+    "Lucas 2:4",
+    "Lucas 2:4-5",
+    "Miqueas 5:2"
+   ],
+   "holds": [
+    0,
+    0,
+    0.3
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "dur": 4.0,
+     "gain": 0.7
+    },
+    {
+     "type": "viento",
+     "cue": 1,
+     "dur": "fin",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "meson",
+   "mood": "calma",
+   "caps": [
+    "Cuando llegaron, Belén estaba llena de gente…",
+    "y no había lugar para ellos en el mesón."
+   ],
+   "say": [
+    "Cuando llegaron, Belén estaba llena de gente…",
+    "y no había lugar para ellos en el mesón."
+   ],
+   "refs": [
+    "Lucas 2:6",
+    "Lucas 2:7"
+   ],
+   "holds": [
+    0,
+    0.3
+   ],
+   "fx": [
+    {
+     "type": "ciudad",
+     "dur": "fin",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "nacimiento",
+   "chapter": "En un pesebre",
+   "mood": "tierno",
+   "caps": [
+    "Y ahí, en Belén, nació el niño.",
+    "María lo envolvió en pañales y lo acostó en un *pesebre*.",
+    "Un pesebre es el cajón donde comen los animales."
+   ],
+   "say": [
+    "Y ahí, en Belén, nació el niño.",
+    "María lo envolvió en pañales y lo acostó en un pesebre.",
+    "Un pesebre es el cajón donde comen los animales."
+   ],
+   "refs": [
+    "Lucas 2:6-7",
+    "Lucas 2:7",
+    "Lucas 2:7"
+   ],
+   "holds": [
+    0.3,
+    0,
+    0
+   ],
+   "fx": [
+    {
+     "type": "balido",
+     "cue": 2,
+     "at": 0.4
+    },
+    {
+     "type": "mugido",
+     "cue": 2,
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "humilde",
+   "mood": "tierno",
+   "caps": [
+    "El Rey del universo no nació en un palacio… nació donde comen los animales.",
+    "Pablo lo explica así: siendo Dios, se hizo hombre, y se humilló.",
+    "Dios se hizo pequeño para estar cerca de nosotros."
+   ],
+   "say": [
+    "El Rey del universo no nació en un palacio… nació donde comen los animales.",
+    "Pablo lo explica así: siendo Dios, se hizo hombre, y se humilló.",
+    "Dios se hizo pequeño para estar cerca de nosotros."
+   ],
+   "refs": [
+    "Lucas 2:7",
+    "Filipenses 2:6-8",
+    "Juan 1:14"
+   ],
+   "holds": [
+    0,
+    0,
+    0.3
+   ]
+  },
+  {
+   "id": "pastores",
+   "chapter": "Los pastores",
+   "mood": "calma",
+   "caps": [
+    "Esa noche, en el campo, unos *pastores* cuidaban sus ovejas.",
+    "Eran gente sencilla, de las más humildes de su tiempo."
+   ],
+   "say": [
+    "Esa noche, en el campo, unos pastores cuidaban sus ovejas.",
+    "Eran gente sencilla, de las más humildes de su tiempo."
+   ],
+   "refs": [
+    "Lucas 2:8",
+    "Lucas 2:8"
+   ],
+   "fx": [
+    {
+     "type": "fuego",
+     "dur": "fin",
+     "gain": 0.6
+    },
+    {
+     "type": "balido",
+     "at": 1.2
+    },
+    {
+     "type": "viento",
+     "dur": "fin",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "angel",
+   "mood": "oracion",
+   "caps": [
+    "De pronto, un ángel apareció, y la luz de Dios los rodeó.",
+    "Tuvieron mucho miedo.",
+    "«No teman: les traigo buenas noticias, de gran alegría para todo el pueblo.»",
+    "«Hoy, en la ciudad de David, les ha nacido un *Salvador*.»",
+    "«Lo encontrarán envuelto en pañales, acostado en un pesebre.»"
+   ],
+   "say": [
+    "De pronto, un ángel apareció, y la luz de Dios los rodeó.",
+    "Tuvieron mucho miedo.",
+    "«No teman: les traigo buenas noticias, de gran alegría para todo el pueblo.»",
+    "«Hoy, en la ciudad de David, les ha nacido un Salvador.»",
+    "«Lo encontrarán envuelto en pañales, acostado en un pesebre.»"
+   ],
+   "refs": [
+    "Lucas 2:9",
+    "Lucas 2:9",
+    "Lucas 2:10",
+    "Lucas 2:11",
+    "Lucas 2:12"
+   ],
+   "holds": [
+    0,
+    0,
+    0,
+    0.2,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    "angel",
+    "angel",
+    "angel"
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.2
+    },
+    {
+     "type": "brillo",
+     "cue": 3,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "coro",
+   "mood": "final",
+   "caps": [
+    "Y de repente aparecieron muchísimos ángeles alabando a Dios:",
+    "«¡Gloria a Dios en las alturas, y en la tierra paz!»"
+   ],
+   "say": [
+    "Y de repente aparecieron muchísimos ángeles alabando a Dios:",
+    "«¡Gloria a Dios en las alturas, y en la tierra paz!»"
+   ],
+   "refs": [
+    "Lucas 2:13",
+    "Lucas 2:14"
+   ],
+   "holds": [
+    0,
+    0.6
+   ],
+   "voces": [
+    null,
+    "angeles"
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.3
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "visita",
+   "mood": "tierno",
+   "caps": [
+    "Los pastores fueron corriendo a Belén, y encontraron todo tal como les habían dicho.",
+    "Y regresaron alabando a Dios, y contándole a todos lo que habían visto.",
+    "La primera noticia de la Navidad fue para los más sencillos."
+   ],
+   "say": [
+    "Los pastores fueron corriendo a Belén, y encontraron todo tal como les habían dicho.",
+    "Y regresaron alabando a Dios, y contándole a todos lo que habían visto.",
+    "La primera noticia de la Navidad fue para los más sencillos."
+   ],
+   "refs": [
+    "Lucas 2:15-16",
+    "Lucas 2:17-20",
+    "Lucas 2:10"
+   ],
+   "holds": [
+    0,
+    0,
+    0.3
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "dur": 3.0,
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "magos",
+   "chapter": "Los sabios de oriente",
+   "mood": "calma",
+   "caps": [
+    "Tiempo después llegaron unos *sabios de oriente*, siguiendo una estrella.",
+    "Encontraron al niño con María, su madre, y lo adoraron.",
+    "Y le dieron oro, incienso y mirra."
+   ],
+   "say": [
+    "Tiempo después llegaron unos sabios de oriente, siguiendo una estrella.",
+    "Encontraron al niño con María, su madre, y lo adoraron.",
+    "Y le dieron oro, incienso y mirra."
+   ],
+   "refs": [
+    "Mateo 2:1-2",
+    "Mateo 2:11",
+    "Mateo 2:11"
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "todos",
+   "mood": "calma",
+   "caps": [
+    "Primero, pastores de cerca. Después, sabios de lejos.",
+    "~Jesús~ vino para todos: pobres y ricos, cercanos y lejanos."
+   ],
+   "say": [
+    "Primero, pastores de cerca. Después, sabios de lejos.",
+    "Jesús vino para todos: pobres y ricos, cercanos y lejanos."
+   ],
+   "refs": [
+    null,
+    "Lucas 2:10"
+   ],
+   "holds": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "id": "fecha",
+   "chapter": "¿Y el 25 de diciembre?",
+   "mood": "calma",
+   "caps": [
+    "La Biblia no dice en qué día nació Jesús.",
+    "El *25 de diciembre* se empezó a celebrar siglos después, en Roma.",
+    "Pero lo importante no es la fecha: lo importante es *quién* nació, y *para qué*."
+   ],
+   "say": [
+    "La Biblia no dice en qué día nació Jesús.",
+    "El veinticinco de diciembre se empezó a celebrar siglos después, en Roma.",
+    "Pero lo importante no es la fecha: lo importante es quién nació, y para qué."
+   ],
+   "refs": [
+    null,
+    null,
+    null
+   ],
+   "holds": [
+    0,
+    0,
+    0.3
+   ]
+  },
+  {
+   "id": "emanuel",
+   "chapter": "Dios con nosotros",
+   "mood": "final",
+   "caps": [
+    "¿Te acuerdas del nombre que dio Isaías? *Emanuel* quiere decir: *Dios con nosotros*.",
+    "Ese es el centro de la Navidad: Dios vino a vivir entre nosotros."
+   ],
+   "say": [
+    "¿Te acuerdas del nombre que dio Isaías? Emanuel quiere decir: Dios con nosotros.",
+    "Ese es el centro de la Navidad: Dios vino a vivir entre nosotros."
+   ],
+   "refs": [
+    "Mateo 1:23",
+    "Juan 1:14"
+   ],
+   "holds": [
+    0.2,
+    0
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "juan316",
+   "mood": "final",
+   "caps": [
+    "La Biblia lo resume en un solo versículo:",
+    "«De tal manera amó Dios al mundo, que ha dado a su Hijo unigénito,",
+    "para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.»"
+   ],
+   "say": [
+    "La Biblia lo resume en un solo versículo:",
+    "«De tal manera amó Dios al mundo, que ha dado a su Hijo unigénito,",
+    "para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.»"
+   ],
+   "refs": [
+    "Juan 3:16",
+    "Juan 3:16",
+    "Juan 3:16"
+   ],
+   "holds": [
+    0,
+    0,
+    0.4
+   ]
+  },
+  {
+   "id": "cruz",
+   "mood": "final",
+   "caps": [
+    "El niño del pesebre creció, enseñó, sanó… y dio su vida en una cruz.",
+    "Al tercer día resucitó: la promesa del principio se cumplió.",
+    "Y prometió volver por los suyos."
+   ],
+   "say": [
+    "El niño del pesebre creció, enseñó, sanó… y dio su vida en una cruz.",
+    "Al tercer día resucitó: la promesa del principio se cumplió.",
+    "Y prometió volver por los suyos."
+   ],
+   "refs": [
+    "Juan 19:30",
+    "1 Corintios 15:4",
+    "Juan 14:3"
+   ],
+   "holds": [
+    0,
+    0,
+    0.3
+   ]
+  },
+  {
+   "id": "regalo",
+   "chapter": "El regalo",
+   "mood": "final",
+   "caps": [
+    "Por eso en Navidad se dan regalos: porque Dios nos dio el regalo más grande.",
+    "«¡Gracias a Dios por su don inefable!» Inefable: tan grande, que no hay palabras para describirlo.",
+    "Y ese regalo no es solo para diciembre: es para todos los días."
+   ],
+   "say": [
+    "Por eso en Navidad se dan regalos: porque Dios nos dio el regalo más grande.",
+    "«¡Gracias a Dios por su don inefable!» Inefable: tan grande, que no hay palabras para describirlo.",
+    "Y ese regalo no es solo para diciembre: es para todos los días."
+   ],
+   "refs": [
+    "2 Corintios 9:15",
+    "2 Corintios 9:15",
+    null
+   ],
+   "holds": [
+    0,
+    0.2,
+    0
+   ]
+  },
+  {
+   "id": "cierre",
+   "mood": "final",
+   "caps": [
+    "Lee la historia completa en Lucas, capítulo 2.",
+    "Y que esta Navidad, y todo el año, recuerdes que Dios está contigo."
+   ],
+   "say": [
+    "Lee la historia completa en Lucas, capítulo dos.",
+    "Y que esta Navidad, y todo el año, recuerdes que Dios está contigo."
+   ],
+   "refs": [
+    "Lucas 2",
+    "Mateo 1:23"
+   ],
+   "holds": [
+    0,
+    0.6
+   ]
+  }
+ ]
+}
