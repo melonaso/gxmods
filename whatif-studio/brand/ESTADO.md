@@ -74,6 +74,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
   - **25 dic (noche):** los 6 Shorts de la Biblia se le mandaron al dueño en orden de publicación, cada uno con su ficha
     (copias numeradas y con fecha en `out/programar/`), para que los programe en Studio: reyes 26 · arca 27 · animales 28 ·
     Matusalén 29 · referencias 30 · manzana 31 dic, a las 12:00. Cuando haya datos, anotar vistas y «se quedaron viendo».
+    **Jonás (largo) también el 26 dic a las 12:00** (Shorts y largos se prueban por separado; el Short de las letritas lo
+    enlaza). **Goliat no estaba publicado:** sale el viernes 1 ene 2027; los videos relacionados de reyes y arca pasan a Jonás.
     Lista de dibujos que faltan (el dueño los va a dibujar): `brand/biblia/dibujos-pendientes.md`.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.

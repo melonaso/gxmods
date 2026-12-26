@@ -50,5 +50,5 @@ Génesis 6, tebá, datos bíblicos, Biblia explicada
 - Listas de reproducción: «Serie El diluvio» (en orden 1, 2, 3) y «La Biblia con números».
 - Contenido alterado o sintético: no hace falta marcarlo.
 - Miniatura del Short: el fotograma del gancho (el arca en la tormenta, con la pregunta y «SERIE EL DILUVIO · 1»).
-- Video relacionado: el Short de Goliat; cuando salga la parte 2, cambiarlo a «¿Los animales entraron de dos en dos?».
+- Video relacionado: la historia larga de Jonás; cuando salga la parte 2 (28 dic), cambiarlo a «¿Los animales entraron de dos en dos?».
 - Hora: 12:00 (hora de la Ciudad de México).

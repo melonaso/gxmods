@@ -3,6 +3,8 @@
 Archivo para subir: `out/subir/Cuánto medía Goliat - La Biblia da el número.mp4` (1440×2560, 60 fps, 42 s, −14 LUFS).
 Si no está en la máquina: `bash tools/build.sh biblia01-goliat` y copiar `out/biblia01-goliat.mp4`.
 
+**Fecha (25 dic): viernes 1 ene 2027, 12:00.** No se publicó el 19 dic; va después de los seis de la tanda del 26–31 dic.
+
 ## Antes de subir (una sola vez)
 - Canal: nombre **Biblia a Lápiz**; foto `biblia/canal/perfil.png`; banner `biblia/canal/banner.png`.
 - Descripción del canal: «La Biblia explicada fácil, dibujada a mano. Datos, medidas y contexto de las historias que
@@ -47,4 +49,5 @@ Goliat, David y Goliat, altura de Goliat, cuánto medía Goliat, Biblia, rollos 
 - Contenido alterado o sintético: marcar «Sí» solo si la voz imita a una persona real; una voz de app de texto a voz
   que narra no lo requiere.
 - Miniatura del Short: el fotograma del gancho (Goliat con la pregunta arriba).
+- Video relacionado: «¿Qué tan grande era el arca de Noé?» (otra de medidas, Serie El diluvio 1).
 - Hora: 12:00 (hora de la Ciudad de México), como Cuentas Locas.

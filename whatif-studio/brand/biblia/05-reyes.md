@@ -47,5 +47,5 @@ mirra, Biblia, mitos de la Biblia, datos bíblicos, Biblia explicada
 - Lista de reproducción: «Lo que la Biblia (no) dice» (tipo 3: mitos y significados).
 - Contenido alterado o sintético: no hace falta marcarlo (voz de una app de texto a voz que narra; no imita a nadie real).
 - Miniatura del Short: el fotograma del gancho (la estrella sobre la caravana, con la pregunta arriba).
-- Video relacionado: el Short de Goliat.
+- Video relacionado: la historia larga de Jonás (sale el mismo día, 26 dic). Goliat todavía no está publicado: sale el 1 ene.
 - Hora: 12:00 (hora de la Ciudad de México).
