@@ -33,6 +33,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 - **Shorts 116–123 (23 dic):** los ocho con voz y animados (textos en `copy.json`); el 121 (tormenta sin fin) llegó el 23 dic. Los siete entregados el
   22 dic tenían un parpadeo sin parar en el último segundo (`blinkAt` con tiempo negativo): corregido y vueltos a mandar. Calendario, dos por
   día a las 12:00: 24 dic 116 + 117 · 25 dic 118 + 119 · 26 dic 120 + 121 · 27 dic 122 + 123. Recordar publicar el comentario fijado.
+- **Shorts 124–137 (26 dic): guiones escritos, esperan voz** (`brand/guiones/guiones-124-137.md`). Del 28 dic al 3 ene, dos por día a las 12:00
+  (mar + otro tema). El 131 (Año Nuevo dos veces) tiene que salir el 31 dic. Faltan voz, animación, textos en `copy.json`.
 - **Nicho nuevo (18 dic):** el dueño eligió un canal aparte de **la Biblia explicada con su stickman dibujado a mano**
   (es cristiano y estudia la Biblia; descartó derecho, fitness, dinero, ajedrez y dibujo por no dominarlos). Propuesta
   completa en `brand/BIBLIA_STICKMAN.md`. Esperando: nombre del canal, hoja del personaje (24 poses + bocas +
