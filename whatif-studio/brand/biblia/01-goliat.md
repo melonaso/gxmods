@@ -49,5 +49,6 @@ Goliat, David y Goliat, altura de Goliat, cuánto medía Goliat, Biblia, rollos 
 - Contenido alterado o sintético: marcar «Sí» solo si la voz imita a una persona real; una voz de app de texto a voz
   que narra no lo requiere.
 - Miniatura del Short: el fotograma del gancho (Goliat con la pregunta arriba).
-- Video relacionado: «¿Qué tan grande era el arca de Noé?» (otra de medidas, Serie El diluvio 1).
+- Video relacionado: **«David y Goliat: la historia completa»** (largo del mismo día, `10-david.md`); hasta que los dos
+  estén públicos (1 ene, 12:00), «¿Qué tan grande era el arca de Noé?».
 - Hora: 12:00 (hora de la Ciudad de México), como Cuentas Locas.

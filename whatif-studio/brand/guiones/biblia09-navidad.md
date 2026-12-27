@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Historia larga — «El significado de la Navidad (lo que dice la Biblia)» (tipo 2) — espera voz (26 dic 2026)
+# Biblia a Lápiz · Historia larga — «El significado de la Navidad (lo que dice la Biblia)» (tipo 2) — con voz (27 dic 2026, 4:28)
 
 Animación: `episodes/biblia09-navidad/` (horizontal 1920×1080 lógicos, lienzo 2560×1440, 60 cuadros por segundo).
 Mismo formato que Jonás: **sin gancho**, relato tranquilo para niños y gente mayor, una imagen por frase, **versículo en la
