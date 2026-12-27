@@ -345,7 +345,7 @@ caracteres: una sola voz de Lovevoice).
 - Siguen faltando: 21–22 caminando · antebrazo extendido (codo) · 19 de perfil parado · accesorios (túnica, barba, manto,
   bastón, corona, casco romano, pergamino, red, honda). Lista para el dueño: `brand/biblia/dibujos-pendientes.md`.
 
-## Historia larga 2 — «El significado de la Navidad» (26 dic 2026, espera voz)
+## Historia larga 2 — «El significado de la Navidad» (26 dic 2026; con voz el 27 dic, 4:28)
 - `episodes/biblia09-navidad/`: 25 escenas, 68 frases, 8 capítulos (¿Qué es la Navidad? · Una promesa antigua · El anuncio ·
   El viaje a Belén · En un pesebre · Los pastores · Los sabios de oriente · ¿Y el 25 de diciembre? · Dios con nosotros ·
   El regalo). Guion: `brand/guiones/biblia09-navidad.md`; ficha: `brand/biblia/09-navidad.md`.
@@ -356,4 +356,5 @@ caracteres: una sola voz de Lovevoice).
 - Fiel al texto: sin estrella sobre el pesebre (la estrella es de los magos, que llegan a una casa); magos con gorro y
   sin corona; María camina (el burro va de carga); la fecha como dato histórico (Roma, año 336), sin opinar.
 - Voces: `angel` (+1 semitono, eco suave) y `angeles` (coro de 4 voces con eco), en `"voice": {"personajes": …}`.
-
+- Identificar partes de Lovevoice sin nombre: Lovevoice deja ≈ 0.3 s en comas y dos puntos y ≈ 1 s en puntos; la secuencia
+  corta/larga de cada mp3 (`silencedetect`) se compara con la que sale del texto de cada parte (coincidencias de 0.91–0.98).

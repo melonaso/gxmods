@@ -86,8 +86,9 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     25 escenas, 68 frases, 8 capítulos, ~5:22 sin voz, mismo formato que Jonás (sin gancho, versículo por frase). El dueño
     hace de narrador (verde); María celeste, José naranja, ángeles blancos con alas y luz, Jesús en rojo. Guion y voz en
     6 partes de < 900 caracteres: `brand/guiones/biblia09-navidad*.{md,txt}`; ficha `brand/biblia/09-navidad.md`;
-    miniaturas `biblia/canal/miniatura-navidad-*.jpg`. **Espera la voz** (parte1…parte6.mp3 → `voz/` → `voice.mp3`).
-    Fecha propuesta: mar 29 dic 12:00 (largos cada 3 días); si no sale antes del 3 ene, guardarlo para dic 2027.
+    miniaturas `biblia/canal/miniatura-navidad-*.jpg`. **Con voz (27 dic):** 4:28, capítulos en la ficha; las 6 partes
+    llegaron en orden inverso y se identificaron por el patrón de pausas (comas ≈ 0.3 s, puntos ≈ 1 s) contra el texto.
+    Mandado al dueño para el **mar 29 dic 12:00** (`out/programar/4b - …`); si no sale antes del 3 ene, guardarlo para dic 2027.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.

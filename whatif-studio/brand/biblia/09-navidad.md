@@ -1,8 +1,9 @@
-# Biblia a Lápiz · Historia larga 2 — El significado de la Navidad (espera voz, 26 dic 2026)
+# Biblia a Lápiz · Historia larga 2 — El significado de la Navidad (con voz, 27 dic 2026)
 
 Animación: `episodes/biblia09-navidad/` (2560×1440, 60 fps). Guion y voz: `brand/guiones/biblia09-navidad.md`.
-Archivo para subir (cuando esté con voz): `out/subir/El verdadero significado de la Navidad (lo que dice la Biblia).mp4`
-(`bash tools/build.sh biblia09-navidad` con `episodes/biblia09-navidad/voice.mp3`, y copiar `out/biblia09-navidad.mp4`).
+Archivo para subir: `out/subir/El verdadero significado de la Navidad (lo que dice la Biblia).mp4` (2560×1440, 60 fps,
+4:28, −16 LUFS). Si no está en la máquina: `bash tools/build.sh biblia09-navidad` (usa `episodes/biblia09-navidad/voice.mp3`,
+ya guardado: las 6 partes de Lovevoice de `voz/` unidas sin recodificar) y copiar `out/biblia09-navidad.mp4`.
 Para mandarlo por el chat: misma recodificación que Jonás (`-crf 20 -maxrate 8M -bufsize 16M`, ver `04-jonas.md`).
 
 **Fecha:** largos cada 3 días → **martes 29 dic 2026, 12:00** (el siguiente después de Jonás). Es tema de temporada: en
@@ -24,17 +25,16 @@ Se rehacen con `node biblia/canal/exportar-miniaturas.cjs navidad` (página `bib
 ¿Qué celebramos en Navidad? La historia del nacimiento de Jesús, dibujada a mano y contada con la Biblia.
 
 Capítulos:
-(se ponen con los tiempos reales cuando el video tenga la voz: tools/chapters.py)
 0:00 ¿Qué es la Navidad?
-Una promesa antigua
-El anuncio
-El viaje a Belén
-En un pesebre
-Los pastores
-Los sabios de oriente
-¿Y el 25 de diciembre?
-Dios con nosotros
-El regalo
+0:14 Una promesa antigua
+0:46 El anuncio
+1:30 El viaje a Belén
+1:57 En un pesebre
+2:17 Los pastores
+3:02 Los sabios de oriente
+3:20 ¿Y el 25 de diciembre?
+3:32 Dios con nosotros
+4:02 El regalo
 
 Datos:
 • «Navidad» viene de «natividad»: nacimiento.
