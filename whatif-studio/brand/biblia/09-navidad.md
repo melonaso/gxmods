@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Historia larga 2 — El significado de la Navidad (con voz, 27 dic 2026)
+# Biblia a Lápiz · Historia larga 2 — El significado de la Navidad (aprobado por el dueño el 27 dic 2026)
 
 Animación: `episodes/biblia09-navidad/` (2560×1440, 60 fps). Guion y voz: `brand/guiones/biblia09-navidad.md`.
 Archivo para subir: `out/subir/El verdadero significado de la Navidad (lo que dice la Biblia).mp4` (2560×1440, 60 fps,

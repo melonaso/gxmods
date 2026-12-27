@@ -345,7 +345,7 @@ caracteres: una sola voz de Lovevoice).
 - Siguen faltando: 21–22 caminando · antebrazo extendido (codo) · 19 de perfil parado · accesorios (túnica, barba, manto,
   bastón, corona, casco romano, pergamino, red, honda). Lista para el dueño: `brand/biblia/dibujos-pendientes.md`.
 
-## Historia larga 2 — «El significado de la Navidad» (26 dic 2026; con voz el 27 dic, 4:28)
+## Historia larga 2 — «El significado de la Navidad» (26 dic 2026; con voz y aprobado por el dueño el 27 dic, 4:28)
 - `episodes/biblia09-navidad/`: 25 escenas, 68 frases, 8 capítulos (¿Qué es la Navidad? · Una promesa antigua · El anuncio ·
   El viaje a Belén · En un pesebre · Los pastores · Los sabios de oriente · ¿Y el 25 de diciembre? · Dios con nosotros ·
   El regalo). Guion: `brand/guiones/biblia09-navidad.md`; ficha: `brand/biblia/09-navidad.md`.
