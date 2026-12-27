@@ -1,5 +1,9 @@
 # Cuentas Locas — reglas del proyecto
 
+> **ANTES DE GENERAR SHORTS NUEVOS (regla del dueño, 27 dic 2026):** los domingos a las 7:40 a. m. (México) una tarea programada ya hace
+> los 14 de la semana. Si el dueño pide videos o guiones nuevos de «Cuentas Locas», sobre todo en domingo, **no generar nada todavía**: seguir
+> «Aviso de tanda repetida» de `brand/DOMINGO.md`, recordarle lo que ya hay y preguntarle si quiere más o cancelar. No aplica al chat que abre la tarea.
+
 > Al empezar un chat nuevo, leer también `brand/ESTADO.md` (dónde quedó el trabajo y cómo se construye un Short).
 
 Canal de YouTube en español: animaciones «¿Qué pasaría si…?» con cuentas reales.

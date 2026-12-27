@@ -3,12 +3,27 @@
 El dueño pidió esto el 27 dic 2026: cada domingo se hacen los 14 Shorts de la semana (lunes a domingo, 2 por día, los dos a
 las 12:00, hora de México). Una tarea programada abre un chat nuevo los domingos a las 7:40 a. m. y ese chat sigue esta guía.
 
+## Aviso de tanda repetida (para cualquier chat, menos el que abre la tarea)
+Si el dueño pide videos o guiones nuevos del canal, puede haber olvidado esta tarea. Para no gastar uso de más, antes de buscar temas,
+escribir o construir:
+1. Traer la rama y leer «Tanda de cada domingo» en `brand/ESTADO.md`; mirar la última corrida de la tarea con `list_triggers`
+   («14 Shorts de la semana · Cuentas Locas»).
+2. Decirle en pocas líneas qué encontró: qué semana cubre, los números y en qué quedó (guiones listos, esperando voces, entregados),
+   y que siga en el chat que abrió la tarea. Si la tarea aún no corre, decir cuándo corre. Si falló o no dejó guiones, decirlo así:
+   no afirmar que ya están hechos.
+3. Preguntar: «¿Genero más o cancelo?». **No hacer nada más hasta que conteste.** Si quiere más, van con números y fechas que sigan a los ocupados.
+
+Mandar los mp3, pedir correcciones o pedir los textos de una tanda ya hecha no es pedir videos nuevos: eso se hace sin preguntar.
+
 ## Antes de empezar
 1. Rama `claude/eager-lovelace-lirq6o` (`main` no tiene este proyecto). Otro chat trabaja ahí en el canal de la Biblia:
    no tocar `biblia*`; si el push se rechaza, traer y unir, nunca forzar.
 2. `bash tools/preparar.sh`.
 3. Leer `CLAUDE.md` y `brand/ESTADO.md` completos: reglas, lecciones, último número usado y última fecha ocupada.
 4. Si la semana que toca ya tiene guiones en `brand/guiones/`, no hacer otros: decir en qué quedó y seguir desde ahí.
+
+5. Anotar en `brand/ESTADO.md` («Tanda de cada domingo») la semana, los números y «guiones en curso», commit y push: así otro chat sabe
+   que ya empezó. Cambiar el estado en cada paso: esperando voces → animando → entregada.
 
 ## Parte 1 · Guiones (sola, sin esperar al dueño)
 - 14 temas nuevos. Revisar todos los títulos de `brand/VIDEOS.md` y `brand/guiones/` para no repetir tema ni imagen.

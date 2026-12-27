@@ -12,6 +12,8 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 ## Tanda de cada domingo
 Tarea programada (domingos 7:40 a. m., México) que abre un chat nuevo para los 14 Shorts de la semana. Guía: `brand/DOMINGO.md`.
 Último Short usado: **137**. Última fecha ocupada: **3 ene 2027**. Primera tanda automática: 138–151, del 4 al 10 ene.
+**Estado de la tanda 138–151:** no ha empezado (la tarea corre el domingo 3 ene).
+Si el dueño pide videos nuevos en otro chat: primero «Aviso de tanda repetida» de la guía, sin generar nada.
 
 ## Flujo de un Short con voz
 1. Guion en `brand/guiones/` (campo `say` con números en palabras). El dueño lo graba en lovevoice.ai y manda el mp3.
