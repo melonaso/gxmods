@@ -373,3 +373,8 @@ del gancho hay que ver el video; el gancho es también el remate.
   frase queda abierta y la pregunta del inicio (completa por sí sola) la termina; `seamLoop: true` y la última escena vuelve a la imagen
   del gancho. El comentario fijado lleva
   un dato + una pregunta de sí o no (el dueño no lo publicaba: recordárselo al entregar cada video).
+- **Tanda 124–137 (26 dic 2026):** `engine2d/cine3.js` amplía el kit «cine» (globo y anillos, rayos, hongo, medusa, monarca, excavadora, espuma,
+  cristales, selva y vapor, minisubmarino, ballena, micrófono submarino, humo teñido, cubrebocas, explorador de Marte…) y `engine2d/atlas2.js` agrega
+  zonas al mapa: bering, japon, groen, pacif, andes, iberia. Trampas: el `clamp` de `cine2.js` **solo** limita de 0 a 1 (ignora otros límites);
+  `sombra` en `prota` es número (0 = sin sombra); lo que se recorta dentro de algo (burbuja, celular) y usa `prota` o `lit()` va en coordenadas
+  absolutas; `puff()` siempre es blanco: para humo de color, `bocanada()`. Tempo: `bpm = 2880 / (voz + 1.05)`.

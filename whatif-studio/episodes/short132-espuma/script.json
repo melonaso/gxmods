@@ -1,0 +1,264 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 121.62,
+  "drums": true,
+  "minor": false,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si el mar se convirtiera en espuma?",
+ "hookTitle": [
+  "¿Y SI EL MAR SE",
+  "CONVIRTIERA EN ESPUMA?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si el mar se convirtiera en espuma?…",
+    "Verías las calles tapadas, como en una fiesta gigante."
+   ],
+   "caps": [
+    "¿Y si *el mar se convirtiera en espuma*?…",
+    "Verías las calles tapadas, como en *una fiesta gigante*."
+   ],
+   "fx": [
+    {
+     "type": "golpe_ola",
+     "at": 0.0,
+     "gain": 1.0
+    },
+    {
+     "type": "olas",
+     "at": 0.0,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "viento",
+     "at": 0.0,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "burbujas",
+     "at": 0.0,
+     "gain": 0.6,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "sala",
+   "say": [
+    "Abrirías la puerta…",
+    "y la espuma entraría a tu sala."
+   ],
+   "caps": [
+    "Abrirías la puerta…",
+    "y la espuma *entraría a tu sala*."
+   ],
+   "fx": [
+    {
+     "type": "crujido",
+     "at": 0.1,
+     "gain": 1.0
+    },
+    {
+     "type": "click",
+     "at": 0.1,
+     "gain": 0.7
+    },
+    {
+     "type": "golpe_ola",
+     "at": 0.0,
+     "gain": 0.9,
+     "cue": 1
+    },
+    {
+     "type": "burbujas",
+     "at": 0.2,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "licuadora",
+   "say": [
+    "El mar tiene restos de plantas y animalitos…",
+    "y una tormenta lo bate como licuadora."
+   ],
+   "caps": [
+    "El mar tiene *restos de plantas y animalitos*…",
+    "y una tormenta *lo bate como licuadora*."
+   ],
+   "fx": [
+    {
+     "type": "burbujas",
+     "at": 0.0,
+     "gain": 0.8
+    },
+    {
+     "type": "viento",
+     "at": 0.0,
+     "gain": 0.7,
+     "cue": 1,
+     "dur": "fin"
+    },
+    {
+     "type": "giro",
+     "at": 0.0,
+     "gain": 1.0,
+     "cue": 1
+    },
+    {
+     "type": "giro",
+     "at": 0.8,
+     "gain": 1.0,
+     "cue": 1
+    },
+    {
+     "type": "trueno",
+     "at": 0.4,
+     "gain": 0.6,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "no",
+   "say": [
+    "Parece divertido… pero no te metas:",
+    "abajo puede haber cualquier cosa."
+   ],
+   "caps": [
+    "Parece divertido… pero *no te metas*:",
+    "abajo puede haber *cualquier cosa*."
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.7
+    },
+    {
+     "type": "alarm",
+     "at": 1.2,
+     "gain": 0.4
+    },
+    {
+     "type": "thud",
+     "at": 0.3,
+     "gain": 0.9,
+     "cue": 1
+    },
+    {
+     "type": "olas",
+     "at": 0.0,
+     "gain": 0.6,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "espana",
+   "say": [
+    "Y ya pasó: en España, en dos mil veinte,",
+    "la espuma llenó las calles de un pueblo."
+   ],
+   "caps": [
+    "Y ya pasó: en España, *en dos mil veinte*,",
+    "la espuma *llenó las calles* de un pueblo."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.7
+    },
+    {
+     "type": "ding",
+     "at": 1.0,
+     "gain": 0.5
+    },
+    {
+     "type": "golpe_ola",
+     "at": 0.1,
+     "gain": 1.0,
+     "cue": 1
+    },
+    {
+     "type": "viento",
+     "at": 0.0,
+     "gain": 0.7,
+     "cue": 1,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "vuelta",
+   "say": [
+    "Los vecinos la grabaron desde sus puertas…",
+    "sin poder creer…"
+   ],
+   "caps": [
+    "Los vecinos la grabaron *desde sus puertas*…",
+    "*sin poder creer*…"
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "at": 0.0,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "click",
+     "at": 0.4,
+     "gain": 0.9
+    },
+    {
+     "type": "golpe_ola",
+     "at": 0.3,
+     "gain": 0.9,
+     "cue": 1
+    }
+   ]
+  }
+ ]
+}

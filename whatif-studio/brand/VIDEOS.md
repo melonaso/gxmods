@@ -6456,3 +6456,595 @@ qué pasaría si un lago explotara, lago nyos, camerún 1986, lago kivu, erupci�
 - Archivo: `out/subir/y-si-un-lago-explotara.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
 - Video relacionado (debajo del Short): «¿Y si hubiera un lago en el fondo del mar? 🏞️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 122 — `out/short124-volcanmar.mp4` (vertical)
+
+**Título** (51/100):
+```
+¿Y si explotara un volcán debajo del mar? 🌋 #Shorts
+```
+
+**Descripción** (924/5000):
+```
+Verías una nube cinco veces más alta que los aviones. Y ya pasó: en Tonga, en 2022.
+
+Lo que pasa de verdad:
+🌋 El volcán Hunga Tonga explotó el 15 de enero de 2022. Su nube subió ≈ 58 km (medida por satélites de la NASA). Los aviones vuelan a ≈ 11 km: 58 ÷ 11 ≈ 5.3 veces más alta.
+🏊 Lanzó ≈ 146 millones de toneladas de vapor de agua. Una alberca olímpica guarda ≈ 2,500 toneladas: 146,000,000 ÷ 2,500 ≈ 58,000 albercas.
+🔊 Se oyó en Alaska, a ≈ 10,000 km, unas 9 horas después. Los científicos creen que ese sonido se formó en el camino, con la onda de presión.
+🏝️ De la isla solo quedaron dos pedazos pequeños. La explosión y el tsunami (olas enormes) causaron muertes y daños en Tonga.
+
+¿Habías oído de esta explosión? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Volcan #Tonga #Curiosidades
+```
+
+**Etiquetas** (184/500):
+```
+qué pasaría si explotara un volcán debajo del mar, volcán submarino, hunga tonga, erupción tonga 2022, volcán tonga, explosión más grande, tsunami tonga, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el sonido tardó unas 9 horas en llegar a Alaska 🔊 ¿Habías oído de esta explosión, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-explotara-un-volcan-debajo-del-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si naciera una isla en medio del mar? 🌋» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 123 — `out/short125-nochelarga.mp4` (vertical)
+
+**Título** (47/100):
+```
+¿Y si el Sol no saliera en dos meses? 🌑 #Shorts
+```
+
+**Descripción** (836/5000):
+```
+Desayunarías, comerías y cenarías de noche. Y está pasando ahora mismo en un pueblo de Alaska.
+
+Lo que pasa de verdad:
+🌑 En Utqiagvik, Alaska, el Sol se metió el 18 de noviembre y vuelve hacia el 23 de enero: 12 días de noviembre + 31 de diciembre + 23 de enero ≈ 66 días.
+🌍 Pasa porque la Tierra está inclinada ≈ 23°: en invierno, el norte queda de espaldas al Sol y, aunque el planeta gire, ese pueblo nunca llega a verlo.
+🔵 No es oscuridad total: cerca del mediodía hay unas horas de luz azul tenue.
+☀️ En verano es al revés: el Sol no se mete en más de 80 días.
+🏘️ Ahí viven más de 4,000 personas.
+
+¿Aguantarías dos meses sin Sol? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Alaska #Sol #Curiosidades
+```
+
+**Etiquetas** (168/500):
+```
+qué pasaría si el sol no saliera, noche polar, utqiagvik alaska, pueblo sin sol, dos meses de noche, auroras boreales, sol de medianoche, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: ahí viven más de 4,000 personas 🏘️ ¿Aguantarías dos meses sin Sol, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-sol-no-saliera-en-dos-meses.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si hubiera auroras boreales en México? 🌌» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 124 — `out/short126-piedrasflotan.mp4` (vertical)
+
+**Título** (47/100):
+```
+¿Y si las piedras flotaran en el mar? 🪨 #Shorts
+```
+
+**Descripción** (841/5000):
+```
+Verías una isla de rocas moviéndose con las olas. Y ya pasó: en 2019, del tamaño de más de 20,000 canchas.
+
+Lo que pasa de verdad:
+🪨 Se llama piedra pómez: es lava que se enfrió llena de gas. Tiene tantos huecos con aire que pesa menos que el agua y flota.
+🌋 En agosto de 2019 la soltó un volcán submarino de Tonga. La mancha midió ≈ 150 km²: 150,000,000 m² ÷ 7,140 m² por cancha ≈ 21,000 canchas de fútbol.
+⛵ Dos personas en un velero quedaron en medio, de noche. Contaron piedras del tamaño de una canica al de un balón.
+🦀 Empezó a llegar a Australia en 2020, con percebes, cangrejitos y corales viajando encima.
+
+¿Tienes una en tu baño? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Volcan #Curiosidades
+```
+
+**Etiquetas** (182/500):
+```
+qué pasaría si las piedras flotaran, piedra pómez, isla de piedras flotante, piedras que flotan, volcán submarino tonga, isla flotante 2019, australia, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: se llama piedra pómez y flota de verdad 🪨 ¿Tienes una en tu baño, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-las-piedras-flotaran-en-el-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si explotara un volcán debajo del mar? 🌋» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 125 — `out/short127-socavon.mp4` (vertical)
+
+**Título** (54/100):
+```
+¿Y si la tierra se abriera junto a tu casa? 🕳️ #Shorts
+```
+
+**Descripción** (843/5000):
+```
+Oirías un trueno… pero saldría del suelo. Y ya pasó: en Puebla, México, en 2021.
+
+Lo que pasa de verdad:
+🕳️ El socavón (hoyo que se abre cuando el suelo se queda sin apoyo) apareció el 29 de mayo de 2021 en Santa María Zacatepec, Puebla.
+⚽ Llegó a medir ≈ 126 × 114 m. Una cancha de fútbol mide ≈ 105 m de largo.
+🏢 La prensa reportó ≈ 45 m de profundidad: 45 ÷ 3 m por piso = 15 pisos.
+🐶 Los perritos Spay y Spike cayeron y los bomberos los sacaron vivos.
+❓ No hay acuerdo sobre la causa: unos hablan de roca que el agua fue disolviendo; los vecinos, de demasiada agua sacada del suelo. Una familia perdió su casa.
+
+¿Te asomarías a verlo? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Puebla #Mexico #Curiosidades
+```
+
+**Etiquetas** (181/500):
+```
+qué pasaría si la tierra se abriera, socavón puebla, socavón zacatepec, hoyo gigante puebla, spay y spike, por qué se hunde la tierra, socavón méxico, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: los perritos se llaman Spay y Spike, y los rescataron vivos 🐶 ¿Te asomarías a ver el hoyo, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-la-tierra-se-abriera-junto-a-tu-casa.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si la Ciudad de México volviera a ser un lago? 🛶» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 126 — `out/short128-medusas.mp4` (vertical)
+
+**Título** (54/100):
+```
+¿Y si el mar se llenara de medusas gigantes? 🪼 #Shorts
+```
+
+**Descripción** (723/5000):
+```
+Verías miles, y algunas más grandes que tú. Y ya pasó: en Japón voltearon un barco de 10 toneladas.
+
+Lo que pasa de verdad:
+🪼 La medusa de Nomura puede medir hasta 2 m de ancho y pesar 200 kg: 200 ÷ 67 kg por persona ≈ 3 personas.
+🚢 En noviembre de 2009, frente a Chiba, Japón, un barco pesquero de 10 toneladas se volteó al subir la red llena de medusas.
+⚖️ Bastan 50 medusas grandes para igualar al barco: 50 × 200 kg = 10,000 kg.
+🛟 Los tres pescadores cayeron al agua y otro barco los rescató.
+
+¿Nadarías junto a una? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Medusas #Curiosidades
+```
+
+**Etiquetas** (208/500):
+```
+qué pasaría si el mar se llenara de medusas, medusa gigante, medusa de nomura, medusas japón, medusa más grande del mundo, barco volteado por medusas, animales gigantes del mar, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: pueden pesar 200 kilos 🪼 ¿Nadarías junto a una, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-se-llenara-de-medusas-gigantes.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si las piedras flotaran en el mar? 🪨» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 127 — `out/short129-monarcas.mp4` (vertical)
+
+**Título** (56/100):
+```
+¿Y si millones de mariposas taparan un bosque? 🦋 #Shorts
+```
+
+**Descripción** (856/5000):
+```
+Verías árboles naranjas que se mueven solos. Y está pasando ahora mismo en México.
+
+Lo que pasa de verdad:
+🦋 Las mariposas monarca pasan el invierno en los bosques de Michoacán y el Estado de México, de noviembre a marzo.
+📏 En la temporada 2025–2026 cubrieron 2.93 hectáreas. Con ≈ 21 millones por hectárea (cálculo aproximado): 2.93 × 21 ≈ 62 millones de mariposas.
+📎 Una pesa ≈ 0.5 g; un clip, ≈ 1 g.
+🧭 Vuelan hasta ≈ 4,000 km desde Canadá y Estados Unidos. Nunca habían hecho el viaje: suelen ser las bisnietas de las que se fueron. Se guían con el Sol.
+🤫 Si vas a verlas: camina despacio, en silencio y sin tocarlas.
+
+¿Ya fuiste a verlas? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #MariposaMonarca #Mexico #Curiosidades
+```
+
+**Etiquetas** (210/500):
+```
+mariposa monarca, mariposas monarca michoacán, santuario mariposa monarca, qué pasaría si millones de mariposas, migración mariposa monarca, estado de méxico, bosque de mariposas, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: ahorita mismo están en México, hasta marzo 🦋 ¿Ya fuiste a verlas, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-millones-de-mariposas-taparan-un-bosque.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si la tierra se abriera junto a tu casa? 🕳️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 128 — `out/short130-barcoatorado.mp4` (vertical)
+
+**Título** (44/100):
+```
+¿Y si un solo barco tapara el mar? 🚢 #Shorts
+```
+
+**Descripción** (707/5000):
+```
+Verías cientos de barcos haciendo fila, como en el tráfico. Y ya pasó: en Egipto, en 2021.
+
+Lo que pasa de verdad:
+🚢 El Ever Given se atoró en el canal de Suez del 23 al 29 de marzo de 2021: 6 días. El canal une el Mediterráneo con el mar Rojo.
+⚽ Mide 400 m: 400 ÷ 105 m por cancha ≈ 3.8 canchas de fútbol.
+⏳ Más de 400 barcos quedaron esperando.
+🌕 Lo soltaron con remolcadores, dragas y la marea alta: con luna llena, el Sol y la Luna jalan juntos el mar y el agua sube más.
+
+¿Te acuerdas de los memes? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Barco #Egipto #Curiosidades
+```
+
+**Etiquetas** (195/500):
+```
+qué pasaría si un barco tapara el mar, ever given, canal de suez, barco atorado, barco atascado canal de suez, barco más grande del mundo, excavadora canal de suez, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: hubo más de 400 barcos esperando 🚢 ¿Te acuerdas de los memes, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-un-solo-barco-tapara-el-mar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si el mar se llenara de medusas gigantes? 🪼» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 129 — `out/short131-anonuevo.mp4` (vertical)
+
+**Título** (50/100):
+```
+¿Y si celebraras el Año Nuevo dos veces? 🎆 #Shorts
+```
+
+**Descripción** (763/5000):
+```
+Verías los fuegos artificiales hoy… y otra vez mañana. Solo necesitas dos islas casi pegadas.
+
+Lo que pasa de verdad:
+🏝️ Son las islas Diómedes, entre Rusia y Alaska. Las separan ≈ 3.8 km.
+📅 Entre ellas pasa la línea internacional de cambio de fecha (la raya donde el mundo cambia de día).
+🕛 La rusa va 12 horas adelante de la hora mundial y la de Alaska va 9 atrás: 12 + 9 = 21 horas de diferencia.
+🚫 Cruzar entre las dos no está permitido. En la isla rusa no vive población civil; en la de Estados Unidos hay un pueblo pequeño.
+
+¿Celebrarías dos veces? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #AñoNuevo #FelizAño #Curiosidades
+```
+
+**Etiquetas** (187/500):
+```
+año nuevo dos veces, islas diómedes, línea de cambio de fecha, rusia y estados unidos, estrecho de bering, dónde llega primero el año nuevo, año nuevo 2027, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: las separan menos de 4 km y 21 horas 🎆 ¿Celebrarías dos veces, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-celebraras-el-ano-nuevo-dos-veces.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si el Sol no saliera en dos meses? 🌑» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 130 — `out/short132-espuma.mp4` (vertical)
+
+**Título** (48/100):
+```
+¿Y si el mar se convirtiera en espuma? 🫧 #Shorts
+```
+
+**Descripción** (748/5000):
+```
+Verías las calles tapadas, como en una fiesta gigante. Y ya pasó: en España, en 2020.
+
+Lo que pasa de verdad:
+🫧 El 22 de enero de 2020, la borrasca Gloria (una tormenta fuerte) llenó de espuma de mar las calles de Tossa de Mar, en Cataluña.
+🌊 El mar lleva restos de plantas y animales diminutos. Cuando las olas lo baten, esos restos atrapan aire, igual que una clara de huevo batida.
+⚠️ No conviene meterse: la espuma tapa hoyos, piedras y el borde del agua, y puede traer basura. Esa tormenta causó muertes en España.
+
+¿Te meterías a la espuma? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #España #Curiosidades
+```
+
+**Etiquetas** (207/500):
+```
+qué pasaría si el mar se convirtiera en espuma, espuma de mar, tossa de mar espuma, borrasca gloria, espuma en las calles, por qué hay espuma en el mar, pueblo lleno de espuma, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: pasó en Tossa de Mar, España 🫧 ¿Te meterías a la espuma, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-mar-se-convirtiera-en-espuma.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si un solo barco tapara el mar? 🚢» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 131 — `out/short133-cristales.mp4` (vertical)
+
+**Título** (59/100):
+```
+¿Y si entraras a una cueva de cristales gigantes? 💎 #Shorts
+```
+
+**Descripción** (899/5000):
+```
+Caminarías sobre columnas tan largas como un camión. Y ya existe: está en Chihuahua, México.
+
+Lo que pasa de verdad:
+💎 Es la Cueva de los Cristales, en la mina de Naica. La hallaron unos mineros en el año 2000, a ≈ 300 m bajo tierra.
+🚌 Sus cristales de yeso miden hasta ≈ 11–12 m, como un camión de pasajeros, y pesan hasta ≈ 55 toneladas.
+🥵 Adentro hace más de 45 °C y el aire está casi lleno de agua: el sudor no se evapora, y por eso no enfría. Sin traje, las visitas eran de unos 10 minutos.
+⏳ Tardaron al menos 500,000 años en crecer, dentro de agua caliente.
+💧 Al apagarse las bombas de la mina, el agua empezó a volver. No está claro cuánto queda a la vista.
+
+¿Entrarías unos minutos? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mexico #Chihuahua #Curiosidades
+```
+
+**Etiquetas** (203/500):
+```
+cueva de los cristales, naica chihuahua, cristales gigantes, cueva de cristales méxico, mina de naica, qué pasaría si entraras a una cueva, cristales más grandes del mundo, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: está en Chihuahua, México 💎 ¿Entrarías unos minutos, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-entraras-a-una-cueva-de-cristales-gigantes.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si millones de mariposas taparan un bosque? 🦋» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 132 — `out/short134-tierravibra.mp4` (vertical)
+
+**Título** (55/100):
+```
+¿Y si la Tierra vibrara nueve días sin parar? 🌍 #Shorts
+```
+
+**Descripción** (822/5000):
+```
+Los aparatos de todo el mundo marcarían lo mismo: un zumbido. Y ya pasó: en 2023.
+
+Lo que pasa de verdad:
+🌍 El 16 de septiembre de 2023, sismógrafos (aparatos que miden temblores) de todo el mundo captaron el mismo zumbido durante 9 días.
+🏔️ En el fiordo Dickson, en Groenlandia, cayeron ≈ 25 millones de m³ de roca y hielo: 25,000,000 ÷ 2,500 = 10,000 albercas olímpicas.
+🌊 El agua trepó hasta ≈ 200 m por la pared de roca. Después quedó meciéndose de lado a lado, una vez cada ≈ 92 segundos.
+🔎 El estudio que lo resolvió salió en la revista Science, un año después. No había nadie en el fiordo.
+
+¿Tú lo sabías? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Groenlandia #Tierra #Curiosidades
+```
+
+**Etiquetas** (200/500):
+```
+la tierra vibró nueve días, megatsunami groenlandia, fiordo dickson, tsunami 200 metros, zumbido de la tierra, qué pasaría si la tierra vibrara, ola gigante groenlandia, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: la ola subió 200 metros y casi nadie se enteró 🌊 ¿Tú lo sabías, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-la-tierra-vibrara-nueve-dias-sin-parar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si explotara un volcán debajo del mar? 🌋» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 133 — `out/short135-riohirviendo.mp4` (vertical)
+
+**Título** (33/100):
+```
+¿Y si un río hirviera? ♨️ #Shorts
+```
+
+**Descripción** (744/5000):
+```
+Verías vapor saliendo entre los árboles de la selva. Y ya existe: está en Perú.
+
+Lo que pasa de verdad:
+♨️ Se llama Shanay-Timpishka. En su parte caliente el agua está a ≈ 86 °C en promedio, y en algunos puntos casi a 100 °C.
+🌋 El volcán más cercano está a ≈ 700 km, así que no lo calienta un volcán.
+🕳️ La explicación más aceptada: el agua de lluvia baja por grietas muy hondas, donde la Tierra está caliente, y regresa.
+👴 El científico Andrés Ruzo oyó la leyenda de su abuelo cuando era niño y años después encontró el río.
+
+¿Irías a verlo? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Peru #Selva #Curiosidades
+```
+
+**Etiquetas** (183/500):
+```
+río que hierve perú, shanay timpishka, río hirviente amazonas, andrés ruzo, qué pasaría si un río hirviera, río más caliente del mundo, selva amazónica, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el agua llega a más de 80 grados ♨️ ¿Irías a verlo, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-un-rio-hirviera.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si entraras a una cueva de cristales gigantes? 💎» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 134 — `out/short136-marruge.mp4` (vertical)
+
+**Título** (41/100):
+```
+¿Y si el fondo del mar rugiera? 🔊 #Shorts
+```
+
+**Descripción** (785/5000):
+```
+Se oiría más fuerte que cualquier ballena. Y ya pasó: en 1997, y lo oyeron a miles de kilómetros.
+
+Lo que pasa de verdad:
+🔊 El sonido se llama «Bloop». Lo captaron en 1997 micrófonos submarinos de la NOAA (la agencia del océano de Estados Unidos).
+📏 Los micrófonos estaban separados por más de 3,200 km y todos lo registraron.
+🧊 La NOAA concluyó que era hielo gigante de la Antártida al agrietarse y romperse.
+🎧 En las grabaciones que circulan está acelerado 16 veces, para que se pueda oír.
+🎬 El monstruo y los barcos que se detienen son imaginados.
+
+¿Creíste que era un monstruo? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Mar #Misterio #Curiosidades
+```
+
+**Etiquetas** (168/500):
+```
+bloop, sonido bloop, sonido misterioso del mar, qué pasaría si el mar rugiera, monstruo marino, ruido del fondo del mar 1997, noaa bloop, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el sonido se llama «Bloop» y puedes buscarlo 🔊 ¿Creíste que era un monstruo, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-fondo-del-mar-rugiera.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si el mar se llenara de medusas gigantes? 🪼» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 135 — `out/short137-cielorojo.mp4` (vertical)
+
+**Título** (52/100):
+```
+¿Y si el cielo se pusiera rojo a mediodía? 🔴 #Shorts
+```
+
+**Descripción** (766/5000):
+```
+Verías tu calle como si estuvieras en Marte. Y no era un filtro: pasó en Indonesia, en 2019.
+
+Lo que pasa de verdad:
+🔴 Pasó en Muaro Jambi, Indonesia, el 21 y 22 de septiembre de 2019, por el humo de incendios enormes en la selva.
+🔬 La agencia del clima de Indonesia lo explicó por partículas de humo de ≈ 0.7 micrómetros (millonésimas de metro): desvían la luz de tal forma que domina el rojo.
+🌅 Es parecido a lo que pasa al atardecer, cuando la luz cruza más aire y casi solo llega la roja.
+😷 El humo enfermó a mucha gente en la zona.
+
+¿Saldrías a la calle? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Indonesia #Cielo #Curiosidades
+```
+
+**Etiquetas** (193/500):
+```
+cielo rojo indonesia, qué pasaría si el cielo se pusiera rojo, cielo rojo a mediodía, jambi 2019, por qué el cielo es rojo, incendios indonesia, cielo como marte, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: no era un filtro: el cielo estaba rojo de verdad 🔴 ¿Saldrías a la calle, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-el-cielo-se-pusiera-rojo-a-mediodia.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si el Sol no saliera en dos meses? 🌑» (súbelo antes si aún no está publicado)

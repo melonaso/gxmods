@@ -1,0 +1,310 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 107.03,
+  "drums": true,
+  "minor": true,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si el fondo del mar rugiera?",
+ "hookTitle": [
+  "¿Y SI EL FONDO DEL",
+  "MAR RUGIERA?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si el fondo del mar rugiera?…",
+    "Se oiría más fuerte que cualquier ballena."
+   ],
+   "caps": [
+    "¿Y si *el fondo del mar rugiera*?…",
+    "Se oiría *más fuerte que cualquier ballena*."
+   ],
+   "fx": [
+    {
+     "type": "mugido",
+     "at": 0.0,
+     "gain": 1.3
+    },
+    {
+     "type": "boom",
+     "at": 0.0,
+     "gain": 0.9
+    },
+    {
+     "type": "burbujas",
+     "at": 0.0,
+     "gain": 0.8,
+     "dur": "fin"
+    },
+    {
+     "type": "boom",
+     "at": 0.2,
+     "gain": 0.7,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "monstruo",
+   "say": [
+    "Todos pensarían en un monstruo gigante."
+   ],
+   "caps": [
+    "Todos pensarían en *un monstruo gigante*."
+   ],
+   "fx": [
+    {
+     "type": "latido",
+     "at": 0.0,
+     "gain": 0.9,
+     "dur": "fin"
+    },
+    {
+     "type": "boom",
+     "at": 0.8,
+     "gain": 1.0
+    },
+    {
+     "type": "burbujas",
+     "at": 0.0,
+     "gain": 0.6,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "motores",
+   "say": [
+    "Los barcos apagarían sus motores…",
+    "para escuchar."
+   ],
+   "caps": [
+    "Los barcos *apagarían sus motores*…",
+    "para *escuchar*."
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0.0,
+     "gain": 0.6,
+     "dur": "fin"
+    },
+    {
+     "type": "click",
+     "at": 0.7,
+     "gain": 1.0
+    },
+    {
+     "type": "baja",
+     "at": 0.8,
+     "gain": 0.9
+    },
+    {
+     "type": "latido",
+     "at": 0.1,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "micros",
+   "say": [
+    "Y ya pasó: en mil novecientos noventa y siete,",
+    "unos micrófonos en el mar captaron un ruido enorme."
+   ],
+   "caps": [
+    "Y ya pasó: en mil novecientos noventa y siete,",
+    "unos micrófonos en el mar captaron *un ruido enorme*."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.2,
+     "gain": 0.8
+    },
+    {
+     "type": "ding",
+     "at": 0.9,
+     "gain": 0.5
+    },
+    {
+     "type": "burbujas",
+     "at": 0.0,
+     "gain": 0.8,
+     "cue": 1,
+     "dur": "fin"
+    },
+    {
+     "type": "boom",
+     "at": 1.4,
+     "gain": 1.0,
+     "cue": 1
+    },
+    {
+     "type": "lapiz",
+     "at": 1.5,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "tres",
+   "say": [
+    "Estaban a más de tres mil kilómetros uno del otro…",
+    "y todos lo oyeron."
+   ],
+   "caps": [
+    "Estaban *a más de tres mil kilómetros* uno del otro…",
+    "y *todos lo oyeron*."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.7
+    },
+    {
+     "type": "zum",
+     "at": 0.4,
+     "gain": 0.8
+    },
+    {
+     "type": "boom",
+     "at": 0.1,
+     "gain": 0.9,
+     "cue": 1
+    },
+    {
+     "type": "ding",
+     "at": 0.2,
+     "gain": 0.5,
+     "cue": 1
+    },
+    {
+     "type": "ding",
+     "at": 0.5,
+     "gain": 0.5,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "hielo",
+   "say": [
+    "Años después hallaron al culpable:",
+    "no era un monstruo…",
+    "era hielo gigante rompiéndose."
+   ],
+   "caps": [
+    "Años después hallaron al culpable:",
+    "no era un monstruo…",
+    "era *hielo gigante rompiéndose*."
+   ],
+   "fx": [
+    {
+     "type": "latido",
+     "at": 0.0,
+     "gain": 0.8
+    },
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "crack",
+     "at": 0.2,
+     "gain": 1.2,
+     "cue": 2
+    },
+    {
+     "type": "boom",
+     "at": 0.8,
+     "gain": 1.1,
+     "cue": 2
+    },
+    {
+     "type": "golpe_ola",
+     "at": 1.3,
+     "gain": 1.0,
+     "cue": 2
+    }
+   ]
+  },
+  {
+   "id": "vuelta",
+   "say": [
+    "Pero casi todo el fondo del mar sigue sin explorarse…",
+    "así que todavía da miedo pensar…"
+   ],
+   "caps": [
+    "Pero casi todo el fondo del mar sigue *sin explorarse*…",
+    "así que todavía *da miedo pensar*…"
+   ],
+   "fx": [
+    {
+     "type": "burbujas",
+     "at": 0.0,
+     "gain": 0.8,
+     "dur": "fin"
+    },
+    {
+     "type": "zum",
+     "at": 1.0,
+     "gain": 0.7
+    },
+    {
+     "type": "latido",
+     "at": 0.0,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "boom",
+     "at": 1.2,
+     "gain": 0.7,
+     "cue": 1
+    }
+   ]
+  }
+ ]
+}
