@@ -89,6 +89,12 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
     miniaturas `biblia/canal/miniatura-navidad-*.jpg`. **Con voz (27 dic):** 4:28, capítulos en la ficha; las 6 partes
     llegaron en orden inverso y se identificaron por el patrón de pausas (comas ≈ 0.3 s, puntos ≈ 1 s) contra el texto.
     **Aprobado por el dueño (27 dic)**; mandado para el **mar 29 dic 12:00** (`out/programar/4b - …`); si no sale antes del 3 ene, guardarlo para dic 2027.
+  - **27 dic: tercera historia larga, «David y Goliat: la historia completa»** (`episodes/biblia10-david/`, 1 Samuel 16–17;
+    el dueño pidió «preparar siguiente largo»): 23 escenas, 66 frases, 12 capítulos, ~5:32 sin voz. Sale el **vie 1 ene 2027,
+    12:00**, junto con el Short de Goliat (que lo lleva como video relacionado). David amarillo, Saúl morado, Samuel gris claro,
+    Eliab turquesa, filisteos y Goliat bronce; Jesús en rojo al final («Hijo de David», el buen pastor). Voz en 6 partes:
+    `brand/guiones/biblia10-david*.{md,txt}`; ficha `brand/biblia/10-david.md`; miniaturas `biblia/canal/miniatura-david-*.jpg`.
+    **Espera los 6 mp3 del dueño** (`episodes/biblia10-david/voz/`).
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.

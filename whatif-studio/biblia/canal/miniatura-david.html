@@ -1,0 +1,61 @@
+<!doctype html><meta charset="utf-8">
+<body style="margin:0;background:#000">
+<canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Miniaturas de «David y Goliat: la historia completa» (Biblia a Lápiz), 3 versiones para «Probar y comparar» de YouTube.
+// ?m=honda | altura | piedras. Mismas piezas que el video (episodes/biblia10-david/episode.js); narrador en verde.
+// Exportar: node biblia/canal/exportar-miniaturas.cjs david → biblia/canal/miniatura-david-<m>.jpg (1920×1080).
+import { BG, INK, RED, GOLD, cargar, ln, ring, pic, txt, MARK, HAND } from '../lapiz.js';
+import { persona, suelo } from '../gente.js';
+import { goliat, honda, piedra, valle, DAVID } from '../../episodes/biblia10-david/episode.js';
+
+const M = new URLSearchParams(location.search).get('m') || 'honda';
+const NARR = '#8fd694', t = 1.3, TAU = Math.PI * 2;
+await cargar(['02-de-pie', '15-busto-otro-angulo-sorpresa'], {}, { relleno: true });
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+ctx.fillStyle = BG; ctx.fillRect(0, 0, 1920, 1080);
+
+function titulo(str, x, y, size, { font = 'M', col = INK, align = 'left', rot = -0.03 } = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  ctx.font = font === 'M' ? `400 ${size}px ${MARK}` : `700 ${size}px ${HAND}`;
+  ctx.textAlign = align; ctx.textBaseline = 'alphabetic'; ctx.lineJoin = 'round';
+  ctx.strokeStyle = BG; ctx.lineWidth = size * 0.16; ctx.strokeText(str, 0, 0);
+  ctx.fillStyle = col; ctx.fillText(str, 0, 0);
+  ctx.restore();
+}
+
+if (M === 'honda') {
+  // David chiquito con la honda girando contra el gigante enorme. «David y Goliat · la historia completa».
+  valle(ctx, t, 1, { ink: 0.5 });
+  goliat(ctx, 1460, 1190, 1110, t, 2, { face: 'risa' });
+  const r = persona(ctx, 470, 1160, 640, t, 3, { tipo: 'nino', col: DAVID, brazos: 'arriba', cara: 'serio', barba: false });
+  ctx.fillStyle = DAVID; ctx.beginPath(); ctx.arc(r.manoAdelante[0], r.manoAdelante[1], 10, 0, TAU); ctx.fill();
+  honda(ctx, r.manoAdelante, 0.4, 230, t, 4);
+  titulo('DAVID', 50, 190, 160, { col: DAVID });
+  titulo('Y GOLIAT', 50, 350, 150);
+  titulo('la historia completa', 60, 450, 76, { font: 'K', rot: -0.02 });
+} else if (M === 'altura') {
+  // Goliat junto al narrador con una regla: «¿Cuánto medía?» y ≈ 2.9 m marcado en rojo.
+  suelo(ctx, 1060, t, 10);
+  const GY = 1050, PX = 300;
+  goliat(ctx, 1280, GY, 2.92 * PX, t, 11, { face: 'enojado', lance: false, shadow: false });
+  pic(ctx, '02-de-pie', 800, GY, 1.7 * PX, t, 12, { tinte: NARR });
+  for (let m = 0; m <= 3; m++) { ln(ctx, [[1640, GY - m * PX], [1690, GY - m * PX]], t, 13 + m, { w: 5 }); txt(ctx, `${m} m`, 1760, GY - m * PX, 46, t, 20 + m, { weight: 700 }); }
+  ln(ctx, [[1665, GY], [1665, GY - 3 * PX]], t, 25, { w: 5 });
+  const top = GY - 2.92 * PX;
+  ln(ctx, [[1470, top], [1665, top]], t, 26, { w: 7, col: RED });
+  titulo('≈ 2.9 m', 1290, top - 30, 110, { col: RED, align: 'center', rot: -0.02 });
+  titulo('¿CUÁNTO', 50, 240, 150);
+  titulo('MEDÍA?', 50, 400, 150, { col: GOLD });
+} else {
+  // Cinco piedras (una marcada) y el narrador sorprendido. «¿Por qué 5 piedras?»
+  suelo(ctx, 860, t, 30);
+  ctx.save(); ctx.globalAlpha = 0.35; ctx.setLineDash([18, 12]); goliat(ctx, 1080, 860, 760, t, 31, { shadow: false }); ctx.restore();
+  for (let i = 0; i < 5; i++) piedra(ctx, 170 + i * 170, 790 - (i % 2) * 14, 66, t, 40 + i);
+  ln(ctx, ring(170, 790, 100, 90, 0, TAU, 18), t, 50, { w: 8, col: RED });
+  pic(ctx, '15-busto-otro-angulo-sorpresa', 1560, 1100, 900, t, 51, { tinte: NARR });
+  titulo('¿POR QUÉ', 50, 230, 150);
+  titulo('5 PIEDRAS?', 50, 400, 160, { col: GOLD });
+}
+document.title = 'listo';
+</script>

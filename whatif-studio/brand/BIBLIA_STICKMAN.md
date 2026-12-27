@@ -358,3 +358,20 @@ caracteres: una sola voz de Lovevoice).
 - Voces: `angel` (+1 semitono, eco suave) y `angeles` (coro de 4 voces con eco), en `"voice": {"personajes": …}`.
 - Identificar partes de Lovevoice sin nombre: Lovevoice deja ≈ 0.3 s en comas y dos puntos y ≈ 1 s en puntos; la secuencia
   corta/larga de cada mp3 (`silencedetect`) se compara con la que sale del texto de cada parte (coincidencias de 0.91–0.98).
+
+## Historia larga 3 — «David y Goliat: la historia completa» (27 dic 2026; sin voz, espera las voces)
+- `episodes/biblia10-david/`: 23 escenas, 66 frases, 12 capítulos (Un pastor de Belén · Dios mira el corazón · El valle de Ela ·
+  El gigante · David llega · El león y el oso · Cinco piedras · En el nombre de Dios · Una sola piedra · ¿Por qué cinco piedras? ·
+  El pastor que fue rey · Tus gigantes). Guion: `brand/guiones/biblia10-david.md`; ficha: `brand/biblia/10-david.md`.
+- Piezas nuevas en el `episode.js` (exportadas para las miniaturas): `goliat()` (el del Short 1 en grande: contorno bronce,
+  ojos de tinta, punta de hierro gris, caras enojado / risa / grito / ko, `fall` negativo = cae hacia la izquierda), `honda()`
+  (bolsita girando sobre la mano con estela; `suelta` = una punta colgando), `piedra()`, `leon()`, `oso()`, `guerrero()`
+  (filisteo con penacho o israelita, lanza y escudo), `tienda()`, `cuerno()` de aceite, `casco()` / `coraza()` / `espada()`,
+  `pan()` / `queso()` / `grano()`, `arroyo()`, `bolsa()`, `resortera()`, `valle()` (los dos cerros con campamentos) y `mapa()`
+  (costa, Gat, valle de Ela, Belén y Jerusalén a escala: x = 160 + (longitud − 34.52)·2000, y = 480 + (31.72 − latitud)·2340).
+- Trampa: `persona()` devuelve en `cabeza` la **parte de arriba** de la cabeza (no el centro); el radio es 0.11·h en niños y
+  0.082·h en adultos. Para poner algo sobre la cara (casco, corona) hay que sumar ese radio.
+- Fiel al texto: medidas con el codo de ~44.5 cm y el siclo de ~11.4 g; sin sangre (cae de cara, «tomó la espada»); «¿por qué
+  cinco piedras?» = «la Biblia no lo dice» + los cuatro gigantes de 2 Samuel 21:15-22, sin inventar motivos.
+- Voces nuevas en `"voice": {"personajes": …}`: `david` (+2 semitonos), `goliat` (−6, graves y eco de valle), `eliab`, `samuel`, `isai`.
+
