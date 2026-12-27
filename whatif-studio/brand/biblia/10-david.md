@@ -2,7 +2,8 @@
 
 Animación: `episodes/biblia10-david/` (2560×1440, 60 fps). Guion y voz: `brand/guiones/biblia10-david.md`.
 Voz: `brand/guiones/biblia10-david-voz-partes.txt` (6 partes de < 900 caracteres → `episodes/biblia10-david/voz/parte1…6.mp3`,
-se unen sin recodificar en `voice.mp3` y `bash tools/build.sh biblia10-david`). Archivo para subir, cuando esté con voz:
+más `biblia10-david-voz-extra.txt` = 3 frases de gigantes → `voz/extra.mp3`, que va dentro de la parte 6 en 11.76 s;
+se unen en `voice.mp3` y `bash tools/build.sh biblia10-david`). Archivo para subir, cuando esté con voz:
 `out/subir/David y Goliat - la historia completa (lo que dice la Biblia).mp4`. Para mandarlo por el chat: misma recodificación
 que Jonás (`-crf 20 -maxrate 8M -bufsize 16M`, ver `04-jonas.md`).
 
@@ -34,6 +35,9 @@ Datos:
 • Goliat retó a Israel mañana y tarde durante 40 días (17:16).
 • En Israel había honderos que le atinaban a un cabello (Jueces 20:16).
 • La Biblia no dice por qué David tomó cinco piedras; sí cuenta que después cayeron otros cuatro gigantes de Gat (2 Samuel 21:15-22).
+• Los «hijos de Anac», un pueblo de gigantes, quedaron solo en Gaza, Gat y Asdod (Josué 11:22), y Goliat era de Gat.
+• El Papiro Anastasi I (Egipto, siglo XIII a. C.) habla de hombres de «cuatro o cinco codos» en Canaán: con el codo egipcio de unos 52 cm, entre 2.1 y 2.6 metros. Es un texto antiguo, no una medición.
+• El hombre más alto medido con certeza fue Robert Wadlow: 2.72 metros (1940).
 
 Lee la historia completa en 1 Samuel 16 y 17.
 Citas en español sencillo, basadas en la Reina-Valera 1909 (dominio público).
@@ -45,6 +49,11 @@ Dibujos hechos a mano. Música y efectos hechos para el canal.
 ## Comentario fijado
 ```
 Dato: antes de Goliat, David ya había peleado contra un león y un oso para defender a sus ovejas (1 Samuel 17:34-36). ¿Sabías que la Biblia cuenta eso?
+```
+
+Alternativa (según cuál guste más):
+```
+Dato: la Biblia dice que los últimos hijos de Anac, un pueblo de gigantes, quedaron en Gaza, Gat y Asdod (Josué 11:22)… y Goliat era de Gat. ¿Lo sabías?
 ```
 
 ## Etiquetas

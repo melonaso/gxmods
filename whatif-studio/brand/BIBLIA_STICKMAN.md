@@ -359,16 +359,20 @@ caracteres: una sola voz de Lovevoice).
 - Identificar partes de Lovevoice sin nombre: Lovevoice deja ≈ 0.3 s en comas y dos puntos y ≈ 1 s en puntos; la secuencia
   corta/larga de cada mp3 (`silencedetect`) se compara con la que sale del texto de cada parte (coincidencias de 0.91–0.98).
 
-## Historia larga 3 — «David y Goliat: la historia completa» (27 dic 2026; sin voz, espera las voces)
-- `episodes/biblia10-david/`: 23 escenas, 66 frases, 12 capítulos (Un pastor de Belén · Dios mira el corazón · El valle de Ela ·
+## Historia larga 3 — «David y Goliat: la historia completa» (27 dic 2026; falta el mp3 de los gigantes)
+- `episodes/biblia10-david/`: 24 escenas, 69 frases, 13 capítulos (Un pastor de Belén · Dios mira el corazón · El valle de Ela ·
   El gigante · David llega · El león y el oso · Cinco piedras · En el nombre de Dios · Una sola piedra · ¿Por qué cinco piedras? ·
-  El pastor que fue rey · Tus gigantes). Guion: `brand/guiones/biblia10-david.md`; ficha: `brand/biblia/10-david.md`.
+  ¿Hubo más gigantes? · El pastor que fue rey · Tus gigantes). Guion: `brand/guiones/biblia10-david.md`; ficha: `brand/biblia/10-david.md`.
 - Piezas nuevas en el `episode.js` (exportadas para las miniaturas): `goliat()` (el del Short 1 en grande: contorno bronce,
   ojos de tinta, punta de hierro gris, caras enojado / risa / grito / ko, `fall` negativo = cae hacia la izquierda), `honda()`
   (bolsita girando sobre la mano con estela; `suelta` = una punta colgando), `piedra()`, `leon()`, `oso()`, `guerrero()`
   (filisteo con penacho o israelita, lanza y escudo), `tienda()`, `cuerno()` de aceite, `casco()` / `coraza()` / `espada()`,
   `pan()` / `queso()` / `grano()`, `arroyo()`, `bolsa()`, `resortera()`, `valle()` (los dos cerros con campamentos) y `mapa()`
   (costa, Gat, valle de Ela, Belén y Jerusalén a escala: x = 160 + (longitud − 34.52)·2000, y = 480 + (31.72 − latitud)·2340).
+- Gigantes antiguos (escena `anac`, idea del dueño): Josué 11:22, Papiro Anastasi I y Robert Wadlow, como **relatos y datos**, no como
+  prueba. No usar las fotos de esqueletos gigantes de internet (son montajes) ni los nefilim de Génesis 6 (se interpretan distinto según
+  la iglesia).
+- **Sentence mix** (armar frases nuevas con palabras de grabaciones anteriores, solo para pruebas): ver `tools/sentencemix/README.md`.
 - Trampa: `persona()` devuelve en `cabeza` la **parte de arriba** de la cabeza (no el centro); el radio es 0.11·h en niños y
   0.082·h en adultos. Para poner algo sobre la cara (casco, corona) hay que sumar ese radio.
 - Fiel al texto: medidas con el codo de ~44.5 cm y el siclo de ~11.4 g; sin sangre (cae de cara, «tomó la espada»); «¿por qué

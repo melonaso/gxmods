@@ -3,7 +3,7 @@
 Animación: `episodes/biblia10-david/` (horizontal 1920×1080 lógicos, lienzo 2560×1440, 60 cuadros por segundo).
 Mismo formato que Jonás y la Navidad: **sin gancho**, relato tranquilo, una imagen por frase, **versículo en la esquina**
 de cada frase, capítulo arriba a la izquierda, música según la escena y efectos de ambiente.
-Sin voz dura ~5 min 32 s (23 escenas, 66 frases, 12 capítulos). Con voz quedará cerca de 4 min 40 s.
+24 escenas, 69 frases, 13 capítulos. Con voz: ~4 min 54 s (medido con la prueba del 27 dic).
 Sale el **viernes 1 ene 2027, 12:00**, el mismo día que el Short de Goliat (el Short lleva este largo como video relacionado).
 
 **Para grabar (Lovevoice):** texto limpio, sin asteriscos ni versículos: `brand/guiones/biblia10-david-voz.txt` (todo junto,
@@ -121,22 +121,28 @@ Los asteriscos marcan la palabra con énfasis; ~tildes~ = rojo (Jesús). Los nú
 
 56. ¿Y por qué cinco piedras, si solo usó una? La Biblia no lo dice.  _(1 Samuel 17:40)_
 57. Pero sí cuenta que, años después, David y sus hombres vencieron a otros *cuatro* gigantes de Gat.  _(2 Samuel 21:22)_
-58. Lo que sí sabemos: David no confiaba en sus piedras, sino en Dios.  _(1 Samuel 17:47)_
+
+## ¿Hubo más gigantes?
+
+58. Y Goliat no era el único: la Biblia cuenta que en Gat quedaban los *hijos de Anac*, un pueblo de gigantes.  _(Josué 11:22)_
+59. Un papiro egipcio, escrito unos doscientos años antes de David, describe guerreros en Canaán de *cuatro o cinco codos*: más de dos metros.  _(Papiro Anastasi I (Egipto))_
+60. Y no es imposible: el hombre más alto que se ha medido, en el siglo veinte, llegó a *dos metros setenta y dos*.  _(Robert Wadlow, 1940)_
+61. Lo que sí sabemos: David no confiaba en sus piedras, sino en Dios.  _(1 Samuel 17:47)_
 
 ## El pastor que fue rey
 
-59. Años después, aquel pastor de Belén llegó a ser rey de Israel.  _(2 Samuel 5:3)_
-60. Y de su familia, mil años después, nació ~Jesús~: al que llamaban «Hijo de David».  _(Mateo 1:1)_
-61. ~Jesús~ también se llamó pastor: «Yo soy el buen pastor; el buen pastor da su vida por las ovejas.»  _(Juan 10:11)_
+62. Años después, aquel pastor de Belén llegó a ser rey de Israel.  _(2 Samuel 5:3)_
+63. Y de su familia, mil años después, nació ~Jesús~: al que llamaban «Hijo de David».  _(Mateo 1:1)_
+64. ~Jesús~ también se llamó pastor: «Yo soy el buen pastor; el buen pastor da su vida por las ovejas.»  _(Juan 10:11)_
 
 ## Tus gigantes
 
-62. Hoy tal vez no hay gigantes de tres metros. Pero hay otros:  _(1 Samuel 17:47)_
-63. un miedo, una enfermedad, un problema que parece enorme.  _(1 Samuel 17:47)_
-64. La historia de David no dice que tú seas fuerte. Dice que *Dios es más grande*.  _(1 Samuel 17:47)_
+65. Hoy tal vez no hay gigantes de tres metros. Pero hay otros:  _(1 Samuel 17:47)_
+66. un miedo, una enfermedad, un problema que parece enorme.  _(1 Samuel 17:47)_
+67. La historia de David no dice que tú seas fuerte. Dice que *Dios es más grande*.  _(1 Samuel 17:47)_
 
-65. Lee la historia completa en Primero de Samuel, capítulo diecisiete.  _(1 Samuel 17)_
-66. Y cuando llegue tu gigante, recuerda: «la batalla es del Señor».  _(1 Samuel 17:47)_
+68. Lee la historia completa en Primero de Samuel, capítulo diecisiete.  _(1 Samuel 17)_
+69. Y cuando llegue tu gigante, recuerda: «la batalla es del Señor».  _(1 Samuel 17:47)_
 
 ## Pantalla (idea por frase, resumida)
 - Un pastor de Belén: amanecer con ovejas y David con su bastón · los ocho hermanos por estatura con números (el 8, en rojo, es
@@ -165,8 +171,9 @@ Los asteriscos marcan la palabra con énfasis; ~tildes~ = rojo (Jesús). Los nú
 - Una sola piedra: David corre hacia Goliat · la honda gira cada vez más rápido y suelta la piedra al final de la frase ·
   la piedra en la frente (círculo rojo), Goliat cae de cara hacia David y se levanta el polvo · David con los brazos arriba junto
   al gigante caído · David levanta la espada y los filisteos huyen · Israel corre gritando «¡VICTORIA!».
-- ¿Por qué cinco piedras?: cinco piedras, una usada, y el narrador pensando · cuatro gigantes de Gat con una piedra cada uno ·
-  David orando con luz y un corazón dorado.
+- ¿Por qué cinco piedras?: cinco piedras, una usada, y el narrador pensando · cuatro gigantes de Gat con una piedra cada uno.
+- ¿Hubo más gigantes?: la muralla de Gat y tres gigantes «HIJOS DE ANAC» · papiro egipcio y un guerrero junto a la regla de 4 a 5
+  codos · alturas: 1.70 m, 2.72 m (el más alto medido) y Goliat ≈ 2.9 m · David orando con luz y un corazón dorado.
 - El pastor que fue rey: el rey David en el trono · línea de puntos de David a Jesús (1,000 años) «JESÚS = HIJO DE DAVID» ·
   Jesús (rojo) entre ovejas: «EL BUEN PASTOR».
 - Tus gigantes: el narrador y un gigante punteado con «?» · tres gigantes punteados: MIEDO, ENFERMEDAD, PROBLEMA · el narrador
@@ -174,7 +181,7 @@ Los asteriscos marcan la palabra con énfasis; ~tildes~ = rojo (Jesús). Los nú
   el valle, al atardecer: «LA BATALLA ES DEL SEÑOR».
 
 ## Música por escena (`mood`, `tools/score.py`)
-inicio: tierno · saul: calma · eliab: calma · ungido: tierno · regreso: calma · valle: inquieto · goliat: aviso · reto: aviso · cuarenta: inquieto · comida: calma · pregunta: enojo · ante: calma · leon: tormenta · armadura: tierno · piedras: calma · burla: enojo · respuesta: oracion · honda: tormenta · victoria: final · cinco: calma · rey: final · gigantes: oracion · cierre: final
+inicio: tierno · saul: calma · eliab: calma · ungido: tierno · regreso: calma · valle: inquieto · goliat: aviso · reto: aviso · cuarenta: inquieto · comida: calma · pregunta: enojo · ante: calma · leon: tormenta · armadura: tierno · piedras: calma · burla: enojo · respuesta: oracion · honda: tormenta · victoria: final · cinco: calma · anac: inquieto · rey: final · gigantes: oracion · cierre: final
 
 ## Publicación
 Viernes 1 ene 2027, 12:00 (mismo día que el Short de Goliat). Ficha en `brand/biblia/10-david.md`.

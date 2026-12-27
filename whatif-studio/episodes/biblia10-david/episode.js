@@ -359,6 +359,41 @@ function cielo(ctx, z, t, seed) {
   if (day) sol(ctx, x, y, 48, t, seed, { col: GOLD }); else { estrellas(ctx, t, seed, { n: 70, y1: 620, a: Math.sin(q * Math.PI) }); luna(ctx, x, y, 36, t, seed + 1); }
 }
 
+// Muralla de una ciudad filistea (Gat) con almenas y puerta en arco.
+function muralla(ctx, y0, y1, t, seed, { gateX = 520, x0 = -40, x1 = 1960, a = 1 } = {}) {
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha *= clamp(a);
+  const top = [];
+  for (let x = x0, k = 0; x <= x1; x += 55, k++) top.push([x, k % 2 ? y0 + 34 : y0], [x + 55, k % 2 ? y0 + 34 : y0]);
+  const p = [...top, [x1 + 55, y1], [x0, y1]];
+  fillPoly(ctx, p); ln(ctx, top, t, seed, { w: 4, col: FIL, sk: 0.4 }); ln(ctx, [[x0, y1], [x1 + 55, y1]], t, seed + 1, { w: 4, col: FIL });
+  for (let r = 1; r < 6; r++) { const y = lerp(y0 + 40, y1, r / 6); ln(ctx, [[x0, y], [x1 + 55, y]], t, seed + 2 + r, { w: 2, col: FIL, alpha: 0.35 }); }
+  for (let r = 0; r < 6; r++) for (let x = x0 + (r % 2) * 60; x < x1; x += 120) { const y = lerp(y0 + 40, y1, r / 6); ln(ctx, [[x, y], [x, lerp(y0 + 40, y1, (r + 1) / 6)]], t, seed + 10 + r * 40 + x, { w: 2, col: FIL, alpha: 0.3 }); }
+  const g = [[gateX - 95, y1], [gateX - 95, y1 - 190], ...ring(gateX, y1 - 190, 95, 90, Math.PI, TAU, 14), [gateX + 95, y1]];
+  fillPoly(ctx, g, '#000', 1); ln(ctx, g, t, seed + 8, { w: 5, col: FIL });
+  ctx.restore();
+}
+// Papiro con signos egipcios (pájaro, ojo, agua, caña, hombre sentado…), en columnas.
+function papiro(ctx, x, y, w, h, t, seed, prog = 1) {
+  const prev = tinta(SAMUEL); rollo(ctx, x, y, w, h, t, seed, clamp(prog * 1.6), { lineas: false }); tinta(prev);
+  if (prog < 0.5) return;
+  const S = h * 0.12, G = [
+    (cx, cy, k) => { ln(ctx, [[cx - S * 0.5, cy + S * 0.1], [cx - S * 0.2, cy - S * 0.2], [cx + S * 0.2, cy - S * 0.05], [cx + S * 0.55, cy - S * 0.25]], t, k, { w: 3, col: SAMUEL }); ln(ctx, [[cx, cy], [cx + S * 0.05, cy + S * 0.4]], t, k + 1, { w: 3, col: SAMUEL }); },
+    (cx, cy, k) => { ln(ctx, ring(cx, cy, S * 0.45, S * 0.2, 0, TAU, 14), t, k, { w: 3, col: SAMUEL }); ctx.fillStyle = SAMUEL; ctx.beginPath(); ctx.arc(cx, cy, S * 0.11, 0, TAU); ctx.fill(); },
+    (cx, cy, k) => { for (const dy of [-0.15, 0.15]) ln(ctx, Array.from({ length: 7 }, (_, i) => [cx - S * 0.5 + i * S / 6, cy + dy * S + (i % 2 ? -S * 0.12 : 0)]), t, k + dy * 10, { w: 3, col: SAMUEL }); },
+    (cx, cy, k) => { ln(ctx, [[cx, cy + S * 0.5], [cx, cy - S * 0.5]], t, k, { w: 3, col: SAMUEL }); ln(ctx, [[cx, cy - S * 0.45], [cx + S * 0.25, cy - S * 0.2], [cx, cy - S * 0.1]], t, k + 1, { w: 3, col: SAMUEL }); },
+    (cx, cy, k) => { ln(ctx, ring(cx, cy - S * 0.3, S * 0.13, S * 0.13, 0, TAU, 8), t, k, { w: 3, col: SAMUEL }); ln(ctx, [[cx, cy - S * 0.16], [cx, cy + S * 0.2], [cx + S * 0.35, cy + S * 0.2], [cx + S * 0.35, cy + S * 0.45]], t, k + 1, { w: 3, col: SAMUEL }); },
+    (cx, cy, k) => { ln(ctx, ring(cx, cy + S * 0.15, S * 0.4, S * 0.35, Math.PI, TAU, 10), t, k, { w: 3, col: SAMUEL }); ln(ctx, [[cx - S * 0.4, cy + S * 0.15], [cx + S * 0.4, cy + S * 0.15]], t, k + 1, { w: 3, col: SAMUEL }); },
+  ];
+  const cols = 6, rows = 4, tot = cols * rows, shown = Math.floor(clamp((prog - 0.5) / 0.5) * tot);
+  for (let i = 0; i < shown; i++) { const c = cols - 1 - Math.floor(i / rows), r = i % rows; G[Math.floor(hz(seed + i * 7) * G.length)](x - w * 0.42 + (c + 0.5) * w * 0.84 / cols, y - h * 0.38 + (r + 0.5) * h * 0.76 / rows, seed + 100 + i * 3); }
+}
+// Regla vertical en metros (m: hasta dónde), con marcas y letreros a la derecha.
+function regla(ctx, x, gy, px, m, t, seed, { col = INK } = {}) {
+  ln(ctx, [[x, gy], [x, gy - m * px]], t, seed, { w: 3, col });
+  for (let i = 0; i <= m; i++) { ln(ctx, [[x - 20, gy - i * px], [x + 20, gy - i * px]], t, seed + 1 + i, { w: 3, col }); txt(ctx, `${i} m`, x + 70, gy - i * px, 32, t, seed + 10 + i, { weight: 700, col }); }
+}
+
 // ---------------------------------------------------------------- escenas (una imagen por frase: ci = número de frase)
 const david = (ctx, x, foot, h, t, seed, o = {}) => persona(ctx, x, foot, h, t, seed, { tipo: 'nino', col: DAVID, barba: false, ...o });
 const saulP = (ctx, x, foot, h, t, seed, o = {}) => persona(ctx, x, foot, h, t, seed, { tipo: 'rey', col: SAUL, ...o });
@@ -836,8 +871,49 @@ const SCENES = {
         piedra(ctx, x, 800, 34, t, 1960 + i, { a });
       }
       rotulo(ctx, '4 GIGANTES DE GAT', 900, 110, 60, t, 1970, k - 1.6, { col: BRONCE });
+    }
+  },
+  anac(ctx, { t, ci, k }) {
+    if (ci === 0) {
+      estrellas(ctx, t, 2300, { n: 60, y1: 420 });
+      muralla(ctx, 470, 800, t, 2301, { gateX: 420 });
+      rotulo(ctx, 'GAT', 420, 440, 64, t, 2302, k - 0.2, { col: FIL });
+      persona(ctx, 300, 1060, 420, t, 2303, { tipo: 'hombre', col: '#b5e06b', dir: 1, cara: 'miedo', brazos: 'cabeza' });
+      [[860, 720], [1220, 780], [1580, 750]].forEach(([x, h], i) => {
+        const a = clamp((k - 0.4 - i * 0.35) / 0.3);
+        ctx.save(); ctx.globalAlpha *= a; goliat(ctx, x, 1040, h, t, 2310 + i * 9, { face: i === 1 ? 'risa' : 'enojado', lance: false }); ctx.restore();
+      });
+      rotulo(ctx, 'HIJOS DE ANAC', 1220, 150, 72, t, 2320, k - 1.0, { col: BRONCE });
+    } else if (ci === 1) {
+      brillo(ctx, 480, 470, 420, 0.35, GOLD);
+      papiro(ctx, 480, 470, 720, 480, t, 2330, clamp(k / 1.8));
+      rotulo(ctx, 'PAPIRO EGIPCIO', 480, 160, 52, t, 2331, k - 0.4, { col: SAMUEL });
+      rotulo(ctx, '≈ 200 años antes de David', 480, 780, 40, t, 2332, k - 1.0, { weight: 700 });
+      const GY = 1040, PX = 300;
+      N(ctx, '02-de-pie', 1060, GY, 1.7 * PX, t, 2333);
+      guerrero(ctx, 1380, GY, 2.35 * PX, t, 2334, { col: '#f2c46d', dir: -1, cara: 'serio', escudo: false });
+      const a = clamp((k - 1.4) / 0.5);
+      ctx.save(); ctx.globalAlpha *= a * 0.25; fillPoly(ctx, [[1560, GY - 2.62 * PX], [1640, GY - 2.62 * PX], [1640, GY - 2.1 * PX], [1560, GY - 2.1 * PX]], RED, 1); ctx.restore();
+      ln(ctx, [[1540, GY - 2.62 * PX], [1660, GY - 2.62 * PX]], t, 2340, { w: 5, col: RED, prog: a });
+      ln(ctx, [[1540, GY - 2.1 * PX], [1660, GY - 2.1 * PX]], t, 2341, { w: 5, col: RED, prog: a });
+      ln(ctx, [[1600, GY], [1600, GY - 2.8 * PX]], t, 2342, { w: 3 });
+      for (let i = 0; i <= 2; i++) ln(ctx, [[1582, GY - i * PX], [1618, GY - i * PX]], t, 2343 + i, { w: 3 });
+      rotulo(ctx, '5 codos', 1770, GY - 2.62 * PX, 40, t, 2350, k - 1.7, { col: RED, weight: 700 });
+      rotulo(ctx, '4 codos', 1770, GY - 2.1 * PX, 40, t, 2351, k - 1.7, { col: RED, weight: 700 });
+    } else if (ci === 2) {
+      suelo(ctx, 1060, t, 2360);
+      const GY = 1050, PX = 268;
+      N(ctx, '02-de-pie', 460, GY, 1.7 * PX, t, 2361);
+      persona(ctx, 860, GY, 2.72 * PX, t, 2362, { tipo: 'hombre', col: HIERRO, dir: 1, cara: 'feliz' });
+      goliat(ctx, 1330, GY, 2.92 * PX, t, 2363, { face: 'enojado', shadow: false, lance: false });
+      regla(ctx, 1690, GY, PX, 3, t, 2370);
+      rotulo(ctx, '1.70 m', 460, GY - 1.7 * PX - 50, 44, t, 2380, k - 0.3, { col: NARR, weight: 700 });
+      rotulo(ctx, '2.72 m', 860, GY - 2.72 * PX - 60, 60, t, 2381, k - 0.9, { col: HIERRO, weight: 700 });
+      rotulo(ctx, 'EL MÁS ALTO MEDIDO', 800, GY - 2.72 * PX - 118, 36, t, 2382, k - 1.2, { col: HIERRO, weight: 700 });
+      rotulo(ctx, '≈ 2.9 m', 1330, GY - 2.92 * PX - 66, 60, t, 2383, k - 1.5, { col: BRONCE });
     } else {
       rayos(ctx, 960, t, 1980, 1, { y1: 720 });
+      suelo(ctx, 820, t, 2385);
       for (let i = 0; i < 4; i++) piedra(ctx, 300 + i * 120, 780, 34, t, 1981 + i, { a: 1 - clamp((k - 0.4) / 0.8) * 0.7 });
       david(ctx, 960, 1110, 820, t, 1990, { dir: 1, brazos: 'orar', cara: 'feliz' });
       corazon(ctx, 1400, 420, 60, t, 1991, { col: GOLD, prog: clamp((k - 0.9) / 0.6) });
