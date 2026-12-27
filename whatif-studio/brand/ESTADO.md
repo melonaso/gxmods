@@ -9,6 +9,10 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 - Rama de trabajo: `claude/eager-lovelace-lirq6o`. Hacer commit y push al terminar cada cosa; no crear PR.
 - Un Short en 0 vistas no se borra ni se vuelve a subir.
 
+## Tanda de cada domingo
+Tarea programada (domingos 7:40 a. m., México) que abre un chat nuevo para los 14 Shorts de la semana. Guía: `brand/DOMINGO.md`.
+Último Short usado: **137**. Última fecha ocupada: **3 ene 2027**. Primera tanda automática: 138–151, del 4 al 10 ene.
+
 ## Flujo de un Short con voz
 1. Guion en `brand/guiones/` (campo `say` con números en palabras). El dueño lo graba en lovevoice.ai y manda el mp3.
 2. `episodes/<ep>/voice.mp3` + `script.json` (copiar uno reciente, p. ej. `short103-supernova`: `tempo 1.15`,
@@ -22,7 +26,7 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
    `bash tools/qa/finalsheet.sh <ep>` → `out/qa/final_<ep>.jpg` (3 cuadros por escena).
 7. Textos: entrada en `brand/copy.json` (indent 2) → `python3 brand/build_copy.py` → `brand/VIDEOS.md` y
    `out/subir/<título>.mp4`. Mandar al dueño el mp4 y su bloque de `VIDEOS.md`.
-- `out/` y `build/` no están en git: en una máquina nueva hay que correr `npm install` y volver a construir.
+- `out/` y `build/` no están en git: en una máquina nueva hay que correr `bash tools/preparar.sh` y volver a construir.
 
 ## Último trabajo
 - Shorts 100–107 terminados y entregados (con textos). Orden de publicación, 2 por día a las 12:00:
