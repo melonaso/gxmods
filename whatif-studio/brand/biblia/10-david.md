@@ -60,12 +60,12 @@ Dibujos hechos a mano. Música y efectos hechos para el canal.
 
 ## Comentario fijado
 ```
-Dato: antes de Goliat, David ya había peleado contra un león y un oso para defender a sus ovejas (1 Samuel 17:34-36). ¿Sabías que la Biblia cuenta eso?
+Dato: la Biblia dice que los últimos hijos de Anac, un pueblo de gigantes, quedaron en Gaza, Gat y Asdod (Josué 11:22)… y Goliat era de Gat. ¿Lo sabías?
 ```
 
-Alternativa (según cuál guste más):
+Alternativa:
 ```
-Dato: la Biblia dice que los últimos hijos de Anac, un pueblo de gigantes, quedaron en Gaza, Gat y Asdod (Josué 11:22)… y Goliat era de Gat. ¿Lo sabías?
+Dato: antes de Goliat, David ya había peleado contra un león y un oso para defender a sus ovejas (1 Samuel 17:34-36). ¿Sabías que la Biblia cuenta eso?
 ```
 
 ## Etiquetas
