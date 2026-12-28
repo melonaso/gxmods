@@ -102,7 +102,7 @@ Si el dueño pide videos nuevos en otro chat: primero «Aviso de tanda repetida�
     `brand/guiones/biblia10-david*.{md,txt}`; ficha `brand/biblia/10-david.md`; miniaturas `biblia/canal/miniatura-david-*.jpg`.
     Los 6 mp3 llegaron (`episodes/biblia10-david/voz/parte1…6.mp3`). El dueño pidió agregar los gigantes antiguos (escena `anac`):
     sus 3 frases llegaron el 28 dic (`voz/extra.mp3`, dentro de la parte 6 en 11.76 s) y `voice.mp3` ya es la voz completa.
-    Antes hubo una prueba con «sentence mix» (`tools/sentencemix/`), solo de muestra. **Falta que el dueño apruebe el video final.**
+    Antes hubo una prueba con «sentence mix» (`tools/sentencemix/`), solo de muestra. **Aprobado por el dueño (28 dic)**; mandado para el **vie 1 ene 12:00** (`out/programar/7b - …`).
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.

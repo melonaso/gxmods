@@ -359,7 +359,7 @@ caracteres: una sola voz de Lovevoice).
 - Identificar partes de Lovevoice sin nombre: Lovevoice deja ≈ 0.3 s en comas y dos puntos y ≈ 1 s en puntos; la secuencia
   corta/larga de cada mp3 (`silencedetect`) se compara con la que sale del texto de cada parte (coincidencias de 0.91–0.98).
 
-## Historia larga 3 — «David y Goliat: la historia completa» (27 dic 2026; con voz desde el 28 dic)
+## Historia larga 3 — «David y Goliat: la historia completa» (27 dic 2026; con voz, aprobado el 28 dic)
 - `episodes/biblia10-david/`: 24 escenas, 69 frases, 13 capítulos (Un pastor de Belén · Dios mira el corazón · El valle de Ela ·
   El gigante · David llega · El león y el oso · Cinco piedras · En el nombre de Dios · Una sola piedra · ¿Por qué cinco piedras? ·
   ¿Hubo más gigantes? · El pastor que fue rey · Tus gigantes). Guion: `brand/guiones/biblia10-david.md`; ficha: `brand/biblia/10-david.md`.

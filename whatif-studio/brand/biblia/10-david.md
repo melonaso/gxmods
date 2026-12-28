@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Historia larga 3 — David y Goliat: la historia completa (con voz, 28 dic 2026; espera aprobación)
+# Biblia a Lápiz · Historia larga 3 — David y Goliat: la historia completa (con voz, aprobado por el dueño el 28 dic 2026)
 
 Animación: `episodes/biblia10-david/` (2560×1440, 60 fps). Guion y voz: `brand/guiones/biblia10-david.md`.
 Voz: `brand/guiones/biblia10-david-voz-partes.txt` (6 partes de < 900 caracteres → `episodes/biblia10-david/voz/parte1…6.mp3`,
