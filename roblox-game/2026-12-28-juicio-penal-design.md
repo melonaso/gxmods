@@ -14,14 +14,14 @@ Idioma: español. Edad objetivo: la clasificación más baja que permita el tema
 
 ## Idea en una frase
 
-En una ciudad pequeña, un jugador comete delitos mientras los demás lo persiguen, clasifican
-jurídicamente lo que hizo en un examen de un minuto y lo llevan a juicio.
+En una ciudad pequeña, de 1 a 3 criminales roban, venden el botín e intentan huir en auto. Si los
+detienen, los demás clasifican lo que hicieron en un examen de un minuto y los llevan a juicio.
 
 ## Roles
 
 | Rol | En la ciudad | En el examen | En el juicio |
 |---|---|---|---|
-| Criminal | Cumple misiones delictivas | **Elige: responder o actuar en custodia** | Acusado |
+| Criminal (1 a 3) | Roba, vende el botín y busca la salida | **Elige: responder o actuar en custodia** | Acusado |
 | Policía | Persigue y detiene | Cumple la custodia y responde (práctica) | Testigo, o **acusado** si hubo fuga |
 | Detective | Reúne pruebas | Responde (práctica) | Aporta las pruebas |
 | Fiscal (Ministerio Público) | Ciudadano y testigo | **Sus respuestas son la acusación** | Presenta pruebas |
@@ -33,16 +33,59 @@ jurídicamente lo que hizo en un examen de un minuto y lo llevan a juicio.
 - La clasificación jurídica la hace el fiscal, no el policía. El policía reporta hechos.
 - Los roles vacíos los cubre el juego. Mínimo para partida: 2 jugadores (criminal y policía).
 
-## Ronda (unos 8 minutos)
+## Ronda (unos 10 minutos)
 
-1. **Ciudad, 4 min.** El criminal recibe misiones. Cada delito cometido registra los hechos y deja
-   de 1 a 3 pruebas. La fase termina con la detención o al acabarse el tiempo.
+1. **Ciudad, 6 min.** Los criminales reúnen dinero y gasolina para salir de la ciudad (ver abajo).
+   Cada delito registra los hechos y deja de 1 a 3 pruebas.
 2. **Examen, 1 min.** Se muestran los hechos y se elige el delito entre 4 opciones. Responden todos
    a la vez. Solo cuentan para la acusación las respuestas del fiscal. Si hubo detención, el
    detenido puede seguir delinquiendo en custodia (ver abajo).
 3. **Juicio, 2 min.** Por cada cargo: el fiscal elige una prueba, la defensa objeta o no, el juez
    condena o absuelve. Si el juez no responde a tiempo, resuelve el juego.
 4. **Resultado, 1 min.** Respuesta correcta, artículo, explicación breve y puntos.
+
+### Fase de ciudad
+
+Género de referencia: juegos de robo y huida, como RUNAWAYS. Se usa la mecánica general, **no** su
+contenido: mapa, nombre, personajes, clases, autos, textos y arte son propios.
+
+**Ciclo del criminal:** elegir un lugar → robar → vender el botín → comprar gasolina → llegar a la
+salida en auto antes de que lo detengan.
+
+| Mecánica | En el juego | Qué enseña |
+|---|---|---|
+| Lugares para robar | Casas, tiendas, restaurante y joyería, con distinto botín y riesgo | Robo, robo con violencia, allanamiento |
+| Autos estacionados | Se pueden tomar para huir | Robo de vehículo (CPF 376 Bis) |
+| Local que compra sin preguntar | Cambia el botín por dinero; lo atiende el juego | Encubrimiento de quien compra (CPF 400, fracción I) |
+| Misiones opcionales | Dan dinero extra y cubren los delitos que no son robo | Fraude, extorsión, amenazas, abuso de confianza, daño |
+| Equipo | Cooperan de 1 a 3 criminales | Coautoría (CPF 13, fracción III) y pandilla (CPF 164 Bis) |
+| Nivel de búsqueda, de 0 a 3 | Sube con cada delito visto por alguien; baja al esconderse | Testigos: cada delito visto suma una prueba testimonial |
+| Salida de la ciudad | Exige una meta de dinero y gasolina. Se abre a los 3 minutos | Evitar la detención |
+
+**Número de criminales:** 1 con 2 a 4 jugadores, 2 con 5 a 7, y 3 con 8 a 10. Los policías que
+falten los controla el juego.
+
+**Cómo termina la fase:**
+
+- **Primera detención:** los demás criminales tienen 60 segundos para llegar a la salida. Mientras
+  tanto el detenido ya puede actuar en custodia, con su mismo límite de 2 delitos.
+- **Todos detenidos, todos fuera o tiempo agotado:** termina de inmediato. Quien siga en la ciudad
+  al agotarse el tiempo no consiguió huir, pero tampoco fue detenido.
+- **Sin detenidos:** no hay juicio. El examen se hace igual, como práctica, y el equipo criminal gana.
+
+**Límite de cargos:** el examen muestra hasta 6 hechos de la ciudad, con prioridad para los más
+graves. En el juicio se resuelven hasta 6 cargos en total. Un delito cometido entre varios es un
+solo cargo para todos ellos.
+
+**Pandilla y asociación delictuosa no son lo mismo:**
+
+- **Pandilla (164 Bis):** tres o más personas que, **sin estar organizadas** con fines delictuosos,
+  cometen juntas un delito. No es un delito aparte: aumenta la pena. Es lo que aplica en el juego.
+- **Asociación delictuosa (164):** formar parte de una banda de tres o más **con propósito de
+  delinquir**. Es un delito por sí mismo. Se reserva para casos del modo estudio.
+
+**Alcance técnico:** una sola ciudad pequeña y una salida. Autos sencillos: subir, conducir y
+gasolina. Sin talleres, mejoras ni mundo abierto.
 
 ### Delitos en custodia (durante el examen)
 
@@ -62,7 +105,7 @@ Reglas:
   sus cargos.
 - **Fuga consumada:** si sale, su proceso se suspende y en su lugar **se juzga al policía** (ver
   abajo). Debe ser difícil: un minijuego de habilidad, con un solo intento.
-- Si nadie detuvo al criminal en la ciudad, no hay fase de custodia.
+- Solo pasan por custodia los criminales detenidos en la ciudad.
 
 | Delito | Artículo | Acción | Con qué se confunde |
 |---|---|---|---|
@@ -128,6 +171,7 @@ soborno al policía, que lo acepta o lo rechaza.
 - Juez: suma cuando su resolución coincide con los hechos y las pruebas.
 - Criminal: suma por delito no acusado o absuelto; **el doble si fue en custodia**. La fuga consumada
   da un premio aparte, sin duplicar los delitos pendientes.
+- Criminal que sale de la ciudad: conserva el dinero reunido como puntos.
 - Policía: suma por detener y por cumplir los deberes de custodia.
 - Todos: monedas por cada acierto en el examen, sea cual sea su rol.
 
@@ -160,6 +204,8 @@ Cotejados el 2026-12-28 con los textos de la Cámara de Diputados: CPF (última 
 | Fraude | CPF 386 | Obtiene la cosa o un lucro mediante engaño o aprovechando un error | Vender joyas falsas como auténticas | Abuso de confianza |
 | Fraude (servicio no pagado) | CPF 387, fracción IV | Consume o recibe un servicio en un comercio y no paga | Comer en el restaurante e irse | Robo |
 | Extorsión | **LGE 15** | Obliga a otro a dar, hacer, dejar de hacer o tolerar algo, con beneficio o daño | Exigir una cuota semanal a un tendero | Robo con violencia, amenazas |
+| Robo de vehículo | CPF 376 Bis | Robo cuyo objeto es un auto registrable; pena propia, mucho mayor | Tomar un auto estacionado para huir | Robo simple |
+| Encubrimiento | CPF 400, fracción I | Compra o recibe lo robado, sin haber participado en el robo | Lo comete el local que compra el botín | Robo |
 | Amenazas | CPF 282 | Amenaza con causar un mal, sin obtener nada a cambio | Intimidar a un vecino | Extorsión |
 | Allanamiento de morada | CPF 285 | Se introduce sin permiso en una casa habitada | Entrar a una casa sin llevarse nada | Robo |
 | Daño en propiedad ajena | CPF **399** | Daña, destruye o deteriora cosa ajena | Romper un escaparate | Robo |
@@ -200,12 +246,14 @@ Delitos sexuales, drogas, sangre, y casos basados en personas reales.
 ## Entregas
 
 1. **Modo estudio** con 20 casos verificados.
-2. **Ciudad**: criminal, policía, misiones y registro de hechos.
-3. **Examen, custodia y juicio** con roles cubiertos por el juego.
-4. Detective, prueba ilícita, cosméticos y más casos.
+2. **Ciudad a pie**: robar, vender el botín, nivel de búsqueda, policía y registro de hechos.
+3. **Examen, custodia y juicio** con roles cubiertos por el juego. Aquí la ronda ya es jugable.
+4. **Autos**, gasolina y salida de la ciudad. Hasta entonces, la salida se cruza a pie.
+5. Detective, prueba ilícita, cosméticos y más casos.
 
 ## Riesgos
 
+- **Autos**: son lo más costoso de hacer bien. Por eso van después de tener una ronda jugable.
 - **Público más pequeño**: español y tema mexicano. Se acepta porque la prioridad es aprender.
 - **Pocos jugadores al inicio**: por eso el modo estudio y los roles cubiertos por el juego.
 - **Reformas al código**: cada caso guarda la fecha en que se verificó.
