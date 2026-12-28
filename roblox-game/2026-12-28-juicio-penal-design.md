@@ -22,7 +22,7 @@ jurídicamente lo que hizo en un examen de un minuto y lo llevan a juicio.
 | Rol | En la ciudad | En el examen | En el juicio |
 |---|---|---|---|
 | Criminal | Cumple misiones delictivas | **Elige: responder o actuar en custodia** | Acusado |
-| Policía | Persigue y detiene | Responde (práctica) | Testigo |
+| Policía | Persigue y detiene | Cumple la custodia y responde (práctica) | Testigo, o **acusado** si hubo fuga |
 | Detective | Reúne pruebas | Responde (práctica) | Aporta las pruebas |
 | Fiscal (Ministerio Público) | Ciudadano y testigo | **Sus respuestas son la acusación** | Presenta pruebas |
 | Defensor | Ciudadano y testigo | Responde (práctica) | Ataca cargos y pruebas |
@@ -58,8 +58,10 @@ Reglas:
   20 segundos** para responderlas. Si no hubo delitos nuevos, se pasa directo al juicio.
 - **Riesgo:** la celda tiene cámara, así que siempre queda al menos una prueba.
 - **Premio:** si no se acusa o se absuelve, vale el **doble** de puntos para el criminal.
-- **Fuga:** si sale de la comandancia, es evasión consumada; si lo detienen dentro, es tentativa. En
-  ambos casos vuelve a la celda para el juicio.
+- **Fuga frustrada:** si lo detienen dentro de la comandancia, es tentativa de evasión y se suma a
+  sus cargos.
+- **Fuga consumada:** si sale, su proceso se suspende y en su lugar **se juzga al policía** (ver
+  abajo). Debe ser difícil: un minijuego de habilidad, con un solo intento.
 - Si nadie detuvo al criminal en la ciudad, no hay fase de custodia.
 
 | Delito | Artículo | Acción | Con qué se confunde |
@@ -77,6 +79,41 @@ Notas:
 - Ofrecer el soborno ya es cohecho, aunque el custodio lo rechace: la fracción II dice "dé,
   prometa o entregue".
 - Simplificación: el juego juzga estos delitos en el mismo juicio que los de la ciudad.
+- El custodio es agente federal, para que aplique el artículo 222 (servidor público según el 212).
+
+### Juicio al policía (solo si el detenido se fuga)
+
+Sustituye al juicio del criminal, así que la ronda dura lo mismo. El examen ya respondido sigue
+dando puntos.
+
+**Deberes de custodia.** Al llegar a la comandancia, el policía tiene 10 segundos antes del examen
+para cumplir tres pasos:
+
+1. Registrar al detenido (le quita la ganzúa).
+2. Cerrar la celda con llave.
+3. Avisar al custodio de turno.
+
+Cada paso omitido facilita la fuga y queda en la bitácora, que es la prueba principal. Con los tres
+cumplidos la fuga todavía es posible, pero muy difícil. El detenido también puede ofrecerle un
+soborno al policía, que lo acepta o lo rechaza.
+
+**Pregunta para todos, 15 segundos:** ¿qué cometió el policía? Decide la respuesta del fiscal.
+
+| Lo que ocurrió | Respuesta correcta | Fundamento |
+|---|---|---|
+| Omitió algún deber por descuido | Evasión de presos **culposa** | CPF 150, 9 y 60 |
+| Dejó abierto a propósito | Evasión de presos **dolosa**, agravada por ser servidor público | CPF 150, párrafo segundo |
+| Aceptó dinero para dejarlo ir | Cohecho **y** evasión dolosa | CPF 222, fracción I, y 150 |
+| Cumplió todo y aun así se fugó | **No hay delito**: no violó un deber de cuidado | CPF 9 y 15, fracción II |
+
+- El juego distingue descuido de intención así: omitir un paso es culpa; pulsar "dejar abierto" es
+  dolo.
+- El detenido que se fuga responde por su propia evasión (154), aparte de lo que se resuelva sobre
+  el policía.
+- Si el criminal nunca fue detenido, el policía **no** va a juicio: sin detenido no hay evasión.
+- Fundamento de la suspensión: CNPP 331, fracción I. El proceso puede reabrirse después (CNPP 332).
+- Puntos: el policía gana si lo absuelven con razón y pierde si lo condenan. El fiscal pierde
+  puntos si acusa a un policía que cumplió.
 
 ### Reglas del juicio
 
@@ -89,7 +126,9 @@ Notas:
 - Fiscal: suma por cargo correcto y probado; **resta por cargo que no ocurrió**.
 - Defensa: suma por tirar cargos falsos, mal clasificados o con prueba ilícita.
 - Juez: suma cuando su resolución coincide con los hechos y las pruebas.
-- Criminal: suma por delito no acusado o absuelto; **el doble si fue en custodia**.
+- Criminal: suma por delito no acusado o absuelto; **el doble si fue en custodia**. La fuga consumada
+  da un premio aparte, sin duplicar los delitos pendientes.
+- Policía: suma por detener y por cumplir los deberes de custodia.
 - Todos: monedas por cada acierto en el examen, sea cual sea su rol.
 
 ## Modo estudio (se construye primero)
