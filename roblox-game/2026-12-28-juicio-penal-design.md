@@ -1,6 +1,6 @@
 # Juego de derecho penal: diseño
 
-Estado: **aprobado** (2026-12-28). Título provisional: por definir.
+Estado: **aprobado** (2026-12-28), salvo la lista de modos, por confirmar. Título provisional: por definir.
 
 ## Objetivo
 
@@ -14,14 +14,14 @@ Idioma: español. Edad objetivo: la clasificación más baja que permita el tema
 
 ## Idea en una frase
 
-En una ciudad pequeña, de 1 a 3 criminales roban, venden el botín e intentan huir en auto. Si los
+En una ciudad pequeña, de 1 a 3 criminales cometen los delitos del modo que tocó en la partida. Si los
 detienen, los demás clasifican lo que hicieron en un examen de un minuto y los llevan a juicio.
 
 ## Roles
 
 | Rol | En la ciudad | En el examen | En el juicio |
 |---|---|---|---|
-| Criminal (1 a 3) | Roba, vende el botín y busca la salida | **Elige: responder o actuar en custodia** | Acusado |
+| Criminal (1 a 3) | Cumple los objetivos del modo y busca su escondite | **Elige: responder o actuar en custodia** | Acusado |
 | Policía | Persigue y detiene | Cumple la custodia y responde (práctica) | Testigo, o **acusado** si hubo fuga |
 | Detective | Reúne pruebas | Responde (práctica) | Aporta las pruebas |
 | Fiscal (Ministerio Público) | Ciudadano y testigo | **Sus respuestas son la acusación** | Presenta pruebas |
@@ -35,7 +35,7 @@ detienen, los demás clasifican lo que hicieron en un examen de un minuto y los 
 
 ## Ronda (unos 10 minutos)
 
-1. **Ciudad, 6 min.** Los criminales reúnen dinero y gasolina para salir de la ciudad (ver abajo).
+1. **Ciudad, 6 min.** Los criminales cumplen los objetivos del modo de la partida (ver abajo).
    Cada delito registra los hechos y deja de 1 a 3 pruebas.
 2. **Examen, 1 min.** Se muestran los hechos y se elige el delito entre 4 opciones. Responden todos
    a la vez. Solo cuentan para la acusación las respuestas del fiscal. Si hubo detención, el
@@ -44,38 +44,43 @@ detienen, los demás clasifican lo que hicieron en un examen de un minuto y los 
    condena o absuelve. Si el juez no responde a tiempo, resuelve el juego.
 4. **Resultado, 1 min.** Respuesta correcta, artículo, explicación breve y puntos.
 
-### Fase de ciudad
+### Fase de ciudad: 5 modos
 
-Género de referencia: juegos de robo y huida, como RUNAWAYS. Se usa la mecánica general, **no** su
-contenido: mapa, nombre, personajes, clases, autos, textos y arte son propios.
+Cada partida sortea un modo. El modo cambia la **mecánica**, los **delitos** y la forma de atrapar al
+criminal. Examen, custodia y juicio son iguales en todos. No hay venta de botín, gasolina ni huida en
+auto: el juego no debe ser una versión de RUNAWAYS con juicio.
 
-**Ciclo del criminal:** elegir un lugar → robar → vender el botín → comprar gasolina → llegar a la
-salida en auto antes de que lo detengan.
+Los 5 modos son áreas del derecho penal. **Pendiente de confirmar con el dueño.**
 
-| Mecánica | En el juego | Qué enseña |
-|---|---|---|
-| Lugares para robar | Casas, tiendas, restaurante y joyería, con distinto botín y riesgo | Robo, robo con violencia, allanamiento |
-| Autos estacionados | Se pueden tomar para huir | Robo de vehículo (CPF 376 Bis) |
-| Local que compra sin preguntar | Cambia el botín por dinero; lo atiende el juego | Encubrimiento de quien compra (CPF 400, fracción I) |
-| Misiones opcionales | Dan dinero extra y cubren los delitos que no son robo | Fraude, extorsión, amenazas, abuso de confianza, daño |
-| Equipo | Cooperan de 1 a 3 criminales | Coautoría (CPF 13, fracción III) y pandilla (CPF 164 Bis) |
-| Nivel de búsqueda, de 0 a 3 | Sube con cada delito visto por alguien; baja al esconderse | Testigos: cada delito visto suma una prueba testimonial |
-| Salida de la ciudad | Exige una meta de dinero y gasolina. Se abre a los 3 minutos | Evitar la detención |
+| Modo | Mecánica del criminal | Cómo lo atrapan | 5 casos |
+|---|---|---|---|
+| **1. Patrimonio** | Sigilo: actuar en tiendas y casas sin que lo vean | Alarmas, cámaras y testigos | Robo (367), abuso de confianza (382), fraude (386), extorsión (LGE 15), daño (399) |
+| **2. Personas y hogar** | Disfraz: parece un ciudadano más y tiene objetivos marcados | Distinguir a quien ataca de quien se defiende | Lesiones (288), amenazas (282), allanamiento (285), venganza (288), legítima defensa (15, fr. IV: no es delito) |
+| **3. Corrupción** | Infiltrado: es un funcionario más del ayuntamiento y todos tienen tareas | Revisar expedientes y encontrar al que no cuadra | Cohecho (222, fr. I), peculado (223), concusión (218), tráfico de influencia (221), abuso de autoridad (215, fr. III) |
+| **4. Falsificación** | Taller: fabrica documentos en un minijuego y luego los usa | Inspeccionar documentos y hallar el error | Moneda falsa (234), firma falsa (243 y 244, fr. I), certificado médico falso (246, fr. III), hacerse pasar por funcionario (250, fr. I), ejercer una profesión sin título (250, fr. II) |
+| **5. Informática** | Hackeo: resolver acertijos en terminales repartidas por la ciudad | Seguir el rastro de la red y cerrar terminales | Borrar datos protegidos (211 bis 1), copiarlos (211 bis 1, párr. segundo), sistema del Estado (211 bis 2), empleado autorizado que abusa (211 bis 3), sistema de un banco (211 bis 4) |
 
-**Número de criminales:** 1 con 2 a 4 jugadores, 2 con 5 a 7, y 3 con 8 a 10. Los policías que
-falten los controla el juego.
+Artículos cotejados el 2026-12-28 con el CPF vigente.
+
+**Reglas comunes:**
+
+- Cada modo tiene **5 objetivos, uno por caso**. Los criminales cometen todos los que puedan.
+- Con 3 objetivos cumplidos se abre su escondite. Llegar a él es escapar; seguir da más puntos y más
+  riesgo. Los que quedan sin cumplir no se preguntan en el examen.
+- Cada objetivo solo se cumple una vez por ronda, así que hay **5 cargos como máximo**, más los de
+  custodia.
+- **Criminales:** 1 con 2 a 4 jugadores, 2 con 5 a 7, y 3 con 8 a 10. Los policías que falten los
+  controla el juego.
+- **Detener a un inocente** resta puntos y lo deja libre. En el modo 2 incluye detener a quien se
+  defendía.
+- Los 5 modos usan **la misma ciudad**. Cambian los edificios activos y los objetos.
 
 **Cómo termina la fase:**
 
-- **Primera detención:** los demás criminales tienen 60 segundos para llegar a la salida. Mientras
+- **Primera detención:** los demás criminales tienen 60 segundos para llegar al escondite. Mientras
   tanto el detenido ya puede actuar en custodia, con su mismo límite de 2 delitos.
-- **Todos detenidos, todos fuera o tiempo agotado:** termina de inmediato. Quien siga en la ciudad
-  al agotarse el tiempo no consiguió huir, pero tampoco fue detenido.
+- **Todos detenidos, todos fuera o tiempo agotado:** termina de inmediato.
 - **Sin detenidos:** no hay juicio. El examen se hace igual, como práctica, y el equipo criminal gana.
-
-**Límite de cargos:** el examen muestra hasta 6 hechos de la ciudad, con prioridad para los más
-graves. En el juicio se resuelven hasta 6 cargos en total. Un delito cometido entre varios es un
-solo cargo para todos ellos.
 
 **Pandilla y asociación delictuosa no son lo mismo:**
 
@@ -83,9 +88,6 @@ solo cargo para todos ellos.
   cometen juntas un delito. No es un delito aparte: aumenta la pena. Es lo que aplica en el juego.
 - **Asociación delictuosa (164):** formar parte de una banda de tres o más **con propósito de
   delinquir**. Es un delito por sí mismo. Se reserva para casos del modo estudio.
-
-**Alcance técnico:** una sola ciudad pequeña y una salida. Autos sencillos: subir, conducir y
-gasolina. Sin talleres, mejoras ni mundo abierto.
 
 ### Delitos en custodia (durante el examen)
 
@@ -171,7 +173,7 @@ soborno al policía, que lo acepta o lo rechaza.
 - Juez: suma cuando su resolución coincide con los hechos y las pruebas.
 - Criminal: suma por delito no acusado o absuelto; **el doble si fue en custodia**. La fuga consumada
   da un premio aparte, sin duplicar los delitos pendientes.
-- Criminal que sale de la ciudad: conserva el dinero reunido como puntos.
+- Criminal que llega a su escondite: conserva los puntos de todos sus objetivos.
 - Policía: suma por detener y por cumplir los deberes de custodia.
 - Todos: monedas por cada acierto en el examen, sea cual sea su rol.
 
@@ -190,7 +192,7 @@ genera `casos.md` para leerlos.
 
 Un caso **no se publica** hasta cotejar su artículo con el texto vigente de la Cámara de Diputados.
 
-### Delitos de la primera versión
+### Delitos del modo estudio
 
 Cotejados el 2026-12-28 con los textos de la Cámara de Diputados: CPF (última reforma DOF
 13-11-2026), Ley General en materia de Extorsión (LGE, DOF 28-11-2025), CNPP (última reforma DOF
@@ -204,8 +206,6 @@ Cotejados el 2026-12-28 con los textos de la Cámara de Diputados: CPF (última 
 | Fraude | CPF 386 | Obtiene la cosa o un lucro mediante engaño o aprovechando un error | Vender joyas falsas como auténticas | Abuso de confianza |
 | Fraude (servicio no pagado) | CPF 387, fracción IV | Consume o recibe un servicio en un comercio y no paga | Comer en el restaurante e irse | Robo |
 | Extorsión | **LGE 15** | Obliga a otro a dar, hacer, dejar de hacer o tolerar algo, con beneficio o daño | Exigir una cuota semanal a un tendero | Robo con violencia, amenazas |
-| Robo de vehículo | CPF 376 Bis | Robo cuyo objeto es un auto registrable; pena propia, mucho mayor | Tomar un auto estacionado para huir | Robo simple |
-| Encubrimiento | CPF 400, fracción I | Compra o recibe lo robado, sin haber participado en el robo | Lo comete el local que compra el botín | Robo |
 | Amenazas | CPF 282 | Amenaza con causar un mal, sin obtener nada a cambio | Intimidar a un vecino | Extorsión |
 | Allanamiento de morada | CPF 285 | Se introduce sin permiso en una casa habitada | Entrar a una casa sin llevarse nada | Robo |
 | Daño en propiedad ajena | CPF **399** | Daña, destruye o deteriora cosa ajena | Romper un escaparate | Robo |
@@ -246,14 +246,20 @@ Delitos sexuales, drogas, sangre, y casos basados en personas reales.
 ## Entregas
 
 1. **Modo estudio** con 20 casos verificados.
-2. **Ciudad a pie**: robar, vender el botín, nivel de búsqueda, policía y registro de hechos.
+2. **Modo 1 (Patrimonio)**: ciudad, sigilo, policía y registro de hechos.
 3. **Examen, custodia y juicio** con roles cubiertos por el juego. Aquí la ronda ya es jugable.
-4. **Autos**, gasolina y salida de la ciudad. Hasta entonces, la salida se cruza a pie.
+4. **Modos 2 a 5**, uno por uno. Cada uno se prueba antes de empezar el siguiente.
 5. Detective, prueba ilícita, cosméticos y más casos.
+
+### Banco de casos: qué hay y qué falta
+
+- **Ya escritos (20):** los 10 de los modos 1 y 2, y 10 extra (parte general, custodia y variantes).
+- **Por escribir (15):** los 5 de cada uno de los modos 3, 4 y 5.
 
 ## Riesgos
 
-- **Autos**: son lo más costoso de hacer bien. Por eso van después de tener una ronda jugable.
+- **Cinco mecánicas** equivalen casi a cinco juegos pequeños. Por eso se construyen de una en una y
+  comparten ciudad, examen y juicio.
 - **Público más pequeño**: español y tema mexicano. Se acepta porque la prioridad es aprender.
 - **Pocos jugadores al inicio**: por eso el modo estudio y los roles cubiertos por el juego.
 - **Reformas al código**: cada caso guarda la fecha en que se verificó.
