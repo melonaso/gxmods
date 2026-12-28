@@ -1,6 +1,6 @@
-# Juego de derecho penal: diseño (borrador)
+# Juego de derecho penal: diseño
 
-Estado: **borrador, pendiente de aprobación**. Título provisional: por definir.
+Estado: **aprobado** (2026-12-28). Título provisional: por definir.
 
 ## Objetivo
 
@@ -69,7 +69,7 @@ Reglas:
 | Cohecho | CPF 222, fracción II | Ofrecer dinero al custodio para que lo deje salir | Extorsión |
 | Evasión | CPF 154 | Forzar la puerta y fugarse | Resistencia |
 | Resistencia de particulares | CPF 180 | Oponerse por la fuerza a una orden legítima del custodio | Lesiones |
-| Amenazas a testigo o víctima | CPF 282, párrafo tercero | Usar la llamada para intimidar al testigo | Amenazas simples |
+| Amenazas a testigo o víctima | CPF 282, párrafo tercero | Usar la llamada para amenazar a un testigo por haberlo denunciado, sin exigirle nada | Amenazas simples |
 | Daño a bien de seguridad pública | CPF 399, párrafo tercero | Romper la cámara o la patrulla | Daño simple |
 | Lesiones a un agente | CPF 288, 289 y 189 | Golpear al custodio | Resistencia |
 
@@ -140,6 +140,9 @@ Los casos fallados se repiten más. Usa el mismo banco de casos que la ronda.
 
 Cada caso tiene: hechos, delito correcto, 3 opciones falsas verosímiles, artículo, explicación
 de por qué es ese delito y no los otros, y estado de verificación.
+
+Los 20 casos del modo estudio están en `juicio-penal/casos.json`. `generar_md.py` los valida y
+genera `casos.md` para leerlos.
 
 Un caso **no se publica** hasta cotejar su artículo con el texto vigente de la Cámara de Diputados.
 

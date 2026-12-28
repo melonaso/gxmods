@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "verificado": "2026-12-28",
+  "aviso": "Juego educativo. Simplifica la ley y el proceso. No es asesoría legal.",
+  "fuentes": {
+    "CPF": "Código Penal Federal, última reforma DOF 13-11-2026",
+    "LGE": "Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, DOF 28-11-2025"
+  },
+  "casos": [
+    {
+      "id": "robo-tienda", "tema": "Patrimonio", "nivel": 1,
+      "hechos": "Una persona entra a una tienda, guarda unos audífonos en su mochila y sale sin pagar. Nadie la ve.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Robo",
+      "articulos": ["CPF 367"],
+      "explicacion": "Se apoderó de una cosa ajena mueble, sin derecho y sin consentimiento de quien podía disponer de ella. Que nadie la viera no cambia el delito, solo dificulta probarlo.",
+      "clave": "Robo = apoderarse de lo que nunca le entregaron.",
+      "falsas": [
+        {"texto": "Fraude", "porque": "No engañó a nadie para obtener los audífonos."},
+        {"texto": "Abuso de confianza", "porque": "La tienda no le había entregado los audífonos en tenencia."},
+        {"texto": "Allanamiento de morada", "porque": "Es un comercio abierto al público, no una casa habitada."}
+      ]
+    },
+    {
+      "id": "robo-consumado", "tema": "Patrimonio", "nivel": 2,
+      "hechos": "Una persona toma una mochila ajena de una banca y corre con ella. Media cuadra después la persiguen, así que la tira al suelo y escapa. El dueño recupera su mochila completa.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Robo consumado",
+      "articulos": ["CPF 367", "CPF 369"],
+      "explicacion": "El robo se considera consumado desde que el ladrón tiene la cosa en su poder, aunque después la abandone o se la quiten.",
+      "clave": "El robo se consuma al tener la cosa, no al quedársela.",
+      "falsas": [
+        {"texto": "Tentativa de robo", "porque": "Ya tuvo la mochila en su poder, así que el robo se completó."},
+        {"texto": "No hay delito, porque el dueño la recuperó", "porque": "Recuperar la cosa no borra el robo ya consumado."},
+        {"texto": "Daño en propiedad ajena", "porque": "La mochila no se dañó ni se destruyó."}
+      ]
+    },
+    {
+      "id": "robo-violencia", "tema": "Patrimonio", "nivel": 1,
+      "hechos": "En la calle, una persona empuja a otra contra la pared, le arranca el bolso y huye. La víctima no queda lesionada.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Robo con violencia",
+      "articulos": ["CPF 367", "CPF 372", "CPF 373"],
+      "explicacion": "Usó fuerza material sobre la víctima para apoderarse del bolso. Eso es violencia física en el robo y agrega pena a la del robo simple.",
+      "clave": "Fuerza o amenaza inmediata para apoderarse = robo con violencia.",
+      "falsas": [
+        {"texto": "Robo simple", "porque": "El empujón fue el medio para quitarle el bolso, y esa violencia agrava el robo."},
+        {"texto": "Extorsión", "porque": "No obligó a la víctima a dar o hacer algo: le arrancó el bolso directamente."},
+        {"texto": "Lesiones", "porque": "No hubo daño en la salud ni huella en el cuerpo."}
+      ]
+    },
+    {
+      "id": "abuso-bicicleta", "tema": "Patrimonio", "nivel": 1,
+      "hechos": "Una persona pide prestada una bicicleta por una semana y piensa devolverla. A los tres días cambia de idea y se la regala a su primo como si fuera suya.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Abuso de confianza",
+      "articulos": ["CPF 382"],
+      "explicacion": "Le habían transmitido la tenencia de la bicicleta, pero no el dominio. Al regalarla dispuso de una cosa ajena en perjuicio del dueño.",
+      "clave": "Abuso de confianza = ya la tenía de forma legítima y dispone de ella.",
+      "falsas": [
+        {"texto": "Robo", "porque": "No se apoderó de ella sin consentimiento: el dueño se la prestó."},
+        {"texto": "Fraude", "porque": "No usó engaño para obtenerla; la intención cambió después."},
+        {"texto": "No hay delito, es un asunto entre particulares", "porque": "Disponer de la cosa prestada está previsto como delito."}
+      ]
+    },
+    {
+      "id": "fraude-joyas", "tema": "Patrimonio", "nivel": 1,
+      "hechos": "Una persona vende un collar de vidrio y asegura que es de diamantes, con un certificado que sabe que es falso. El comprador le cree y paga.",
+      "pregunta": "¿Qué delito cometió contra el comprador?",
+      "correcta": "Fraude",
+      "articulos": ["CPF 386"],
+      "explicacion": "Engañó al comprador y por ese engaño obtuvo un lucro indebido. La víctima entregó el dinero por voluntad propia, pero engañada.",
+      "clave": "Fraude = la víctima entrega, pero porque la engañaron.",
+      "falsas": [
+        {"texto": "Robo", "porque": "El comprador entregó el dinero; nadie se apoderó de él sin su consentimiento."},
+        {"texto": "Abuso de confianza", "porque": "No le dieron el dinero en tenencia para cuidarlo o devolverlo."},
+        {"texto": "No hay delito, porque el comprador aceptó", "porque": "Su aceptación se obtuvo con engaño."}
+      ]
+    },
+    {
+      "id": "fraude-restaurante", "tema": "Patrimonio", "nivel": 2,
+      "hechos": "Una persona pide una cena completa en un restaurante, la come y se va sin pagar.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Fraude",
+      "articulos": ["CPF 387, fracción IV"],
+      "explicacion": "La ley castiga con las penas del fraude a quien se hace servir algo o acepta un servicio en un establecimiento comercial y no paga el importe.",
+      "clave": "Consumir y no pagar en un comercio = fraude, por mención expresa.",
+      "falsas": [
+        {"texto": "Robo", "porque": "El restaurante le sirvió la comida; no se apoderó de ella sin consentimiento."},
+        {"texto": "Abuso de confianza", "porque": "No le entregaron la comida para guardarla o devolverla."},
+        {"texto": "No hay delito, solo una deuda", "porque": "Esta conducta está prevista de forma expresa en la ley penal."}
+      ]
+    },
+    {
+      "id": "extorsion-cuota", "tema": "Patrimonio", "nivel": 2,
+      "hechos": "Una persona le dice a un tendero que cada semana debe entregarle dinero o le quemará el negocio. Por miedo, el tendero paga.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Extorsión",
+      "articulos": ["LGE 15", "LGE 16, fracción II"],
+      "explicacion": "Sin derecho, obligó a otro a dar algo y obtuvo un beneficio. La pena aumenta porque la víctima realiza actividades comerciales. Desde el 28 de noviembre de 2025 este delito está en una ley general y ya no en el artículo 390 del Código Penal Federal.",
+      "clave": "Extorsión = obligar a otro a dar, hacer, dejar de hacer o tolerar.",
+      "falsas": [
+        {"texto": "Amenazas", "porque": "No se quedó en la amenaza: la usó para obligarlo a pagar y obtuvo el dinero."},
+        {"texto": "Robo con violencia", "porque": "No le arrebató el dinero con un mal inmediato; lo obligó a entregar pagos bajo un mal futuro."},
+        {"texto": "Fraude", "porque": "El tendero pagó por miedo, no por un engaño."}
+      ]
+    },
+    {
+      "id": "amenazas-vecino", "tema": "Personas", "nivel": 1,
+      "hechos": "Después de una discusión, una persona le escribe a su vecino: \"Un día de estos te voy a romper todos los vidrios de la casa\". No le pide nada y no llega a hacerlo.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Amenazas",
+      "articulos": ["CPF 282, fracción I"],
+      "explicacion": "Amenazó a otro con causarle un mal en sus bienes. El delito no exige que la amenaza se cumpla.",
+      "clave": "Amenazar sin exigir nada = amenazas.",
+      "falsas": [
+        {"texto": "Extorsión", "porque": "No lo obligó a dar, hacer, dejar de hacer ni tolerar algo."},
+        {"texto": "Tentativa de daño en propiedad ajena", "porque": "No empezó a ejecutar el daño; solo lo anunció."},
+        {"texto": "No hay delito, porque no pasó nada", "porque": "La amenaza por sí misma está prevista como delito."}
+      ]
+    },
+    {
+      "id": "allanamiento-curioso", "tema": "Personas", "nivel": 1,
+      "hechos": "Una persona ve abierta la puerta de una casa habitada. Entra sin permiso solo para ver cómo es por dentro, da una vuelta por la sala y se va sin tocar nada.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Allanamiento de morada",
+      "articulos": ["CPF 285"],
+      "explicacion": "Se introdujo en una casa habitada sin motivo justificado y sin permiso de quien podía darlo. No hace falta que quiera robar ni que fuerce la puerta.",
+      "clave": "Entrar sin permiso a una casa habitada ya es delito.",
+      "falsas": [
+        {"texto": "Tentativa de robo", "porque": "No tenía intención de tomar nada ni empezó a hacerlo."},
+        {"texto": "No hay delito, porque la puerta estaba abierta", "porque": "Una puerta abierta no equivale a permiso."},
+        {"texto": "Daño en propiedad ajena", "porque": "No dañó ni deterioró nada."}
+      ]
+    },
+    {
+      "id": "dano-escaparate", "tema": "Patrimonio", "nivel": 1,
+      "hechos": "Enojada con el dueño de una zapatería cerrada, una persona lanza una piedra y rompe el escaparate a propósito. No entra ni toma nada.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Daño en propiedad ajena",
+      "articulos": ["CPF 399"],
+      "explicacion": "Causó de forma intencional la destrucción de una cosa ajena. Se sanciona con las penas del robo simple, pero no es robo.",
+      "clave": "Destruir lo ajeno sin llevárselo = daño.",
+      "falsas": [
+        {"texto": "Tentativa de robo", "porque": "Nada indica que quisiera apoderarse de algo."},
+        {"texto": "Allanamiento de morada", "porque": "No entró, y además no es una casa habitada."},
+        {"texto": "Amenazas", "porque": "No anunció un mal: lo causó directamente."}
+      ]
+    },
+    {
+      "id": "lesiones-golpe", "tema": "Personas", "nivel": 1,
+      "hechos": "En una discusión, una persona le da un puñetazo en el brazo a otra y se detiene. El golpe deja un moretón que sana en cinco días.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Lesiones",
+      "articulos": ["CPF 288", "CPF 289"],
+      "explicacion": "Una contusión que deja huella en el cuerpo es una lesión. Como no puso en peligro la vida y sanó en menos de quince días, es de las menos graves y se persigue por querella, es decir, a petición de la víctima.",
+      "clave": "Huella material en el cuerpo por causa externa = lesión.",
+      "falsas": [
+        {"texto": "Tentativa de homicidio", "porque": "Un golpe en el brazo, que además detuvo, no muestra intención de matar."},
+        {"texto": "Amenazas", "porque": "No anunció un mal: golpeó."},
+        {"texto": "No hay delito, porque sanó pronto", "porque": "El tiempo de curación influye en la pena, no en que exista lesión."}
+      ]
+    },
+    {
+      "id": "tentativa-vitrina", "tema": "Parte general", "nivel": 2,
+      "hechos": "Una persona intenta abrir con una ganzúa la vitrina de una joyería para llevarse un reloj. Antes de lograrlo, un guardia la detiene. No llegó a tocar el reloj.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Tentativa de robo",
+      "articulos": ["CPF 12", "CPF 367"],
+      "explicacion": "Empezó a ejecutar el robo y no lo consumó por una causa ajena a su voluntad: la detuvo el guardia. Si hubiera desistido por decisión propia, no habría pena por la tentativa.",
+      "clave": "Empezar a ejecutar + no lograrlo por causa ajena = tentativa.",
+      "falsas": [
+        {"texto": "Robo consumado", "porque": "Nunca tuvo el reloj en su poder."},
+        {"texto": "No hay delito, porque no se llevó nada", "porque": "La tentativa punible también se castiga."},
+        {"texto": "Abuso de confianza", "porque": "Nadie le había entregado el reloj."}
+      ]
+    },
+    {
+      "id": "error-paraguas", "tema": "Parte general", "nivel": 3,
+      "hechos": "Al salir de un café, una persona toma un paraguas negro convencida de que es el suyo. Es de otro cliente. El suyo, idéntico, seguía en el mismo lugar. Al darse cuenta, lo devuelve.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "No hay delito",
+      "articulos": ["CPF 15, fracción VIII, inciso A", "CPF 60", "CPF 66"],
+      "explicacion": "Creyó que la cosa era suya: se equivocó sobre un elemento esencial del robo, que la cosa sea ajena. Aunque pudiera haber puesto más atención, el robo no está en la lista de delitos que se castigan por descuido.",
+      "clave": "No existe el robo por descuido.",
+      "falsas": [
+        {"texto": "Robo", "porque": "Le faltó el dolo: no sabía que el paraguas era ajeno."},
+        {"texto": "Robo culposo", "porque": "Esa figura no existe: el artículo 60 no incluye el robo."},
+        {"texto": "Abuso de confianza", "porque": "Nadie le entregó el paraguas en tenencia, y tampoco sabía que era ajeno."}
+      ]
+    },
+    {
+      "id": "dano-culposo", "tema": "Parte general", "nivel": 3,
+      "hechos": "Junto al ventanal de una panadería hay un letrero: \"Prohibido jugar con pelota\". Una persona adulta lo lee, juega ahí de todos modos confiando en que no pasará nada y rompe el vidrio sin querer.",
+      "pregunta": "¿Qué cometió?",
+      "correcta": "Daño en propiedad ajena culposo",
+      "articulos": ["CPF 9", "CPF 60", "CPF 399"],
+      "explicacion": "Previó el resultado o podía preverlo, confió en que no ocurriría y faltó a un deber de cuidado. El daño del artículo 399 sí está en la lista de delitos que se castigan por descuido. Si el monto es bajo, el artículo 62 prevé multa y reparación.",
+      "clave": "Culpa = resultado no querido, pero previsible, por falta de cuidado.",
+      "falsas": [
+        {"texto": "Daño en propiedad ajena doloso", "porque": "No quiso ni aceptó romper el vidrio: confió en que no pasaría."},
+        {"texto": "No hay delito, porque fue sin querer", "porque": "El daño es de los pocos delitos que también se castigan por descuido."},
+        {"texto": "Amenazas", "porque": "No anunció ningún mal a nadie."}
+      ]
+    },
+    {
+      "id": "legitima-defensa", "tema": "Parte general", "nivel": 2,
+      "hechos": "Un desconocido se lanza contra una persona para golpearla con un palo, sin que ella lo haya provocado. Ella lo empuja para quitárselo de encima. El agresor cae, se raspa el codo, y ella se aleja.",
+      "pregunta": "¿Qué delito cometió la persona que empujó?",
+      "correcta": "No hay delito: legítima defensa",
+      "articulos": ["CPF 15, fracción IV"],
+      "explicacion": "Repelió una agresión real, actual y sin derecho; era necesario defenderse, el medio fue razonable y no hubo provocación de su parte.",
+      "clave": "Agresión actual + necesidad + medio razonable + sin provocar.",
+      "falsas": [
+        {"texto": "Lesiones", "porque": "Causó un raspón, pero la legítima defensa excluye el delito."},
+        {"texto": "Exceso de legítima defensa", "porque": "Un empujón frente a un ataque con palo es un medio proporcionado, y se detuvo al cesar el peligro."},
+        {"texto": "Tentativa de homicidio", "porque": "No hay intención de matar, solo de apartar al agresor."}
+      ]
+    },
+    {
+      "id": "venganza", "tema": "Parte general", "nivel": 3,
+      "hechos": "El lunes, una persona recibe un golpe de su compañero. El martes lo busca, lo encuentra tranquilo en el parque y le da un puñetazo que le deja un moretón. Dice que se estaba defendiendo.",
+      "pregunta": "¿Qué cometió el martes?",
+      "correcta": "Lesiones",
+      "articulos": ["CPF 15, fracción IV", "CPF 288", "CPF 289"],
+      "explicacion": "La legítima defensa exige una agresión real, actual o inminente. El martes la agresión ya había terminado, así que fue una venganza.",
+      "clave": "Defenderse es ahora; después ya es venganza.",
+      "falsas": [
+        {"texto": "No hay delito: legítima defensa", "porque": "El martes no había una agresión actual ni inminente que repeler."},
+        {"texto": "Exceso de legítima defensa", "porque": "Para excederse primero debe existir una situación de defensa, y aquí no la había."},
+        {"texto": "Amenazas", "porque": "No anunció un mal: golpeó."}
+      ]
+    },
+    {
+      "id": "cohecho-custodio", "tema": "Custodia", "nivel": 2,
+      "hechos": "Una persona detenida le ofrece cinco mil pesos a un agente federal para que la deje salir de la celda. El agente lo rechaza y lo reporta.",
+      "pregunta": "¿Qué delito cometió la persona detenida al ofrecer el dinero?",
+      "correcta": "Cohecho",
+      "articulos": ["CPF 222, fracción II"],
+      "explicacion": "Comete cohecho quien dé, prometa o entregue un beneficio a un servidor público para que haga u omita un acto de sus funciones. Con prometerlo basta, aunque el agente lo rechace.",
+      "clave": "Prometer el soborno ya es cohecho.",
+      "falsas": [
+        {"texto": "Tentativa de cohecho", "porque": "La ley incluye prometer el beneficio, así que el delito ya se completó."},
+        {"texto": "Extorsión", "porque": "No obligó al agente a nada: le ofreció dinero."},
+        {"texto": "No hay delito, porque el agente no aceptó", "porque": "La aceptación del agente no es necesaria."}
+      ]
+    },
+    {
+      "id": "evasion-puerta", "tema": "Custodia", "nivel": 2,
+      "hechos": "Una persona legalmente detenida nota que su celda quedó abierta. Sale caminando, sin violencia y sin ayuda de nadie, y se va a su casa.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Evasión de presos",
+      "articulos": ["CPF 154"],
+      "explicacion": "Desde la reforma del 27 de marzo de 2017 se castiga a la persona privada de su libertad que se fugue. La violencia o el acuerdo con otros presos solo aumentan la pena.",
+      "clave": "Fugarse solo y sin violencia también es delito.",
+      "falsas": [
+        {"texto": "No hay delito, porque la puerta estaba abierta", "porque": "El descuido de quien vigila no autoriza a fugarse."},
+        {"texto": "Resistencia de particulares", "porque": "No se opuso a la autoridad con fuerza, amago ni amenaza."},
+        {"texto": "Tentativa de evasión", "porque": "Logró salir, así que la fuga se completó."}
+      ]
+    },
+    {
+      "id": "policia-descuido", "tema": "Custodia", "nivel": 3,
+      "hechos": "Un agente federal encargado de una celda olvida cerrarla con llave por estar viendo su teléfono. El detenido aprovecha y se fuga. El agente no quería que eso pasara.",
+      "pregunta": "¿Qué cometió el agente?",
+      "correcta": "Evasión de presos culposa",
+      "articulos": ["CPF 9", "CPF 60", "CPF 150"],
+      "explicacion": "No quiso la fuga, pero era previsible y la causó por faltar a su deber de cuidado. El artículo 150 está en la lista de delitos que se castigan por descuido.",
+      "clave": "Favorecer una fuga por descuido sí se castiga.",
+      "falsas": [
+        {"texto": "Evasión de presos dolosa", "porque": "No quiso ni aceptó que el detenido se fugara."},
+        {"texto": "No hay delito, porque solo fue un olvido", "porque": "Tenía el deber de vigilar, y este delito admite la forma culposa."},
+        {"texto": "Cohecho", "porque": "No recibió ni pidió ningún beneficio."}
+      ]
+    },
+    {
+      "id": "policia-cumplio", "tema": "Custodia", "nivel": 3,
+      "hechos": "Un agente federal registra al detenido, cierra la celda con llave, la revisa y avisa al custodio de turno. La cerradura tiene un defecto de fábrica que nadie podía conocer, y el detenido logra fugarse.",
+      "pregunta": "¿Qué cometió el agente?",
+      "correcta": "No hay delito",
+      "articulos": ["CPF 9", "CPF 15, fracción II"],
+      "explicacion": "Para que haya culpa, el resultado debe ser previsible y causarse por faltar a un deber de cuidado. El agente cumplió sus deberes y el defecto no podía preverse, así que falta un elemento del delito.",
+      "clave": "Un mal resultado no basta: debe haber dolo o culpa.",
+      "falsas": [
+        {"texto": "Evasión de presos culposa", "porque": "No faltó a ningún deber de cuidado y la falla no era previsible."},
+        {"texto": "Evasión de presos dolosa", "porque": "No quiso ni aceptó la fuga; hizo lo necesario para impedirla."},
+        {"texto": "Cohecho", "porque": "No recibió ni pidió ningún beneficio."}
+      ]
+    }
+  ]
+}
