@@ -3,7 +3,7 @@
 Animación: `episodes/biblia10-david/` (horizontal 1920×1080 lógicos, lienzo 2560×1440, 60 cuadros por segundo).
 Mismo formato que Jonás y la Navidad: **sin gancho**, relato tranquilo, una imagen por frase, **versículo en la esquina**
 de cada frase, capítulo arriba a la izquierda, música según la escena y efectos de ambiente.
-24 escenas, 69 frases, 13 capítulos. Con voz: ~4 min 54 s (medido con la prueba del 27 dic).
+24 escenas, 69 frases, 13 capítulos. Con voz: 4 min 59 s.
 Sale el **viernes 1 ene 2027, 12:00**, el mismo día que el Short de Goliat (el Short lleva este largo como video relacionado).
 
 **Para grabar (Lovevoice):** texto limpio, sin asteriscos ni versículos: `brand/guiones/biblia10-david-voz.txt` (todo junto,

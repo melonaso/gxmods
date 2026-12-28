@@ -904,12 +904,12 @@ const SCENES = {
       suelo(ctx, 1060, t, 2360);
       const GY = 1050, PX = 268;
       N(ctx, '02-de-pie', 460, GY, 1.7 * PX, t, 2361);
-      persona(ctx, 860, GY, 2.72 * PX, t, 2362, { tipo: 'hombre', col: HIERRO, dir: 1, cara: 'feliz' });
+      persona(ctx, 860, GY, 2.72 * PX, t, 2362, { tipo: 'hombre', barba: false, col: HIERRO, dir: 1, cara: 'feliz' });
       goliat(ctx, 1330, GY, 2.92 * PX, t, 2363, { face: 'enojado', shadow: false, lance: false });
       regla(ctx, 1690, GY, PX, 3, t, 2370);
       rotulo(ctx, '1.70 m', 460, GY - 1.7 * PX - 50, 44, t, 2380, k - 0.3, { col: NARR, weight: 700 });
       rotulo(ctx, '2.72 m', 860, GY - 2.72 * PX - 60, 60, t, 2381, k - 0.9, { col: HIERRO, weight: 700 });
-      rotulo(ctx, 'EL MÁS ALTO MEDIDO', 800, GY - 2.72 * PX - 118, 36, t, 2382, k - 1.2, { col: HIERRO, weight: 700 });
+      rotulo(ctx, 'EL MÁS ALTO MEDIDO', 860, GY - 2.72 * PX - 118, 36, t, 2382, k - 1.2, { col: HIERRO, weight: 700 });
       rotulo(ctx, '≈ 2.9 m', 1330, GY - 2.92 * PX - 66, 60, t, 2383, k - 1.5, { col: BRONCE });
     } else {
       rayos(ctx, 960, t, 1980, 1, { y1: 720 });

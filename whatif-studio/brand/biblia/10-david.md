@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Historia larga 3 — David y Goliat: la historia completa (sin voz, 27 dic 2026; espera las voces)
+# Biblia a Lápiz · Historia larga 3 — David y Goliat: la historia completa (con voz, 28 dic 2026; espera aprobación)
 
 Animación: `episodes/biblia10-david/` (2560×1440, 60 fps). Guion y voz: `brand/guiones/biblia10-david.md`.
 Voz: `brand/guiones/biblia10-david-voz-partes.txt` (6 partes de < 900 caracteres → `episodes/biblia10-david/voz/parte1…6.mp3`,
@@ -26,7 +26,19 @@ Se rehacen con `node biblia/canal/exportar-miniaturas.cjs david` (página `bibli
 La historia completa de David y Goliat, dibujada a mano y contada con la Biblia: del pastor de Belén al gigante de Gat.
 
 Capítulos:
-(se ponen con los tiempos reales cuando esté con voz: python3 tools/chapters.py biblia10-david)
+0:00 Un pastor de Belén
+0:12 Dios mira el corazón
+0:54 El valle de Ela
+1:06 El gigante
+1:42 David llega
+2:08 El león y el oso
+2:27 Cinco piedras
+2:56 En el nombre de Dios
+3:18 Una sola piedra
+3:44 ¿Por qué cinco piedras?
+3:54 ¿Hubo más gigantes?
+4:19 El pastor que fue rey
+4:35 Tus gigantes
 
 Datos:
 • Goliat medía «seis codos y un palmo» (1 Samuel 17:4): unos 2.9 metros.
