@@ -21,7 +21,7 @@ jurídicamente lo que hizo en un examen de un minuto y lo llevan a juicio.
 
 | Rol | En la ciudad | En el examen | En el juicio |
 |---|---|---|---|
-| Criminal | Cumple misiones delictivas | Responde (práctica) | Acusado |
+| Criminal | Cumple misiones delictivas | **Elige: responder o actuar en custodia** | Acusado |
 | Policía | Persigue y detiene | Responde (práctica) | Testigo |
 | Detective | Reúne pruebas | Responde (práctica) | Aporta las pruebas |
 | Fiscal (Ministerio Público) | Ciudadano y testigo | **Sus respuestas son la acusación** | Presenta pruebas |
@@ -38,10 +38,45 @@ jurídicamente lo que hizo en un examen de un minuto y lo llevan a juicio.
 1. **Ciudad, 4 min.** El criminal recibe misiones. Cada delito cometido registra los hechos y deja
    de 1 a 3 pruebas. La fase termina con la detención o al acabarse el tiempo.
 2. **Examen, 1 min.** Se muestran los hechos y se elige el delito entre 4 opciones. Responden todos
-   a la vez. Solo cuentan para la acusación las respuestas del fiscal.
+   a la vez. Solo cuentan para la acusación las respuestas del fiscal. Si hubo detención, el
+   detenido puede seguir delinquiendo en custodia (ver abajo).
 3. **Juicio, 2 min.** Por cada cargo: el fiscal elige una prueba, la defensa objeta o no, el juez
    condena o absuelve. Si el juez no responde a tiempo, resuelve el juego.
 4. **Resultado, 1 min.** Respuesta correcta, artículo, explicación breve y puntos.
+
+### Delitos en custodia (durante el examen)
+
+El detenido está en una celda de la comandancia, vigilado por un custodio que controla el juego.
+Elige entre dos opciones:
+
+- **Responder el examen**, como los demás, y ganar monedas.
+- **Actuar**: tiene 45 segundos y puede cometer hasta **2 delitos** más.
+
+Reglas:
+
+- Cada delito en custodia abre una pregunta nueva. Al terminar el examen hay una **ampliación de
+  20 segundos** para responderlas. Si no hubo delitos nuevos, se pasa directo al juicio.
+- **Riesgo:** la celda tiene cámara, así que siempre queda al menos una prueba.
+- **Premio:** si no se acusa o se absuelve, vale el **doble** de puntos para el criminal.
+- **Fuga:** si sale de la comandancia, es evasión consumada; si lo detienen dentro, es tentativa. En
+  ambos casos vuelve a la celda para el juicio.
+- Si nadie detuvo al criminal en la ciudad, no hay fase de custodia.
+
+| Delito | Artículo | Acción | Con qué se confunde |
+|---|---|---|---|
+| Cohecho | CPF 222, fracción II | Ofrecer dinero al custodio para que lo deje salir | Extorsión |
+| Evasión | CPF 154 | Forzar la puerta y fugarse | Resistencia |
+| Resistencia de particulares | CPF 180 | Oponerse por la fuerza a una orden legítima del custodio | Lesiones |
+| Amenazas a testigo o víctima | CPF 282, párrafo tercero | Usar la llamada para intimidar al testigo | Amenazas simples |
+| Daño a bien de seguridad pública | CPF 399, párrafo tercero | Romper la cámara o la patrulla | Daño simple |
+| Lesiones a un agente | CPF 288, 289 y 189 | Golpear al custodio | Resistencia |
+
+Notas:
+
+- Fugarse solo **sí** es delito: el 154 se reformó el 27-03-2017.
+- Ofrecer el soborno ya es cohecho, aunque el custodio lo rechace: la fracción II dice "dé,
+  prometa o entregue".
+- Simplificación: el juego juzga estos delitos en el mismo juicio que los de la ciudad.
 
 ### Reglas del juicio
 
@@ -54,7 +89,7 @@ jurídicamente lo que hizo en un examen de un minuto y lo llevan a juicio.
 - Fiscal: suma por cargo correcto y probado; **resta por cargo que no ocurrió**.
 - Defensa: suma por tirar cargos falsos, mal clasificados o con prueba ilícita.
 - Juez: suma cuando su resolución coincide con los hechos y las pruebas.
-- Criminal: suma por delito no acusado o absuelto.
+- Criminal: suma por delito no acusado o absuelto; **el doble si fue en custodia**.
 - Todos: monedas por cada acierto en el examen, sea cual sea su rol.
 
 ## Modo estudio (se construye primero)
@@ -124,7 +159,7 @@ Delitos sexuales, drogas, sangre, y casos basados en personas reales.
 
 1. **Modo estudio** con 20 casos verificados.
 2. **Ciudad**: criminal, policía, misiones y registro de hechos.
-3. **Examen y juicio** con roles cubiertos por el juego.
+3. **Examen, custodia y juicio** con roles cubiertos por el juego.
 4. Detective, prueba ilícita, cosméticos y más casos.
 
 ## Riesgos
