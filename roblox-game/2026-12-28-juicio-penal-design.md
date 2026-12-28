@@ -1,6 +1,6 @@
 # Juego de derecho penal: diseño
 
-Estado: **aprobado** (2026-12-28), salvo la lista de modos, por confirmar. Título provisional: por definir.
+Estado: **aprobado** (2026-12-28). Título provisional: por definir.
 
 ## Objetivo
 
@@ -50,7 +50,7 @@ Cada partida sortea un modo. El modo cambia la **mecánica**, los **delitos** y 
 criminal. Examen, custodia y juicio son iguales en todos. No hay venta de botín, gasolina ni huida en
 auto: el juego no debe ser una versión de RUNAWAYS con juicio.
 
-Los 5 modos son áreas del derecho penal. **Pendiente de confirmar con el dueño.**
+Los 5 modos son áreas del derecho penal (confirmado con el dueño).
 
 | Modo | Mecánica del criminal | Cómo lo atrapan | 5 casos |
 |---|---|---|---|
@@ -187,12 +187,14 @@ Los casos fallados se repiten más. Usa el mismo banco de casos que la ronda.
 Cada caso tiene: hechos, delito correcto, 3 opciones falsas verosímiles, artículo, explicación
 de por qué es ese delito y no los otros, y estado de verificación.
 
-Los 20 casos del modo estudio están en `juicio-penal/casos.json`. `generar_md.py` los valida y
+Los 35 casos (25 de los modos y 10 extra) están en `juicio-penal/casos.json`. `generar_md.py` los valida y
 genera `casos.md` para leerlos.
 
 Un caso **no se publica** hasta cotejar su artículo con el texto vigente de la Cámara de Diputados.
 
-### Delitos del modo estudio
+### Delitos de los modos 1 y 2 y casos extra
+
+Los de los modos 3 a 5 están en la tabla de modos y, con su explicación, en `casos.json`.
 
 Cotejados el 2026-12-28 con los textos de la Cámara de Diputados: CPF (última reforma DOF
 13-11-2026), Ley General en materia de Extorsión (LGE, DOF 28-11-2025), CNPP (última reforma DOF
@@ -245,16 +247,11 @@ Delitos sexuales, drogas, sangre, y casos basados en personas reales.
 
 ## Entregas
 
-1. **Modo estudio** con 20 casos verificados.
+1. **Modo estudio** con 35 casos.
 2. **Modo 1 (Patrimonio)**: ciudad, sigilo, policía y registro de hechos.
 3. **Examen, custodia y juicio** con roles cubiertos por el juego. Aquí la ronda ya es jugable.
 4. **Modos 2 a 5**, uno por uno. Cada uno se prueba antes de empezar el siguiente.
 5. Detective, prueba ilícita, cosméticos y más casos.
-
-### Banco de casos: qué hay y qué falta
-
-- **Ya escritos (20):** los 10 de los modos 1 y 2, y 10 extra (parte general, custodia y variantes).
-- **Por escribir (15):** los 5 de cada uno de los modos 3, 4 y 5.
 
 ## Riesgos
 

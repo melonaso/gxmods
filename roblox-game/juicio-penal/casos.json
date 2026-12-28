@@ -1,14 +1,24 @@
 {
-  "version": 1,
+  "version": 2,
   "verificado": "2026-12-28",
   "aviso": "Juego educativo. Simplifica la ley y el proceso. No es asesoría legal.",
   "fuentes": {
     "CPF": "Código Penal Federal, última reforma DOF 13-11-2026",
     "LGE": "Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, DOF 28-11-2025"
   },
+  "modos": {
+    "1": "Patrimonio",
+    "2": "Personas y hogar",
+    "3": "Corrupción",
+    "4": "Falsificación",
+    "5": "Informática"
+  },
   "casos": [
     {
-      "id": "robo-tienda", "tema": "Patrimonio", "nivel": 1,
+      "id": "robo-tienda",
+      "tema": "Patrimonio",
+      "modo": 1,
+      "nivel": 1,
       "hechos": "Una persona entra a una tienda, guarda unos audífonos en su mochila y sale sin pagar. Nadie la ve.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Robo",
@@ -22,7 +32,10 @@
       ]
     },
     {
-      "id": "robo-consumado", "tema": "Patrimonio", "nivel": 2,
+      "id": "robo-consumado",
+      "tema": "Patrimonio",
+      "modo": null,
+      "nivel": 2,
       "hechos": "Una persona toma una mochila ajena de una banca y corre con ella. Media cuadra después la persiguen, así que la tira al suelo y escapa. El dueño recupera su mochila completa.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Robo consumado",
@@ -36,7 +49,10 @@
       ]
     },
     {
-      "id": "robo-violencia", "tema": "Patrimonio", "nivel": 1,
+      "id": "robo-violencia",
+      "tema": "Patrimonio",
+      "modo": null,
+      "nivel": 1,
       "hechos": "En la calle, una persona empuja a otra contra la pared, le arranca el bolso y huye. La víctima no queda lesionada.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Robo con violencia",
@@ -50,7 +66,10 @@
       ]
     },
     {
-      "id": "abuso-bicicleta", "tema": "Patrimonio", "nivel": 1,
+      "id": "abuso-bicicleta",
+      "tema": "Patrimonio",
+      "modo": 1,
+      "nivel": 1,
       "hechos": "Una persona pide prestada una bicicleta por una semana y piensa devolverla. A los tres días cambia de idea y se la regala a su primo como si fuera suya.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Abuso de confianza",
@@ -64,7 +83,10 @@
       ]
     },
     {
-      "id": "fraude-joyas", "tema": "Patrimonio", "nivel": 1,
+      "id": "fraude-joyas",
+      "tema": "Patrimonio",
+      "modo": 1,
+      "nivel": 1,
       "hechos": "Una persona vende un collar de vidrio y asegura que es de diamantes, con un certificado que sabe que es falso. El comprador le cree y paga.",
       "pregunta": "¿Qué delito cometió contra el comprador?",
       "correcta": "Fraude",
@@ -78,7 +100,10 @@
       ]
     },
     {
-      "id": "fraude-restaurante", "tema": "Patrimonio", "nivel": 2,
+      "id": "fraude-restaurante",
+      "tema": "Patrimonio",
+      "modo": null,
+      "nivel": 2,
       "hechos": "Una persona pide una cena completa en un restaurante, la come y se va sin pagar.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Fraude",
@@ -92,7 +117,10 @@
       ]
     },
     {
-      "id": "extorsion-cuota", "tema": "Patrimonio", "nivel": 2,
+      "id": "extorsion-cuota",
+      "tema": "Patrimonio",
+      "modo": 1,
+      "nivel": 2,
       "hechos": "Una persona le dice a un tendero que cada semana debe entregarle dinero o le quemará el negocio. Por miedo, el tendero paga.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Extorsión",
@@ -106,7 +134,10 @@
       ]
     },
     {
-      "id": "amenazas-vecino", "tema": "Personas", "nivel": 1,
+      "id": "amenazas-vecino",
+      "tema": "Personas",
+      "modo": 2,
+      "nivel": 1,
       "hechos": "Después de una discusión, una persona le escribe a su vecino: \"Un día de estos te voy a romper todos los vidrios de la casa\". No le pide nada y no llega a hacerlo.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Amenazas",
@@ -120,7 +151,10 @@
       ]
     },
     {
-      "id": "allanamiento-curioso", "tema": "Personas", "nivel": 1,
+      "id": "allanamiento-curioso",
+      "tema": "Personas",
+      "modo": 2,
+      "nivel": 1,
       "hechos": "Una persona ve abierta la puerta de una casa habitada. Entra sin permiso solo para ver cómo es por dentro, da una vuelta por la sala y se va sin tocar nada.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Allanamiento de morada",
@@ -134,7 +168,10 @@
       ]
     },
     {
-      "id": "dano-escaparate", "tema": "Patrimonio", "nivel": 1,
+      "id": "dano-escaparate",
+      "tema": "Patrimonio",
+      "modo": 1,
+      "nivel": 1,
       "hechos": "Enojada con el dueño de una zapatería cerrada, una persona lanza una piedra y rompe el escaparate a propósito. No entra ni toma nada.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Daño en propiedad ajena",
@@ -148,7 +185,10 @@
       ]
     },
     {
-      "id": "lesiones-golpe", "tema": "Personas", "nivel": 1,
+      "id": "lesiones-golpe",
+      "tema": "Personas",
+      "modo": 2,
+      "nivel": 1,
       "hechos": "En una discusión, una persona le da un puñetazo en el brazo a otra y se detiene. El golpe deja un moretón que sana en cinco días.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Lesiones",
@@ -162,7 +202,10 @@
       ]
     },
     {
-      "id": "tentativa-vitrina", "tema": "Parte general", "nivel": 2,
+      "id": "tentativa-vitrina",
+      "tema": "Parte general",
+      "modo": null,
+      "nivel": 2,
       "hechos": "Una persona intenta abrir con una ganzúa la vitrina de una joyería para llevarse un reloj. Antes de lograrlo, un guardia la detiene. No llegó a tocar el reloj.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Tentativa de robo",
@@ -176,7 +219,10 @@
       ]
     },
     {
-      "id": "error-paraguas", "tema": "Parte general", "nivel": 3,
+      "id": "error-paraguas",
+      "tema": "Parte general",
+      "modo": null,
+      "nivel": 3,
       "hechos": "Al salir de un café, una persona toma un paraguas negro convencida de que es el suyo. Es de otro cliente. El suyo, idéntico, seguía en el mismo lugar. Al darse cuenta, lo devuelve.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "No hay delito",
@@ -190,7 +236,10 @@
       ]
     },
     {
-      "id": "dano-culposo", "tema": "Parte general", "nivel": 3,
+      "id": "dano-culposo",
+      "tema": "Parte general",
+      "modo": null,
+      "nivel": 3,
       "hechos": "Junto al ventanal de una panadería hay un letrero: \"Prohibido jugar con pelota\". Una persona adulta lo lee, juega ahí de todos modos confiando en que no pasará nada y rompe el vidrio sin querer.",
       "pregunta": "¿Qué cometió?",
       "correcta": "Daño en propiedad ajena culposo",
@@ -204,7 +253,10 @@
       ]
     },
     {
-      "id": "legitima-defensa", "tema": "Parte general", "nivel": 2,
+      "id": "legitima-defensa",
+      "tema": "Parte general",
+      "modo": 2,
+      "nivel": 2,
       "hechos": "Un desconocido se lanza contra una persona para golpearla con un palo, sin que ella lo haya provocado. Ella lo empuja para quitárselo de encima. El agresor cae, se raspa el codo, y ella se aleja.",
       "pregunta": "¿Qué delito cometió la persona que empujó?",
       "correcta": "No hay delito: legítima defensa",
@@ -218,7 +270,10 @@
       ]
     },
     {
-      "id": "venganza", "tema": "Parte general", "nivel": 3,
+      "id": "venganza",
+      "tema": "Parte general",
+      "modo": 2,
+      "nivel": 3,
       "hechos": "El lunes, una persona recibe un golpe de su compañero. El martes lo busca, lo encuentra tranquilo en el parque y le da un puñetazo que le deja un moretón. Dice que se estaba defendiendo.",
       "pregunta": "¿Qué cometió el martes?",
       "correcta": "Lesiones",
@@ -232,7 +287,10 @@
       ]
     },
     {
-      "id": "cohecho-custodio", "tema": "Custodia", "nivel": 2,
+      "id": "cohecho-custodio",
+      "tema": "Custodia",
+      "modo": null,
+      "nivel": 2,
       "hechos": "Una persona detenida le ofrece cinco mil pesos a un agente federal para que la deje salir de la celda. El agente lo rechaza y lo reporta.",
       "pregunta": "¿Qué delito cometió la persona detenida al ofrecer el dinero?",
       "correcta": "Cohecho",
@@ -246,7 +304,10 @@
       ]
     },
     {
-      "id": "evasion-puerta", "tema": "Custodia", "nivel": 2,
+      "id": "evasion-puerta",
+      "tema": "Custodia",
+      "modo": null,
+      "nivel": 2,
       "hechos": "Una persona legalmente detenida nota que su celda quedó abierta. Sale caminando, sin violencia y sin ayuda de nadie, y se va a su casa.",
       "pregunta": "¿Qué delito cometió?",
       "correcta": "Evasión de presos",
@@ -260,7 +321,10 @@
       ]
     },
     {
-      "id": "policia-descuido", "tema": "Custodia", "nivel": 3,
+      "id": "policia-descuido",
+      "tema": "Custodia",
+      "modo": null,
+      "nivel": 3,
       "hechos": "Un agente federal encargado de una celda olvida cerrarla con llave por estar viendo su teléfono. El detenido aprovecha y se fuga. El agente no quería que eso pasara.",
       "pregunta": "¿Qué cometió el agente?",
       "correcta": "Evasión de presos culposa",
@@ -274,7 +338,10 @@
       ]
     },
     {
-      "id": "policia-cumplio", "tema": "Custodia", "nivel": 3,
+      "id": "policia-cumplio",
+      "tema": "Custodia",
+      "modo": null,
+      "nivel": 3,
       "hechos": "Un agente federal registra al detenido, cierra la celda con llave, la revisa y avisa al custodio de turno. La cerradura tiene un defecto de fábrica que nadie podía conocer, y el detenido logra fugarse.",
       "pregunta": "¿Qué cometió el agente?",
       "correcta": "No hay delito",
@@ -285,6 +352,261 @@
         {"texto": "Evasión de presos culposa", "porque": "No faltó a ningún deber de cuidado y la falla no era previsible."},
         {"texto": "Evasión de presos dolosa", "porque": "No quiso ni aceptó la fuga; hizo lo necesario para impedirla."},
         {"texto": "Cohecho", "porque": "No recibió ni pidió ningún beneficio."}
+      ]
+    },
+    {
+      "id": "cohecho-permiso",
+      "tema": "Corrupción",
+      "modo": 3,
+      "nivel": 2,
+      "hechos": "Un funcionario federal encargado de permisos le dice a una ciudadana que, si le da tres mil pesos para él, su permiso saldrá hoy mismo. Ella paga.",
+      "pregunta": "¿Qué delito cometió el funcionario?",
+      "correcta": "Cohecho",
+      "articulos": ["CPF 222, fracción I"],
+      "explicacion": "Como servidor público, solicitó y recibió ilícitamente dinero para hacer un acto propio de sus funciones. Con solicitarlo bastaba, aunque ella no hubiera pagado.",
+      "clave": "Pedir dinero para uno mismo por hacer su trabajo = cohecho.",
+      "falsas": [
+        {"texto": "Concusión", "porque": "No fingió que era un cobro oficial: dijo que el dinero era para él."},
+        {"texto": "Peculado", "porque": "El dinero era de la ciudadana, no recursos que él administrara por su cargo."},
+        {"texto": "Abuso de confianza", "porque": "No le entregaron el dinero en tenencia para guardarlo o devolverlo."}
+      ]
+    },
+    {
+      "id": "peculado-vacaciones",
+      "tema": "Corrupción",
+      "modo": 3,
+      "nivel": 2,
+      "hechos": "Una funcionaria federal administra el dinero destinado a comprar computadoras para su oficina. Usa una parte para pagar sus vacaciones.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Peculado",
+      "articulos": ["CPF 223, fracción I"],
+      "explicacion": "Para su beneficio, distrajo de su objeto dinero del Estado que había recibido en administración por razón de su cargo.",
+      "clave": "Usar para sí el dinero público que administra = peculado.",
+      "falsas": [
+        {"texto": "Robo", "porque": "No se apoderó de algo que le era inaccesible: ya administraba ese dinero por su cargo."},
+        {"texto": "Abuso de confianza", "porque": "Se parece, pero la ley tiene una figura específica para el servidor público que desvía lo que recibió por su cargo."},
+        {"texto": "Enriquecimiento ilícito", "porque": "Esa figura no se aplica cuando la conducta ya encaja en otro de estos delitos, como aquí el peculado."}
+      ]
+    },
+    {
+      "id": "concusion-ventanilla",
+      "tema": "Corrupción",
+      "modo": 3,
+      "nivel": 3,
+      "hechos": "Por ley, un trámite cuesta doscientos pesos. En la ventanilla, un funcionario federal asegura que la tarifa oficial es de quinientos, sabiendo que no es cierto, y los cobra.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Concusión",
+      "articulos": ["CPF 218"],
+      "explicacion": "Con el carácter de servidor público y a título de contribución, exigió una cantidad mayor que la señalada por la ley, sabiendo que no era debida.",
+      "clave": "Cobrar de más fingiendo que es lo oficial = concusión.",
+      "falsas": [
+        {"texto": "Cohecho", "porque": "No pidió dinero para él a cambio de un favor: lo presentó como el cobro oficial."},
+        {"texto": "Fraude", "porque": "Hubo engaño, pero la ley tiene una figura específica para el servidor público que cobra de más como si fuera contribución."},
+        {"texto": "Peculado", "porque": "No desvió recursos que ya administrara: exigió a un particular más de lo debido."}
+      ]
+    },
+    {
+      "id": "influencia-hermano",
+      "tema": "Corrupción",
+      "modo": 3,
+      "nivel": 3,
+      "hechos": "Una funcionaria federal de cultura llama al encargado de licencias de otra dependencia. Le pide que apruebe el negocio de su hermano aunque no cumple los requisitos. No le ofrece nada a cambio.",
+      "pregunta": "¿Qué delito cometió la funcionaria?",
+      "correcta": "Tráfico de influencia",
+      "articulos": ["CPF 221, fracción III", "CPF 220, fracción I"],
+      "explicacion": "Promovió indebidamente una resolución que corresponde a otro servidor público y que da un beneficio económico a su hermano, uno de los parientes que señala la ley.",
+      "clave": "Usar su puesto para mover una decisión ajena = tráfico de influencia.",
+      "falsas": [
+        {"texto": "Cohecho", "porque": "No ofreció ni entregó ningún beneficio al encargado de licencias."},
+        {"texto": "Ejercicio abusivo de funciones", "porque": "Ella no otorgó la licencia: promovió que lo hiciera otro servidor público."},
+        {"texto": "No hay delito, porque solo pidió un favor", "porque": "Promover una resolución indebida en beneficio de un familiar está previsto como delito."}
+      ]
+    },
+    {
+      "id": "autoridad-solicitud",
+      "tema": "Corrupción",
+      "modo": 3,
+      "nivel": 2,
+      "hechos": "Un funcionario federal tiene la obligación de recibir solicitudes de apoyo. Se niega a recibir la de una persona que cumple todos los requisitos, solo porque le cae mal. No le pide dinero.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Abuso de autoridad",
+      "articulos": ["CPF 215, fracción III"],
+      "explicacion": "Indebidamente negó a un particular el servicio que tenía obligación de darle e impidió la presentación de una solicitud.",
+      "clave": "Negar sin razón un servicio obligatorio = abuso de autoridad.",
+      "falsas": [
+        {"texto": "Cohecho", "porque": "No solicitó ni recibió ningún beneficio."},
+        {"texto": "Concusión", "porque": "No exigió ningún cobro indebido."},
+        {"texto": "No hay delito, solo fue un mal trato", "porque": "Tenía la obligación legal de recibir la solicitud, y negarse indebidamente está previsto como delito."}
+      ]
+    },
+    {
+      "id": "moneda-guardada",
+      "tema": "Falsificación",
+      "modo": 4,
+      "nivel": 3,
+      "hechos": "Una persona imprime en su casa billetes falsos que cualquiera confundiría con los reales y los guarda en una caja. La detienen antes de que gaste uno solo.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Falsificación de moneda",
+      "articulos": ["CPF 234"],
+      "explicacion": "La ley castiga a quien produzca, almacene, distribuya o introduzca al país moneda falsa capaz de engañar al público. Ya la había producido y almacenado, así que el delito está completo.",
+      "clave": "Producir o guardar moneda falsa ya consuma el delito.",
+      "falsas": [
+        {"texto": "Tentativa de falsificación de moneda", "porque": "Producir y almacenar ya completan el delito; no hace falta gastarla."},
+        {"texto": "Fraude", "porque": "Todavía no engañó a nadie ni obtuvo un lucro."},
+        {"texto": "Falsificación de documentos", "porque": "La moneda tiene su propio delito, distinto del de los documentos."}
+      ]
+    },
+    {
+      "id": "firma-vecino",
+      "tema": "Falsificación",
+      "modo": 4,
+      "nivel": 3,
+      "hechos": "Una persona redacta un documento privado que dice que su vecino le debe diez mil pesos y lo firma imitando la firma de él, sin su permiso, para cobrarle después. La descubren antes de que lo presente.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Falsificación de documentos",
+      "articulos": ["CPF 243", "CPF 244, fracción I", "CPF 245"],
+      "explicacion": "Puso una firma falsa en un documento privado. Se cumplen los tres requisitos del artículo 245: buscaba un provecho, podía resultar un perjuicio y no tenía el consentimiento del vecino.",
+      "clave": "Documento falso + provecho o daño buscado + perjuicio posible + sin consentimiento.",
+      "falsas": [
+        {"texto": "Fraude", "porque": "Aún no había engañado a nadie con el documento ni obtenido dinero."},
+        {"texto": "Abuso de confianza", "porque": "El vecino no le entregó ninguna cosa en tenencia."},
+        {"texto": "No hay delito, porque no llegó a usarlo", "porque": "La falsificación se castiga por hacer el documento si se cumplen los requisitos, aunque no se haya usado."}
+      ]
+    },
+    {
+      "id": "certificado-falso",
+      "tema": "Falsificación",
+      "modo": 4,
+      "nivel": 2,
+      "hechos": "La ley obliga a una persona a presentarse como testigo. Para no ir, escribe un certificado que dice que está enferma y lo firma con el nombre de un médico que no existe.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Falsificación de documentos",
+      "articulos": ["CPF 246, fracción III"],
+      "explicacion": "Para librarse de una obligación legal, supuso una certificación de enfermedad como si la hubiera expedido un médico. La ley incluye de forma expresa al médico imaginario.",
+      "clave": "Inventar al médico no salva: la ley lo prevé.",
+      "falsas": [
+        {"texto": "Usurpación de profesión", "porque": "No ejerció la medicina ni se anunció como médico: inventó un certificado a su favor."},
+        {"texto": "Fraude", "porque": "No obtuvo una cosa ni un lucro indebido."},
+        {"texto": "No hay delito, porque el médico no existe", "porque": "La ley castiga esta conducta aunque el médico sea imaginario."}
+      ]
+    },
+    {
+      "id": "falso-inspector",
+      "tema": "Falsificación",
+      "modo": 4,
+      "nivel": 2,
+      "hechos": "Una persona que no trabaja en el gobierno llega a un restaurante, dice que es inspectora federal, revisa la cocina y levanta un acta. No pide dinero.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Usurpación de funciones públicas",
+      "articulos": ["CPF 250, fracción I"],
+      "explicacion": "Sin ser funcionaria pública, se atribuyó ese carácter y además ejerció una de sus funciones, la inspección. La ley pide las dos cosas.",
+      "clave": "Decir que es funcionario + actuar como tal = usurpación de funciones.",
+      "falsas": [
+        {"texto": "Abuso de autoridad", "porque": "Ese delito solo lo cometen los servidores públicos, y ella no lo es."},
+        {"texto": "Extorsión", "porque": "No obligó al restaurante a darle algo ni obtuvo un beneficio."},
+        {"texto": "No hay delito, porque no pidió dinero", "porque": "La ley no exige obtener dinero: basta con atribuirse el cargo y ejercer sus funciones."}
+      ]
+    },
+    {
+      "id": "falso-dentista",
+      "tema": "Falsificación",
+      "modo": 4,
+      "nivel": 2,
+      "hechos": "Una persona sin título ni cédula abre un consultorio, se anuncia como dentista y atiende gratis a sus vecinos.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Usurpación de profesión",
+      "articulos": ["CPF 250, fracción II"],
+      "explicacion": "Sin título ni autorización para una profesión reglamentada, se atribuyó el carácter de profesionista, ofreció sus servicios en público y realizó actos propios de la profesión.",
+      "clave": "Ejercer sin título una profesión reglamentada es delito, aunque sea gratis.",
+      "falsas": [
+        {"texto": "Usurpación de funciones públicas", "porque": "No fingió ser funcionaria del gobierno, sino profesionista."},
+        {"texto": "Fraude", "porque": "Atendió gratis, así que no obtuvo una cosa ni un lucro."},
+        {"texto": "No hay delito, porque no cobraba", "porque": "La ley castiga atribuirse la profesión y ejercerla, aunque no se cobre."}
+      ]
+    },
+    {
+      "id": "hackeo-borrar",
+      "tema": "Informática",
+      "modo": 5,
+      "nivel": 2,
+      "hechos": "Sin permiso, una persona adivina la contraseña de la computadora de una tienda y borra la lista de clientes. La computadora sigue funcionando bien.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Acceso ilícito a sistemas: destruir información",
+      "articulos": ["CPF 211 bis 1, párrafo primero"],
+      "explicacion": "Sin autorización, destruyó información contenida en un equipo protegido por un mecanismo de seguridad, que en este caso era la contraseña.",
+      "clave": "Sin permiso + sistema protegido + borrar = pena mayor que solo mirar.",
+      "falsas": [
+        {"texto": "Acceso ilícito a sistemas: conocer o copiar información", "porque": "Hizo algo más grave que mirar o copiar: borró los datos."},
+        {"texto": "Daño en propiedad ajena", "porque": "Para la información de sistemas protegidos hay un delito específico; el equipo no sufrió daño."},
+        {"texto": "No hay delito, porque la computadora sirve", "porque": "Se protege la información, no solo el aparato."}
+      ]
+    },
+    {
+      "id": "hackeo-mirar",
+      "tema": "Informática",
+      "modo": 5,
+      "nivel": 2,
+      "hechos": "Sin permiso, una persona entra con la contraseña de un compañero a su computadora, lee sus documentos y sale sin copiar ni cambiar nada.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Acceso ilícito a sistemas: conocer o copiar información",
+      "articulos": ["CPF 211 bis 1, párrafo segundo"],
+      "explicacion": "Sin autorización, conoció información contenida en un equipo protegido. La ley castiga conocerla o copiarla, aunque no se modifique.",
+      "clave": "Mirar sin permiso un equipo protegido ya es delito.",
+      "falsas": [
+        {"texto": "Acceso ilícito a sistemas: destruir información", "porque": "No modificó, destruyó ni provocó la pérdida de datos."},
+        {"texto": "Robo", "porque": "No se apoderó de una cosa mueble: la información siguió en su lugar."},
+        {"texto": "No hay delito, porque no cambió nada", "porque": "Conocer la información sin autorización es suficiente."}
+      ]
+    },
+    {
+      "id": "hackeo-gobierno",
+      "tema": "Informática",
+      "modo": 5,
+      "nivel": 3,
+      "hechos": "Una persona ajena al gobierno vulnera la clave de un sistema federal de trámites y copia los datos de los solicitantes. No es un sistema de seguridad pública. No se los muestra a nadie.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Acceso ilícito a un sistema del Estado",
+      "articulos": ["CPF 211 bis 2, párrafo segundo"],
+      "explicacion": "Sin autorización, copió información de un sistema informático del Estado protegido por un mecanismo de seguridad. La pena es mayor que cuando el sistema es de un particular.",
+      "clave": "La pregunta clave es de quién es el sistema.",
+      "falsas": [
+        {"texto": "Acceso ilícito a un sistema particular", "porque": "El sistema es del Estado, y eso tiene un artículo propio con pena mayor."},
+        {"texto": "Revelación de secretos", "porque": "No reveló los datos, ni los conoció por su empleo, cargo o puesto."},
+        {"texto": "Robo", "porque": "Copiar información no es apoderarse de una cosa mueble."}
+      ]
+    },
+    {
+      "id": "empleado-datos",
+      "tema": "Informática",
+      "modo": 5,
+      "nivel": 3,
+      "hechos": "Un empleado tiene clave autorizada para un sistema de trámites del Estado. Sin ninguna razón de trabajo, copia los datos de cientos de ciudadanos en una memoria personal. No se los muestra a nadie.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Copia indebida con acceso autorizado a un sistema del Estado",
+      "articulos": ["CPF 211 bis 3, párrafo segundo"],
+      "explicacion": "Estaba autorizado para acceder, pero copió la información indebidamente. La ley castiga esto con más pena que al extraño que copia sin autorización.",
+      "clave": "Tener la clave no da derecho a usar los datos para uno mismo.",
+      "falsas": [
+        {"texto": "Acceso sin autorización a un sistema del Estado", "porque": "Sí tenía autorización para entrar; lo indebido fue copiar los datos."},
+        {"texto": "Revelación de secretos", "porque": "No reveló la información a nadie."},
+        {"texto": "No hay delito, porque tenía contraseña", "porque": "La autorización para entrar no incluye copiar los datos indebidamente."}
+      ]
+    },
+    {
+      "id": "hackeo-banco",
+      "tema": "Informática",
+      "modo": 5,
+      "nivel": 2,
+      "hechos": "Una persona que no trabaja en un banco evade la seguridad de su sistema y mira los movimientos de varias cuentas. No mueve dinero ni pensaba hacerlo.",
+      "pregunta": "¿Qué delito cometió?",
+      "correcta": "Acceso ilícito a un sistema financiero",
+      "articulos": ["CPF 211 bis 4, párrafo segundo"],
+      "explicacion": "Sin autorización, conoció información de un sistema protegido de una institución del sistema financiero. Tiene un artículo propio, distinto del de los particulares y del Estado.",
+      "clave": "Particular, Estado o banco: cada sistema tiene su artículo.",
+      "falsas": [
+        {"texto": "Acceso ilícito a un sistema particular", "porque": "La ley tiene un artículo específico para las instituciones del sistema financiero."},
+        {"texto": "Tentativa de robo", "porque": "No quería tomar dinero ni empezó a hacerlo."},
+        {"texto": "Fraude", "porque": "No engañó a una persona para obtener una cosa o un lucro."}
       ]
     }
   ]
