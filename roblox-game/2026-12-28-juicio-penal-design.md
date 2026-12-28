@@ -7,7 +7,7 @@ Estado: **borrador, pendiente de aprobación**. Título provisional: por definir
 1. **Aprender derecho penal mexicano jugando** (prioridad del dueño).
 2. Ingresos: secundarios. No se sacrifica contenido legal por monetización.
 
-Base legal: **Código Penal Federal (CPF)**. Procedimiento: Constitución (arts. 14, 16, 20 y 21) y
+Base legal: **Código Penal Federal (CPF)**, más la ley general de extorsión. Procedimiento: Constitución (arts. 14, 16, 20 y 21) y
 Código Nacional de Procedimientos Penales (CNPP), simplificado.
 
 Idioma: español. Edad objetivo: la clasificación más baja que permita el tema.
@@ -71,24 +71,46 @@ Un caso **no se publica** hasta cotejar su artículo con el texto vigente de la 
 
 ### Delitos de la primera versión
 
-Los números de artículo de esta tabla son **de memoria y están sin verificar**.
+Cotejados el 2026-12-28 con los textos de la Cámara de Diputados: CPF (última reforma DOF
+13-11-2026), Ley General en materia de Extorsión (LGE, DOF 28-11-2025), CNPP (última reforma DOF
+28-11-2025) y Constitución (última reforma DOF 07-10-2026).
 
-| Delito | Artículo CPF | Misión del criminal | Con qué se confunde |
-|---|---|---|---|
-| Robo | 367 | Tomar algo de una tienda sin pagar | Abuso de confianza, fraude |
-| Robo con violencia | 372 | Tomarlo mediante amenaza | Extorsión |
-| Abuso de confianza | 382 | Vender algo que le prestaron | Robo |
-| Fraude | 386 | Vender algo falso con engaño | Abuso de confianza |
-| Extorsión | 390 | Obligar a alguien a pagar | Robo con violencia, amenazas |
-| Amenazas | 282 | Intimidar sin pedir nada | Extorsión |
-| Allanamiento de morada | 285 | Entrar a una casa sin permiso | Robo |
-| Daño en propiedad ajena | 397 | Romper algo de otro | Robo |
-| Lesiones | 288 | Golpear a otro (estilo caricatura) | Tentativa de homicidio |
+| Delito | Artículo | Elemento que lo distingue | Misión del criminal | Con qué se confunde |
+|---|---|---|---|---|
+| Robo | CPF 367 | Se apodera de cosa ajena mueble sin derecho y sin consentimiento | Tomar algo de una tienda sin pagar | Abuso de confianza, fraude |
+| Robo con violencia | CPF 372 y 373 | Robo con fuerza o amenaza de un mal grave, presente o inmediato | Quitarle el bolso a alguien a la fuerza | Extorsión |
+| Abuso de confianza | CPF 382 | Ya tenía la cosa legítimamente (tenencia, no dominio) y dispone de ella | Regalar a un amigo una bicicleta prestada | Robo |
+| Fraude | CPF 386 | Obtiene la cosa o un lucro mediante engaño o aprovechando un error | Vender joyas falsas como auténticas | Abuso de confianza |
+| Fraude (servicio no pagado) | CPF 387, fracción IV | Consume o recibe un servicio en un comercio y no paga | Comer en el restaurante e irse | Robo |
+| Extorsión | **LGE 15** | Obliga a otro a dar, hacer, dejar de hacer o tolerar algo, con beneficio o daño | Exigir una cuota semanal a un tendero | Robo con violencia, amenazas |
+| Amenazas | CPF 282 | Amenaza con causar un mal, sin obtener nada a cambio | Intimidar a un vecino | Extorsión |
+| Allanamiento de morada | CPF 285 | Se introduce sin permiso en una casa habitada | Entrar a una casa sin llevarse nada | Robo |
+| Daño en propiedad ajena | CPF **399** | Daña, destruye o deteriora cosa ajena | Romper un escaparate | Robo |
+| Lesiones | CPF 288 y 289 | Altera la salud o deja huella material en el cuerpo | Golpear a otro (estilo caricatura) | Tentativa de homicidio |
 
-Extorsión: confirmar si sigue en el CPF o pasó a una ley general.
+Correcciones respecto al primer borrador:
 
-Temas generales para casos posteriores: dolo y culpa (8 y 9), tentativa (12), autoría y
-participación (13), legítima defensa (15, fracción IV).
+- **Extorsión** ya no está en el CPF: el artículo 390 se derogó el 28-11-2025.
+- **Daño en propiedad ajena** común es el 399. El 397 es incendio, inundación o explosión.
+- **Vender una cosa prestada** no sirve como caso básico: frente al dueño apunta a abuso de
+  confianza (382), pero frente al comprador el 387, fracción II, lo sanciona como fraude. Se
+  reserva para un caso avanzado.
+
+Los elementos resumen la ley. Los casos definitivos conviene que los revise un profesor.
+
+### Reglas del juicio y su fundamento
+
+| Regla del juego | Fundamento |
+|---|---|
+| Quien acusa debe probar | Constitución 20, apartado A, fracción V |
+| Presunción de inocencia | Constitución 20, apartado B, fracción I |
+| La prueba ilícita se excluye | Constitución 20, apartado A, fracción IX; CNPP 264 |
+| Ante duda razonable, se absuelve | CNPP 359 |
+| El Ministerio Público acusa y conduce la investigación | Constitución 21 |
+| Detención sin orden solo en flagrancia (regla futura) | CNPP 146 |
+
+Temas para casos posteriores, también cotejados en el CPF: dolo y culpa (8 y 9), tentativa (12),
+autoría y participación (13), legítima defensa (15, fracción IV) y su exceso (16).
 
 ### Fuera del juego
 
