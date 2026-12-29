@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 10 — ¿Cuarenta años para un viaje de once días? (guion aprobado el 28 dic 2026; video por aprobar)
+# Biblia a Lápiz · Short 10 — ¿Cuarenta años para un viaje de once días? (video aprobado por el dueño el 29 dic 2026)
 
 Archivo para subir: `out/subir/40 años para un viaje de 11 días - La Biblia con números.mp4` (1440×2560, 60 fps, 38 s,
 −14 LUFS). Si no está en la máquina: `bash tools/build.sh biblia13-once-dias` (la voz ya está en

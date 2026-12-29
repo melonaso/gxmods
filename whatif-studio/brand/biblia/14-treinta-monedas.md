@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 11 — ¿Cuánto valían las treinta monedas de Judas? (guion aprobado el 28 dic 2026; video por aprobar)
+# Biblia a Lápiz · Short 11 — ¿Cuánto valían las treinta monedas de Judas? (video aprobado por el dueño el 29 dic 2026)
 
 Archivo para subir: `out/subir/Cuánto valían las 30 monedas de Judas - La Biblia con números.mp4` (1440×2560, 60 fps, 36 s,
 −14 LUFS). Si no está en la máquina: `bash tools/build.sh biblia14-treinta-monedas` (la voz ya está en

@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 9 — ¿Quién le cortó el pelo a Sansón? (guion aprobado el 28 dic 2026; video por aprobar)
+# Biblia a Lápiz · Short 9 — ¿Quién le cortó el pelo a Sansón? (video aprobado por el dueño el 29 dic 2026)
 
 Archivo para subir: `out/subir/Quién le cortó el pelo a Sansón - Lo que la Biblia no dice.mp4` (1440×2560, 60 fps, 36 s,
 −14 LUFS). Si no está en la máquina: `bash tools/build.sh biblia12-sanson` (la voz ya está en

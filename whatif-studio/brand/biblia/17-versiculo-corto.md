@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 14 — ¿Cuál es el versículo más corto de la Biblia? (guion aprobado el 28 dic 2026; video por aprobar)
+# Biblia a Lápiz · Short 14 — ¿Cuál es el versículo más corto de la Biblia? (video aprobado por el dueño el 29 dic 2026)
 
 Archivo para subir: `out/subir/El versículo más corto de la Biblia - La Biblia con números.mp4` (1440×2560, 60 fps, 32 s,
 −14 LUFS). Si no está en la máquina: `bash tools/build.sh biblia17-versiculo-corto` (la voz ya está en

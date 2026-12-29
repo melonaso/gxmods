@@ -109,7 +109,8 @@ Si el dueño pide videos nuevos en otro chat: primero «Aviso de tanda repetida�
     2 al 8 ene, 12:00: cinco piedras · Sansón · once días · treinta monedas · cinco mil · «ayúdate» · versículo más corto. Citas y
     cuentas comprobadas contra el texto de la Reina-Valera. **Aprobados por el dueño (28 dic)**; llegaron 6
     voces (la de Judas dos veces; **falta la de «cinco mil»**, biblia15). Los 7 episodios ya están animados y los 6 con voz, armados; fichas en
-    `brand/biblia/11…17-*.md`. Falta que el dueño apruebe los videos.
+    `brand/biblia/11…17-*.md`. **Los 6 videos con voz, aprobados por el dueño (29 dic)**
+    y mandados con su ficha para el 2, 3, 4, 5, 7 y 8 ene, 12:00; el del 6 ene (cinco mil) espera la voz.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.

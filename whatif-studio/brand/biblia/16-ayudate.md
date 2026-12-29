@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 13 — ¿«Ayúdate, que yo te ayudaré» está en la Biblia? (guion aprobado el 28 dic 2026; video por aprobar)
+# Biblia a Lápiz · Short 13 — ¿«Ayúdate, que yo te ayudaré» está en la Biblia? (video aprobado por el dueño el 29 dic 2026)
 
 Archivo para subir: `out/subir/Ayúdate que yo te ayudaré no está en la Biblia - Lo que la Biblia no dice.mp4` (1440×2560, 60 fps, 37 s,
 −14 LUFS). Si no está en la máquina: `bash tools/build.sh biblia16-ayudate` (la voz ya está en
