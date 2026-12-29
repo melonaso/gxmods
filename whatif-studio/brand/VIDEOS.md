@@ -7048,3 +7048,175 @@ cielo rojo indonesia, qué pasaría si el cielo se pusiera rojo, cielo rojo a me
 - Archivo: `out/subir/y-si-el-cielo-se-pusiera-rojo-a-mediodia.mp4`
 - Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
 - Video relacionado (debajo del Short): «¿Y si el Sol no saliera en dos meses? 🌑» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 136 — `out/short138-riobajoagua.mp4` (vertical)
+
+**Título** (48/100):
+```
+¿Y si hubiera un río debajo del agua? 🏞️ #Shorts
+```
+
+**Descripción** (862/5000):
+```
+Bucearías y verías una orilla con árboles y hojas secas. Y ya existe: está en México, cerca de Tulum.
+
+Lo que pasa de verdad:
+📍 Se llama Cenote Angelita (un cenote es un pozo natural de agua) y está cerca de Tulum, Quintana Roo.
+☁️ No es un río de verdad: es una nube de sulfuro de hidrógeno, un gas que huele a huevo podrido y sale de hojas y ramas que se pudren.
+🧂 Se queda atrapada entre el agua dulce de arriba y la salada de abajo, que pesa más.
+🏢 Está a unos 30 metros: a 3 metros por piso, 30 ÷ 3 = un edificio de 10 pisos bajo el agua. La nube mide unos 2 o 3 metros de grueso.
+⚠️ Solo bajan buzos con preparación y guía.
+
+¿Te meterías a bucear ahí? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Tulum #Cenotes #Curiosidades
+```
+
+**Etiquetas** (195/500):
+```
+cenote angelita, río debajo del agua, río submarino tulum, cenotes de méxico, buceo en cenotes, qué pasaría si hubiera un río bajo el agua, lugares raros de méxico, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: se llama Cenote Angelita y está en México 🏞️ ¿Te meterías a bucear ahí, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-hubiera-un-rio-debajo-del-agua.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si un río hirviera? ♨️» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 137 — `out/short139-pueblodormido.mp4` (vertical)
+
+**Título** (50/100):
+```
+¿Y si todo un pueblo se quedara dormido? 😴 #Shorts
+```
+
+**Descripción** (858/5000):
+```
+Verías gente roncando en la calle, en la escuela y en el trabajo. Y ya pasó: en un pueblo de Kazajistán.
+
+Lo que pasa de verdad:
+📍 Pasó en Kalachi, Kazajistán, entre 2013 y 2015: más de 120 casos, cerca de una cuarta parte del pueblo.
+😴 Algunas personas durmieron varios días y despertaron sin recordar lo que pasó.
+⛏️ En 2015 el gobierno culpó al monóxido de carbono y a otros gases de unas minas de uranio cerradas, que bajaban el oxígeno del aire.
+🤔 Hay científicos que dudan de esa explicación: el caso todavía se discute.
+🎬 Las escenas de la gente dormida en la calle son imaginadas; muchos vecinos sí se mudaron.
+
+¿Tú seguirías viviendo ahí? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Misterio #Kazajistan #Curiosidades
+```
+
+**Etiquetas** (201/500):
+```
+kalachi, pueblo que se queda dormido, pueblo dormido kazajistán, misterio de kalachi, enfermedad del sueño kalachi, qué pasaría si todos se durmieran, casos sin resolver, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: pasó en un pueblo llamado Kalachi 😴 ¿Tú seguirías viviendo ahí, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-todo-un-pueblo-se-quedara-dormido.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si no pudieras dejar de bailar? 💃» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 138 — `out/short140-barcosolo.mp4` (vertical)
+
+**Título** (55/100):
+```
+¿Y si encontraras un barco sin nadie a bordo? 👻 #Shorts
+```
+
+**Descripción** (850/5000):
+```
+Habría comida para seis meses y la ropa en su lugar. Y ya pasó: en 1872 desaparecieron 10 personas.
+
+Lo que pasa de verdad:
+🚢 El barco se llamaba Mary Celeste. Lo encontraron a principios de diciembre de 1872, entre las islas Azores y Portugal.
+👥 Iban 10 personas: el capitán, su esposa, su hija de 2 años y 7 tripulantes. Nunca aparecieron.
+🛶 Faltaba el bote salvavidas. La última nota del viaje era de unos 10 días antes.
+🛢️ Llevaba 1,701 barriles de alcohol industrial. Que huyeran por miedo a una explosión es una teoría, no un hecho comprobado.
+🎬 La niebla, las velas rotas y el timón girando son imaginados.
+
+¿Te subirías a revisar? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Misterio #MaryCeleste #Curiosidades
+```
+
+**Etiquetas** (203/500):
+```
+mary celeste, barco fantasma, barco sin tripulación, misterio del mary celeste, barco abandonado en el mar, qué pasaría si encontraras un barco fantasma, misterios del mar, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: el barco se llamaba Mary Celeste 👻 ¿Te subirías a revisar, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-encontraras-un-barco-sin-nadie-a-bordo.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si el fondo del mar rugiera? 🔊» (súbelo antes si aún no está publicado)
+
+---
+
+## Short 139 — `out/short141-bailar.mp4` (vertical)
+
+**Título** (44/100):
+```
+¿Y si no pudieras dejar de bailar? 💃 #Shorts
+```
+
+**Descripción** (825/5000):
+```
+Bailarías en la cena, en el baño y hasta en la cama. Y ya pasó: en 1518, en la ciudad de Estrasburgo.
+
+Lo que pasa de verdad:
+📍 Empezó en julio de 1518 en Estrasburgo (hoy Francia), con una sola mujer que bailaba en la calle.
+👥 Los cálculos van de 50 a 400 personas: «como cuatrocientos» es el número más alto.
+🎻 Los médicos culparon a la «sangre caliente», y la ciudad puso escenario y músicos. Empeoró.
+📜 Algunas crónicas hablan de muertes, pero no hay una cifra segura.
+🧠 La explicación más aceptada es estrés extremo por hambre y enfermedades, sumado al miedo a una maldición.
+
+¿Tú bailarías sin que te lo pidan? 👇
+
+💡 ¿Tienes un «¿Qué pasaría si…?»? Déjalo en los comentarios: las mejores ideas se vuelven video.
+🔔 Suscríbete: @cuentaslocasloquisimas
+
+#Shorts #QuePasariaSi #CuentasLocas #Historia #Misterio #Curiosidades
+```
+
+**Etiquetas** (201/500):
+```
+plaga del baile, epidemia de baile 1518, estrasburgo 1518, no podían dejar de bailar, historia rara, qué pasaría si no pudieras dejar de bailar, misterios de la historia, ciencia, shorts, cuentas locas
+```
+
+**Comentario fijado:**
+```
+📌 Dato: empezó con una sola persona 💃 ¿Tú bailarías en una fiesta sin que te lo pidan, sí o no? 👇
+```
+
+**Antes de publicar:**
+- Archivo: `out/subir/y-si-no-pudieras-dejar-de-bailar.mp4`
+- Listas: «Cuentas Locas · Shorts» · «¿Qué pasaría si…? Preguntas locas»
+- Video relacionado (debajo del Short): «¿Y si todo un pueblo se quedara dormido? 😴» (súbelo antes si aún no está publicado)
