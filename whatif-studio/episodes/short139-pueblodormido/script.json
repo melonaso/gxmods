@@ -1,0 +1,298 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 106.9,
+  "drums": true,
+  "minor": false,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si todo un pueblo se quedara dormido?",
+ "hookTitle": [
+  "¿Y SI TODO UN PUEBLO",
+  "SE QUEDARA DORMIDO?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si todo un pueblo se quedara dormido?…",
+    "Verías gente roncando en la calle, en la escuela y en el trabajo."
+   ],
+   "caps": [
+    "¿Y si *todo un pueblo se quedara dormido*?…",
+    "Verías gente roncando *en la calle, en la escuela y en el trabajo*."
+   ],
+   "fx": [
+    {
+     "type": "ronquido",
+     "at": 0,
+     "gain": 1.1,
+     "dur": "fin"
+    },
+    {
+     "type": "boom",
+     "at": 0,
+     "gain": 0.8
+    },
+    {
+     "type": "pop",
+     "at": 0.75,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "pop",
+     "at": 1.45,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "pop",
+     "at": 2.1,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "timbre",
+   "say": [
+    "Tocarías el timbre…",
+    "y nadie te abriría."
+   ],
+   "caps": [
+    "Tocarías *el timbre*…",
+    "y *nadie te abriría*."
+   ],
+   "fx": [
+    {
+     "type": "ding",
+     "at": 0.4,
+     "gain": 1
+    },
+    {
+     "type": "ding",
+     "at": 0.62,
+     "gain": 0.9
+    },
+    {
+     "type": "ronquido",
+     "at": 0.2,
+     "gain": 1,
+     "cue": 1,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "dias",
+   "say": [
+    "Algunos despertarían días después…",
+    "sin acordarse de nada."
+   ],
+   "caps": [
+    "Algunos despertarían *días después*…",
+    "*sin acordarse* de nada."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.3,
+     "gain": 0.7
+    },
+    {
+     "type": "papel",
+     "at": 0.6,
+     "gain": 0.7
+    },
+    {
+     "type": "papel",
+     "at": 0.9,
+     "gain": 0.7
+    },
+    {
+     "type": "papel",
+     "at": 1.2,
+     "gain": 0.7
+    },
+    {
+     "type": "pop",
+     "at": 0.1,
+     "gain": 0.9,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "kaz",
+   "say": [
+    "Y ya pasó: en Kazajistán, en un pueblo,",
+    "uno de cada cuatro vecinos se quedó dormido sin querer."
+   ],
+   "caps": [
+    "Y ya pasó: en *Kazajistán*, en un pueblo,",
+    "*uno de cada cuatro* vecinos se quedó dormido sin querer."
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.9,
+     "gain": 0.9
+    },
+    {
+     "type": "viento",
+     "at": 0,
+     "gain": 0.5,
+     "dur": "fin"
+    },
+    {
+     "type": "thud",
+     "at": 0.5,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "ronquido",
+     "at": 0.8,
+     "gain": 0.9,
+     "cue": 1,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "agua",
+   "say": [
+    "Revisaron el agua… revisaron la tierra…",
+    "y nada."
+   ],
+   "caps": [
+    "Revisaron *el agua*… revisaron *la tierra*…",
+    "*y nada*."
+   ],
+   "fx": [
+    {
+     "type": "burbujas",
+     "at": 0,
+     "gain": 0.6
+    },
+    {
+     "type": "pasos",
+     "at": 0.9,
+     "gain": 0.6
+    },
+    {
+     "type": "boom",
+     "at": 0.05,
+     "gain": 0.9,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "mina",
+   "say": [
+    "Al final culparon al aire:",
+    "de una mina vieja salía un gas que les quitaba el oxígeno."
+   ],
+   "caps": [
+    "Al final culparon *al aire*:",
+    "de *una mina vieja* salía un gas que les *quitaba el oxígeno*."
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "at": 0,
+     "gain": 0.8,
+     "dur": "fin"
+    },
+    {
+     "type": "boom",
+     "at": 0.3,
+     "gain": 0.8
+    },
+    {
+     "type": "whoosh",
+     "at": 0.3,
+     "gain": 0.7,
+     "cue": 1
+    },
+    {
+     "type": "baja",
+     "at": 1.8,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "vuelta",
+   "say": [
+    "Muchos se mudaron…",
+    "porque nadie quiere irse a la cama pensando…"
+   ],
+   "caps": [
+    "Muchos *se mudaron*…",
+    "porque nadie quiere *irse a la cama pensando*…"
+   ],
+   "fx": [
+    {
+     "type": "jet",
+     "at": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "pasos",
+     "at": 0.2,
+     "gain": 0.5
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.7,
+     "cue": 1
+    },
+    {
+     "type": "ronquido",
+     "at": 0.9,
+     "gain": 0.9,
+     "cue": 1,
+     "dur": "fin"
+    }
+   ]
+  }
+ ]
+}

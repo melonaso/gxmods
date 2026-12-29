@@ -445,7 +445,22 @@ def cuerno():
     return reverb(x * np.clip(t / 0.08, 0, 1) * np.clip((2.0 - t) / 0.4, 0, 1), 1.5, 0.3)
 
 
-AMB = {'olas', 'lluvia', 'viento', 'ciudad', 'pajaros', 'burbujas', 'crujido', 'remos', 'fuego', 'latido', 'pasos'}
+def ronquido(dur=4.0):
+    """Ronquidos: aire áspero que entra vibrando y sale con un silbidito (ciclo de 1.7 s)."""
+    n, t = _t(dur)
+    u = (t % 1.7) / 1.7
+    x = fb(noise(n, 98, 'pink'), 90, 1500)
+    trem = 0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 27 * t)) * 0.9
+    dentro = np.clip(u / 0.08, 0, 1) * np.clip((0.46 - u) / 0.08, 0, 1)
+    fuera = np.clip((u - 0.54) / 0.06, 0, 1) * np.clip((0.94 - u) / 0.22, 0, 1)
+    gr = _harm(np.full(n, 78.0) + 9 * np.sin(2 * np.pi * u), 14, 0.9)
+    s = peak(x * trem + 0.5 * gr * trem, 420, 2, 1.0) * dentro
+    f = 1250 - 480 * np.clip((u - 0.54) / 0.4, 0, 1)
+    s = s / (np.max(np.abs(s)) + 1e-9) + (0.13 * np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.0) * fuera
+    return s
+
+
+AMB = {'olas', 'lluvia', 'viento', 'ciudad', 'pajaros', 'burbujas', 'crujido', 'remos', 'fuego', 'latido', 'pasos', 'ronquido'}
 
 
 KINDS = {'thud': (thud, 0.75), 'alarm': (alarm, 0.4), 'jet': (jet, 0.6),
@@ -457,7 +472,7 @@ KINDS = {'thud': (thud, 0.75), 'alarm': (alarm, 0.4), 'jet': (jet, 0.6),
          'pajaros': (pajaros, 0.22), 'burbujas': (burbujas, 0.45), 'crujido': (crujido, 0.4), 'remos': (remos, 0.4),
          'fuego': (fuego, 0.35), 'latido': (latido, 0.55), 'pasos': (pasos, 0.3),
          'trueno': (trueno, 0.85), 'balido': (balido, 0.3), 'mugido': (mugido, 0.32), 'dados': (dados, 0.5),
-         'brillo': (brillo, 0.3), 'trago': (trago, 0.8), 'golpe_ola': (golpe_ola, 0.7), 'cuerno': (cuerno, 0.35)}
+         'brillo': (brillo, 0.3), 'trago': (trago, 0.8), 'golpe_ola': (golpe_ola, 0.7), 'cuerno': (cuerno, 0.35), 'ronquido': (ronquido, 0.34)}
 
 
 def main():

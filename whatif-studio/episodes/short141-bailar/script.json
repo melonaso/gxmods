@@ -1,0 +1,289 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 111.54,
+  "drums": true,
+  "minor": false,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si no pudieras dejar de bailar?",
+ "hookTitle": [
+  "¿Y SI NO PUDIERAS",
+  "DEJAR DE BAILAR?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si no pudieras dejar de bailar?…",
+    "Bailarías en la cena, en el baño y hasta en la cama."
+   ],
+   "caps": [
+    "¿Y si *no pudieras dejar de bailar*?…",
+    "Bailarías *en la cena, en el baño y hasta en la cama*."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0,
+     "gain": 0.9
+    },
+    {
+     "type": "whoosh",
+     "at": 0.45,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "whoosh",
+     "at": 1.2,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "whoosh",
+     "at": 2.0,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "dolor",
+   "say": [
+    "Al segundo día te dolería todo…",
+    "y tus pies seguirían solos."
+   ],
+   "caps": [
+    "Al segundo día te *dolería todo*…",
+    "y *tus pies* seguirían solos."
+   ],
+   "fx": [
+    {
+     "type": "latido",
+     "at": 0,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "thud",
+     "at": 0.8,
+     "gain": 0.8
+    },
+    {
+     "type": "pasos",
+     "at": 0,
+     "gain": 0.9,
+     "cue": 1,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "mujer",
+   "say": [
+    "Y ya pasó: en mil quinientos dieciocho, en Estrasburgo,",
+    "una mujer salió a la calle y empezó a bailar."
+   ],
+   "caps": [
+    "Y ya pasó: en *mil quinientos dieciocho*, en *Estrasburgo*,",
+    "*una mujer* salió a la calle y empezó a bailar."
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.8,
+     "gain": 0.8
+    },
+    {
+     "type": "pop",
+     "at": 2.1,
+     "gain": 0.9
+    },
+    {
+     "type": "ciudad",
+     "at": 0,
+     "gain": 0.5,
+     "cue": 1,
+     "dur": "fin"
+    },
+    {
+     "type": "pasos",
+     "at": 0.6,
+     "gain": 0.7,
+     "cue": 1,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "cuatro",
+   "say": [
+    "En unas semanas ya eran como cuatrocientos."
+   ],
+   "caps": [
+    "En unas semanas ya eran *como cuatrocientos*."
+   ],
+   "fx": [
+    {
+     "type": "ciudad",
+     "at": 0,
+     "gain": 0.9,
+     "dur": "fin"
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.7
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.7
+    },
+    {
+     "type": "pop",
+     "at": 0.8,
+     "gain": 0.7
+    },
+    {
+     "type": "boom",
+     "at": 1.3,
+     "gain": 0.9
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "say": [
+    "Los doctores dijeron que se curaba…",
+    "¡bailando más!"
+   ],
+   "caps": [
+    "Los doctores dijeron que *se curaba*…",
+    "*¡bailando más!*"
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.3,
+     "gain": 0.8
+    },
+    {
+     "type": "boom",
+     "at": 0.05,
+     "gain": 1.1,
+     "cue": 1
+    },
+    {
+     "type": "ding",
+     "at": 0.1,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "escenario",
+   "say": [
+    "Les pusieron escenario y músicos…",
+    "y fue peor."
+   ],
+   "caps": [
+    "Les pusieron *escenario y músicos*…",
+    "y *fue peor*."
+   ],
+   "fx": [
+    {
+     "type": "ciudad",
+     "at": 0,
+     "gain": 0.8,
+     "dur": "fin"
+    },
+    {
+     "type": "thud",
+     "at": 0.2,
+     "gain": 1
+    },
+    {
+     "type": "crack",
+     "at": 0.05,
+     "gain": 0.9,
+     "cue": 1
+    },
+    {
+     "type": "boom",
+     "at": 0.1,
+     "gain": 0.9,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "vuelta",
+   "say": [
+    "Nadie sabe bien por qué pasó…",
+    "así que cuando suene tu canción favorita,",
+    "cuidado…"
+   ],
+   "caps": [
+    "Nadie sabe bien *por qué pasó*…",
+    "así que cuando suene *tu canción favorita*,",
+    "*cuidado*…"
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.7
+    },
+    {
+     "type": "ding",
+     "at": 0.4,
+     "gain": 0.7,
+     "cue": 1
+    },
+    {
+     "type": "pasos",
+     "at": 0.2,
+     "gain": 0.7,
+     "cue": 2,
+     "dur": "fin"
+    }
+   ]
+  }
+ ]
+}
