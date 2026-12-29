@@ -1,0 +1,366 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "lineas": true,
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Por qué David llevó cinco piedras?",
+ "music": {
+  "bpm": 84,
+  "minor": true
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿Por qué David llevó *cinco* piedras?"
+   ],
+   "say": [
+    "¿Por qué David llevó *cinco* piedras?"
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.2
+    },
+    {
+     "type": "zum",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "una",
+   "caps": [
+    "Si solo usó una."
+   ],
+   "say": [
+    "Si solo usó una."
+   ],
+   "fx": [
+    {
+     "type": "giro",
+     "at": 0,
+     "dur": 0.9
+    },
+    {
+     "type": "ding",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "id": "texto",
+   "caps": [
+    "1 Samuel 17:40 dice:"
+   ],
+   "say": [
+    "Primero de Samuel, diecisiete, cuarenta, dice:"
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "lapiz",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "id": "arroyo",
+   "caps": [
+    "escogió cinco piedras lisas del arroyo."
+   ],
+   "say": [
+    "escogió cinco piedras lisas del arroyo."
+   ],
+   "fx": [
+    {
+     "type": "burbujas",
+     "at": 0,
+     "dur": 1.5
+    },
+    {
+     "type": "pop",
+     "at": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.65
+    },
+    {
+     "type": "pop",
+     "at": 1.0
+    },
+    {
+     "type": "pop",
+     "at": 1.35
+    },
+    {
+     "type": "pop",
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "id": "porque",
+   "caps": [
+    "Y no dice por qué."
+   ],
+   "say": [
+    "Y no dice por qué."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.2
+    },
+    {
+     "type": "thud",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "hermanos",
+   "caps": [
+    "Muchos explican: una para Goliat…",
+    "y cuatro para sus hermanos.",
+    "¿Será cierto?"
+   ],
+   "say": [
+    "Muchos explican: una para Goliat…",
+    "y cuatro para sus hermanos.",
+    "¿Será cierto?"
+   ],
+   "fx": [
+    {
+     "type": "thud",
+     "at": 0.3
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.2
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.5
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.8
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 1.1
+    },
+    {
+     "type": "crack",
+     "cue": 2,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "gigantes",
+   "caps": [
+    "La Biblia sí habla de otros *cuatro gigantes* de Gat.",
+    "Uno, *Lahmi*, sí era hermano de Goliat."
+   ],
+   "say": [
+    "La Biblia sí habla de otros *cuatro gigantes* de Gat.",
+    "Uno, Lahmi, sí era hermano de Goliat."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0.2
+    },
+    {
+     "type": "pasos",
+     "at": 0.2,
+     "dur": 1.8
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "dedos",
+   "caps": [
+    "Otro tenía 6 dedos en cada mano y en cada pie:",
+    "*24* dedos."
+   ],
+   "say": [
+    "Otro tenía seis dedos en cada mano y en cada pie:",
+    "*veinticuatro* dedos."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "at": 0.8
+    },
+    {
+     "type": "pop",
+     "at": 1.4
+    },
+    {
+     "type": "pop",
+     "at": 2.0
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "anos",
+   "caps": [
+    "Pero esas peleas fueron años después,",
+    "cuando David ya era rey."
+   ],
+   "say": [
+    "Pero esas peleas fueron años después,",
+    "cuando David ya era rey."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.05
+    },
+    {
+     "type": "papel",
+     "at": 0.3
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "hombres",
+   "caps": [
+    "Y a esos gigantes los vencieron sus hombres."
+   ],
+   "say": [
+    "Y a esos gigantes los vencieron sus hombres."
+   ],
+   "fx": [
+    {
+     "type": "cuerno",
+     "at": 0.05,
+     "dur": 1.4
+    },
+    {
+     "type": "pasos",
+     "at": 0.3,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "misterio",
+   "caps": [
+    "Así que el porqué de las 5 sigue siendo un misterio."
+   ],
+   "say": [
+    "Así que el porqué de las cinco sigue siendo un misterio."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.3
+    },
+    {
+     "type": "zum",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "batalla",
+   "caps": [
+    "Lo que David sí explicó fue cómo iba a ganar:",
+    "«La batalla es del Señor»."
+   ],
+   "say": [
+    "Lo que David sí explicó fue cómo iba a ganar:",
+    "«La batalla es del Señor»."
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "at": 0,
+     "dur": 2
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "Llevó 5 piedras… y no confió en ninguna."
+   ],
+   "say": [
+    "Llevó cinco piedras… y no confió en ninguna."
+   ],
+   "fx": [
+    {
+     "type": "crujido",
+     "at": 0.5
+    },
+    {
+     "type": "thud",
+     "at": 1.0
+    },
+    {
+     "type": "thud",
+     "at": 1.15
+    },
+    {
+     "type": "brillo",
+     "at": 1.9
+    }
+   ]
+  }
+ ]
+}

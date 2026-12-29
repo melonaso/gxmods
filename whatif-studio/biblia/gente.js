@@ -158,7 +158,7 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
   }
   // cara: ojos (miran hacia dir), cejas, nariz, boca
   const ey = hy - r * 0.1, ex = r * 0.34, lk = dir * r * 0.12;
-  const blink = ((t + R(4) * 5) % 3.3) < 0.12;
+  const blink = o.ojos === 'cerrados' || ((t + R(4) * 5) % 3.3) < 0.12;   // o.ojos: 'cerrados' (dormido u orando)
   const brow = face === 'triste' || face === 'miedo' ? 0.12 : face === 'serio' ? -0.06 : 0;
   for (const sg of [-1, 1]) {
     ln(ctx, [[hx + sg * ex - r * 0.16 + lk, ey - r * 0.26 + sg * brow * r * -1], [hx + sg * ex + r * 0.16 + lk, ey - r * 0.3 + sg * brow * r]], t, seed + 61 + sg, { w: lw * 0.8, j: 0.5 });

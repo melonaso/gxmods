@@ -1,0 +1,329 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "lineas": true,
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Quién le cortó el pelo a Sansón?",
+ "music": {
+  "bpm": 80,
+  "minor": true
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿Quién le *cortó el pelo* a Sansón?"
+   ],
+   "say": [
+    "¿Quién le *cortó el pelo* a Sansón?"
+   ],
+   "fx": [
+    {
+     "type": "click",
+     "at": 0.5
+    },
+    {
+     "type": "click",
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "id": "dalila",
+   "caps": [
+    "Casi todos contestan: Dalila."
+   ],
+   "say": [
+    "Casi todos contestan: Dalila."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0.1
+    },
+    {
+     "type": "zum",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "texto",
+   "caps": [
+    "Pero lee Jueces 16:19:"
+   ],
+   "say": [
+    "Pero lee Jueces dieciséis, diecinueve:"
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "lapiz",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "id": "trenzas",
+   "caps": [
+    "ella lo durmió sobre sus rodillas…",
+    "y llamó a *un hombre*, quien le cortó las 7 trenzas."
+   ],
+   "say": [
+    "ella lo durmió sobre sus rodillas…",
+    "y llamó a *un hombre*, quien le cortó las siete trenzas."
+   ],
+   "fx": [
+    {
+     "type": "latido",
+     "at": 0.2,
+     "dur": 1.6
+    },
+    {
+     "type": "pasos",
+     "cue": 1,
+     "at": 0,
+     "dur": 1
+    },
+    {
+     "type": "click",
+     "cue": 1,
+     "at": 1.2
+    },
+    {
+     "type": "click",
+     "cue": 1,
+     "at": 1.6
+    },
+    {
+     "type": "click",
+     "cue": 1,
+     "at": 2.0
+    },
+    {
+     "type": "click",
+     "cue": 1,
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": "trato",
+   "caps": [
+    "Dalila hizo el trato.",
+    "¿Y cuánto le ofrecieron?"
+   ],
+   "say": [
+    "Dalila hizo el trato.",
+    "¿Y cuánto le ofrecieron?"
+   ],
+   "fx": [
+    {
+     "type": "click",
+     "at": 0.4
+    },
+    {
+     "type": "zum",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "plata",
+   "caps": [
+    "Cada jefe filisteo, 1,100 piezas de plata.",
+    "Eran 5 jefes:"
+   ],
+   "say": [
+    "Cada jefe filisteo, mil cien piezas de plata.",
+    "Eran cinco jefes:"
+   ],
+   "fx": [
+    {
+     "type": "dados",
+     "at": 0.2
+    },
+    {
+     "type": "dados",
+     "at": 0.9
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.1
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.4
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "id": "kilos",
+   "caps": [
+    "unos *60 kilos* de plata."
+   ],
+   "say": [
+    "unos *sesenta kilos* de plata."
+   ],
+   "fx": [
+    {
+     "type": "crujido",
+     "at": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "id": "fuerza",
+   "caps": [
+    "Y otra sorpresa: la fuerza no venía del pelo.",
+    "El pelo largo era la señal de que Sansón estaba dedicado a Dios."
+   ],
+   "say": [
+    "Y otra sorpresa: la fuerza no venía del pelo.",
+    "El pelo largo era la señal de que Sansón estaba dedicado a Dios."
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0,
+     "dur": 2.4
+    },
+    {
+     "type": "crujido",
+     "at": 0.6
+    },
+    {
+     "type": "lapiz",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "aparto",
+   "caps": [
+    "El versículo 20 dice qué perdió de verdad:",
+    "Dios se había apartado de él."
+   ],
+   "say": [
+    "El versículo veinte dice qué perdió de verdad:",
+    "Dios se había apartado de él."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "baja",
+     "cue": 1,
+     "at": 0.2
+    },
+    {
+     "type": "viento",
+     "cue": 1,
+     "at": 0.2,
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "carcel",
+   "caps": [
+    "En la cárcel, el pelo le volvió a crecer."
+   ],
+   "say": [
+    "En la cárcel, el pelo le volvió a crecer."
+   ],
+   "fx": [
+    {
+     "type": "crack",
+     "at": 0.1
+    },
+    {
+     "type": "zum",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "id": "oro",
+   "caps": [
+    "Pero la fuerza volvió cuando *oró*:",
+    "«Señor, acuérdate de mí»."
+   ],
+   "say": [
+    "Pero la fuerza volvió cuando *oró*:",
+    "«Señor, acuérdate de mí»."
+   ],
+   "fx": [
+    {
+     "type": "latido",
+     "at": 0.1,
+     "dur": 1.4
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "Su fuerza nunca estuvo en el pelo.",
+    "Estaba en Dios."
+   ],
+   "say": [
+    "Su fuerza nunca estuvo en el pelo.",
+    "Estaba en Dios."
+   ],
+   "fx": [
+    {
+     "type": "click",
+     "at": 0.3
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.1
+    }
+   ]
+  }
+ ]
+}

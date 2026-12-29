@@ -1,0 +1,334 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "lineas": true,
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Jesús le dio de comer a cinco mil?",
+ "music": {
+  "bpm": 92,
+  "minor": false
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿~Jesús~ le dio de comer a *5,000*?"
+   ],
+   "say": [
+    "¿~Jesús~ le dio de comer a *cinco mil*?"
+   ],
+   "fx": [
+    {
+     "type": "ciudad",
+     "at": 0,
+     "dur": 2.5
+    },
+    {
+     "type": "zum",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "texto",
+   "caps": [
+    "Mateo 14:21 tiene un detalle:",
+    "eran 5,000 hombres… sin contar a las mujeres ni a los niños."
+   ],
+   "say": [
+    "Mateo catorce, veintiuno, tiene un detalle:",
+    "eran cinco mil hombres… sin contar a las mujeres ni a los niños."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "lapiz",
+     "cue": 1,
+     "at": 0.2
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 1.4
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "id": "diez",
+   "caps": [
+    "Si por cada hombre había una persona más, ya son *10,000*."
+   ],
+   "say": [
+    "Si por cada hombre había una persona más, ya son *diez mil*."
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.6
+    },
+    {
+     "type": "pop",
+     "at": 0.9
+    },
+    {
+     "type": "zum",
+     "at": 1.2
+    },
+    {
+     "type": "ding",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "id": "fila",
+   "caps": [
+    "Formados en una fila, medio metro cada uno…",
+    "serían *5 kilómetros*."
+   ],
+   "say": [
+    "Formados en una fila, medio metro cada uno…",
+    "serían cinco kilómetros."
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0.1,
+     "dur": 2
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "felipe",
+   "caps": [
+    "Felipe hizo la cuenta:",
+    "ni 200 días de sueldo alcanzaban para el pan."
+   ],
+   "say": [
+    "Felipe hizo la cuenta:",
+    "ni doscientos días de sueldo alcanzaban para el pan."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.1
+    },
+    {
+     "type": "lapiz",
+     "cue": 1,
+     "at": 0.2
+    },
+    {
+     "type": "baja",
+     "cue": 1,
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "muchacho",
+   "caps": [
+    "Lo único que había era la comida de un muchacho:",
+    "5 panes y 2 pescaditos."
+   ],
+   "say": [
+    "Lo único que había era la comida de un muchacho:",
+    "cinco panes y dos pescaditos."
+   ],
+   "fx": [
+    {
+     "type": "ciudad",
+     "at": 0,
+     "dur": 1.6
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.35
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.6
+    },
+    {
+     "type": "splash",
+     "cue": 1,
+     "at": 1.0,
+     "dur": 0.6,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "gracias",
+   "caps": [
+    "~Jesús~ dio gracias, los partió…"
+   ],
+   "say": [
+    "~Jesús~ dio gracias, los partió…"
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.1
+    },
+    {
+     "type": "papel",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "comen",
+   "caps": [
+    "y todos comieron hasta llenarse."
+   ],
+   "say": [
+    "y todos comieron hasta llenarse."
+   ],
+   "fx": [
+    {
+     "type": "ciudad",
+     "at": 0,
+     "dur": 2.4
+    },
+    {
+     "type": "pajaros",
+     "at": 0,
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "id": "sobran",
+   "caps": [
+    "Y sobraron *12 canastas*:",
+    "más de lo que había al principio."
+   ],
+   "say": [
+    "Y sobraron *doce canastas*:",
+    "más de lo que había al principio."
+   ],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.6
+    },
+    {
+     "type": "pop",
+     "at": 0.9
+    },
+    {
+     "type": "pop",
+     "at": 1.2
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "libros",
+   "caps": [
+    "Fuera de la resurrección,",
+    "es el único milagro de ~Jesús~ que cuentan los 4 evangelios."
+   ],
+   "say": [
+    "Fuera de la resurrección,",
+    "es el único milagro de ~Jesús~ que cuentan los cuatro evangelios."
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.1
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.2
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.5
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 0.8
+    },
+    {
+     "type": "thud",
+     "cue": 1,
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "Felipe contó lo que faltaba.",
+    "~Jesús~ empezó con lo que había."
+   ],
+   "say": [
+    "Felipe contó lo que faltaba.",
+    "~Jesús~ empezó con lo que había."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.2
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.1
+    }
+   ]
+  }
+ ]
+}
