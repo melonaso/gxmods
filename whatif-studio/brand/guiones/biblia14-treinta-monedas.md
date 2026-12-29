@@ -1,6 +1,6 @@
-# Biblia a Lápiz · Short 11 — «¿Cuánto valían las treinta monedas de Judas?» (tipo 1: cantidades) — guion, espera aprobación y voz (28 dic)
+# Biblia a Lápiz · Short 11 — «¿Cuánto valían las treinta monedas de Judas?» (tipo 1: cantidades) — aprobado por el dueño el 28 dic; con voz
 
-Publicación propuesta: mar 5 ene 2027, 12:00. Episodio: `episodes/biblia14-treinta-monedas/` (por armar).
+Publicación propuesta: mar 5 ene 2027, 12:00. Episodio: `episodes/biblia14-treinta-monedas/` (armado; ficha: `brand/biblia/14-treinta-monedas.md`).
 Citas: Mateo 26:15; 20:2; Éxodo 21:32; Zacarías 11:12-13; Juan 12:1-6. **684 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000).
 
 ## Voz (lo que se graba)

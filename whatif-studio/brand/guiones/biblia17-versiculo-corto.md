@@ -1,6 +1,6 @@
-# Biblia a Lápiz · Short 14 — «¿Cuál es el versículo más corto de la Biblia?» (tipo 1 y 3: curiosidad) — guion, espera aprobación y voz (28 dic)
+# Biblia a Lápiz · Short 14 — «¿Cuál es el versículo más corto de la Biblia?» (tipo 1 y 3: curiosidad) — aprobado por el dueño el 28 dic; con voz
 
-Publicación propuesta: vie 8 ene 2027, 12:00. Episodio: `episodes/biblia17-versiculo-corto/` (por armar).
+Publicación propuesta: vie 8 ene 2027, 12:00. Episodio: `episodes/biblia17-versiculo-corto/` (armado; ficha: `brand/biblia/17-versiculo-corto.md`).
 Citas: Éxodo 20:13; Ester 8:9; Juan 11:11, 11:33-35, 11:43. **592 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000).
 
 ## Voz (lo que se graba)

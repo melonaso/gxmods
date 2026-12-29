@@ -1,6 +1,6 @@
-# Biblia a Lápiz · Short 12 — «¿Jesús le dio de comer a cinco mil?» (tipo 1: cantidades) — guion, espera aprobación y voz (28 dic)
+# Biblia a Lápiz · Short 12 — «¿Jesús le dio de comer a cinco mil?» (tipo 1: cantidades) — aprobado por el dueño el 28 dic; **falta la voz**
 
-Publicación propuesta: mié 6 ene 2027, 12:00. Episodio: `episodes/biblia15-cinco-mil/` (por armar).
+Publicación propuesta: mié 6 ene 2027, 12:00. Episodio: `episodes/biblia15-cinco-mil/` (armado; ficha: `brand/biblia/15-cinco-mil.md`).
 Citas: Mateo 14:15-21; Juan 6:5-13. **701 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000).
 
 ## Voz (lo que se graba)

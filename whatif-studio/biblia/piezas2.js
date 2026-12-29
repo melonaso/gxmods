@@ -65,7 +65,7 @@ export function casillas(ctx, x, y, w, n, cols, t, seed, { p = 1, llenas = 0, co
   return Math.ceil(n / cols) * (c + gap);
 }
 // Letras de una frase en casillas, una por una, con su cuenta. p = 0–1. Devuelve cuántas letras van.
-export function letras(ctx, frase, cx, y, c, t, seed, { p = 1, col = INK, espacio = 0.55 } = {}) {
+export function letras(ctx, frase, cx, y, c, t, seed, { p = 1, col = INK, espacio = 0.55, n0 = 0 } = {}) {   // n0: con qué número empieza la cuenta
   const L = [...frase], tot = L.filter((k) => k !== ' ').length, ancho = L.reduce((a, k) => a + (k === ' ' ? espacio : 1), 0) * c;
   let x = cx - ancho / 2, k = 0;
   for (const ch of L) {
@@ -75,7 +75,7 @@ export function letras(ctx, frase, cx, y, c, t, seed, { p = 1, col = INK, espaci
       const b = box(x + c / 2, y, c * 0.92, c * 1.12);
       fillPoly(ctx, b); ln(ctx, b, t, seed + k, { w: 3.5, close: true, col, alpha: 0.8 });
       txt(ctx, ch, x + c / 2, y, c * 0.8 * (0.7 + 0.3 * back(q)), t, seed + 30 + k, { col });
-      txt(ctx, String(k), x + c / 2, y + c * 0.92, c * 0.4, t, seed + 60 + k, { weight: 700 });
+      txt(ctx, String(k + n0), x + c / 2, y + c * 0.92, c * 0.4, t, seed + 60 + k, { weight: 700 });
     }
     x += c;
   }
@@ -445,5 +445,22 @@ export function libro(ctx, x, footY, w, h, nombre, t, seed, { prog = 1, col = IN
 export function rejas(ctx, y0, y1, t, seed, { n = 7, a = 1, col = PLATA } = {}) {
   for (const y of [y0 + 26, y1 - 26]) { const b = box(540, y, 1180, 34); fillPoly(ctx, b, BG, a); ln(ctx, b, t, seed + y, { w: 4, close: true, col, alpha: a }); }
   for (let i = 0; i < n; i++) { const x = 60 + i * 960 / (n - 1), b = box(x, (y0 + y1) / 2, 26, y1 - y0); fillPoly(ctx, b, BG, a); ln(ctx, b, t, seed + i, { w: 4, close: true, col, alpha: a }); ln(ctx, [[x + 6, y0 + 40], [x + 6, y1 - 40]], t, seed + 20 + i, { w: 2, col, alpha: 0.5 * a }); }
+}
+// Persona de rodillas: la figura de gente.js cortada en el suelo, con las piernas dobladas hacia atrás.
+export function arrodillado(ctx, x, footY, h, t, seed, o = {}) {
+  const dir = o.dir ?? 1, col = o.col || '#f2c46d', w = Math.max(4, h * 0.03);
+  ln(ctx, [[x - dir * h * 0.04, footY - h * 0.03], [x - dir * h * 0.27, footY - h * 0.02], [x - dir * h * 0.3, footY - h * 0.07]], t, seed + 95, { w, col });
+  ctx.save(); ctx.beginPath(); ctx.rect(x - h * 2, footY - h * 2, h * 4, h * 2 + 4); ctx.clip();
+  const r = persona(ctx, x, footY + h * 0.2, h, t, seed, { brazos: 'orar', ...o, col, paso: 0 }); ctx.restore();
+  return r;
+}
+// Jesús de cuerpo entero junto a otra gente: mismo dibujo, contorno rojo (el rojo es solo para él).
+export const jesus = (ctx, x, foot, h, t, seed, o = {}) => persona(ctx, x, foot, h, t, seed, { tipo: 'hombre', barba: true, barbaL: 1.15, col: RED, cara: 'sereno', ...o });
+// Lágrimas que caen de una cabeza (cx, cy = coronilla; r = radio de la cabeza).
+export function lagrimas(ctx, cx, cy, r, t, seed, a = 1, dir = 1) {
+  for (const sg of [-1, 1]) for (let i = 0; i < 2; i++) {
+    const u = ((t * 0.8 + i / 2 + sg * 0.17 + seed * 0.13) % 1 + 1) % 1, x = cx + sg * r * 0.4 + dir * r * 0.1, y = cy + r * (1.02 + u * 0.95), g = r * 0.17;
+    ctx.save(); ctx.globalAlpha *= a * (1 - u * 0.6); ctx.fillStyle = '#8fd0ff'; ctx.beginPath(); ctx.moveTo(x, y - g * 1.6); ctx.quadraticCurveTo(x + g, y, x, y + g * 0.7); ctx.quadraticCurveTo(x - g, y, x, y - g * 1.6); ctx.fill(); ctx.restore();
+  }
 }
 export { box };

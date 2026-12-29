@@ -1,6 +1,6 @@
-# Biblia a Lápiz · Short 13 — «¿«Ayúdate, que yo te ayudaré» está en la Biblia?» (tipo 3: mitos) — guion, espera aprobación y voz (28 dic)
+# Biblia a Lápiz · Short 13 — «¿«Ayúdate, que yo te ayudaré» está en la Biblia?» (tipo 3: mitos) — aprobado por el dueño el 28 dic; con voz
 
-Publicación propuesta: jue 7 ene 2027, 12:00. Episodio: `episodes/biblia16-ayudate/` (por armar).
+Publicación propuesta: jue 7 ene 2027, 12:00. Episodio: `episodes/biblia16-ayudate/` (armado; ficha: `brand/biblia/16-ayudate.md`).
 Citas: Proverbios 6:6; Isaías 41:10; Romanos 5:6; 1 Juan 4:19. **695 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000).
 
 ## Voz (lo que se graba)

@@ -379,3 +379,13 @@ caracteres: una sola voz de Lovevoice).
   cinco piedras?» = «la Biblia no lo dice» + los cuatro gigantes de 2 Samuel 21:15-22, sin inventar motivos.
 - Voces nuevas en `"voice": {"personajes": …}`: `david` (+2 semitonos), `goliat` (−6, graves y eco de valle), `eliab`, `samuel`, `isai`.
 
+## Shorts 8–14 del canal (`episodes/biblia11…17`, 28–29 dic 2026) — guiones aprobados
+- Cinco piedras · Sansón · once días · treinta monedas · cinco mil · «ayúdate» · versículo más corto. Mismo marco (`biblia/short.js`): `titulo()`
+  para el gancho, y cada función de escena recibe `c` (inicio de cada frase) para cambiar de imagen con la voz.
+- Piezas nuevas en `biblia/piezas2.js`: `moneda`, `montonPlata`, `saco`, `casillas` (calendario), `letras` (contador letra por letra), `balanza`,
+  `sello`, `tacha`, `letrero`, `monito` / `gentio` (multitudes; `sentado`), `caraSanson` / `sanson` / `trenza`, `tijeras`, `navaja`, `puertas`,
+  `nubeGuia`, `columnaFuego`, `dunas`, `mapaSinai`, `racimo`, `sandalia`, `pescadito`, `panecillo`, `canastaPan`, `carreta`, `hormiga`,
+  `acostado`, `arrodillado`, `tablas`, `libro`, `rejas`, `lagrimas` y `jesus` (persona en rojo; solo escenas serias).
+- Encuadre: subtítulo de 2 líneas empieza en y ≈ 1395; de 3, ≈ 1330; de 4, ≈ 1290 (piso entonces en ~1200). La cámara acerca hasta 10 %:
+  lo importante va entre x ≈ 70 y 1010, y los textos con `maxW` 860–890.
+- `persona()` acepta `ojos: 'cerrados'`. Voz: tempo 1.15, sin cambio de tono, `lineas: true`.

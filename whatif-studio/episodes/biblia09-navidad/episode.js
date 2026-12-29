@@ -286,12 +286,12 @@ function caravana(ctx, x0, G, k, t, seed, { dir = 1, n = 3, paso = 1.1 } = {}) {
     persona(ctx, x + dir * 60 * k, G, 300 * k, t, seed + i * 10 + 5, { tipo: 'rey', dir, paso, fase: i * 1.3 + 0.5, col: COLM[i % 3], corona: false, gorro: true, brazos: i === 0 ? 'senalar' : 'normal' });
   }
 }
-function tumba(ctx, x, y, s, t, seed, abre = 0) {
+function tumba(ctx, x, y, s, t, seed, abre = 0, col = RED) {
   const rock = [[x - 260 * s, y], [x - 230 * s, y - 180 * s], [x - 120 * s, y - 260 * s], [x + 60 * s, y - 270 * s], [x + 210 * s, y - 200 * s], [x + 270 * s, y]];
   fillPoly(ctx, rock); hatch(ctx, rock, t, seed + 1, { gap: 10, a: 0.35, w: 1.5 }); ln(ctx, rock, t, seed, { w: 5, sk: 0.5 });
   const door = ring(x - 20 * s, y, 85 * s, 120 * s, Math.PI, TAU, 14);
   fillPoly(ctx, door, BG);
-  if (abre > 0) { brillo(ctx, x - 20 * s, y - 60 * s, 260 * s, abre, RED); ctx.save(); ctx.globalAlpha = abre; for (let i = -3; i <= 3; i++) ln(ctx, [[x - 20 * s + i * 20 * s, y - 60 * s], [x - 20 * s + i * 80 * s, y + 60 * s]], t, seed + 20 + i, { col: RED, w: 3, alpha: 0.8 }); ctx.restore(); }
+  if (abre > 0) { brillo(ctx, x - 20 * s, y - 60 * s, 260 * s, abre, col); ctx.save(); ctx.globalAlpha = abre; for (let i = -3; i <= 3; i++) ln(ctx, [[x - 20 * s + i * 20 * s, y - 60 * s], [x - 20 * s + i * 80 * s, y + 60 * s]], t, seed + 20 + i, { col, w: 3, alpha: 0.8 }); ctx.restore(); }
   ln(ctx, door, t, seed + 2, { w: 4 });
   const sx = x - 20 * s + abre * 210 * s, stone = ring(sx, y - 95 * s, 95 * s, 95 * s, 0, TAU, 18);
   fillPoly(ctx, stone); ln(ctx, stone, t, seed + 3, { w: 5, sk: 0.5 }); hatch(ctx, stone, t, seed + 4, { gap: 8, a: 0.3, w: 1.4 });
