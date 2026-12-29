@@ -20,8 +20,9 @@ Mandar los mp3, pedir correcciones o pedir los textos de una tanda ya hecha no e
    no tocar `biblia*`; si el push se rechaza, traer y unir, nunca forzar.
 2. `bash tools/preparar.sh`.
 3. Leer `CLAUDE.md` y `brand/ESTADO.md` completos: reglas, lecciones, último número usado y última fecha ocupada.
-4. Si la semana que toca ya tiene guiones en `brand/guiones/`, no hacer otros: decir en qué quedó y seguir desde ahí.
-
+4. Si la semana que toca ya tiene **todos** sus guiones en `brand/guiones/`, no hacer otros: decir en qué quedó y seguir desde ahí.
+   Si solo tiene una parte (`brand/ESTADO.md` lo dice), hacer nada más los que faltan y numerarlos del 1 al que toque, aunque el mensaje
+   de la tarea diga 14.
 5. Anotar en `brand/ESTADO.md` («Tanda de cada domingo») la semana, los números y «guiones en curso», commit y push: así otro chat sabe
    que ya empezó. Cambiar el estado en cada paso: esperando voces → animando → entregada.
 
