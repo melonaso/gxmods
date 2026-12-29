@@ -1,4 +1,4 @@
-# Biblia a Lápiz · Short 12 — ¿Jesús le dio de comer a cinco mil? (guion aprobado el 28 dic 2026; video por aprobar)
+# Biblia a Lápiz · Short 12 — ¿Jesús le dio de comer a cinco mil? (video aprobado por el dueño el 29 dic 2026)
 
 Archivo para subir: `out/subir/Jesús le dio de comer a cinco mil - La Biblia con números.mp4` (1440×2560, 60 fps, 37 s,
 −14 LUFS). Si no está en la máquina: `bash tools/build.sh biblia15-cinco-mil` (la voz ya está en
