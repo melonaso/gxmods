@@ -12,9 +12,12 @@ Leer primero `CLAUDE.md` (reglas, estadísticas y lecciones del canal). Este arc
 ## Tanda de cada domingo
 Tarea programada (domingos 7:40 a. m., México) que abre un chat nuevo para los 14 Shorts de la semana. Guía: `brand/DOMINGO.md`.
 Último Short usado: **141**. Última fecha ocupada: **5 ene 2027**.
-**Semana del 4 al 10 ene (138–151):** los 4 primeros ya tienen guion, adelantados el 28 dic a pedido del dueño (`brand/guiones/guiones-138-141.md`,
-4 y 5 ene; **esperando voces**, se trabajan en el chat donde se pidieron). **La tarea del domingo 3 ene hace solo los 10 que faltan: 142–151,
-del 6 al 10 ene**, aunque su mensaje diga 14.
+**Semana del 4 al 10 ene (138–151):** los 4 primeros ya están **entregados** el 29 dic con video y textos (`brand/guiones/guiones-138-141.md`,
+`brand/textos-138-141.md`): 138 + 139 el 4 ene y 140 + 141 el 5 ene, los dos de cada día a las 12:00. **La tarea del domingo 3 ene hace solo
+los 10 que faltan: 142–151, del 6 al 10 ene**, aunque su mensaje diga 14.
+Piezas nuevas en `engine2d/cine3.js` (sección «Tanda 138–141»): `placa()` (fondo fijo guardado en memoria), `cama`, `zetas`, `ronca`, `linterna`,
+`tanques`, `aletas`, `ramaSeca`, `bergantin`, `timon`, `farol`, `barril`, `vecino`/`vecinoLejos` (gente bailando), `entramado`, `antorcha`;
+sonido de ambiente `ronquido` en `tools/sfx.py`.
 Si el dueño pide videos nuevos en otro chat: primero «Aviso de tanda repetida» de la guía, sin generar nada.
 
 ## Flujo de un Short con voz
