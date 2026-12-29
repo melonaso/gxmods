@@ -7,7 +7,7 @@ Archivo para subir: `out/subir/Por qué David llevó cinco piedras - Lo que la B
 **Fecha propuesta:** sábado 2 ene 2027, 12:00.
 
 ## Título (prueba A/B: Studio → Probar y comparar, si aparece)
-1. ¿Por qué David llevó cinco piedras si usó una?
+1. ¿Por qué David llevó cinco piedras si solo usó una?
 2. Las otras 4 piedras de David: ¿eran para los hermanos de Goliat?
 3. David y las cinco piedras: lo que la Biblia no dice
 

@@ -17,9 +17,17 @@ const piso = (ctx, y, t, seed, col = PASTO) => { ln(ctx, [[-80, y], [540, y + 4]
 // Hoja de cuentas de Felipe.
 function cuentas(ctx, x, y, w, h, t, seed, { prog = 1, rot = 0 } = {}) {
   if (prog <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); const b = box(0, 0, w, h); fillPoly(ctx, b, '#15151a'); ln(ctx, b, t, seed, { w: 6, close: true, sk: 0.4, prog });
-  ['10,000 BOCAS', 'PAN × 10,000', '= 200 DÍAS'].forEach((s, i) => txt(ctx, s, 0, -h * 0.28 + i * h * 0.27, h * 0.15, t, seed + 5 + i, { prog: clamp(prog * 3 - i), maxW: w * 0.86, col: i === 2 ? GOLD : INK }));
+  ['10,000 BOCAS', 'PAN × 10,000', 'MÁS DE 200 DÍAS'].forEach((s, i) => txt(ctx, s, 0, -h * 0.28 + i * h * 0.27, h * 0.15, t, seed + 5 + i, { prog: clamp(prog * 3 - i), maxW: w * 0.86, col: i === 2 ? GOLD : INK }));
   ctx.restore();
 }
+
+// Sentados en la hierba, todos comen.
+function comen(ctx, { t, local }) {
+    cerros(ctx, 470, t, 450, { x1: 1160, amp: 60, picos: 4, alpha: 0.5 }); pasto(ctx, 520, 1280, t, 451, { n: 70 });
+    gentio(ctx, 540, 1240, 60, 270, t, 452, { filas: 8, sentado: true });
+    for (let i = 0; i < 14; i++) { const q = desde(local, 0.15 + i * 0.07, 0.25); if (q > 0) panecillo(ctx, 80 + (i % 5) * 230 + (Math.floor(i / 5) % 2) * 100, 720 + Math.floor(i / 5) * 200, (30 + Math.floor(i / 5) * 14) * back(q), t, 480 + i * 7, { a: q }); }
+    txt(ctx, 'COMIERON *TODOS*', 540, 260, 124, t, 560, { prog: desde(local, 0.2, 0.4), outline: 0.26 });
+  }
 
 const SCENES = {
   hook(ctx, { t, local }) {   // cinco panes frente a un mar de gente
@@ -46,13 +54,13 @@ const SCENES = {
   },
 
   diez(ctx, { t, local }) {   // junto a cada hombre, una mujer: 10,000
-    const p = desde(local, 0.7, 0.9), n = Math.round(5000 * (1 + easeOut(p)) / 100) * 100;
+    const p = desde(local, 0.8, 1.45), n = Math.round(5000 * (1 + easeOut(p)) / 100) * 100;
     piso(ctx, 1255, t, 90);
     for (let r = 0; r < 4; r++) for (let i = 0; i < 6; i++) {
       const h = 215 + r * 14, x = 142 + i * 146, y = 690 + r * 185, q = clamp(p * 2.4 - (i + r) * 0.16);
       monito(ctx, x, y, h, t, 100 + r * 10 + i, { col: '#b5e06b' }); if (q > 0) monito(ctx, x + 66, y, h * 0.94 * (0.7 + 0.3 * back(q)), t, 160 + r * 10 + i, { mujer: true, col: '#ff9ec7', a: q });
     }
-    txt(ctx, `*${n.toLocaleString('en-US')}*`, 540, 230, 230, t, 230, { outline: 0.22, col: p >= 1 ? GOLD : INK }); txt(ctx, 'O MÁS', 540, 385, 84, t, 231, { prog: desde(local, 1.7, 0.3), outline: 0.24 });
+    txt(ctx, `*${n.toLocaleString('en-US')}*`, 540, 230, 230, t, 230, { outline: 0.22, col: p >= 1 ? GOLD : INK }); txt(ctx, 'O MÁS', 540, 385, 84, t, 231, { prog: desde(local, 2.3, 0.3), outline: 0.24 });
   },
 
   fila(ctx, { t, local, c }) {   // una fila de 5 km que se pierde en el horizonte
@@ -84,17 +92,11 @@ const SCENES = {
     }
   },
 
-  gracias(ctx, { t, local }) {   // Jesús da gracias y parte el pan
+  gracias(ctx, { t, local, c }) {   // Jesús da gracias y parte el pan; luego comen todos (la voz los lee de corrido)
+    if (local >= c[1] - 0.05) return comen(ctx, { t, local: local - c[1] + 0.05 });
     rayos(ctx, 540, t, 440, 0.9, { y1: 950, spread: 92 }); brillo(ctx, 540, 850, 600, 0.9, GOLD);
     pic(ctx, 'jesus-partiendo-pan', 540, 1290, 860, t, 441, { pop: local, tinte: RED });
     txt(ctx, '~JESÚS~ DIO *GRACIAS*', 540, 250, 104, t, 442, { prog: desde(local, 0.15, 0.4), outline: 0.26 });
-  },
-
-  comen(ctx, { t, local }) {   // sentados en la hierba, todos comen
-    cerros(ctx, 470, t, 450, { x1: 1160, amp: 60, picos: 4, alpha: 0.5 }); pasto(ctx, 520, 1280, t, 451, { n: 70 });
-    gentio(ctx, 540, 1240, 60, 270, t, 452, { filas: 8, sentado: true });
-    for (let i = 0; i < 14; i++) { const q = desde(local, 0.15 + i * 0.07, 0.25); if (q > 0) panecillo(ctx, 80 + (i % 5) * 230 + (Math.floor(i / 5) % 2) * 100, 720 + Math.floor(i / 5) * 200, (30 + Math.floor(i / 5) * 14) * back(q), t, 480 + i * 7, { a: q }); }
-    txt(ctx, 'COMIERON *TODOS*', 540, 260, 124, t, 560, { prog: desde(local, 0.2, 0.4), outline: 0.26 });
   },
 
   sobran(ctx, { t, local, c }) {   // doce canastas; al principio había una comida
@@ -130,6 +132,5 @@ const SCENES = {
   },
 };
 
-const FOCUS = { hook: [540, 900], texto: [540, 800], diez: [540, 800], fila: [540, 800], felipe: [540, 800], muchacho: [540, 800], gracias: [540, 800], comen: [540, 850],
-  sobran: [540, 800], libros: [540, 800], cierre: [540, 850] };
+const FOCUS = { hook: [540, 900], texto: [540, 800], diez: [540, 800], fila: [540, 800], felipe: [540, 800], muchacho: [540, 800], gracias: [540, 800], sobran: [540, 800], libros: [540, 800], cierre: [540, 850] };
 export const draw = hacerDraw(SCENES, FOCUS);

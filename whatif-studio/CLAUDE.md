@@ -29,6 +29,8 @@ las cuentas, y entre paréntesis, de forma breve, cualquier concepto técnico qu
   anteriores decían «Suscríbete: @CuentasLocas», que no es este canal: corregir las publicadas que siguen recibiendo vistas.
 - Textos de cada video en `brand/copy.json` → `python3 brand/build_copy.py` → `brand/VIDEOS.md`.
 - **No mencionar TikTok ni Instagram** hasta que existan (se activan con `"social"` en `copy.json`).
+- **Entregar los textos en el chat, no como archivos .md** (lo pidió el dueño, 29 dic 2026): título, descripción, comentario
+  fijado y etiquetas de cada video, en bloques para copiar. El .md se guarda solo en el repositorio.
 - Primera línea de la descripción ≤ 150 caracteres (lo que sale en la búsqueda).
 - Comentario fijado: un dato + **una pregunta** al final.
 - Cada video lleva: listas temáticas (`themes`), siguiente video para pantalla final o video

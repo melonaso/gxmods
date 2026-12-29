@@ -91,19 +91,19 @@
    "fx": [
     {
      "type": "pop",
-     "at": 0.6
-    },
-    {
-     "type": "pop",
      "at": 0.9
     },
     {
+     "type": "pop",
+     "at": 1.3
+    },
+    {
      "type": "zum",
-     "at": 1.2
+     "at": 1.6
     },
     {
      "type": "ding",
-     "at": 2.6
+     "at": 2.25
     }
    ]
   },
@@ -200,10 +200,12 @@
   {
    "id": "gracias",
    "caps": [
-    "~Jesús~ dio gracias, los partió…"
+    "~Jesús~ dio gracias, los partió…",
+    "y todos comieron hasta llenarse."
    ],
    "say": [
-    "~Jesús~ dio gracias, los partió…"
+    "~Jesús~ dio gracias, los partió…",
+    "y todos comieron hasta llenarse."
    ],
    "fx": [
     {
@@ -212,28 +214,19 @@
     },
     {
      "type": "papel",
-     "at": 1.4
-    }
-   ]
-  },
-  {
-   "id": "comen",
-   "caps": [
-    "y todos comieron hasta llenarse."
-   ],
-   "say": [
-    "y todos comieron hasta llenarse."
-   ],
-   "fx": [
+     "at": 1.0
+    },
     {
      "type": "ciudad",
+     "cue": 1,
      "at": 0,
-     "dur": 2.4
+     "dur": 1.6
     },
     {
      "type": "pajaros",
+     "cue": 1,
      "at": 0,
-     "dur": 2.4
+     "dur": 1.6
     }
    ]
   },
