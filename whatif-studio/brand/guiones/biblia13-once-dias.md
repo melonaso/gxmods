@@ -1,6 +1,6 @@
-# Biblia a Lápiz · Short 10 — «¿Cuarenta años para un viaje de once días?» (tipo 1: cantidades) — guion, espera aprobación y voz (28 dic)
+# Biblia a Lápiz · Short 10 — «¿Cuarenta años para un viaje de once días?» (tipo 1: cantidades) — aprobado por el dueño el 28 dic; con voz
 
-Publicación propuesta: lun 4 ene 2027, 12:00. Episodio: `episodes/biblia13-once-dias/` (por armar).
+Publicación propuesta: lun 4 ene 2027, 12:00. Episodio: `episodes/biblia13-once-dias/` (armado; ficha: `brand/biblia/13-once-dias.md`).
 Citas: Números 10:11; 13:23-33; 14:30-34; Deuteronomio 1:2; 29:5; Nehemías 9:19. **689 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000).
 
 ## Voz (lo que se graba)

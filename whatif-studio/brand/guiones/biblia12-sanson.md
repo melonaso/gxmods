@@ -1,6 +1,6 @@
-# Biblia a Lápiz · Short 9 — «¿Quién le cortó el pelo a Sansón?» (tipo 3: mitos) — guion, espera aprobación y voz (28 dic)
+# Biblia a Lápiz · Short 9 — «¿Quién le cortó el pelo a Sansón?» (tipo 3: mitos) — aprobado por el dueño el 28 dic; con voz
 
-Publicación propuesta: dom 3 ene 2027, 12:00. Episodio: `episodes/biblia12-sanson/` (por armar).
+Publicación propuesta: dom 3 ene 2027, 12:00. Episodio: `episodes/biblia12-sanson/` (armado; ficha: `brand/biblia/12-sanson.md`).
 Citas: Jueces 3:3, 13:5, 16:5, 16:19-22, 16:28. **673 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000).
 
 ## Voz (lo que se graba)

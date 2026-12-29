@@ -107,7 +107,9 @@ Si el dueño pide videos nuevos en otro chat: primero «Aviso de tanda repetida�
     Antes hubo una prueba con «sentence mix» (`tools/sentencemix/`), solo de muestra. **Aprobado por el dueño (28 dic)**; mandado para el **vie 1 ene 12:00** (`out/programar/7b - …`).
   - **28 dic: guiones de 7 Shorts de la Biblia** (`brand/guiones/biblia11…17-*.md`; voz junta en `biblia-shorts-11-17-voz.md`), del
     2 al 8 ene, 12:00: cinco piedras · Sansón · once días · treinta monedas · cinco mil · «ayúdate» · versículo más corto. Citas y
-    cuentas comprobadas contra el texto de la Reina-Valera. **Esperan aprobación y las voces del dueño**; episodios por armar.
+    cuentas comprobadas contra el texto de la Reina-Valera. **Aprobados por el dueño (28 dic)**; llegaron 6
+    voces (la de Judas dos veces; **falta la de «cinco mil»**, biblia15). Los 7 episodios ya están animados y los 6 con voz, armados; fichas en
+    `brand/biblia/11…17-*.md`. Falta que el dueño apruebe los videos.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.

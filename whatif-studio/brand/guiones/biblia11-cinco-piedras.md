@@ -1,6 +1,6 @@
-# Biblia a Lápiz · Short 8 — «¿Por qué David llevó cinco piedras?» (tipo 3: mitos) — guion, espera aprobación y voz (28 dic)
+# Biblia a Lápiz · Short 8 — «¿Por qué David llevó cinco piedras?» (tipo 3: mitos) — aprobado por el dueño el 28 dic; con voz
 
-Publicación propuesta: sáb 2 ene 2027, 12:00. Episodio: `episodes/biblia11-cinco-piedras/` (por armar).
+Publicación propuesta: sáb 2 ene 2027, 12:00. Episodio: `episodes/biblia11-cinco-piedras/` (armado; ficha: `brand/biblia/11-cinco-piedras.md`).
 Citas: 1 Samuel 17:40, 17:47; 2 Samuel 21:15-22; 1 Crónicas 20:5-6. **677 caracteres** (cabe en una sola voz de Lovevoice, límite 1,000).
 
 ## Voz (lo que se graba)
