@@ -1,0 +1,291 @@
+{
+ "type": "2d",
+ "fps": 60,
+ "narration": false,
+ "captions": "pop",
+ "captionY": 0.15,
+ "cps": 18,
+ "cueMin": 1.4,
+ "gap": 0.15,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "punch": 0.05,
+ "sfx": true,
+ "voice": {
+  "file": "voice.mp3",
+  "tempo": 1.15,
+  "semitones": 2,
+  "pause": 0.12,
+  "comma": 0.05,
+  "gap": 0.2,
+  "lead": 0.06,
+  "min": 1.6
+ },
+ "scale": 1.3333334,
+ "music": {
+  "bpm": 106.82,
+  "drums": true,
+  "minor": true,
+  "loop": true
+ },
+ "grade": {
+  "sat": 1.08,
+  "con": 1.05,
+  "bloom": 0.2
+ },
+ "whip": 50,
+ "cuePunch": 0.03,
+ "loop": 0.12,
+ "seamLoop": true,
+ "loopBars": 4,
+ "hookZoom": 0,
+ "title": "¿Y si encontraras un barco sin nadie a bordo?",
+ "hookTitle": [
+  "¿Y SI ENCONTRARAS UN",
+  "BARCO SIN NADIE A BORDO?"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "say": [
+    "¿Y si encontraras un barco sin nadie a bordo?…",
+    "Lo verías avanzar solo, en medio del mar."
+   ],
+   "caps": [
+    "¿Y si encontraras *un barco sin nadie a bordo*?…",
+    "Lo verías *avanzar solo*, en medio del mar."
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "crujido",
+     "at": 0,
+     "gain": 1,
+     "dur": "fin"
+    },
+    {
+     "type": "boom",
+     "at": 0,
+     "gain": 0.9
+    },
+    {
+     "type": "viento",
+     "at": 0,
+     "gain": 0.6,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "grito",
+   "say": [
+    "Subirías y gritarías: ¿hay alguien?…",
+    "y nadie contestaría."
+   ],
+   "caps": [
+    "Subirías y gritarías: *¿hay alguien?*…",
+    "y *nadie contestaría*."
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0,
+     "gain": 0.7
+    },
+    {
+     "type": "crujido",
+     "at": 0,
+     "gain": 0.9,
+     "dur": "fin"
+    },
+    {
+     "type": "whoosh",
+     "at": 0.2,
+     "gain": 0.5,
+     "cue": 1
+    },
+    {
+     "type": "viento",
+     "at": 0,
+     "gain": 0.8,
+     "cue": 1,
+     "dur": "fin"
+    }
+   ]
+  },
+  {
+   "id": "comida",
+   "say": [
+    "Habría comida para seis meses,",
+    "y la ropa seguiría en su lugar."
+   ],
+   "caps": [
+    "Habría *comida para seis meses*,",
+    "y *la ropa* seguiría en su lugar."
+   ],
+   "fx": [
+    {
+     "type": "crujido",
+     "at": 0,
+     "gain": 0.8,
+     "dur": "fin"
+    },
+    {
+     "type": "pop",
+     "at": 0.35,
+     "gain": 0.8
+    },
+    {
+     "type": "pop",
+     "at": 0.25,
+     "gain": 0.8,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "bote",
+   "say": [
+    "Solo faltaría una cosa:",
+    "el bote salvavidas."
+   ],
+   "caps": [
+    "Solo faltaría una cosa:",
+    "*el bote salvavidas*."
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "gain": 0.6,
+     "dur": "fin"
+    },
+    {
+     "type": "crujido",
+     "at": 0,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "boom",
+     "at": 0.1,
+     "gain": 1.1,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "diez",
+   "say": [
+    "Y ya pasó: en mil ochocientos setenta y dos,",
+    "desaparecieron las diez personas que iban en un barco."
+   ],
+   "caps": [
+    "Y ya pasó: en *mil ochocientos setenta y dos*,",
+    "*desaparecieron las diez personas* que iban en un barco."
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "gain": 0.5,
+     "dur": "fin"
+    },
+    {
+     "type": "papel",
+     "at": 0.7,
+     "gain": 0.7
+    },
+    {
+     "type": "whoosh",
+     "at": 0.35,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "boom",
+     "at": 0.6,
+     "gain": 0.7,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "barriles",
+   "say": [
+    "Quizá creyeron que iba a explotar…",
+    "porque llevaba mil setecientos barriles de alcohol."
+   ],
+   "caps": [
+    "Quizá creyeron que *iba a explotar*…",
+    "porque llevaba *mil setecientos barriles de alcohol*."
+   ],
+   "fx": [
+    {
+     "type": "fuego",
+     "at": 0.4,
+     "gain": 0.7
+    },
+    {
+     "type": "boom",
+     "at": 0.9,
+     "gain": 1
+    },
+    {
+     "type": "dados",
+     "at": 0.2,
+     "gain": 0.8,
+     "cue": 1
+    },
+    {
+     "type": "ding",
+     "at": 1.2,
+     "gain": 0.6,
+     "cue": 1
+    }
+   ]
+  },
+  {
+   "id": "vuelta",
+   "say": [
+    "Nunca los encontraron…",
+    "y la historia todavía se cuenta así…"
+   ],
+   "caps": [
+    "*Nunca los encontraron*…",
+    "y la historia *todavía se cuenta así*…"
+   ],
+   "fx": [
+    {
+     "type": "olas",
+     "at": 0,
+     "gain": 0.6,
+     "dur": "fin"
+    },
+    {
+     "type": "remos",
+     "at": 0,
+     "gain": 0.7
+    },
+    {
+     "type": "viento",
+     "at": 0.3,
+     "gain": 0.7,
+     "dur": "fin"
+    },
+    {
+     "type": "crujido",
+     "at": 0.6,
+     "gain": 0.9,
+     "cue": 1,
+     "dur": "fin"
+    }
+   ]
+  }
+ ]
+}
