@@ -1,0 +1,331 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "lineas": true,
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Cuarenta años para un viaje de once días?",
+ "music": {
+  "bpm": 88,
+  "minor": true
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿*40 años*… para un viaje de 11 días?"
+   ],
+   "say": [
+    "¿*Cuarenta años*… para un viaje de once días?"
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "at": 0,
+     "dur": 3
+    },
+    {
+     "type": "pasos",
+     "at": 0.1,
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "id": "mapa",
+   "caps": [
+    "Deuteronomio 1:2 lo dice:",
+    "del monte Horeb a la entrada de la tierra prometida, *11 días*."
+   ],
+   "say": [
+    "Deuteronomio uno, dos, lo dice:",
+    "del monte Horeb a la entrada de la tierra prometida, once días."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.5
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 1.0
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 1.5
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 2.6
+    }
+   ],
+   "inicios": [
+    2.14
+   ]
+  },
+  {
+   "id": "perdidos",
+   "caps": [
+    "¿Se perdieron?"
+   ],
+   "say": [
+    "¿Se perdieron?"
+   ],
+   "fx": [
+    {
+     "type": "thud",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "nube",
+   "caps": [
+    "No: Dios los guiaba con una nube."
+   ],
+   "say": [
+    "No: Dios los guiaba con una nube."
+   ],
+   "fx": [
+    {
+     "type": "viento",
+     "at": 0,
+     "dur": 2
+    },
+    {
+     "type": "brillo",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "entrada",
+   "caps": [
+    "Al segundo año, ya estaban en la entrada."
+   ],
+   "say": [
+    "Al segundo año, ya estaban en la entrada."
+   ],
+   "fx": [
+    {
+     "type": "pajaros",
+     "at": 0,
+     "dur": 2.5
+    },
+    {
+     "type": "ding",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "espias",
+   "caps": [
+    "Moisés mandó a 12 hombres a ver la tierra, 40 días."
+   ],
+   "say": [
+    "Moisés mandó a doce hombres a ver la tierra, cuarenta días."
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0.1,
+     "dur": 2.6
+    },
+    {
+     "type": "zum",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "uvas",
+   "caps": [
+    "Volvieron con un racimo de uvas tan grande…",
+    "que lo cargaban *entre dos*."
+   ],
+   "say": [
+    "Volvieron con un racimo de uvas tan grande…",
+    "que lo cargaban *entre dos*."
+   ],
+   "fx": [
+    {
+     "type": "pasos",
+     "at": 0.1,
+     "dur": 2
+    },
+    {
+     "type": "crujido",
+     "cue": 1,
+     "at": 0.1
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "miedo",
+   "caps": [
+    "Pero 10 dijeron: «Vimos gigantes. No podremos»."
+   ],
+   "say": [
+    "Pero diez dijeron: «Vimos gigantes. No podremos»."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0.8
+    },
+    {
+     "type": "latido",
+     "at": 1,
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "caleb",
+   "caps": [
+    "Solo Caleb y Josué dijeron que sí.",
+    "Y el pueblo le creyó al miedo."
+   ],
+   "say": [
+    "Solo Caleb y Josué dijeron que sí.",
+    "Y el pueblo le creyó al miedo."
+   ],
+   "fx": [
+    {
+     "type": "brillo",
+     "at": 0.2
+    },
+    {
+     "type": "baja",
+     "cue": 1,
+     "at": 0.2
+    },
+    {
+     "type": "ciudad",
+     "cue": 1,
+     "at": 0.1,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "cuenta",
+   "caps": [
+    "Entonces Dios les dijo: un año por cada día.",
+    "40 días… *40 años*."
+   ],
+   "say": [
+    "Entonces Dios les dijo: un año por cada día.",
+    "Cuarenta días… *cuarenta años*."
+   ],
+   "fx": [
+    {
+     "type": "trueno",
+     "at": 0.1,
+     "dur": 1.6,
+     "gain": 0.6
+    },
+    {
+     "type": "pop",
+     "at": 1.2
+    },
+    {
+     "type": "zum",
+     "cue": 1,
+     "at": 0.2
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "ropa",
+   "caps": [
+    "Y aun así, no los dejó solos:",
+    "en todo ese tiempo, ni la ropa ni los zapatos se les gastaron."
+   ],
+   "say": [
+    "Y aun así, no los dejó solos:",
+    "en todo ese tiempo, ni la ropa ni los zapatos se les gastaron."
+   ],
+   "fx": [
+    {
+     "type": "fuego",
+     "at": 0,
+     "dur": 1.8
+    },
+    {
+     "type": "brillo",
+     "at": 0.3
+    },
+    {
+     "type": "pop",
+     "cue": 1,
+     "at": 0.4
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "No les faltaba camino.",
+    "Les faltaba *confiar*."
+   ],
+   "say": [
+    "No les faltaba camino.",
+    "Les faltaba *confiar*."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.05
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  }
+ ]
+}

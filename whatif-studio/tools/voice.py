@@ -350,6 +350,11 @@ def main():
                 t0 = near if abs(near - est) < 0.45 else est
             else:
                 t0 = est
+            # "inicios": [segundo de la frase 2, de la 3…] en la escena → corrige a mano (null = automático). Sirve cuando
+            # la cita leída con comas («Isaías cuarenta y uno, diez, dice:») engaña a la cuenta de letras.
+            fijo = (sc.get('inicios') or [])[i - 1:i]
+            if fijo and fijo[0] is not None:
+                t0 = fijo[0]
             cue_starts.append(max(t0, cue_starts[-1] + 0.35))
         # "holds": silencio extra después de una frase (para leer los subtítulos largos). Se mete en la pausa
         # justo antes de la frase siguiente (o al final de la escena) y se recorren los inicios que siguen.

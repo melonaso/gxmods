@@ -1,0 +1,338 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 1.5,
+ "gap": 0.25,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "sfx": "papel",
+ "loop": 0.45,
+ "voice": {
+  "file": "voice.mp3",
+  "lineas": true,
+  "tempo": 1.15,
+  "semitones": 0,
+  "pause": 0.08,
+  "comma": 0.04,
+  "gap": 0.12,
+  "lead": 0.04,
+  "min": 1.2
+ },
+ "scale": 1.3333334,
+ "title": "¿Cuánto valían las treinta monedas de Judas?",
+ "music": {
+  "bpm": 76,
+  "minor": true
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "caps": [
+    "¿Cuánto valían las *30 monedas* de Judas?"
+   ],
+   "say": [
+    "¿Cuánto valían las *treinta monedas* de Judas?"
+   ],
+   "fx": [
+    {
+     "type": "dados",
+     "at": 0.1
+    },
+    {
+     "type": "dados",
+     "at": 0.8
+    },
+    {
+     "type": "ding",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "texto",
+   "caps": [
+    "Mateo 26:15: 30 piezas de plata.",
+    "No dice qué moneda era."
+   ],
+   "say": [
+    "Mateo veintiséis, quince: treinta piezas de plata.",
+    "No dice qué moneda era."
+   ],
+   "fx": [
+    {
+     "type": "papel",
+     "at": 0.1
+    },
+    {
+     "type": "lapiz",
+     "at": 0.7
+    },
+    {
+     "type": "zum",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "moneda",
+   "caps": [
+    "La más probable valía 4 días de trabajo."
+   ],
+   "say": [
+    "La más probable valía cuatro días de trabajo."
+   ],
+   "fx": [
+    {
+     "type": "ding",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "at": 0.8
+    },
+    {
+     "type": "pop",
+     "at": 1.1
+    },
+    {
+     "type": "pop",
+     "at": 1.4
+    },
+    {
+     "type": "pop",
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "id": "cuenta",
+   "caps": [
+    "30 × 4: *120 días*."
+   ],
+   "say": [
+    "Treinta por cuatro: ciento veinte días."
+   ],
+   "fx": [
+    {
+     "type": "lapiz",
+     "at": 0.1
+    },
+    {
+     "type": "zum",
+     "at": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "id": "meses",
+   "caps": [
+    "*4 meses* de sueldo."
+   ],
+   "say": [
+    "*Cuatro meses* de sueldo."
+   ],
+   "fx": [
+    {
+     "type": "crujido",
+     "at": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.6
+    },
+    {
+     "type": "pop",
+     "at": 0.9
+    },
+    {
+     "type": "pop",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "tuya",
+   "caps": [
+    "Haz tu cuenta: lo que ganas en un día, × *120*."
+   ],
+   "say": [
+    "Haz tu cuenta: lo que ganas en un día, por ciento veinte."
+   ],
+   "fx": [
+    {
+     "type": "click",
+     "at": 0.6
+    },
+    {
+     "type": "click",
+     "at": 1.0
+    },
+    {
+     "type": "click",
+     "at": 1.4
+    },
+    {
+     "type": "ding",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "id": "ley",
+   "caps": [
+    "En la ley de Moisés, ese era el pago por un esclavo muerto."
+   ],
+   "say": [
+    "En la ley de Moisés, ese era el pago por un esclavo muerto."
+   ],
+   "fx": [
+    {
+     "type": "thud",
+     "at": 0.1
+    },
+    {
+     "type": "dados",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "id": "zacarias",
+   "caps": [
+    "Y 500 años antes, Zacarías escribió ese mismo precio:",
+    "30 piezas de plata."
+   ],
+   "say": [
+    "Y quinientos años antes, Zacarías escribió ese mismo precio:",
+    "treinta piezas de plata."
+   ],
+   "fx": [
+    {
+     "type": "whoosh",
+     "at": 0.05
+    },
+    {
+     "type": "papel",
+     "at": 0.2
+    },
+    {
+     "type": "lapiz",
+     "at": 1.2
+    },
+    {
+     "type": "brillo",
+     "cue": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "fuerte",
+   "caps": [
+    "Pero falta lo más fuerte."
+   ],
+   "say": [
+    "Pero falta lo más fuerte."
+   ],
+   "fx": [
+    {
+     "type": "boom",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "perfume",
+   "caps": [
+    "Unos días antes, María derramó un perfume sobre los pies de ~Jesús~.",
+    "Valía *300* días de trabajo."
+   ],
+   "say": [
+    "Unos días antes, María derramó un perfume sobre los pies de ~Jesús~.",
+    "Valía *trescientos* días de trabajo."
+   ],
+   "fx": [
+    {
+     "type": "trago",
+     "at": 0.9
+    },
+    {
+     "type": "brillo",
+     "at": 1.6
+    },
+    {
+     "type": "zum",
+     "cue": 1,
+     "at": 0.1
+    },
+    {
+     "type": "ding",
+     "cue": 1,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "queja",
+   "caps": [
+    "Y Judas se quejó: «¿Por qué no se vendió?»"
+   ],
+   "say": [
+    "Y Judas se quejó: «¿Por qué no se vendió?»"
+   ],
+   "fx": [
+    {
+     "type": "dados",
+     "at": 0.1
+    },
+    {
+     "type": "thud",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "caps": [
+    "Ella le dio a ~Jesús~ lo de 300 días.",
+    "Judas lo vendió… por 120."
+   ],
+   "say": [
+    "Ella le dio a ~Jesús~ lo de trescientos días.",
+    "Judas lo vendió… por ciento veinte."
+   ],
+   "fx": [
+    {
+     "type": "crujido",
+     "at": 0.3
+    },
+    {
+     "type": "brillo",
+     "at": 0.9
+    },
+    {
+     "type": "dados",
+     "cue": 1,
+     "at": 0.2
+    },
+    {
+     "type": "baja",
+     "cue": 1,
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

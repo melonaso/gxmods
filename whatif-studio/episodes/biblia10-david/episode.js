@@ -1069,4 +1069,5 @@ export function draw(ctx, C, { t, scene: s, local }) {
 
 
 // Piezas que usan también las miniaturas (biblia/canal/miniatura-david.html).
-export { goliat, honda, piedra, leon, oso, valle, guerrero, NAMES, DAVID };
+export { goliat, honda, piedra, leon, oso, valle, guerrero, NAMES, DAVID,
+  corazon, pensamiento, grito, tiembla, tienda, pan, queso, arroyo, bolsa, muralla, espada, casco, FIL, BRONCE, HIERRO, SAUL };
