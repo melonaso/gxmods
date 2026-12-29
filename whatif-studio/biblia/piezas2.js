@@ -455,7 +455,7 @@ export function arrodillado(ctx, x, footY, h, t, seed, o = {}) {
   return r;
 }
 // Jesús de cuerpo entero junto a otra gente: mismo dibujo, contorno rojo (el rojo es solo para él).
-export const jesus = (ctx, x, foot, h, t, seed, o = {}) => persona(ctx, x, foot, h, t, seed, { tipo: 'hombre', barba: true, barbaL: 1.15, col: RED, cara: 'serio', ...o });
+export const jesus = (ctx, x, foot, h, t, seed, o = {}) => persona(ctx, x, foot, h, t, seed, { tipo: 'hombre', barba: true, barbaL: 1.15, col: RED, cara: 'sereno', ...o });
 // Lágrimas que caen de una cabeza (cx, cy = coronilla; r = radio de la cabeza).
 export function lagrimas(ctx, cx, cy, r, t, seed, a = 1, dir = 1) {
   for (const sg of [-1, 1]) for (let i = 0; i < 2; i++) {

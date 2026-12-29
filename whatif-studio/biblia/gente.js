@@ -26,7 +26,7 @@ const TAU = Math.PI * 2;
 // ---------- personas ----------
 // persona: figura con túnica, de cuerpo entero, que puede caminar (paso = pasos por segundo; 0 = quieta).
 // o.tipo: 'hombre' | 'mujer' | 'nino' | 'nina' | 'anciano' | 'marinero' | 'rey' | 'capitan'
-// o.dir: 1 mira/camina a la derecha, −1 a la izquierda. o.cara: 'feliz' | 'serio' | 'triste' | 'miedo' | 'grito'
+// o.dir: 1 mira/camina a la derecha, −1 a la izquierda. o.cara: 'feliz' | 'sereno' | 'serio' | 'triste' | 'miedo' | 'grito'
 // o.brazos: 'normal' | 'arriba' | 'remar' | 'jalar' | 'carga' | 'mano' (dar la mano hacia dir) | 'orar' | 'senalar' | 'cabeza'
 // o.baston, o.cantaro (en la cabeza), o.canasta (en el brazo), o.luto (túnica de tela áspera), o.prog, o.fase
 // o.gorro (gorro frigio de los magos, como en los mosaicos antiguos), o.barbaL (largo de la barba: 1 normal, 2 muy larga)
@@ -159,7 +159,7 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
   // cara: ojos (miran hacia dir), cejas, nariz, boca
   const ey = hy - r * 0.1, ex = r * 0.34, lk = dir * r * 0.12;
   const blink = o.ojos === 'cerrados' || ((t + R(4) * 5) % 3.3) < 0.12;   // o.ojos: 'cerrados' (dormido u orando)
-  const brow = face === 'triste' || face === 'miedo' ? 0.12 : face === 'serio' ? -0.06 : 0;
+  const brow = face === 'triste' || face === 'miedo' ? 0.12 : face === 'serio' ? -0.06 : face === 'sereno' ? 0.05 : 0;
   for (const sg of [-1, 1]) {
     ln(ctx, [[hx + sg * ex - r * 0.16 + lk, ey - r * 0.26 + sg * brow * r * -1], [hx + sg * ex + r * 0.16 + lk, ey - r * 0.3 + sg * brow * r]], t, seed + 61 + sg, { w: lw * 0.8, j: 0.5 });
     if (blink && face !== 'miedo') ln(ctx, [[hx + sg * ex - r * 0.09 + lk, ey], [hx + sg * ex + r * 0.09 + lk, ey]], t, seed + 63 + sg, { w: lw * 0.7, j: 0.3 });
@@ -169,6 +169,7 @@ export function persona(ctx, x, footY, h, t, seed, o = {}) {
   const my = hy + r * (barba ? 0.5 : 0.48), mx = hx + lk;
   if (barba) fillPoly(ctx, ring(mx, my, r * 0.24, r * 0.12, 0, TAU, 8));
   if (face === 'feliz') ln(ctx, ring(mx, my - r * 0.1, r * 0.26, r * 0.16, Math.PI * 0.12, Math.PI * 0.88, 7), t, seed + 66, { w: lw * 0.85, j: 0.4 });
+  else if (face === 'sereno') ln(ctx, ring(mx, my - r * 0.06, r * 0.2, r * 0.08, Math.PI * 0.12, Math.PI * 0.88, 6), t, seed + 66, { w: lw * 0.85, j: 0.3 });   // calma: sonrisa apenas
   else if (face === 'triste') ln(ctx, ring(mx, my + r * 0.08, r * 0.22, r * 0.12, Math.PI * 1.15, Math.PI * 1.85, 7), t, seed + 66, { w: lw * 0.85, j: 0.4 });
   else if (face === 'miedo' || face === 'grito') { fillPoly(ctx, ring(mx, my, r * 0.13, r * (face === 'grito' ? 0.2 : 0.14), 0, TAU, 10), INK, 0.9); }
   else ln(ctx, [[mx - r * 0.18, my], [mx + r * 0.18, my + r * 0.01]], t, seed + 66, { w: lw * 0.85, j: 0.3 });
