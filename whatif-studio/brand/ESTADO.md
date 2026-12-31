@@ -115,6 +115,13 @@ Si el dueño pide videos nuevos en otro chat: primero «Aviso de tanda repetida�
     `brand/biblia/11…17-*.md`. **Los 6 videos con voz, aprobados por el dueño (29 dic)**
     y mandados con su ficha para el 2, 3, 4, 5, 7 y 8 ene, 12:00; el del 6 ene (cinco mil)
     llegó con voz y fue aprobado el 29 dic: **los 7 están completos**. Siguiente propuesta: largo de Sansón (falta que el dueño lo elija).
+  - **31 dic: el dueño está de viaje y no puede subir videos.** Las fechas de la Biblia (26 dic – 8 ene) quedan **en pausa**: al volver, preguntar
+    cuáles alcanzó a subir o programar y repartir el resto en el mismo orden, uno por día a las 12:00.
+    **Matusalén (`biblia08`): si sale en 2027, «1057» pasa a «1058»** (2027 − 969): regrabar esa frase, `ANO = 2027` en `episode.js` y el texto en
+    `script.json`, y volver a construir.
+  - **31 dic: cuarta historia larga, «Sansón: la historia completa»** (`episodes/biblia18-sanson-largo/`, Jueces 13–16; pedido del dueño): guion escrito,
+    **por aprobar**; 27 escenas, 81 frases, 14 capítulos, 8 partes de voz de menos de 900 caracteres (≈ 7 min). `brand/guiones/biblia18-sanson*.{md,txt}`;
+    `script.json` ya tiene frases, versículos, ánimos y voces. Falta: aprobación, voz, `episode.js`, efectos y ficha.
 - Cuando lleguen estadísticas de los Shorts 100–107: comparar «se quedaron viendo», % visto y me gusta contra el
   promedio (~70 %) y anotarlo en `CLAUDE.md`.
 - Siguientes guiones de Cuentas Locas: temas de escala planeta (agua, Sol, Tierra, mar), 2 por día de series distintas.

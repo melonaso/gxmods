@@ -1,0 +1,942 @@
+{
+ "type": "2d",
+ "channel": "biblia",
+ "fps": 60,
+ "narration": false,
+ "cps": 15,
+ "cueMin": 2.2,
+ "gap": 0.3,
+ "fadeIn": 0.8,
+ "fadeOut": 2.0,
+ "tail": 2.5,
+ "sfx": "papel",
+ "landscape": true,
+ "captionY": 0.86,
+ "scale": 1.3333334,
+ "voice": {
+  "file": "voice.mp3",
+  "lineas": true,
+  "tempo": 1.05,
+  "semitones": 0,
+  "pause": 0.3,
+  "comma": 0.1,
+  "gap": 0.35,
+  "lead": 0.1,
+  "min": 2.4,
+  "personajes": {
+   "sanson": {
+    "st": -2.5,
+    "formant": "shifted",
+    "filtro": "bass=g=2:f=140"
+   },
+   "dalila": {
+    "st": 3.5,
+    "formant": "shifted"
+   },
+   "manoa": {
+    "st": -1,
+    "formant": "shifted",
+    "filtro": "lowpass=f=7000"
+   },
+   "angel": {
+    "st": 1,
+    "formant": "preserved",
+    "eco": [
+     [
+      60,
+      0.18
+     ],
+     [
+      130,
+      0.1
+     ]
+    ],
+    "cola": 0.4
+   },
+   "filisteos": {
+    "coro": [
+     [
+      -2,
+      0,
+      1.0
+     ],
+     [
+      2,
+      27,
+      0.55
+     ],
+     [
+      -0.5,
+      51,
+      0.5
+     ]
+    ]
+   },
+   "juda": {
+    "coro": [
+     [
+      -1,
+      0,
+      1.0
+     ],
+     [
+      1.5,
+      30,
+      0.5
+     ],
+     [
+      -2.5,
+      55,
+      0.5
+     ]
+    ]
+   },
+   "jefes": {
+    "coro": [
+     [
+      -3,
+      0,
+      1.0
+     ],
+     [
+      0.5,
+      30,
+      0.45
+     ]
+    ]
+   }
+  }
+ },
+ "title": "Sansón: la historia completa (lo que dice la Biblia)",
+ "music": {
+  "mood": "calma",
+  "bpm": 72,
+  "minor": false
+ },
+ "scenes": [
+  {
+   "id": "anuncio",
+   "chapter": "Un anuncio",
+   "mood": "calma",
+   "caps": [
+    "Hace más de tres mil años, Israel vivía dominado por un pueblo de la costa: los *filisteos*.",
+    "En un pueblito llamado Zora vivían Manoa y su esposa. No podían tener hijos.",
+    "Un día, un ángel se le apareció a ella: «Vas a tener un *hijo*.»"
+   ],
+   "say": [
+    "Hace más de tres mil años, Israel vivía dominado por un pueblo de la costa: los *filisteos*.",
+    "En un pueblito llamado Zora vivían Manoa y su esposa. No podían tener hijos.",
+    "Un día, un ángel se le apareció a ella: «Vas a tener un *hijo*.»"
+   ],
+   "refs": [
+    "Jueces 13:1",
+    "Jueces 13:2",
+    "Jueces 13:3"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    "angel"
+   ],
+   "fx": []
+  },
+  {
+   "id": "nazareo",
+   "mood": "tierno",
+   "caps": [
+    "«Nunca le cortes el cabello, porque será nazareo, apartado para Dios, desde que nazca.»",
+    "Nazareo era alguien que se dedicaba a Dios: no tomaba vino, y no se cortaba el *cabello*.",
+    "Y el ángel dijo algo más: «Él *comenzará* a salvar a Israel.»"
+   ],
+   "say": [
+    "«Nunca le cortes el cabello, porque será nazareo, apartado para Dios, desde que nazca.»",
+    "Nazareo era alguien que se dedicaba a Dios: no tomaba vino, y no se cortaba el *cabello*.",
+    "Y el ángel dijo algo más: «Él *comenzará* a salvar a Israel.»"
+   ],
+   "refs": [
+    "Jueces 13:5",
+    "Números 6:2-5",
+    "Jueces 13:5"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    "angel",
+    null,
+    "angel"
+   ],
+   "fx": []
+  },
+  {
+   "id": "nino",
+   "chapter": "El niño de Zora",
+   "mood": "tierno",
+   "caps": [
+    "Manoa le pidió a Dios que el mensajero volviera, para saber cómo criar al niño.",
+    "Y volvió. Hicieron una ofrenda, y el ángel subió al cielo en la llama del altar.",
+    "El niño nació, y le pusieron *Sansón*. Creció, y Dios lo bendijo."
+   ],
+   "say": [
+    "Manoa le pidió a Dios que el mensajero volviera, para saber cómo criar al niño.",
+    "Y volvió. Hicieron una ofrenda, y el ángel subió al cielo en la llama del altar.",
+    "El niño nació, y le pusieron *Sansón*. Creció, y Dios lo bendijo."
+   ],
+   "refs": [
+    "Jueces 13:8",
+    "Jueces 13:19-20",
+    "Jueces 13:24"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "timnat",
+   "chapter": "El león",
+   "mood": "calma",
+   "caps": [
+    "Ya joven, Sansón bajó a Timnat, un pueblo filisteo, y le gustó una muchacha.",
+    "Sus papás le preguntaron: «¿No hay ninguna mujer en nuestro pueblo?»",
+    "Pero él dijo: «Pídanla para mí. Ella me gusta.»"
+   ],
+   "say": [
+    "Ya joven, Sansón bajó a Timnat, un pueblo filisteo, y le gustó una muchacha.",
+    "Sus papás le preguntaron: «¿No hay ninguna mujer en nuestro pueblo?»",
+    "Pero él dijo: «Pídanla para mí. Ella me gusta.»"
+   ],
+   "refs": [
+    "Jueces 14:1-2",
+    "Jueces 14:3",
+    "Jueces 14:3"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    "manoa",
+    "sanson"
+   ],
+   "fx": []
+  },
+  {
+   "id": "leon",
+   "mood": "tormenta",
+   "caps": [
+    "En el camino, entre las viñas, le salió un *león* joven, rugiendo.",
+    "El Espíritu de Dios vino sobre Sansón, y venció al león sin nada en las manos.",
+    "Y no se lo contó a nadie. Ni a sus papás."
+   ],
+   "say": [
+    "En el camino, entre las viñas, le salió un *león* joven, rugiendo.",
+    "El Espíritu de Dios vino sobre Sansón, y venció al león sin nada en las manos.",
+    "Y no se lo contó a nadie. Ni a sus papás."
+   ],
+   "refs": [
+    "Jueces 14:5",
+    "Jueces 14:6",
+    "Jueces 14:6"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "sello",
+   "mood": "inquieto",
+   "caps": [
+    "En esa misma zona, los arqueólogos encontraron un sello de piedra de hace unos tres mil años.",
+    "Mide centímetro y medio, y tiene un *hombre* junto a un animal grande. ¿Será Sansón? Nadie lo sabe."
+   ],
+   "say": [
+    "En esa misma zona, los arqueólogos encontraron un sello de piedra de hace unos tres mil años.",
+    "Mide centímetro y medio, y tiene un *hombre* junto a un animal grande. ¿Será Sansón? Nadie lo sabe."
+   ],
+   "refs": [
+    "Sello de Bet-semes (Israel, 2012)",
+    "Sello de Bet-semes (Israel, 2012)"
+   ],
+   "holds": [
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "miel",
+   "chapter": "El acertijo",
+   "mood": "calma",
+   "caps": [
+    "Días después, Sansón volvió a ver al león muerto… y adentro había abejas y un panal de *miel*.",
+    "La tomó con las manos, y se la fue comiendo por el camino.",
+    "En su boda, que duraba siete días, les puso un acertijo a treinta invitados filisteos."
+   ],
+   "say": [
+    "Días después, Sansón volvió a ver al león muerto… y adentro había abejas y un panal de *miel*.",
+    "La tomó con las manos, y se la fue comiendo por el camino.",
+    "En su boda, que duraba siete días, les puso un acertijo a treinta invitados filisteos."
+   ],
+   "refs": [
+    "Jueces 14:8",
+    "Jueces 14:9",
+    "Jueces 14:10-12"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "acertijo",
+   "mood": "inquieto",
+   "caps": [
+    "«Del que come salió comida, y del fuerte salió *dulzura*.»",
+    "Si lo resolvían, él les daba treinta mudas de ropa. Si no, ellos se las daban a él.",
+    "No pudieron. Entonces amenazaron a la novia, para que le sacara la respuesta."
+   ],
+   "say": [
+    "«Del que come salió comida, y del fuerte salió *dulzura*.»",
+    "Si lo resolvían, él les daba treinta mudas de ropa. Si no, ellos se las daban a él.",
+    "No pudieron. Entonces amenazaron a la novia, para que le sacara la respuesta."
+   ],
+   "refs": [
+    "Jueces 14:14",
+    "Jueces 14:12-13",
+    "Jueces 14:15"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    "sanson",
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "respuesta",
+   "mood": "enojo",
+   "caps": [
+    "Ella le lloró todos los días, hasta que Sansón se la dijo. Y ella se la contó a los invitados.",
+    "«¿Qué es más dulce que la miel? ¿Y qué es más fuerte que el león?»",
+    "Sansón pagó la apuesta, quitándoles la ropa a treinta filisteos, y se fue furioso."
+   ],
+   "say": [
+    "Ella le lloró todos los días, hasta que Sansón se la dijo. Y ella se la contó a los invitados.",
+    "«¿Qué es más dulce que la miel? ¿Y qué es más fuerte que el león?»",
+    "Sansón pagó la apuesta, quitándoles la ropa a treinta filisteos, y se fue furioso."
+   ],
+   "refs": [
+    "Jueces 14:17",
+    "Jueces 14:18",
+    "Jueces 14:19"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    "filisteos",
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "zorras",
+   "chapter": "Trescientas zorras",
+   "mood": "enojo",
+   "caps": [
+    "Cuando volvió por su esposa, ya la habían casado con otro.",
+    "Sansón atrapó *trescientas zorras*, y las ató de dos en dos por la cola, con una antorcha en medio.",
+    "Las soltó en los campos filisteos, y se quemaron el trigo, las viñas y los olivos.",
+    "Ellos se vengaron de la familia de ella. Él se vengó de ellos. Y la venganza no se acababa."
+   ],
+   "say": [
+    "Cuando volvió por su esposa, ya la habían casado con otro.",
+    "Sansón atrapó *trescientas zorras*, y las ató de dos en dos por la cola, con una antorcha en medio.",
+    "Las soltó en los campos filisteos, y se quemaron el trigo, las viñas y los olivos.",
+    "Ellos se vengaron de la familia de ella. Él se vengó de ellos. Y la venganza no se acababa."
+   ],
+   "refs": [
+    "Jueces 14:20; 15:1-2",
+    "Jueces 15:4",
+    "Jueces 15:5",
+    "Jueces 15:6-8"
+   ],
+   "holds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "cuerdas",
+   "chapter": "La quijada",
+   "mood": "inquieto",
+   "caps": [
+    "Entonces, tres mil hombres de su propio pueblo fueron a buscarlo.",
+    "«¿No sabes que los filisteos nos dominan? Venimos a entregarte.»",
+    "Sansón no peleó con ellos. Se dejó amarrar con dos cuerdas nuevas."
+   ],
+   "say": [
+    "Entonces, tres mil hombres de su propio pueblo fueron a buscarlo.",
+    "«¿No sabes que los filisteos nos dominan? Venimos a entregarte.»",
+    "Sansón no peleó con ellos. Se dejó amarrar con dos cuerdas nuevas."
+   ],
+   "refs": [
+    "Jueces 15:11",
+    "Jueces 15:11-12",
+    "Jueces 15:12-13"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    "juda",
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "quijada",
+   "mood": "tormenta",
+   "caps": [
+    "Los filisteos salieron gritando. Pero el Espíritu de Dios vino sobre él, y las cuerdas se deshicieron como hilo quemado.",
+    "Encontró una quijada de burro, y con ella venció a *mil hombres*."
+   ],
+   "say": [
+    "Los filisteos salieron gritando. Pero el Espíritu de Dios vino sobre él, y las cuerdas se deshicieron como hilo quemado.",
+    "Encontró una quijada de burro, y con ella venció a *mil hombres*."
+   ],
+   "refs": [
+    "Jueces 15:14",
+    "Jueces 15:15"
+   ],
+   "holds": [
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "sed",
+   "mood": "oracion",
+   "caps": [
+    "Después le dio tanta sed, que pensó que se moría. Y oró.",
+    "Dios abrió la tierra, y salió agua. Hasta el más fuerte necesita *ayuda*.",
+    "Sansón fue juez de Israel veinte años. Así llamaban a los líderes que defendían al pueblo."
+   ],
+   "say": [
+    "Después le dio tanta sed, que pensó que se moría. Y oró.",
+    "Dios abrió la tierra, y salió agua. Hasta el más fuerte necesita *ayuda*.",
+    "Sansón fue juez de Israel veinte años. Así llamaban a los líderes que defendían al pueblo."
+   ],
+   "refs": [
+    "Jueces 15:18",
+    "Jueces 15:19",
+    "Jueces 15:20"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "puertas",
+   "chapter": "Las puertas de Gaza",
+   "mood": "aviso",
+   "caps": [
+    "Una noche, Sansón estaba en Gaza. Los filisteos lo esperaron en la puerta de la ciudad, para matarlo al amanecer.",
+    "Pero a medianoche se levantó, arrancó las *puertas* con todo y postes, y se las echó al hombro.",
+    "Las subió a un monte, frente a Hebrón. Y Hebrón queda a unos *sesenta kilómetros* de Gaza, cuesta arriba."
+   ],
+   "say": [
+    "Una noche, Sansón estaba en Gaza. Los filisteos lo esperaron en la puerta de la ciudad, para matarlo al amanecer.",
+    "Pero a medianoche se levantó, arrancó las *puertas* con todo y postes, y se las echó al hombro.",
+    "Las subió a un monte, frente a Hebrón. Y Hebrón queda a unos *sesenta kilómetros* de Gaza, cuesta arriba."
+   ],
+   "refs": [
+    "Jueces 16:2",
+    "Jueces 16:3",
+    "Jueces 16:3"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "comoera",
+   "chapter": "¿Cómo era Sansón?",
+   "mood": "calma",
+   "caps": [
+    "Casi siempre lo dibujan enorme, lleno de músculos.",
+    "En una sinagoga de hace unos mil seiscientos años, un mosaico lo muestra como un *gigante*, cargando las puertas.",
+    "Pero la Biblia nunca dice que fuera grande.",
+    "Es más: los filisteos no entendían *de dónde* sacaba tanta fuerza. Si hubiera sido un gigante, ¿quién lo preguntaría?"
+   ],
+   "say": [
+    "Casi siempre lo dibujan enorme, lleno de músculos.",
+    "En una sinagoga de hace unos mil seiscientos años, un mosaico lo muestra como un *gigante*, cargando las puertas.",
+    "Pero la Biblia nunca dice que fuera grande.",
+    "Es más: los filisteos no entendían *de dónde* sacaba tanta fuerza. Si hubiera sido un gigante, ¿quién lo preguntaría?"
+   ],
+   "refs": [
+    "Jueces 13 a 16",
+    "Mosaico de Huqoq (Galilea)",
+    "Jueces 13 a 16",
+    "Jueces 16:5"
+   ],
+   "holds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "dalila",
+   "chapter": "Dalila",
+   "mood": "inquieto",
+   "caps": [
+    "Después de eso, Sansón se enamoró de *Dalila*, en el valle de Sorec.",
+    "Los jefes filisteos fueron a verla: «Averigua de dónde viene su fuerza, y cada uno te dará mil cien piezas de plata.»",
+    "Eran cinco jefes. En total, unos *sesenta kilos* de plata."
+   ],
+   "say": [
+    "Después de eso, Sansón se enamoró de *Dalila*, en el valle de Sorec.",
+    "Los jefes filisteos fueron a verla: «Averigua de dónde viene su fuerza, y cada uno te dará mil cien piezas de plata.»",
+    "Eran cinco jefes. En total, unos *sesenta kilos* de plata."
+   ],
+   "refs": [
+    "Jueces 16:4",
+    "Jueces 16:5",
+    "Jueces 3:3; 16:5"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    "jefes",
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "mentiras",
+   "mood": "inquieto",
+   "caps": [
+    "Dalila le preguntó, y Sansón le mintió: «Átame con siete ramas verdes.»",
+    "Ella lo ató, y gritó: «¡Sansón, los filisteos!» Y él las rompió como si fueran hilo.",
+    "Luego le dijo que con cuerdas nuevas. Y también las rompió.",
+    "Luego, que tejiera sus siete trenzas en el telar. Y lo arrancó con todo y estaca.",
+    "Tres veces vio la trampa. Y tres veces *se quedó*."
+   ],
+   "say": [
+    "Dalila le preguntó, y Sansón le mintió: «Átame con siete ramas verdes.»",
+    "Ella lo ató, y gritó: «¡Sansón, los filisteos!» Y él las rompió como si fueran hilo.",
+    "Luego le dijo que con cuerdas nuevas. Y también las rompió.",
+    "Luego, que tejiera sus siete trenzas en el telar. Y lo arrancó con todo y estaca.",
+    "Tres veces vio la trampa. Y tres veces *se quedó*."
+   ],
+   "refs": [
+    "Jueces 16:6-7",
+    "Jueces 16:8-9",
+    "Jueces 16:11-12",
+    "Jueces 16:13-14",
+    "Jueces 16:15"
+   ],
+   "holds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    "sanson",
+    "dalila",
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "secreto",
+   "chapter": "El secreto",
+   "mood": "triste",
+   "caps": [
+    "Dalila insistió todos los días, hasta que él no pudo más.",
+    "«Nunca me han cortado el cabello, porque soy nazareo de Dios. Si me lo cortan, seré como *cualquier hombre*.»",
+    "Ella lo durmió sobre sus rodillas, y llamó a un hombre, que le cortó las siete trenzas."
+   ],
+   "say": [
+    "Dalila insistió todos los días, hasta que él no pudo más.",
+    "«Nunca me han cortado el cabello, porque soy nazareo de Dios. Si me lo cortan, seré como *cualquier hombre*.»",
+    "Ella lo durmió sobre sus rodillas, y llamó a un hombre, que le cortó las siete trenzas."
+   ],
+   "refs": [
+    "Jueces 16:16",
+    "Jueces 16:17",
+    "Jueces 16:19"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    "sanson",
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "apartado",
+   "mood": "triste",
+   "caps": [
+    "«¡Sansón, los filisteos!» Él despertó, pensando que se escaparía como siempre.",
+    "Y la Biblia dice algo muy triste: él no sabía que *Dios se había apartado de él*.",
+    "Porque la fuerza nunca estuvo en el cabello. El cabello era la señal. La fuerza era de *Dios*."
+   ],
+   "say": [
+    "«¡Sansón, los filisteos!» Él despertó, pensando que se escaparía como siempre.",
+    "Y la Biblia dice algo muy triste: él no sabía que *Dios se había apartado de él*.",
+    "Porque la fuerza nunca estuvo en el cabello. El cabello era la señal. La fuerza era de *Dios*."
+   ],
+   "refs": [
+    "Jueces 16:20",
+    "Jueces 16:20",
+    "Jueces 16:17-20"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    "dalila",
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "carcel",
+   "chapter": "En la cárcel",
+   "mood": "abismo",
+   "caps": [
+    "Los filisteos lo dejaron ciego, le pusieron cadenas, y lo hicieron mover un molino.",
+    "El que había cargado las puertas de Gaza, ahora daba vueltas en una cárcel… de Gaza.",
+    "Pero ahí, en lo oscuro, su cabello comenzó a *crecer* otra vez."
+   ],
+   "say": [
+    "Los filisteos lo dejaron ciego, le pusieron cadenas, y lo hicieron mover un molino.",
+    "El que había cargado las puertas de Gaza, ahora daba vueltas en una cárcel… de Gaza.",
+    "Pero ahí, en lo oscuro, su cabello comenzó a *crecer* otra vez."
+   ],
+   "refs": [
+    "Jueces 16:21",
+    "Jueces 16:21",
+    "Jueces 16:22"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "fiesta",
+   "chapter": "La última oración",
+   "mood": "aviso",
+   "caps": [
+    "Un día, los filisteos hicieron una gran fiesta para Dagón, su dios.",
+    "Y mandaron traer a Sansón, para burlarse de él. Tan solo en el techo había unas *tres mil personas*.",
+    "Sansón le pidió al muchacho que lo guiaba: «Déjame tocar las columnas que sostienen la casa.»"
+   ],
+   "say": [
+    "Un día, los filisteos hicieron una gran fiesta para Dagón, su dios.",
+    "Y mandaron traer a Sansón, para burlarse de él. Tan solo en el techo había unas *tres mil personas*.",
+    "Sansón le pidió al muchacho que lo guiaba: «Déjame tocar las columnas que sostienen la casa.»"
+   ],
+   "refs": [
+    "Jueces 16:23",
+    "Jueces 16:25-27",
+    "Jueces 16:26"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    "sanson"
+   ],
+   "fx": []
+  },
+  {
+   "id": "columnas",
+   "mood": "inquieto",
+   "caps": [
+    "Se han encontrado templos filisteos hechos así: con *dos columnas* de madera en el centro, que sostenían el techo.",
+    "En uno, las columnas estaban a menos de dos metros: un hombre podía tocar las dos."
+   ],
+   "say": [
+    "Se han encontrado templos filisteos hechos así: con *dos columnas* de madera en el centro, que sostenían el techo.",
+    "En uno, las columnas estaban a menos de dos metros: un hombre podía tocar las dos."
+   ],
+   "refs": [
+    "Templo de Tell Qasile (Tel Aviv)",
+    "Templo de Tell Qasile (Tel Aviv)"
+   ],
+   "holds": [
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "oracion",
+   "mood": "oracion",
+   "caps": [
+    "Entonces Sansón oró: «Señor, *acuérdate de mí*. Dame fuerzas, solo esta vez.»",
+    "Puso una mano en cada columna, y empujó con toda su fuerza…",
+    "y el templo se vino abajo."
+   ],
+   "say": [
+    "Entonces Sansón oró: «Señor, *acuérdate de mí*. Dame fuerzas, solo esta vez.»",
+    "Puso una mano en cada columna, y empujó con toda su fuerza…",
+    "y el templo se vino abajo."
+   ],
+   "refs": [
+    "Jueces 16:28",
+    "Jueces 16:29-30",
+    "Jueces 16:30"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    "sanson",
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "entierro",
+   "mood": "triste",
+   "caps": [
+    "Ese día murió Sansón, y con él los que estaban ahí, también los jefes que dominaban a su pueblo.",
+    "Su familia lo llevó de regreso, y lo sepultó cerca de Zora, donde todo había comenzado."
+   ],
+   "say": [
+    "Ese día murió Sansón, y con él los que estaban ahí, también los jefes que dominaban a su pueblo.",
+    "Su familia lo llevó de regreso, y lo sepultó cerca de Zora, donde todo había comenzado."
+   ],
+   "refs": [
+    "Jueces 16:30",
+    "Jueces 16:31"
+   ],
+   "holds": [
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "jesus",
+   "chapter": "El que vino después",
+   "mood": "final",
+   "caps": [
+    "¿Recuerdas lo que dijo el ángel? Que Sansón *comenzaría* a salvar a Israel. Solo comenzaría.",
+    "Más de mil años después, un ángel anunció otro nacimiento: el de ~Jesús~.",
+    "«Él *salvará* a su pueblo de sus pecados.»",
+    "Sansón murió venciendo a sus enemigos. ~Jesús~ murió para *salvar*… hasta a sus enemigos."
+   ],
+   "say": [
+    "¿Recuerdas lo que dijo el ángel? Que Sansón *comenzaría* a salvar a Israel. Solo comenzaría.",
+    "Más de mil años después, un ángel anunció otro nacimiento: el de ~Jesús~.",
+    "«Él *salvará* a su pueblo de sus pecados.»",
+    "Sansón murió venciendo a sus enemigos. ~Jesús~ murió para *salvar*… hasta a sus enemigos."
+   ],
+   "refs": [
+    "Jueces 13:5",
+    "Lucas 1:30-31",
+    "Mateo 1:21",
+    "Romanos 5:10"
+   ],
+   "holds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    "angel",
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "caiste",
+   "chapter": "Si tú también te caíste",
+   "mood": "oracion",
+   "caps": [
+    "Sansón se equivocó muchas veces, y le costó muy caro.",
+    "Pero la Biblia lo pone en la lista de los héroes de la *fe*.",
+    "En su peor momento, volvió a llamar a Dios. Y Dios lo *escuchó*."
+   ],
+   "say": [
+    "Sansón se equivocó muchas veces, y le costó muy caro.",
+    "Pero la Biblia lo pone en la lista de los héroes de la *fe*.",
+    "En su peor momento, volvió a llamar a Dios. Y Dios lo *escuchó*."
+   ],
+   "refs": [
+    "Jueces 16:21",
+    "Hebreos 11:32",
+    "Jueces 16:28-30"
+   ],
+   "holds": [
+    0,
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    null,
+    null
+   ],
+   "fx": []
+  },
+  {
+   "id": "cierre",
+   "mood": "final",
+   "caps": [
+    "Lee la historia completa en el libro de Jueces, del capítulo trece al dieciséis.",
+    "Y si tú también te caíste, esta oración es muy corta: «Señor, *acuérdate de mí*.»"
+   ],
+   "say": [
+    "Lee la historia completa en el libro de Jueces, del capítulo trece al dieciséis.",
+    "Y si tú también te caíste, esta oración es muy corta: «Señor, *acuérdate de mí*.»"
+   ],
+   "refs": [
+    "Jueces 13 a 16",
+    "Jueces 16:28"
+   ],
+   "holds": [
+    0,
+    0
+   ],
+   "voces": [
+    null,
+    "sanson"
+   ],
+   "fx": []
+  }
+ ]
+}
